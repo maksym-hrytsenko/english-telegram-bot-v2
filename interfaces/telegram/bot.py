@@ -1,0 +1,137 @@
+import logging
+from datetime import timedelta
+
+import telebot
+
+import config
+from core.common import clock
+from core.common.ai.claude_provider import ClaudeProvider
+from core.common.ai.fake_provider import FakeProvider
+from core.common.ai.provider import LLMProvider
+from core.common.storage.db import Database
+from core.common.storage.users import get_or_create_singleton_user
+from core.game.repository import GameRepository
+from core.grammar.repository import GrammarRepository
+from core.grammar.topics import CURATED_TOPICS
+from core.notifications.repository import NotificationRepository
+from core.notifications.scheduler import NotificationScheduler
+from core.vocab.repository import VocabRepository
+from interfaces.telegram.context import BotContext, require_access
+from interfaces.telegram.handlers import game, grammar, notifications, vocab
+
+logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
+logger = logging.getLogger(__name__)
+
+HELP_TEXT = (
+    "*Що вміє бот:*\n\n"
+    "/today — щоденна сесія слів (SRS): картки → вибір → написання → речення → читання\n"
+    "/add — додати нове слово вручну\n"
+    "/grammar — граматична тема + вправи\n"
+    "/game — ігровий режим (швидкий раунд / вгадай слово)\n"
+    "/notify — налаштування фонових нагадувань\n"
+    "/stats — статистика по всіх модулях\n"
+    "/help — цей список"
+)
+
+
+def build_provider() -> LLMProvider:
+    if config.ANTHROPIC_API_KEY:
+        return ClaudeProvider()
+    logger.warning(
+        "ANTHROPIC_API_KEY не задано - бот працює в test mode на FakeProvider "
+        "(AI-відповіді фейкові, без реальних викликів Claude API)."
+    )
+    return FakeProvider()
+
+
+def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LLMProvider | None = None) -> BotContext:
+    db = Database(db_path or config.DB_PATH)
+    db.init_schema()
+    user = get_or_create_singleton_user(db, config.ALLOWED_TELEGRAM_USER_ID)
+
+    grammar_repo = GrammarRepository(db)
+    grammar_repo.seed_if_empty(CURATED_TOPICS)
+
+    return BotContext(
+        bot=bot,
+        user=user,
+        provider=provider or build_provider(),
+        db=db,
+        vocab_repo=VocabRepository(db),
+        grammar_repo=grammar_repo,
+        game_repo=GameRepository(db),
+        notif_repo=NotificationRepository(db),
+    )
+
+
+def _build_stats_text(ctx: BotContext) -> str:
+    today = clock.today()
+    vocab_counts = ctx.vocab_repo.counts_by_status(ctx.user.id)
+    streak = ctx.vocab_repo.current_streak_days(ctx.user.id, today)
+    accuracy = ctx.vocab_repo.recent_accuracy(ctx.user.id, 50)
+    due_today = ctx.vocab_repo.count_due(ctx.user.id, today)
+    due_tomorrow = ctx.vocab_repo.count_due(ctx.user.id, today + timedelta(days=1))
+    accuracy_text = f"{accuracy:.0%}" if accuracy is not None else "н/д"
+
+    grammar_counts = ctx.grammar_repo.counts_by_status()
+    game_stats = ctx.game_repo.get_stats(ctx.user.id)
+
+    return (
+        "📊 *Статистика*\n\n"
+        "*Слова:*\n"
+        f"нових: {vocab_counts.get('new', 0)}, вивчається: {vocab_counts.get('learning', 0)}, "
+        f"повторення: {vocab_counts.get('review', 0)}\n"
+        f"стрік: {streak} дн.\n"
+        f"точність (останні 50 повторень): {accuracy_text}\n"
+        f"due сьогодні/завтра: {due_today}/{due_tomorrow}\n\n"
+        "*Граматика:*\n"
+        f"опановано: {grammar_counts.get('mastered', 0)}, вивчається: {grammar_counts.get('learning', 0)}, "
+        f"не почато: {grammar_counts.get('not_started', 0)}\n\n"
+        "*Гра:*\n"
+        f"найкращий результат: {game_stats.best_score}, зіграно раундів: {game_stats.total_rounds}"
+    )
+
+
+def register_core_commands(ctx: BotContext) -> None:
+    bot = ctx.bot
+    guarded = require_access(bot)
+
+    @bot.message_handler(commands=["start", "help"])
+    @guarded
+    def handle_start(message):
+        bot.send_message(message.chat.id, HELP_TEXT, parse_mode="Markdown")
+
+    @bot.message_handler(commands=["stats"])
+    @guarded
+    def handle_stats(message):
+        bot.send_message(message.chat.id, _build_stats_text(ctx), parse_mode="Markdown")
+
+
+def register_all_handlers(ctx: BotContext) -> None:
+    register_core_commands(ctx)
+    vocab.register(ctx)
+    grammar.register(ctx)
+    game.register(ctx)
+    notifications.register(ctx)
+
+
+def main() -> None:
+    if not config.TELEGRAM_BOT_TOKEN:
+        raise SystemExit(
+            "TELEGRAM_BOT_TOKEN не задано в .env. Встав токен від @BotFather у файл "
+            "`.env` (рядок TELEGRAM_BOT_TOKEN=...) і запусти бота знову."
+        )
+
+    bot = telebot.TeleBot(config.TELEGRAM_BOT_TOKEN, parse_mode=None)
+    ctx = build_context(bot)
+    register_all_handlers(ctx)
+
+    scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo, ctx.provider)
+    scheduler.start()
+
+    logger.info("Bot started (user_id=%s, telegram_id=%s)", ctx.user.id, ctx.user.telegram_id)
+    bot.infinity_polling()
+
+
+if __name__ == "__main__":
+    main()
