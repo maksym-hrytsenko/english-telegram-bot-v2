@@ -1,5 +1,7 @@
 import logging
+import shutil
 from datetime import timedelta
+from pathlib import Path
 
 import telebot
 
@@ -42,6 +44,31 @@ def build_provider() -> LLMProvider:
         "(AI-відповіді фейкові, без реальних викликів Claude API)."
     )
     return FakeProvider()
+
+
+def resolve_db_path() -> str:
+    """In TEST_MODE, work on a disposable copy of the real database instead
+    of the real file, so anything done in a test run (marking words learned,
+    finishing sessions, ...) never affects the real data - the copy is
+    recreated fresh from the real DB every time the bot starts."""
+    if not config.TEST_MODE:
+        return config.DB_PATH
+
+    real_path = Path(config.DB_PATH)
+    test_path = real_path.with_name(real_path.stem + ".test" + real_path.suffix)
+    if real_path.exists():
+        test_path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(real_path, test_path)
+    else:
+        test_path.unlink(missing_ok=True)
+
+    logger.warning(
+        "TEST MODE: working on a disposable copy of the database (%s). Changes here "
+        "will NOT affect %s - restart the bot to reset back to the real data.",
+        test_path,
+        real_path,
+    )
+    return str(test_path)
 
 
 def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LLMProvider | None = None) -> BotContext:
@@ -123,7 +150,7 @@ def main() -> None:
         )
 
     bot = telebot.TeleBot(config.TELEGRAM_BOT_TOKEN, parse_mode=None)
-    ctx = build_context(bot)
+    ctx = build_context(bot, db_path=resolve_db_path())
     register_all_handlers(ctx)
 
     scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo, ctx.provider)
