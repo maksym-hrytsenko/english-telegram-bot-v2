@@ -313,3 +313,37 @@ def test_notification_scheduler_tick_sends_and_marks_sent(tmp_path, monkeypatch)
     assert len(sent) == 1
     assert sent[0][0] == TEST_USER_ID
     assert ctx.notif_repo.get_settings(ctx.user.id).last_sent_at is not None
+
+
+def test_notification_scheduler_tick_handles_chat_not_found_gracefully(tmp_path, monkeypatch):
+    # Telegram refuses to let a bot message a user who has never started a
+    # conversation with it ("chat not found") - this must not crash the
+    # scheduler thread, and must leave last_sent_at unset so it retries later.
+    monkeypatch.setattr(config, "ALLOWED_TELEGRAM_USER_ID", TEST_USER_ID)
+    bot = telebot.TeleBot("123456:TEST-TOKEN", parse_mode=None, threaded=False)
+
+    def raise_chat_not_found(chat_id, text, **kw):
+        raise telebot.apihelper.ApiTelegramException(
+            "sendMessage",
+            None,
+            {"ok": False, "error_code": 400, "description": "Bad Request: chat not found"},
+        )
+
+    bot.send_message = raise_chat_not_found
+
+    ctx = build_context(bot, db_path=str(tmp_path / "notif_error.db"), provider=FakeProvider())
+    ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    ctx.notif_repo.get_settings(ctx.user.id)
+    with ctx.db.connect() as conn:
+        conn.execute(
+            "UPDATE notification_settings SET quiet_hours_start = 0, quiet_hours_end = 0 WHERE user_id = ?",
+            (ctx.user.id,),
+        )
+        conn.commit()
+
+    from core.notifications.scheduler import NotificationScheduler
+
+    scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo, ctx.provider)
+    scheduler._tick()  # must not raise
+
+    assert ctx.notif_repo.get_settings(ctx.user.id).last_sent_at is None

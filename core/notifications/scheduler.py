@@ -2,6 +2,8 @@ import logging
 import threading
 from datetime import datetime
 
+import telebot
+
 from core.common import clock
 from core.common.ai.provider import AIGenerationError, LLMProvider
 from core.common.models import User
@@ -89,5 +91,12 @@ class NotificationScheduler:
         text = f"*{word.english}* — _{word.translation}_"
         if example:
             text += f"\n\n{example}"
-        self._bot.send_message(self._user.telegram_id, text, parse_mode="Markdown")
+        try:
+            self._bot.send_message(self._user.telegram_id, text, parse_mode="Markdown")
+        except telebot.apihelper.ApiTelegramException as exc:
+            # Most commonly "chat not found" - Telegram won't let a bot message
+            # someone who hasn't started a conversation with it yet. Not fatal:
+            # last_sent_at stays unset, so this is retried on the next tick.
+            logger.warning("Could not send notification (has the user messaged the bot yet?): %s", exc)
+            return
         self._notif_repo.mark_sent(self._user.id, now)
