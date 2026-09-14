@@ -1,3 +1,4 @@
+import random
 from dataclasses import dataclass
 
 from core.common.text_match import fuzzy_match
@@ -50,3 +51,29 @@ def pick_guess_word_target(vocab_repo: VocabRepository, user_id: int) -> Word | 
 
 def check_guess(answer: str, word: Word) -> bool:
     return fuzzy_match(answer, word.english)
+
+
+@dataclass
+class TrueFalsePair:
+    word: Word
+    shown_translation: str
+    is_correct: bool
+
+
+def build_true_false_round(
+    vocab_repo: VocabRepository, user_id: int, count: int = QUICK_ROUND_WORD_COUNT
+) -> list["TrueFalsePair"]:
+    """For each random word, a coin flip decides whether to show its real
+    translation or one borrowed from another word - the user answers yes/no."""
+    words = vocab_repo.get_random_words(user_id, count)
+    pairs = []
+    for word in words:
+        if random.random() < 0.5:
+            distractors = vocab_repo.get_random_translations(
+                user_id, exclude_word_id=word.id, exclude_translation=word.translation, limit=1
+            )
+            if distractors:
+                pairs.append(TrueFalsePair(word=word, shown_translation=distractors[0], is_correct=False))
+                continue
+        pairs.append(TrueFalsePair(word=word, shown_translation=word.translation, is_correct=True))
+    return pairs

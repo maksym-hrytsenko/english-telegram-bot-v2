@@ -72,6 +72,20 @@ class NotificationRepository:
             ).fetchone()
             return _row_to_settings(row)
 
+    def set_quiet_hours(self, user_id: int, quiet_hours_start: int, quiet_hours_end: int) -> NotificationSettings:
+        self.get_settings(user_id)
+        with self.db.connect() as conn:
+            conn.execute(
+                "UPDATE notification_settings SET quiet_hours_start = ?, quiet_hours_end = ? "
+                "WHERE user_id = ?",
+                (quiet_hours_start, quiet_hours_end, user_id),
+            )
+            conn.commit()
+            row = conn.execute(
+                "SELECT * FROM notification_settings WHERE user_id = ?", (user_id,)
+            ).fetchone()
+            return _row_to_settings(row)
+
     def mark_sent(self, user_id: int, sent_at: datetime) -> None:
         with self.db.connect() as conn:
             conn.execute(

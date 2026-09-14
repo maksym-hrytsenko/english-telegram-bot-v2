@@ -5,7 +5,7 @@ from core.common import clock
 from core.common.ai.provider import AIGenerationError
 from core.grammar import exercises as grammar_exercises
 from core.grammar.models import EXERCISE_FILL_BLANK, EXERCISE_TYPES, STATUS_MASTERED
-from interfaces.telegram import keyboards
+from interfaces.telegram import keyboards, menu
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -21,7 +21,7 @@ def _topic_text(topic) -> str:
     return text
 
 
-def register(ctx: BotContext) -> None:
+def register(ctx: BotContext) -> dict:
     bot = ctx.bot
     repo = ctx.grammar_repo
     provider = ctx.provider
@@ -74,7 +74,7 @@ def register(ctx: BotContext) -> None:
                 chat_id, exercise.prompt, reply_markup=keyboards.options_keyboard("g:mc", 0, exercise.options)
             )
         else:
-            sent = bot.send_message(chat_id, exercise.prompt)
+            sent = bot.send_message(chat_id, exercise.prompt + menu.MENU_HINT)
             bot.register_next_step_handler(sent, _handle_text_answer)
 
     def _after_answer(chat_id: int, feedback, exercise_type: str) -> None:
@@ -95,6 +95,11 @@ def register(ctx: BotContext) -> None:
 
     @guarded
     def _handle_text_answer(message) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            _active.pop(ctx.user.id, None)
+            menu.dispatch(nav, message.chat.id)
+            return
         exercise = state().get("exercise")
         if exercise is None:
             return
@@ -105,7 +110,7 @@ def register(ctx: BotContext) -> None:
                 feedback = provider.check_grammar_answer(exercise, message.text)
             except AIGenerationError:
                 bot.send_message(message.chat.id, "Не вдалося перевірити, спробуй ще раз за хвилину.")
-                sent = bot.send_message(message.chat.id, "Спробуй відповісти ще раз:")
+                sent = bot.send_message(message.chat.id, "Спробуй відповісти ще раз:" + menu.MENU_HINT)
                 bot.register_next_step_handler(sent, _handle_text_answer)
                 return
         _after_answer(message.chat.id, feedback, exercise.exercise_type)
@@ -128,3 +133,5 @@ def register(ctx: BotContext) -> None:
                 return
             feedback = grammar_exercises.check_multiple_choice(exercise, int(parts[3]))
             _after_answer(chat_id, feedback, exercise.exercise_type)
+
+    return {"grammar": _show_topic}

@@ -55,3 +55,6 @@ class FakeProvider:
 
     def generate_word_clue(self, word: str) -> str:
         return f"[test mode] a hint pointing at: {word[0]}..."
+
+    def generate_fill_blank_sentence(self, word: str) -> str:
+        return f"[test mode] This is a ___ sentence for testing '{word}'."

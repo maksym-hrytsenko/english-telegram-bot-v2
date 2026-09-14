@@ -1,6 +1,7 @@
 import logging
 
-from interfaces.telegram import keyboards
+from telebot import types
+
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -14,18 +15,31 @@ def _settings_text(settings) -> str:
     return (
         f"🔔 Нотифікації: {status}\n"
         f"Інтервал: раз на {settings.interval_hours} год.\n"
-        f"Тихі години: {settings.quiet_hours_start}:00–{settings.quiet_hours_end}:00"
+        f"Тихі години (нотифікації не приходять): {settings.quiet_hours_start:02d}:00–"
+        f"{settings.quiet_hours_end:02d}:00"
     )
 
 
-def _settings_keyboard(settings):
+def _settings_keyboard(settings) -> types.InlineKeyboardMarkup:
     toggle_label = "Вимкнути" if settings.enabled else "Увімкнути"
-    return keyboards.buttons_row(
-        [(toggle_label, "n:toggle"), ("−1 год", "n:dec"), ("+1 год", "n:inc")]
+    markup = types.InlineKeyboardMarkup()
+    markup.row(types.InlineKeyboardButton(toggle_label, callback_data="n:toggle"))
+    markup.row(
+        types.InlineKeyboardButton("Інтервал −1 год", callback_data="n:dec"),
+        types.InlineKeyboardButton("Інтервал +1 год", callback_data="n:inc"),
     )
+    markup.row(
+        types.InlineKeyboardButton("Тихі з −1 год", callback_data="n:qs_dec"),
+        types.InlineKeyboardButton("Тихі з +1 год", callback_data="n:qs_inc"),
+    )
+    markup.row(
+        types.InlineKeyboardButton("Тихі до −1 год", callback_data="n:qe_dec"),
+        types.InlineKeyboardButton("Тихі до +1 год", callback_data="n:qe_inc"),
+    )
+    return markup
 
 
-def register(ctx: BotContext) -> None:
+def register(ctx: BotContext) -> dict:
     bot = ctx.bot
     repo = ctx.notif_repo
     guarded = require_access(bot)
@@ -33,8 +47,11 @@ def register(ctx: BotContext) -> None:
     @bot.message_handler(commands=["notify"])
     @guarded
     def handle_notify(message):
+        _show_settings(message.chat.id)
+
+    def _show_settings(chat_id: int) -> None:
         settings = repo.get_settings(ctx.user.id)
-        bot.send_message(message.chat.id, _settings_text(settings), reply_markup=_settings_keyboard(settings))
+        bot.send_message(chat_id, _settings_text(settings), reply_markup=_settings_keyboard(settings))
 
     @bot.callback_query_handler(func=lambda c: c.data.startswith("n:"))
     @guarded
@@ -54,6 +71,22 @@ def register(ctx: BotContext) -> None:
                 bot.answer_callback_query(call.id, "Вже мінімум (1 год)")
                 return
             settings = repo.set_interval(ctx.user.id, current.interval_hours - 1)
+        elif action == "qs_inc":
+            settings = repo.set_quiet_hours(
+                ctx.user.id, (current.quiet_hours_start + 1) % 24, current.quiet_hours_end
+            )
+        elif action == "qs_dec":
+            settings = repo.set_quiet_hours(
+                ctx.user.id, (current.quiet_hours_start - 1) % 24, current.quiet_hours_end
+            )
+        elif action == "qe_inc":
+            settings = repo.set_quiet_hours(
+                ctx.user.id, current.quiet_hours_start, (current.quiet_hours_end + 1) % 24
+            )
+        elif action == "qe_dec":
+            settings = repo.set_quiet_hours(
+                ctx.user.id, current.quiet_hours_start, (current.quiet_hours_end - 1) % 24
+            )
         else:
             bot.answer_callback_query(call.id)
             return
@@ -65,3 +98,5 @@ def register(ctx: BotContext) -> None:
             message_id=call.message.message_id,
             reply_markup=_settings_keyboard(settings),
         )
+
+    return {"notify": _show_settings}

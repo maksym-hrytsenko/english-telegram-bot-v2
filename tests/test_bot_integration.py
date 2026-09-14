@@ -21,6 +21,7 @@ from core.vocab import session as vocab_session
 from interfaces.telegram.bot import build_context, register_all_handlers
 from interfaces.telegram.handlers import game as game_handler
 from interfaces.telegram.handlers import grammar as grammar_handler
+from interfaces.telegram import menu
 
 TEST_USER_ID = 555555
 _counter = itertools.count(1)
@@ -347,3 +348,143 @@ def test_notification_scheduler_tick_handles_chat_not_found_gracefully(tmp_path,
     scheduler._tick()  # must not raise
 
     assert ctx.notif_repo.get_settings(ctx.user.id).last_sent_at is None
+
+
+# ----------------------------------------------------------------------
+# persistent menu / navigation escape hatch
+# ----------------------------------------------------------------------
+
+
+def test_start_shows_persistent_menu_keyboard(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/start")])
+    assert len(sent) == 1
+    assert isinstance(sent[0]["kwargs"]["reply_markup"], telebot.types.ReplyKeyboardMarkup)
+
+
+def test_menu_button_navigates_when_nothing_pending(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("📚 Сьогодні")])
+    assert any("Сьогодні" in m["text"] for m in sent)
+
+
+def test_menu_button_interrupts_pending_grammar_answer(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr("interfaces.telegram.handlers.grammar.random.choice", lambda seq: "fill_blank")
+
+    bot.process_new_updates([make_message_update("/grammar")])
+    topic = ctx.grammar_repo.get_current_topic()
+    bot.process_new_updates([make_callback_update(f"g:practice:{topic.id}")])
+    assert grammar_handler._active[ctx.user.id]["exercise"].exercise_type == "fill_blank"
+
+    sent.clear()
+    # Tapping a menu button instead of answering must NOT be graded as a
+    # wrong answer - it should silently navigate to grammar's own screen.
+    bot.process_new_updates([make_message_update("📖 Граматика")])
+    assert not any(("Правильно" in m["text"]) or ("Неправильно" in m["text"]) for m in sent)
+    assert topic.title in sent[0]["text"]
+
+
+def test_menu_button_interrupts_pending_vocab_write_step(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+
+    bot.process_new_updates([make_message_update("/today")])
+    for i in range(6):
+        bot.process_new_updates([make_callback_update(f"v:fc:show:{i}")])
+        bot.process_new_updates([make_callback_update(f"v:fc:next:{i}")])
+    # now in the write-the-answer stage, a next_step_handler is pending
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("🔔 Нагадування")])
+    assert any("Нотифікації" in m["text"] for m in sent)
+
+
+# ----------------------------------------------------------------------
+# /practice: renamed "game", plus two new quick formats
+# ----------------------------------------------------------------------
+
+
+def test_practice_menu_offers_four_formats(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/practice")])
+    all_callback_data = [
+        btn.callback_data
+        for m in sent
+        for row in (m["kwargs"].get("reply_markup").keyboard if m["kwargs"].get("reply_markup") else [])
+        for btn in row
+    ]
+    assert "gm:menu:quick" in all_callback_data
+    assert "gm:menu:guess" in all_callback_data
+    assert "gm:menu:fillblank" in all_callback_data
+    assert "gm:menu:truefalse" in all_callback_data
+
+
+def test_game_command_still_works_as_alias(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/game")])
+    assert any("формат тренування" in m["text"].lower() for m in sent)
+
+
+def test_practice_fill_blank_format(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+
+    bot.process_new_updates([make_message_update("/practice")])
+    bot.process_new_updates([make_callback_update("gm:menu:fillblank")])
+    target = game_handler._active[ctx.user.id]["target_word"]
+
+    sent.clear()
+    bot.process_new_updates([make_message_update(target.english)])
+    assert any("Правильно" in m["text"] for m in sent)
+
+    bot.process_new_updates([make_callback_update("gm:fb:stop")])
+    stats = ctx.game_repo.get_stats(ctx.user.id)
+    assert stats.total_rounds == 1
+    assert stats.best_score == 1
+
+
+def test_practice_true_false_format(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(10):
+        ctx.vocab_repo.add_word(ctx.user.id, f"w{i}", f"t{i}")
+
+    bot.process_new_updates([make_message_update("/practice")])
+    bot.process_new_updates([make_callback_update("gm:menu:truefalse")])
+
+    pairs = game_handler._active[ctx.user.id]["pairs"]
+    assert len(pairs) == 10
+    for i, pair in enumerate(pairs):
+        sent.clear()
+        answer = "1" if pair.is_correct else "0"
+        bot.process_new_updates([make_callback_update(f"gm:tf:{i}:{answer}")])
+        assert any("Правильно" in m["text"] for m in sent)
+
+    stats = ctx.game_repo.get_stats(ctx.user.id)
+    assert stats.total_rounds == 1
+    assert stats.best_score == 10
+
+
+# ----------------------------------------------------------------------
+# /notify: configurable quiet hours
+# ----------------------------------------------------------------------
+
+
+def test_notify_quiet_hours_adjustable_and_wraps(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/notify")])
+
+    settings = ctx.notif_repo.get_settings(ctx.user.id)
+    assert settings.quiet_hours_start == 22  # default
+
+    bot.process_new_updates([make_callback_update("n:qs_inc")])
+    assert ctx.notif_repo.get_settings(ctx.user.id).quiet_hours_start == 23
+
+    bot.process_new_updates([make_callback_update("n:qs_inc")])
+    bot.process_new_updates([make_callback_update("n:qs_inc")])
+    assert ctx.notif_repo.get_settings(ctx.user.id).quiet_hours_start == 1  # wraps past midnight

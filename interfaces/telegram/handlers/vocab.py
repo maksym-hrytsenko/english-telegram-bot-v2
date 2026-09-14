@@ -15,7 +15,7 @@ from core.vocab.models import (
     STAGE_WRITE,
     STAGE_ORDER,
 )
-from interfaces.telegram import keyboards
+from interfaces.telegram import keyboards, menu
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -32,7 +32,7 @@ def _word_list_text(new_words, review_words) -> str:
     return "\n".join(lines)
 
 
-def register(ctx: BotContext) -> None:
+def register(ctx: BotContext) -> dict:
     bot = ctx.bot
     repo = ctx.vocab_repo
     provider = ctx.provider
@@ -48,10 +48,13 @@ def register(ctx: BotContext) -> None:
     @bot.message_handler(commands=["today"])
     @guarded
     def handle_today(message):
+        _show_today(message.chat.id)
+
+    def _show_today(chat_id: int) -> None:
         session = vocab_session.get_or_create_today_session(repo, ctx.user.id)
         if session.completed_at is not None:
             bot.send_message(
-                message.chat.id,
+                chat_id,
                 "Сьогоднішню сесію вже пройдено ✅\nХочеш вільно повторити ці слова "
                 "(без впливу на прогрес)?",
                 reply_markup=keyboards.single_button("Повторити", "v:repeat"),
@@ -68,17 +71,24 @@ def register(ctx: BotContext) -> None:
 
         new_words = repo.get_words_by_ids(session.new_word_ids)
         review_words = repo.get_words_by_ids(session.review_word_ids)
-        bot.send_message(message.chat.id, _word_list_text(new_words, review_words), parse_mode="Markdown")
-        _start_stage(message.chat.id, session.stage)
+        bot.send_message(chat_id, _word_list_text(new_words, review_words), parse_mode="Markdown")
+        _start_stage(chat_id, session.stage)
 
     @bot.message_handler(commands=["add"])
     @guarded
     def handle_add(message):
-        sent = bot.send_message(message.chat.id, "Яке слово чи фразу хочеш додати?")
+        _start_add_prompt(message.chat.id)
+
+    def _start_add_prompt(chat_id: int) -> None:
+        sent = bot.send_message(chat_id, "Яке слово чи фразу хочеш додати?" + menu.MENU_HINT)
         bot.register_next_step_handler(sent, _handle_add_word)
 
     @guarded
     def _handle_add_word(message) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            menu.dispatch(nav, message.chat.id)
+            return
         english = message.text.strip()
         if not english:
             bot.send_message(message.chat.id, "Порожній ввід. Спробуй /add ще раз.")
@@ -211,12 +221,20 @@ def register(ctx: BotContext) -> None:
     def _ask_write(chat_id: int, index: int) -> None:
         words = rt()["words"]
         word = words[index]
-        text = f"{keyboards.progress_bar(index + 1, len(words))}\n\nНапиши переклад слова: *{word.english}*"
+        text = (
+            f"{keyboards.progress_bar(index + 1, len(words))}\n\n"
+            f"Напиши переклад слова: *{word.english}*" + menu.MENU_HINT
+        )
         sent = bot.send_message(chat_id, text, parse_mode="Markdown")
         bot.register_next_step_handler(sent, _handle_write_answer, index=index)
 
     @guarded
     def _handle_write_answer(message, index: int) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            vocab_session.clear_runtime(ctx.user.id)
+            menu.dispatch(nav, message.chat.id)
+            return
         state = rt()
         word = state["words"][index]
         correct = exercises.check_write_answer(message.text, word.translation)
@@ -241,13 +259,18 @@ def register(ctx: BotContext) -> None:
         text = (
             f"{keyboards.progress_bar(group_index + 1, len(groups))}\n\n"
             f"Склади ОДНЕ речення англійською з цими словами (форми можна "
-            f"змінювати): {words_str}"
+            f"змінювати): {words_str}" + menu.MENU_HINT
         )
         sent = bot.send_message(chat_id, text)
         bot.register_next_step_handler(sent, _handle_sentence_answer, group_index=group_index)
 
     @guarded
     def _handle_sentence_answer(message, group_index: int) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            vocab_session.clear_runtime(ctx.user.id)
+            menu.dispatch(nav, message.chat.id)
+            return
         state = rt()
         groups = state["groups"]
         group = groups[group_index]
@@ -325,3 +348,5 @@ def register(ctx: BotContext) -> None:
                 _finish_reading(chat_id)
             elif parts[2] == "retry":
                 _send_reading(chat_id)
+
+    return {"today": _show_today, "add": _start_add_prompt}

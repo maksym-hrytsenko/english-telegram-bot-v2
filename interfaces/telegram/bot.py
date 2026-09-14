@@ -18,6 +18,7 @@ from core.grammar.topics import CURATED_TOPICS
 from core.notifications.repository import NotificationRepository
 from core.notifications.scheduler import NotificationScheduler
 from core.vocab.repository import VocabRepository
+from interfaces.telegram import menu
 from interfaces.telegram.context import BotContext, require_access
 from interfaces.telegram.handlers import game, grammar, notifications, vocab
 
@@ -29,11 +30,14 @@ HELP_TEXT = (
     "/today — щоденна сесія слів (SRS): картки → вибір → написання → речення → читання\n"
     "/add — додати нове слово вручну\n"
     "/grammar — граматична тема + вправи\n"
-    "/game — ігровий режим (швидкий раунд / вгадай слово)\n"
+    "/practice — швидкі тренувальні вправи (переклад, вгадай слово, встав слово, правильна пара)\n"
     "/notify — налаштування фонових нагадувань\n"
     "/stats — статистика по всіх модулях\n"
+    "/menu — показати меню внизу екрана\n"
     "/help — цей список"
 )
+
+GREETING_TEXT = "👋 Привіт! Обери дію в меню внизу або команду.\n\n" + HELP_TEXT
 
 
 def build_provider() -> LLMProvider:
@@ -119,27 +123,57 @@ def _build_stats_text(ctx: BotContext) -> str:
     )
 
 
-def register_core_commands(ctx: BotContext) -> None:
+def register_core_commands(ctx: BotContext) -> dict:
     bot = ctx.bot
     guarded = require_access(bot)
 
-    @bot.message_handler(commands=["start", "help"])
+    @bot.message_handler(commands=["start", "menu"])
     @guarded
     def handle_start(message):
+        _show_menu(message.chat.id)
+
+    def _show_menu(chat_id: int) -> None:
+        bot.send_message(chat_id, GREETING_TEXT, parse_mode="Markdown", reply_markup=menu.keyboard())
+
+    @bot.message_handler(commands=["help"])
+    @guarded
+    def handle_help(message):
         bot.send_message(message.chat.id, HELP_TEXT, parse_mode="Markdown")
 
     @bot.message_handler(commands=["stats"])
     @guarded
     def handle_stats(message):
-        bot.send_message(message.chat.id, _build_stats_text(ctx), parse_mode="Markdown")
+        _show_stats(message.chat.id)
+
+    def _show_stats(chat_id: int) -> None:
+        bot.send_message(chat_id, _build_stats_text(ctx), parse_mode="Markdown")
+
+    return {"menu": _show_menu, "stats": _show_stats}
+
+
+def register_navigation_fallback(ctx: BotContext) -> None:
+    """Catches a menu-button tap (or /menu) sent while nothing else is
+    waiting for text input, so the persistent bottom menu can always
+    navigate somewhere even outside a next-step flow."""
+    bot = ctx.bot
+    guarded = require_access(bot)
+
+    @bot.message_handler(func=lambda m: menu.navigation_action(m.text) is not None)
+    @guarded
+    def handle_menu_navigation(message):
+        action = menu.navigation_action(message.text)
+        menu.dispatch(action, message.chat.id)
 
 
 def register_all_handlers(ctx: BotContext) -> None:
-    register_core_commands(ctx)
-    vocab.register(ctx)
-    grammar.register(ctx)
-    game.register(ctx)
-    notifications.register(ctx)
+    actions: dict = {}
+    actions.update(register_core_commands(ctx))
+    actions.update(vocab.register(ctx))
+    actions.update(grammar.register(ctx))
+    actions.update(game.register(ctx))
+    actions.update(notifications.register(ctx))
+    menu.register_actions(actions)
+    register_navigation_fallback(ctx)
 
 
 def main() -> None:
