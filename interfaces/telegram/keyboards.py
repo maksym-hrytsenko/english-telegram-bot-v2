@@ -14,7 +14,10 @@ def flashcard_keyboard(index: int, revealed: bool) -> types.InlineKeyboardMarkup
     if not revealed:
         markup.add(types.InlineKeyboardButton("Показати переклад", callback_data=f"v:fc:show:{index}"))
     else:
-        markup.add(types.InlineKeyboardButton("Далі →", callback_data=f"v:fc:next:{index}"))
+        markup.row(
+            types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:fc:say:{index}"),
+            types.InlineKeyboardButton("Далі →", callback_data=f"v:fc:next:{index}"),
+        )
     return markup
 
 

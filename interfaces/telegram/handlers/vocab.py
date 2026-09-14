@@ -1,6 +1,7 @@
+import io
 import logging
 
-from core.common import clock
+from core.common import clock, tts
 from core.common.ai.provider import AIGenerationError
 from core.vocab import exercises
 from core.vocab import session as vocab_session
@@ -107,6 +108,7 @@ def register(ctx: BotContext) -> dict:
             message.chat.id,
             f"Додано ✅\n*{word.english}* — _{word.translation}_\n{word.example}",
             parse_mode="Markdown",
+            reply_markup=keyboards.single_button("🔊 Озвучити", f"v:say:{word.id}"),
         )
 
     # ------------------------------------------------------------------
@@ -181,6 +183,27 @@ def register(ctx: BotContext) -> dict:
             parse_mode="Markdown",
             reply_markup=keyboards.flashcard_keyboard(index, True),
         )
+
+    # ------------------------------------------------------------------
+    # pronunciation (free TTS, no Claude tokens involved)
+    # ------------------------------------------------------------------
+
+    def _send_word_audio(chat_id: int, word) -> None:
+        audio = tts.synthesize_speech(word.english)
+        if audio is None:
+            bot.send_message(chat_id, "Не вдалося згенерувати озвучення, спробуй ще раз.")
+            return
+        buffer = io.BytesIO(audio)
+        buffer.name = f"{word.english}.mp3"
+        bot.send_audio(chat_id, buffer, title=word.english)
+
+    def _say_flashcard(call, index: int) -> None:
+        _send_word_audio(call.message.chat.id, rt()["words"][index])
+
+    def _say_word_by_id(call, word_id: int) -> None:
+        word = repo.get_word(word_id)
+        if word is not None:
+            _send_word_audio(call.message.chat.id, word)
 
     # ------------------------------------------------------------------
     # multiple choice
@@ -337,10 +360,14 @@ def register(ctx: BotContext) -> dict:
             sub, idx = parts[2], int(parts[3])
             if sub == "show":
                 _reveal_flashcard(call, idx)
+            elif sub == "say":
+                _say_flashcard(call, idx)
             elif idx + 1 < len(rt()["words"]):
                 _send_flashcard(chat_id, idx + 1)
             else:
                 _advance_stage(chat_id)
+        elif action == "say":
+            _say_word_by_id(call, int(parts[2]))
         elif action == "mc":
             _handle_mc_answer(call, int(parts[2]), int(parts[3]))
         elif action == "read":

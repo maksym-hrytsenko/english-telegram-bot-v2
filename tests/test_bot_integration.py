@@ -94,9 +94,15 @@ def live_bot(tmp_path, monkeypatch):
     def fake_answer_callback_query(callback_query_id, *args, **kwargs):
         answered.append(callback_query_id)
 
+    bot.sent_audio = []
+
+    def fake_send_audio(chat_id, audio, **kwargs):
+        bot.sent_audio.append({"chat_id": chat_id, "audio": audio, "kwargs": kwargs})
+
     bot.send_message = fake_send_message
     bot.edit_message_text = fake_edit_message_text
     bot.answer_callback_query = fake_answer_callback_query
+    bot.send_audio = fake_send_audio
 
     ctx = build_context(bot, db_path=str(tmp_path / "integration.db"), provider=FakeProvider())
     register_all_handlers(ctx)
@@ -473,6 +479,55 @@ def test_practice_true_false_format(live_bot):
 # ----------------------------------------------------------------------
 # /notify: configurable quiet hours
 # ----------------------------------------------------------------------
+
+
+def test_flashcard_pronunciation_button(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr(
+        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": b"FAKE_MP3"
+    )
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+
+    bot.process_new_updates([make_message_update("/today")])
+    bot.process_new_updates([make_callback_update("v:fc:show:0")])
+
+    bot.sent_audio.clear()
+    bot.process_new_updates([make_callback_update("v:fc:say:0")])
+    assert len(bot.sent_audio) == 1
+    assert bot.sent_audio[0]["kwargs"].get("title") == "word0"
+
+
+def test_flashcard_pronunciation_button_handles_tts_failure(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr(
+        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": None
+    )
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+
+    bot.process_new_updates([make_message_update("/today")])
+    bot.process_new_updates([make_callback_update("v:fc:show:0")])
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update("v:fc:say:0")])
+    assert len(bot.sent_audio) == 0
+    assert any("не вдалося" in m["text"].lower() for m in sent)
+
+
+def test_add_word_pronunciation_button(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr(
+        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": b"FAKE_MP3"
+    )
+
+    bot.process_new_updates([make_message_update("/add")])
+    bot.process_new_updates([make_message_update("hello")])
+    word = ctx.vocab_repo.get_word(1)
+    assert word.english == "hello"
+
+    bot.process_new_updates([make_callback_update(f"v:say:{word.id}")])
+    assert len(bot.sent_audio) == 1
 
 
 def test_notify_quiet_hours_adjustable_and_wraps(live_bot):

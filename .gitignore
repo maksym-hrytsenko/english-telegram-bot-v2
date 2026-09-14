@@ -13,3 +13,5 @@ data/
 import/
 
 .DS_Store
+
+.claude/
