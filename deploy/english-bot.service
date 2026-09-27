@@ -1,0 +1,15 @@
+[Unit]
+Description=English Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=bot
+WorkingDirectory=/home/bot/english-telegram-bot-v2
+ExecStart=/home/bot/english-telegram-bot-v2/.venv/bin/python -m interfaces.telegram.bot
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2 @@
+# Daily database backup at 03:30 server time (Europe/Prague), sent to Telegram.
+30 3 * * * bot /home/bot/english-telegram-bot-v2/deploy/backup.sh >> /home/bot/backups/backup.log 2>&1
