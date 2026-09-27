@@ -1,0 +1,345 @@
+{
+  "unit": 49,
+  "title": "Questions 1",
+  "version": 2,
+  "theory": [
+    {
+      "title": "Word order in questions",
+      "body": "In questions the subject is usually *after the first verb*:\nTom will → will Tom? / you have → have you? / the house was → was the house?\nWill Tom be here tomorrow?\nHave you been working hard?\nWhen was the house built?\nIs Katherine working today? (not Is working Katherine)",
+      "title_uk": "Порядок слів у питаннях",
+      "body_uk": "У питаннях підмет зазвичай стоїть *після першого дієслова*:\nTom will → will Tom? / you have → have you? / the house was → was the house?\nWill Tom be here tomorrow?\nHave you been working hard?\nWhen was the house built?\nIs Katherine working today? (не Is working Katherine)"
+    },
+    {
+      "title": "do/does/did",
+      "body": "In present simple questions, we use *do/does*:\nyou live → do you live? / the film starts → does the film start?\nDo you live near here?\nWhat time does the film start?\n\nIn past simple questions, we use *did*:\nyou sold → did you sell? / the train stopped → did the train stop?\nDid you sell your car?\nWhy did the train stop?",
+      "title_uk": "do/does/did",
+      "body_uk": "У питаннях у present simple — *do/does*:\nyou live → do you live? / the film starts → does the film start?\nDo you live near here?\nWhat time does the film start?\n\nУ питаннях у past simple — *did*:\nyou sold → did you sell? / the train stopped → did the train stop?\nDid you sell your car?\nWhy did the train stop?"
+    },
+    {
+      "title": "who/what as subject; prepositions at the end",
+      "body": "Do not use do/does/did if *who/what* etc. is the *subject* of the sentence. Compare:\nEmma phoned somebody. → Who did Emma phone? (who = object)\nSomebody phoned Emma. → Who phoned Emma? (who = subject)\n\nIn these examples, who/what etc. is the subject:\nWho wants something to eat? (not Who does want)\nWhat happened to you last night? (not What did happen)\nHow many people came to the party? (not did come)\nWhich bus goes to the centre? (not does go)\n\nIn questions beginning who/what/which/where, *prepositions* (in, for etc.) usually go at the end:\nWhere are you from?\nWhat was the weather like?\nWho do you want to speak to?\nWhich job has Tina applied for?\nYou can use preposition + *whom* in formal style: To whom do you wish to speak?",
+      "title_uk": "who/what як підмет; прийменник у кінці",
+      "body_uk": "do/does/did не вживаємо, якщо *who/what* тощо — *підмет* речення. Порівняйте:\nEmma phoned somebody. → Who did Emma phone? (who = додаток: кому?)\nSomebody phoned Emma. → Who phoned Emma? (who = підмет: хто?)\n\nТут who/what тощо — підмет:\nWho wants something to eat? (не Who does want)\nWhat happened to you last night? (не What did happen)\nHow many people came to the party? (не did come)\nWhich bus goes to the centre? (не does go)\n\nУ питаннях з who/what/which/where *прийменник* (in, for тощо) зазвичай іде в кінець:\nWhere are you from?\nWhat was the weather like?\nWho do you want to speak to?\nWhich job has Tina applied for?\nУ формальному стилі можна прийменник + *whom*: To whom do you wish to speak?"
+    },
+    {
+      "title": "Negative questions",
+      "body": "We use negative questions (isn't it …? / didn't you …? etc.) especially to show *surprise*:\nDidn't you hear the doorbell? I rang it three times.\nor when we expect the listener to *agree* with us:\n'Haven't we met before?' 'Yes, I think we have.'\n\nNote the meaning of yes and no in answers to negative questions:\n'Don't you want to go?' 'Yes.' (= Yes, I want to go) / 'No.' (= No, I don't want to go)\n\nWe often use negative questions with *Why …?*:\nWhy don't we eat out tonight? (not Why we don't eat)\nWhy wasn't Emma at work yesterday? (not Why Emma wasn't)\n\nSee also: questions 2 — Unit 50; question tags — Unit 52.",
+      "title_uk": "Заперечні питання",
+      "body_uk": "Заперечні питання (isn't it …? / didn't you …? тощо) вживаємо особливо, щоб висловити *здивування*:\nDidn't you hear the doorbell? I rang it three times.\nабо коли очікуємо, що співрозмовник *погодиться*:\n'Haven't we met before?' 'Yes, I think we have.'\n\nЗверніть увагу на yes і no у відповідях на заперечні питання:\n'Don't you want to go?' 'Yes.' (= так, хочу піти) / 'No.' (= ні, не хочу)\n\nЗаперечні питання часто починаються з *Why …?*:\nWhy don't we eat out tonight? (не Why we don't eat)\nWhy wasn't Emma at work yesterday? (не Why Emma wasn't)\n\nДив. також: питання 2 — юніт 50; розділові питання — 52."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*Word order: (question word) + auxiliary + subject + verb*\nIs she working? · Have you finished? · Can he swim? · Where are you going?\n\n*Present / past simple: do / does / did + subject + base verb*\nDo you like it? · Where does she live? · What did they say?\n\n*Subject questions: who / what as the SUBJECT — no do/does/did, normal word order*\nWho called you? (somebody called you) vs Who did you call? (you called somebody)\nWhat happened? (not What did happen?)\nWhich bus goes to the centre?\n\n*Prepositions usually go at the end*\nWho are you talking to? · What is it made of? · Where are you from?\n\n*Negative questions: surprise or expecting \"yes\"*\nDon't you like it? (I'm surprised) · Isn't it beautiful? (I expect you to agree)",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*Порядок слів: (питальне слово) + допоміжне + підмет + дієслово*\nIs she working? · Have you finished? · Can he swim? · Where are you going?\n\n*Present / past simple: do / does / did + підмет + базове дієслово*\nDo you like it? · Where does she live? · What did they say?\n\n*Запитання до підмета: who / what — це ПІДМЕТ, тож без do/does/did, прямий порядок*\nWho called you? (хтось тобі дзвонив) vs Who did you call? (ти комусь дзвонив)\nWhat happened? (не What did happen?)\nWhich bus goes to the centre?\n\n*Прийменники зазвичай у кінці*\nWho are you talking to? · What is it made of? · Where are you from?\n\n*Заперечні запитання: здивування або очікування \"так\"*\nDon't you like it? (я здивований) · Isn't it beautiful? (чекаю згоди)"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ Where you live? → ✓ Where do you live?\n✗ What time the film starts? → ✓ What time does the film start?\n✗ Who did break the window? → ✓ Who broke the window?\n✗ Why she didn't come? → ✓ Why didn't she come?",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ Where you live? → ✓ Where do you live?\n✗ What time the film starts? → ✓ What time does the film start?\n✗ Who did break the window? → ✓ Who broke the window?\n✗ Why she didn't come? → ✓ Why didn't she come?"
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "49.1.2",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(born there?)\nJOE: No, I was born in London.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(born there?)\nДЖО: Ні, я народився в Лондоні.",
+      "answers": [
+        "Were you born there?"
+      ]
+    },
+    {
+      "ref": "49.1.3",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(married?)\nJOE: Yes.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(married?)\nДЖО: Так.",
+      "answers": [
+        "Are you married?"
+      ]
+    },
+    {
+      "ref": "49.1.4",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(how long?)\nJOE: 17 years.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(how long?)\nДЖО: 17 років.",
+      "answers": [
+        "How long have you been married?"
+      ]
+    },
+    {
+      "ref": "49.1.5",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(what / do?)\nJOE: I'm a journalist.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(what / do?)\nДЖО: Я журналіст.",
+      "answers": [
+        "What do you do?"
+      ]
+    },
+    {
+      "ref": "49.1.6",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(what wife / do?)\nJOE: She's a doctor.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(what wife / do?)\nДЖО: Вона лікарка.",
+      "answers": [
+        "What does your wife do?"
+      ]
+    },
+    {
+      "ref": "49.1.7",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(children?)\nJOE: Yes, two boys.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(children?)\nДЖО: Так, двоє синів.",
+      "answers": [
+        "Do you have any children?",
+        "Do you have children?",
+        "Have you got any children?",
+        "Have you got children?"
+      ]
+    },
+    {
+      "ref": "49.1.8",
+      "type": "transform",
+      "prompt": "Ask Joe a question using the words in brackets.\n\n(how old?)\nJOE: 12 and 15.",
+      "prompt_uk": "Поставте Джо запитання зі слів у дужках.\n\n(how old?)\nДЖО: 12 і 15.",
+      "answers": [
+        "How old are they?"
+      ]
+    },
+    {
+      "ref": "49.2.3",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nSomebody paid the bill.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nХтось оплатив рахунок.",
+      "answers": [
+        "Who paid the bill?",
+        "Who paid it?"
+      ]
+    },
+    {
+      "ref": "49.2.4",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nI'm worried about something.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЯ через щось хвилююся.",
+      "answers": [
+        "What are you worried about?"
+      ]
+    },
+    {
+      "ref": "49.2.5",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nSomething happened.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЩось сталося.",
+      "answers": [
+        "What happened?"
+      ]
+    },
+    {
+      "ref": "49.2.6",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nDiane said something.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nДіана щось сказала.",
+      "answers": [
+        "What did Diane say?",
+        "What did she say?"
+      ]
+    },
+    {
+      "ref": "49.2.7",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nThis book belongs to somebody.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЦя книжка комусь належить.",
+      "answers": [
+        "Who does this book belong to?",
+        "Who does it belong to?"
+      ]
+    },
+    {
+      "ref": "49.2.8",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nSomebody lives in that house.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nУ тому будинку хтось живе.",
+      "answers": [
+        "Who lives in that house?",
+        "Who lives there?"
+      ]
+    },
+    {
+      "ref": "49.2.9",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nI fell over something.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЯ об щось перечепився.",
+      "answers": [
+        "What did you fall over?"
+      ]
+    },
+    {
+      "ref": "49.2.10",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nSomething fell off the shelf.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЩось упало з полиці.",
+      "answers": [
+        "What fell off the shelf?"
+      ]
+    },
+    {
+      "ref": "49.2.11",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nThis word means something.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЦе слово щось означає.",
+      "answers": [
+        "What does this word mean?",
+        "What does it mean?"
+      ]
+    },
+    {
+      "ref": "49.2.12",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nSarah was with somebody.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nСара була з кимось.",
+      "answers": [
+        "Who was Sarah with?",
+        "Who was she with?"
+      ]
+    },
+    {
+      "ref": "49.2.13",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nI'm looking for something.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЯ щось шукаю.",
+      "answers": [
+        "What are you looking for?"
+      ]
+    },
+    {
+      "ref": "49.2.14",
+      "type": "transform",
+      "prompt": "Make a question with who or what.\n\nEmma reminds me of somebody.",
+      "prompt_uk": "Складіть запитання з who або what.\n\nЕмма мені когось нагадує.",
+      "answers": [
+        "Who does Emma remind you of?",
+        "Who does she remind you of?"
+      ]
+    },
+    {
+      "ref": "49.3.2",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(how / cheese / is / made?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(how / cheese / is / made?)",
+      "answers": [
+        "How is cheese made?"
+      ]
+    },
+    {
+      "ref": "49.3.3",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(why / Sue / working / isn't / today?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(why / Sue / working / isn't / today?)",
+      "answers": [
+        "Why isn't Sue working today?"
+      ]
+    },
+    {
+      "ref": "49.3.4",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(what time / arriving / your friends / are?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(what time / arriving / your friends / are?)",
+      "answers": [
+        "What time are your friends arriving?"
+      ]
+    },
+    {
+      "ref": "49.3.5",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(why / was / cancelled / the meeting?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(why / was / cancelled / the meeting?)",
+      "answers": [
+        "Why was the meeting cancelled?",
+        "Why was the meeting canceled?"
+      ]
+    },
+    {
+      "ref": "49.3.6",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(when / invented / paper / was?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(when / invented / paper / was?)",
+      "answers": [
+        "When was paper invented?"
+      ]
+    },
+    {
+      "ref": "49.3.7",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(where / your parents / were / born?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(where / your parents / were / born?)",
+      "answers": [
+        "Where were your parents born?"
+      ]
+    },
+    {
+      "ref": "49.3.8",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(why / you / to the party / didn't / come?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(why / you / to the party / didn't / come?)",
+      "answers": [
+        "Why didn't you come to the party?"
+      ]
+    },
+    {
+      "ref": "49.3.9",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(how / the accident / did / happen?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(how / the accident / did / happen?)",
+      "answers": [
+        "How did the accident happen?"
+      ]
+    },
+    {
+      "ref": "49.3.10",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(why / happy / you / aren't?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(why / happy / you / aren't?)",
+      "answers": [
+        "Why aren't you happy?"
+      ]
+    },
+    {
+      "ref": "49.3.11",
+      "type": "transform",
+      "prompt": "Put the words in brackets in the correct order.\n\n(how many / speak / can / languages / you?)",
+      "prompt_uk": "Розставте слова в дужках у правильному порядку.\n\n(how many / speak / can / languages / you?)",
+      "answers": [
+        "How many languages can you speak?"
+      ]
+    },
+    {
+      "ref": "49.4.2",
+      "type": "transform",
+      "prompt": "Write a negative question from the words in brackets. You are surprised.\n\nA: I hope we don't meet Luke tonight.\nB: Why? (you / not / like / him?)",
+      "prompt_uk": "Складіть заперечне питання зі слів у дужках. Ви здивовані.\n\nA: Сподіваюся, ми не зустрінемо Люка сьогодні.\nB: Чому? (you / not / like / him?)",
+      "answers": [
+        "Don't you like him?"
+      ]
+    },
+    {
+      "ref": "49.4.3",
+      "type": "transform",
+      "prompt": "Write a negative question from the words in brackets. You are surprised.\n\nA: Don't go and see that film.\nB: Why not? (it / not / good?)",
+      "prompt_uk": "Складіть заперечне питання зі слів у дужках. Ви здивовані.\n\nA: Не ходи на той фільм.\nB: Чому? (it / not / good?)",
+      "answers": [
+        "Isn't it good?"
+      ]
+    },
+    {
+      "ref": "49.4.4",
+      "type": "transform",
+      "prompt": "Write a negative question from the words in brackets. You are surprised.\n\nA: I'll have to borrow some money.\nB: Why? (you / not / have / any?)",
+      "prompt_uk": "Складіть заперечне питання зі слів у дужках. Ви здивовані.\n\nA: Мені доведеться позичити грошей.\nB: Чому? (you / not / have / any?)",
+      "answers": [
+        "Don't you have any?",
+        "Haven't you got any?"
+      ]
+    }
+  ]
+}

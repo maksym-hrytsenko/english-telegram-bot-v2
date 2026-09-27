@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "subvert",
+   "sentences": [
+    {
+     "en": "They tried to ___ the government.",
+     "answer": "subvert",
+     "uk": "Вони намагалися підірвати владу уряду."
+    },
+    {
+     "en": "The film ___ our expectations.",
+     "answer": "subverts",
+     "uk": "Фільм руйнує наші очікування."
+    },
+    {
+     "en": "He was accused of trying to ___ the law.",
+     "answer": "subvert",
+     "uk": "Його звинуватили в спробі обійти закон."
+    }
+   ]
+  },
+  {
+   "english": "subway",
+   "sentences": [
+    {
+     "en": "We took the ___ downtown.",
+     "answer": "subway",
+     "uk": "Ми поїхали в центр на метро."
+    },
+    {
+     "en": "The ___ station is near.",
+     "answer": "subway",
+     "uk": "Станція метро поруч."
+    },
+    {
+     "en": "The ___ is crowded in the morning.",
+     "answer": "subway",
+     "uk": "Уранці в метро тісно."
+    }
+   ]
+  },
+  {
+   "english": "succeed",
+   "sentences": [
+    {
+     "en": "If you work hard, you will ___.",
+     "answer": "succeed",
+     "uk": "Якщо старанно працюватимеш, досягнеш успіху."
+    },
+    {
+     "en": "She ___ in passing the exam.",
+     "answer": "succeeded",
+     "uk": "Їй вдалося скласти іспит."
+    },
+    {
+     "en": "The plan didn't ___.",
+     "answer": "succeed",
+     "uk": "План не вдався."
+    }
+   ]
+  },
+  {
+   "english": "success",
+   "sentences": [
+    {
+     "en": "The party was a big ___.",
+     "answer": "success",
+     "uk": "Вечірка вдалася на славу."
+    },
+    {
+     "en": "We wish you ___.",
+     "answer": "success",
+     "uk": "Бажаємо тобі успіху."
+    },
+    {
+     "en": "The key to ___ is hard work.",
+     "answer": "success",
+     "uk": "Ключ до успіху — наполеглива праця."
+    }
+   ]
+  },
+  {
+   "english": "succession",
+   "sentences": [
+    {
+     "en": "He won three games in ___.",
+     "answer": "succession",
+     "uk": "Він виграв три гри поспіль."
+    },
+    {
+     "en": "There was a ___ of problems.",
+     "answer": "succession",
+     "uk": "Сталася низка проблем."
+    },
+    {
+     "en": "The ___ to the throne was clear.",
+     "answer": "succession",
+     "uk": "Порядок успадкування трону був чіткий."
+    }
+   ]
+  },
+  {
+   "english": "successor",
+   "sentences": [
+    {
+     "en": "Who will be his ___?",
+     "answer": "successor",
+     "uk": "Хто стане його наступником?"
+    },
+    {
+     "en": "She named her ___.",
+     "answer": "successor",
+     "uk": "Вона назвала свою наступницю."
+    },
+    {
+     "en": "The new phone is a worthy ___.",
+     "answer": "successor",
+     "uk": "Новий телефон — гідний наступник."
+    }
+   ]
+  },
+  {
+   "english": "succumb",
+   "sentences": [
+    {
+     "en": "He ___ to temptation.",
+     "answer": "succumbed",
+     "uk": "Він піддався спокусі."
+    },
+    {
+     "en": "She ___ to her injuries.",
+     "answer": "succumbed",
+     "uk": "Вона померла від отриманих травм."
+    },
+    {
+     "en": "Don't ___ to pressure.",
+     "answer": "succumb",
+     "uk": "Не піддавайся тиску."
+    }
+   ]
+  },
+  {
+   "english": "suck",
+   "sentences": [
+    {
+     "en": "The baby ___ its thumb.",
+     "answer": "sucks",
+     "uk": "Малюк смокче палець."
+    },
+    {
+     "en": "She ___ the juice through a straw.",
+     "answer": "sucked",
+     "uk": "Вона висмоктала сік через соломинку."
+    },
+    {
+     "en": "This film ___!",
+     "answer": "sucks",
+     "uk": "Цей фільм — повний відстій!"
+    }
+   ]
+  },
+  {
+   "english": "sudden",
+   "sentences": [
+    {
+     "en": "There was a ___ noise.",
+     "answer": "sudden",
+     "uk": "Пролунав раптовий шум."
+    },
+    {
+     "en": "All of a ___, it started to rain.",
+     "answer": "sudden",
+     "uk": "Раптом почався дощ."
+    },
+    {
+     "en": "His death was ___.",
+     "answer": "sudden",
+     "uk": "Його смерть була раптовою."
+    }
+   ]
+  },
+  {
+   "english": "sue",
+   "sentences": [
+    {
+     "en": "She ___ the company.",
+     "answer": "sued",
+     "uk": "Вона подала позов на компанію."
+    },
+    {
+     "en": "I'll ___ you!",
+     "answer": "sue",
+     "uk": "Я подам на тебе до суду!"
+    },
+    {
+     "en": "They ___ for damages.",
+     "answer": "sued",
+     "uk": "Вони позивалися про відшкодування збитків."
+    }
+   ]
+  },
+  {
+   "english": "suffer",
+   "sentences": [
+    {
+     "en": "He ___ from headaches.",
+     "answer": "suffers",
+     "uk": "Він страждає від головних болів."
+    },
+    {
+     "en": "She ___ a lot.",
+     "answer": "suffered",
+     "uk": "Вона багато вистраждала."
+    },
+    {
+     "en": "The business ___.",
+     "answer": "suffered",
+     "uk": "Бізнес постраждав."
+    }
+   ]
+  },
+  {
+   "english": "suffice",
+   "sentences": [
+    {
+     "en": "A short note will ___.",
+     "answer": "suffice",
+     "uk": "Вистачить короткої записки."
+    },
+    {
+     "en": "___ it to say, he was angry.",
+     "answer": "Suffice",
+     "uk": "Досить сказати, що він був злий."
+    },
+    {
+     "en": "Ten euros will ___.",
+     "answer": "suffice",
+     "uk": "Десяти євро буде достатньо."
+    }
+   ]
+  },
+  {
+   "english": "sufficient",
+   "sentences": [
+    {
+     "en": "We have ___ food.",
+     "answer": "sufficient",
+     "uk": "У нас достатньо їжі."
+    },
+    {
+     "en": "Is this ___?",
+     "answer": "sufficient",
+     "uk": "Цього достатньо?"
+    },
+    {
+     "en": "There is not ___ evidence.",
+     "answer": "sufficient",
+     "uk": "Доказів недостатньо."
+    }
+   ]
+  },
+  {
+   "english": "suffocate",
+   "sentences": [
+    {
+     "en": "The smoke nearly ___ him.",
+     "answer": "suffocated",
+     "uk": "Дим ледь не задушив його."
+    },
+    {
+     "en": "Don't put a plastic bag over your head — you could ___.",
+     "answer": "suffocate",
+     "uk": "Не вдягай пакет на голову — можеш задихнутися."
+    },
+    {
+     "en": "I felt I was ___ in the crowd.",
+     "answer": "suffocating",
+     "uk": "У натовпі мені здавалося, що я задихаюся."
+    }
+   ]
+  },
+  {
+   "english": "suggest",
+   "sentences": [
+    {
+     "en": "I ___ we go home.",
+     "answer": "suggest",
+     "uk": "Пропоную йти додому."
+    },
+    {
+     "en": "She ___ a new plan.",
+     "answer": "suggested",
+     "uk": "Вона запропонувала новий план."
+    },
+    {
+     "en": "What do you ___?",
+     "answer": "suggest",
+     "uk": "Що ти пропонуєш?"
+    }
+   ]
+  },
+  {
+   "english": "suit",
+   "sentences": [
+    {
+     "en": "He wore a black ___.",
+     "answer": "suit",
+     "uk": "Він був у чорному костюмі."
+    },
+    {
+     "en": "Does this time ___ you?",
+     "answer": "suit",
+     "uk": "Тобі зручний цей час?"
+    },
+    {
+     "en": "The dress really ___ her.",
+     "answer": "suits",
+     "uk": "Сукня їй дуже личить."
+    }
+   ]
+  },
+  {
+   "english": "suitcase",
+   "sentences": [
+    {
+     "en": "Pack your ___.",
+     "answer": "suitcase",
+     "uk": "Спакуй валізу."
+    },
+    {
+     "en": "My ___ is too heavy.",
+     "answer": "suitcase",
+     "uk": "Моя валіза заважка."
+    },
+    {
+     "en": "She lost her ___ at the airport.",
+     "answer": "suitcase",
+     "uk": "Вона загубила валізу в аеропорту."
+    }
+   ]
+  },
+  {
+   "english": "suite",
+   "sentences": [
+    {
+     "en": "They stayed in a hotel ___.",
+     "answer": "suite",
+     "uk": "Вони зупинилися в люксі готелю."
+    },
+    {
+     "en": "The ___ has three rooms.",
+     "answer": "suite",
+     "uk": "Апартаменти мають три кімнати."
+    },
+    {
+     "en": "We bought a new bathroom ___.",
+     "answer": "suite",
+     "uk": "Ми купили новий комплект для ванної."
+    }
+   ]
+  },
+  {
+   "english": "sulfur (sulphur)",
+   "sentences": [
+    {
+     "en": "___ smells like rotten eggs.",
+     "answer": "Sulphur",
+     "uk": "Сірка пахне тухлими яйцями."
+    },
+    {
+     "en": "The volcano gives off ___.",
+     "answer": "sulphur",
+     "uk": "Вулкан викидає сірку."
+    },
+    {
+     "en": "Matches contain ___.",
+     "answer": "sulphur",
+     "uk": "Сірники містять сірку."
+    }
+   ]
+  },
+  {
+   "english": "sum",
+   "sentences": [
+    {
+     "en": "It's a large ___ of money.",
+     "answer": "sum",
+     "uk": "Це велика сума грошей."
+    },
+    {
+     "en": "The kids did ___ at school.",
+     "answer": "sums",
+     "uk": "Діти розв'язували приклади в школі."
+    },
+    {
+     "en": "In ___, it was a good year.",
+     "answer": "sum",
+     "uk": "Коротше кажучи, рік був добрий."
+    }
+   ]
+  },
+  {
+   "english": "sum up",
+   "sentences": [
+    {
+     "en": "Let me ___.",
+     "answer": "sum up",
+     "uk": "Дозвольте підсумувати."
+    },
+    {
+     "en": "She ___ the main points.",
+     "answer": "summed up",
+     "uk": "Вона підсумувала основні пункти."
+    },
+    {
+     "en": "That ___ the situation.",
+     "answer": "sums up",
+     "uk": "Це описує ситуацію в цілому."
+    }
+   ]
+  },
+  {
+   "english": "summary",
+   "sentences": [
+    {
+     "en": "Write a short ___.",
+     "answer": "summary",
+     "uk": "Напиши короткий виклад."
+    },
+    {
+     "en": "Here's a ___ of the news.",
+     "answer": "summary",
+     "uk": "Ось стислий огляд новин."
+    },
+    {
+     "en": "In ___, the plan works.",
+     "answer": "summary",
+     "uk": "Отже, план працює."
+    }
+   ]
+  },
+  {
+   "english": "summit",
+   "sentences": [
+    {
+     "en": "They reached the ___.",
+     "answer": "summit",
+     "uk": "Вони дісталися вершини."
+    },
+    {
+     "en": "Leaders met at the ___.",
+     "answer": "summit",
+     "uk": "Лідери зустрілися на саміті."
+    },
+    {
+     "en": "The ___ is covered in snow.",
+     "answer": "summit",
+     "uk": "Вершина вкрита снігом."
+    }
+   ]
+  },
+  {
+   "english": "summon",
+   "sentences": [
+    {
+     "en": "She ___ the waiter.",
+     "answer": "summoned",
+     "uk": "Вона покликала офіціанта."
+    },
+    {
+     "en": "He was ___ to court.",
+     "answer": "summoned",
+     "uk": "Його викликали до суду."
+    },
+    {
+     "en": "She ___ all her courage.",
+     "answer": "summoned",
+     "uk": "Вона зібрала всю свою мужність."
+    }
+   ]
+  },
+  {
+   "english": "sunset",
+   "sentences": [
+    {
+     "en": "We watched the ___.",
+     "answer": "sunset",
+     "uk": "Ми милувалися заходом сонця."
+    },
+    {
+     "en": "The ___ was beautiful.",
+     "answer": "sunset",
+     "uk": "Захід сонця був прекрасним."
+    },
+    {
+     "en": "We'll be back by ___.",
+     "answer": "sunset",
+     "uk": "Ми повернемося до заходу сонця."
+    }
+   ]
+  },
+  {
+   "english": "superb",
+   "sentences": [
+    {
+     "en": "The food was ___.",
+     "answer": "superb",
+     "uk": "Їжа була чудова."
+    },
+    {
+     "en": "She's a ___ dancer.",
+     "answer": "superb",
+     "uk": "Вона чудова танцівниця."
+    },
+    {
+     "en": "The view is ___.",
+     "answer": "superb",
+     "uk": "Краєвид неперевершений."
+    }
+   ]
+  },
+  {
+   "english": "superficial",
+   "sentences": [
+    {
+     "en": "It's only a ___ wound.",
+     "answer": "superficial",
+     "uk": "Це лише поверхнева рана."
+    },
+    {
+     "en": "He's a ___ person.",
+     "answer": "superficial",
+     "uk": "Він поверхова людина."
+    },
+    {
+     "en": "Their knowledge is ___.",
+     "answer": "superficial",
+     "uk": "Їхні знання поверхові."
+    }
+   ]
+  },
+  {
+   "english": "superintendent",
+   "sentences": [
+    {
+     "en": "The ___ fixed the heating.",
+     "answer": "superintendent",
+     "uk": "Керуючий будинком полагодив опалення."
+    },
+    {
+     "en": "He is a police ___.",
+     "answer": "superintendent",
+     "uk": "Він суперінтендант поліції."
+    },
+    {
+     "en": "The school ___ visited us.",
+     "answer": "superintendent",
+     "uk": "Нас відвідав інспектор шкіл."
+    }
+   ]
+  },
+  {
+   "english": "superior",
+   "sentences": [
+    {
+     "en": "This car is ___ to that one.",
+     "answer": "superior",
+     "uk": "Ця машина краща за ту."
+    },
+    {
+     "en": "She reported to her ___.",
+     "answer": "superior",
+     "uk": "Вона доповіла своєму начальникові."
+    },
+    {
+     "en": "He has a ___ attitude.",
+     "answer": "superior",
+     "uk": "Він поводиться зверхньо."
+    }
+   ]
+  },
+  {
+   "english": "supervise",
+   "sentences": [
+    {
+     "en": "She ___ the workers.",
+     "answer": "supervises",
+     "uk": "Вона наглядає за працівниками."
+    },
+    {
+     "en": "Children must be ___.",
+     "answer": "supervised",
+     "uk": "Діти мають бути під наглядом."
+    },
+    {
+     "en": "Who will ___ the project?",
+     "answer": "supervise",
+     "uk": "Хто керуватиме проєктом?"
+    }
+   ]
+  },
+  {
+   "english": "supplement",
+   "sentences": [
+    {
+     "en": "She takes vitamin ___.",
+     "answer": "supplements",
+     "uk": "Вона приймає вітамінні добавки."
+    },
+    {
+     "en": "He ___ his income by teaching.",
+     "answer": "supplements",
+     "uk": "Він підробляє викладанням."
+    },
+    {
+     "en": "The newspaper has a Sunday ___.",
+     "answer": "supplement",
+     "uk": "Газета має недільний додаток."
+    }
+   ]
+  },
+  {
+   "english": "supply",
+   "sentences": [
+    {
+     "en": "They ___ food to the army.",
+     "answer": "supply",
+     "uk": "Вони постачають продовольство армії."
+    },
+    {
+     "en": "Water is in short ___.",
+     "answer": "supply",
+     "uk": "Води бракує."
+    },
+    {
+     "en": "We need more ___.",
+     "answer": "supplies",
+     "uk": "Нам потрібно більше припасів."
+    }
+   ]
+  },
+  {
+   "english": "support",
+   "sentences": [
+    {
+     "en": "My family ___ me.",
+     "answer": "supports",
+     "uk": "Моя родина мене підтримує."
+    },
+    {
+     "en": "Thanks for your ___.",
+     "answer": "support",
+     "uk": "Дякую за підтримку."
+    },
+    {
+     "en": "Which team do you ___?",
+     "answer": "support",
+     "uk": "За яку команду ти вболіваєш?"
+    }
+   ]
+  },
+  {
+   "english": "suppose",
+   "sentences": [
+    {
+     "en": "I ___ you're right.",
+     "answer": "suppose",
+     "uk": "Гадаю, ти маєш рацію."
+    },
+    {
+     "en": "You're ___ to be at work.",
+     "answer": "supposed",
+     "uk": "Ти мав би бути на роботі."
+    },
+    {
+     "en": "___ it rains, what then?",
+     "answer": "Suppose",
+     "uk": "Припустімо, піде дощ — що тоді?"
+    }
+   ]
+  },
+  {
+   "english": "suppress",
+   "sentences": [
+    {
+     "en": "She ___ a laugh.",
+     "answer": "suppressed",
+     "uk": "Вона стрималася, щоб не засміятися."
+    },
+    {
+     "en": "The army ___ the revolt.",
+     "answer": "suppressed",
+     "uk": "Армія придушила повстання."
+    },
+    {
+     "en": "The medicine ___ the pain.",
+     "answer": "suppresses",
+     "uk": "Ліки притлумлюють біль."
+    }
+   ]
+  },
+  {
+   "english": "supreme",
+   "sentences": [
+    {
+     "en": "He is the ___ leader.",
+     "answer": "supreme",
+     "uk": "Він верховний лідер."
+    },
+    {
+     "en": "The ___ Court made a decision.",
+     "answer": "Supreme",
+     "uk": "Верховний суд ухвалив рішення."
+    },
+    {
+     "en": "It's of ___ importance.",
+     "answer": "supreme",
+     "uk": "Це надзвичайно важливо."
+    }
+   ]
+  },
+  {
+   "english": "sure",
+   "sentences": [
+    {
+     "en": "Are you ___?",
+     "answer": "sure",
+     "uk": "Ти впевнений?"
+    },
+    {
+     "en": "___, I'll help you.",
+     "answer": "Sure",
+     "uk": "Звісно, я тобі допоможу."
+    },
+    {
+     "en": "Make ___ you lock the door.",
+     "answer": "sure",
+     "uk": "Обов'язково замкни двері."
+    }
+   ]
+  },
+  {
+   "english": "surf",
+   "sentences": [
+    {
+     "en": "The ___ is high today.",
+     "answer": "surf",
+     "uk": "Сьогодні сильний прибій."
+    },
+    {
+     "en": "They ___ every morning.",
+     "answer": "surf",
+     "uk": "Щоранку вони займаються серфінгом."
+    },
+    {
+     "en": "He ___ the internet all day.",
+     "answer": "surfs",
+     "uk": "Він цілими днями сидить в інтернеті."
+    }
+   ]
+  },
+  {
+   "english": "surface",
+   "sentences": [
+    {
+     "en": "The ___ of the table is smooth.",
+     "answer": "surface",
+     "uk": "Поверхня столу гладенька."
+    },
+    {
+     "en": "The fish came to the ___.",
+     "answer": "surface",
+     "uk": "Риба спливла на поверхню."
+    },
+    {
+     "en": "Problems began to ___.",
+     "answer": "surface",
+     "uk": "Почали спливати проблеми."
+    }
+   ]
+  },
+  {
+   "english": "surge",
+   "sentences": [
+    {
+     "en": "There was a ___ in prices.",
+     "answer": "surge",
+     "uk": "Ціни різко підскочили."
+    },
+    {
+     "en": "The crowd ___ forward.",
+     "answer": "surged",
+     "uk": "Натовп ринув уперед."
+    },
+    {
+     "en": "She felt a ___ of anger.",
+     "answer": "surge",
+     "uk": "Її охопив напад гніву."
+    }
+   ]
+  },
+  {
+   "english": "surgery",
+   "sentences": [
+    {
+     "en": "He had knee ___.",
+     "answer": "surgery",
+     "uk": "Йому оперували коліно."
+    },
+    {
+     "en": "She needs ___.",
+     "answer": "surgery",
+     "uk": "Їй потрібна операція."
+    },
+    {
+     "en": "The doctor's ___ opens at eight.",
+     "answer": "surgery",
+     "uk": "Кабінет лікаря відчиняється о восьмій."
+    }
+   ]
+  },
+  {
+   "english": "surpass",
+   "sentences": [
+    {
+     "en": "She ___ all expectations.",
+     "answer": "surpassed",
+     "uk": "Вона перевершила всі очікування."
+    },
+    {
+     "en": "He wants to ___ his father.",
+     "answer": "surpass",
+     "uk": "Він хоче перевершити свого батька."
+    },
+    {
+     "en": "The sales ___ last year's.",
+     "answer": "surpassed",
+     "uk": "Продажі перевищили торішні."
+    }
+   ]
+  },
+  {
+   "english": "surplus",
+   "sentences": [
+    {
+     "en": "There is a ___ of food.",
+     "answer": "surplus",
+     "uk": "Є надлишок їжі."
+    },
+    {
+     "en": "The country has a trade ___.",
+     "answer": "surplus",
+     "uk": "Країна має профіцит торгівлі."
+    },
+    {
+     "en": "Sell the ___ at the market.",
+     "answer": "surplus",
+     "uk": "Продай надлишок на ринку."
+    }
+   ]
+  },
+  {
+   "english": "surprise",
+   "sentences": [
+    {
+     "en": "What a nice ___!",
+     "answer": "surprise",
+     "uk": "Який приємний сюрприз!"
+    },
+    {
+     "en": "The news ___ everyone.",
+     "answer": "surprised",
+     "uk": "Новина всіх здивувала."
+    },
+    {
+     "en": "To my ___, she agreed.",
+     "answer": "surprise",
+     "uk": "На мій подив, вона погодилася."
+    }
+   ]
+  },
+  {
+   "english": "surrender",
+   "sentences": [
+    {
+     "en": "The army ___.",
+     "answer": "surrendered",
+     "uk": "Армія капітулювала."
+    },
+    {
+     "en": "He ___ to the police.",
+     "answer": "surrendered",
+     "uk": "Він здався поліції."
+    },
+    {
+     "en": "Never ___!",
+     "answer": "surrender",
+     "uk": "Ніколи не здавайся!"
+    }
+   ]
+  },
+  {
+   "english": "surround",
+   "sentences": [
+    {
+     "en": "Mountains ___ the town.",
+     "answer": "surround",
+     "uk": "Місто оточують гори."
+    },
+    {
+     "en": "Police ___ the building.",
+     "answer": "surrounded",
+     "uk": "Поліція оточила будівлю."
+    },
+    {
+     "en": "She is ___ by friends.",
+     "answer": "surrounded",
+     "uk": "Вона оточена друзями."
+    }
+   ]
+  },
+  {
+   "english": "surveillance",
+   "sentences": [
+    {
+     "en": "The house is under ___.",
+     "answer": "surveillance",
+     "uk": "Будинок під наглядом."
+    },
+    {
+     "en": "They use ___ cameras.",
+     "answer": "surveillance",
+     "uk": "Вони використовують камери спостереження."
+    },
+    {
+     "en": "He was kept under police ___.",
+     "answer": "surveillance",
+     "uk": "Поліція вела за ним спостереження."
+    }
+   ]
+  },
+  {
+   "english": "survey",
+   "sentences": [
+    {
+     "en": "We did a ___ of our customers.",
+     "answer": "survey",
+     "uk": "Ми провели опитування клієнтів."
+    },
+    {
+     "en": "The ___ shows people are happy.",
+     "answer": "survey",
+     "uk": "Опитування показує, що люди задоволені."
+    },
+    {
+     "en": "He ___ the damage.",
+     "answer": "surveyed",
+     "uk": "Він оглянув збитки."
+    }
+   ]
+  },
+  {
+   "english": "survive",
+   "sentences": [
+    {
+     "en": "Only two people ___.",
+     "answer": "survived",
+     "uk": "Вижили лише двоє людей."
+    },
+    {
+     "en": "The plant won't ___ the winter.",
+     "answer": "survive",
+     "uk": "Рослина не переживе зими."
+    },
+    {
+     "en": "How do you ___ on so little?",
+     "answer": "survive",
+     "uk": "Як ти виживаєш на такі гроші?"
+    }
+   ]
+  },
+  {
+   "english": "susceptible",
+   "sentences": [
+    {
+     "en": "Children are ___ to colds.",
+     "answer": "susceptible",
+     "uk": "Діти схильні до застуд."
+    },
+    {
+     "en": "She is ___ to flattery.",
+     "answer": "susceptible",
+     "uk": "Вона легко піддається лестощам."
+    },
+    {
+     "en": "The area is ___ to floods.",
+     "answer": "susceptible",
+     "uk": "Місцевість схильна до повеней."
+    }
+   ]
+  },
+  {
+   "english": "suspect",
+   "sentences": [
+    {
+     "en": "The police arrested a ___.",
+     "answer": "suspect",
+     "uk": "Поліція затримала підозрюваного."
+    },
+    {
+     "en": "I ___ he's lying.",
+     "answer": "suspect",
+     "uk": "Я підозрюю, що він бреше."
+    },
+    {
+     "en": "She ___ nothing.",
+     "answer": "suspected",
+     "uk": "Вона нічого не підозрювала."
+    }
+   ]
+  },
+  {
+   "english": "suspend",
+   "sentences": [
+    {
+     "en": "He was ___ from school.",
+     "answer": "suspended",
+     "uk": "Його тимчасово відсторонили від навчання."
+    },
+    {
+     "en": "They ___ the game because of rain.",
+     "answer": "suspended",
+     "uk": "Гру призупинили через дощ."
+    },
+    {
+     "en": "A lamp was ___ from the ceiling.",
+     "answer": "suspended",
+     "uk": "Лампа звисала зі стелі."
+    }
+   ]
+  },
+  {
+   "english": "suspicious",
+   "sentences": [
+    {
+     "en": "He looked ___.",
+     "answer": "suspicious",
+     "uk": "Він мав підозрілий вигляд."
+    },
+    {
+     "en": "She's ___ of strangers.",
+     "answer": "suspicious",
+     "uk": "Вона з підозрою ставиться до незнайомців."
+    },
+    {
+     "en": "There's a ___ bag on the bus.",
+     "answer": "suspicious",
+     "uk": "В автобусі підозріла сумка."
+    }
+   ]
+  },
+  {
+   "english": "sustain",
+   "sentences": [
+    {
+     "en": "We need food to ___ us.",
+     "answer": "sustain",
+     "uk": "Нам потрібна їжа, щоб підтримувати сили."
+    },
+    {
+     "en": "He ___ serious injuries.",
+     "answer": "sustained",
+     "uk": "Він отримав серйозні травми."
+    },
+    {
+     "en": "It's hard to ___ this pace.",
+     "answer": "sustain",
+     "uk": "Цей темп важко витримати."
+    }
+   ]
+  },
+  {
+   "english": "swallow",
+   "sentences": [
+    {
+     "en": "I can't ___ this pill.",
+     "answer": "swallow",
+     "uk": "Я не можу проковтнути цю пігулку."
+    },
+    {
+     "en": "A ___ built a nest under the roof.",
+     "answer": "swallow",
+     "uk": "Ластівка звила гніздо під дахом."
+    },
+    {
+     "en": "She ___ her pride.",
+     "answer": "swallowed",
+     "uk": "Вона поступилася гордістю."
+    }
+   ]
+  },
+  {
+   "english": "swamp",
+   "sentences": [
+    {
+     "en": "Alligators live in the ___.",
+     "answer": "swamp",
+     "uk": "Алігатори живуть у болоті."
+    },
+    {
+     "en": "The field turned into a ___.",
+     "answer": "swamp",
+     "uk": "Поле перетворилося на болото."
+    },
+    {
+     "en": "I'm ___ with work.",
+     "answer": "swamped",
+     "uk": "Я завалений роботою."
+    }
+   ]
+  },
+  {
+   "english": "swan",
+   "sentences": [
+    {
+     "en": "A white ___ swam on the lake.",
+     "answer": "swan",
+     "uk": "Озером плив білий лебідь."
+    },
+    {
+     "en": "The ___ has a long neck.",
+     "answer": "swan",
+     "uk": "Лебідь має довгу шию."
+    },
+    {
+     "en": "We fed the ___.",
+     "answer": "swans",
+     "uk": "Ми погодували лебедів."
+    }
+   ]
+  },
+  {
+   "english": "swap",
+   "sentences": [
+    {
+     "en": "Let's ___ seats.",
+     "answer": "swap",
+     "uk": "Помінялися місцями."
+    },
+    {
+     "en": "She ___ her car for a bike.",
+     "answer": "swapped",
+     "uk": "Вона обміняла машину на велосипед."
+    },
+    {
+     "en": "Do you want to ___?",
+     "answer": "swap",
+     "uk": "Хочеш помінятися?"
+    }
+   ]
+  },
+  {
+   "english": "swarm",
+   "sentences": [
+    {
+     "en": "A ___ of bees flew past.",
+     "answer": "swarm",
+     "uk": "Повз пролетів рій бджіл."
+    },
+    {
+     "en": "Tourists ___ the square.",
+     "answer": "swarmed",
+     "uk": "Туристи заполонили площу."
+    },
+    {
+     "en": "The room was ___ with flies.",
+     "answer": "swarming",
+     "uk": "У кімнаті роїлися мухи."
+    }
+   ]
+  },
+  {
+   "english": "sway",
+   "sentences": [
+    {
+     "en": "The trees ___ in the wind.",
+     "answer": "swayed",
+     "uk": "Дерева гойдалися на вітрі."
+    },
+    {
+     "en": "She ___ to the music.",
+     "answer": "swayed",
+     "uk": "Вона похитувалася в такт музиці."
+    },
+    {
+     "en": "Don't let him ___ you.",
+     "answer": "sway",
+     "uk": "Не дай йому на тебе вплинути."
+    }
+   ]
+  },
+  {
+   "english": "swear",
+   "sentences": [
+    {
+     "en": "I ___ it's true.",
+     "answer": "swear",
+     "uk": "Присягаюся, це правда."
+    },
+    {
+     "en": "Don't ___ in front of the kids.",
+     "answer": "swear",
+     "uk": "Не лайся при дітях."
+    },
+    {
+     "en": "He ___ to tell the truth.",
+     "answer": "swore",
+     "uk": "Він присягнув казати правду."
+    }
+   ]
+  },
+  {
+   "english": "sweat",
+   "sentences": [
+    {
+     "en": "He was covered in ___.",
+     "answer": "sweat",
+     "uk": "Він весь спітнів."
+    },
+    {
+     "en": "I ___ a lot in the heat.",
+     "answer": "sweat",
+     "uk": "У спеку я сильно пітнію."
+    },
+    {
+     "en": "Don't ___ it!",
+     "answer": "sweat",
+     "uk": "Не переймайся!"
+    }
+   ]
+  },
+  {
+   "english": "sweep",
+   "sentences": [
+    {
+     "en": "With a ___ of her arm, she cleared the table.",
+     "answer": "sweep",
+     "uk": "Одним помахом руки вона розчистила стіл."
+    },
+    {
+     "en": "The police made a ___ of the area.",
+     "answer": "sweep",
+     "uk": "Поліція прочесала місцевість."
+    },
+    {
+     "en": "The book has a broad ___.",
+     "answer": "sweep",
+     "uk": "Книжка має широке охоплення."
+    }
+   ]
+  },
+  {
+   "english": "sweep (swept, swept)",
+   "sentences": [
+    {
+     "en": "Please ___ the floor.",
+     "answer": "sweep",
+     "uk": "Будь ласка, підмети підлогу."
+    },
+    {
+     "en": "She ___ the kitchen.",
+     "answer": "swept",
+     "uk": "Вона підмела кухню."
+    },
+    {
+     "en": "The wind ___ the leaves away.",
+     "answer": "swept",
+     "uk": "Вітер розвіяв листя."
+    }
+   ]
+  },
+  {
+   "english": "sweetheart",
+   "sentences": [
+    {
+     "en": "Hi, ___!",
+     "answer": "sweetheart",
+     "uk": "Привіт, серденько!"
+    },
+    {
+     "en": "They were school ___.",
+     "answer": "sweethearts",
+     "uk": "Вони зустрічалися ще зі школи."
+    },
+    {
+     "en": "Thank you, ___.",
+     "answer": "sweetheart",
+     "uk": "Дякую, люба."
+    }
+   ]
+  },
+  {
+   "english": "swell (swelled, swollen)",
+   "sentences": [
+    {
+     "en": "My ankle is ___.",
+     "answer": "swollen",
+     "uk": "У мене набрякла щиколотка."
+    },
+    {
+     "en": "The river ___ after the rain.",
+     "answer": "swelled",
+     "uk": "Після дощу річка розлилася."
+    },
+    {
+     "en": "Her face began to ___.",
+     "answer": "swell",
+     "uk": "Її обличчя почало набрякати."
+    }
+   ]
+  },
+  {
+   "english": "swift",
+   "sentences": [
+    {
+     "en": "She gave a ___ reply.",
+     "answer": "swift",
+     "uk": "Вона дала швидку відповідь."
+    },
+    {
+     "en": "The deer is ___.",
+     "answer": "swift",
+     "uk": "Олень прудкий."
+    },
+    {
+     "en": "The police took ___ action.",
+     "answer": "swift",
+     "uk": "Поліція діяла оперативно."
+    }
+   ]
+  },
+  {
+   "english": "swing (swung, swung)",
+   "sentences": [
+    {
+     "en": "The kids are on the ___.",
+     "answer": "swing",
+     "uk": "Діти на гойдалці."
+    },
+    {
+     "en": "He ___ the bat.",
+     "answer": "swung",
+     "uk": "Він замахнувся битою."
+    },
+    {
+     "en": "The door ___ open.",
+     "answer": "swung",
+     "uk": "Двері розчахнулися."
+    }
+   ]
+  },
+  {
+   "english": "swirl",
+   "sentences": [
+    {
+     "en": "Snow ___ around us.",
+     "answer": "swirled",
+     "uk": "Навколо нас кружляв сніг."
+    },
+    {
+     "en": "She ___ the wine in her glass.",
+     "answer": "swirled",
+     "uk": "Вона покрутила вино в келиху."
+    },
+    {
+     "en": "There's a ___ of cream on top.",
+     "answer": "swirl",
+     "uk": "Зверху завиток крему."
+    }
+   ]
+  },
+  {
+   "english": "switch",
+   "sentences": [
+    {
+     "en": "Turn on the ___.",
+     "answer": "switch",
+     "uk": "Натисни вимикач."
+    },
+    {
+     "en": "She ___ to a new job.",
+     "answer": "switched",
+     "uk": "Вона перейшла на нову роботу."
+    },
+    {
+     "en": "Let's ___ seats.",
+     "answer": "switch",
+     "uk": "Помінялися місцями."
+    }
+   ]
+  },
+  {
+   "english": "swoop",
+   "sentences": [
+    {
+     "en": "The eagle ___ down on the rabbit.",
+     "answer": "swooped",
+     "uk": "Орел кинувся на кролика."
+    },
+    {
+     "en": "Police ___ on the house at dawn.",
+     "answer": "swooped",
+     "uk": "На світанку поліція раптово увірвалася в будинок."
+    },
+    {
+     "en": "The bird made a ___ at the fish.",
+     "answer": "swoop",
+     "uk": "Птах кинувся на рибу."
+    }
+   ]
+  },
+  {
+   "english": "sword",
+   "sentences": [
+    {
+     "en": "The knight drew his ___.",
+     "answer": "sword",
+     "uk": "Лицар вихопив меч."
+    },
+    {
+     "en": "He fought with a ___.",
+     "answer": "sword",
+     "uk": "Він бився мечем."
+    },
+    {
+     "en": "The pen is mightier than the ___.",
+     "answer": "sword",
+     "uk": "Перо сильніше за меч."
+    }
+   ]
+  },
+  {
+   "english": "syllable",
+   "sentences": [
+    {
+     "en": "\"Water\" has two ___.",
+     "answer": "syllables",
+     "uk": "Слово «water» має два склади."
+    },
+    {
+     "en": "Stress the first ___.",
+     "answer": "syllable",
+     "uk": "Наголос на першому складі."
+    },
+    {
+     "en": "He didn't say a ___.",
+     "answer": "syllable",
+     "uk": "Він не промовив ані слова."
+    }
+   ]
+  },
+  {
+   "english": "symbol",
+   "sentences": [
+    {
+     "en": "The dove is a ___ of peace.",
+     "answer": "symbol",
+     "uk": "Голуб — символ миру."
+    },
+    {
+     "en": "What does this ___ mean?",
+     "answer": "symbol",
+     "uk": "Що означає цей символ?"
+    },
+    {
+     "en": "The heart is a ___ of love.",
+     "answer": "symbol",
+     "uk": "Серце — символ кохання."
+    }
+   ]
+  },
+  {
+   "english": "sympathy",
+   "sentences": [
+    {
+     "en": "You have my ___.",
+     "answer": "sympathy",
+     "uk": "Я вам співчуваю."
+    },
+    {
+     "en": "She showed no ___.",
+     "answer": "sympathy",
+     "uk": "Вона не виявила жодного співчуття."
+    },
+    {
+     "en": "I have some ___ for him.",
+     "answer": "sympathy",
+     "uk": "Я трохи йому співчуваю."
+    }
+   ]
+  },
+  {
+   "english": "syringe",
+   "sentences": [
+    {
+     "en": "The nurse filled the ___.",
+     "answer": "syringe",
+     "uk": "Медсестра наповнила шприц."
+    },
+    {
+     "en": "Use a new ___ every time.",
+     "answer": "syringe",
+     "uk": "Щоразу використовуй новий шприц."
+    },
+    {
+     "en": "She was scared of the ___.",
+     "answer": "syringe",
+     "uk": "Вона боялася шприца."
+    }
+   ]
+  },
+  {
+   "english": "table",
+   "sentences": [
+    {
+     "en": "Look at the ___ on page 5.",
+     "answer": "table",
+     "uk": "Подивіться на таблицю на сторінці 5."
+    },
+    {
+     "en": "Learn your times ___.",
+     "answer": "tables",
+     "uk": "Вивчи таблицю множення."
+    },
+    {
+     "en": "The data is in the ___.",
+     "answer": "table",
+     "uk": "Дані в таблиці."
+    }
+   ]
+  },
+  {
+   "english": "tablet",
+   "sentences": [
+    {
+     "en": "Take one ___ a day.",
+     "answer": "tablet",
+     "uk": "Приймай одну таблетку на день."
+    },
+    {
+     "en": "She reads on her ___.",
+     "answer": "tablet",
+     "uk": "Вона читає на планшеті."
+    },
+    {
+     "en": "The law was written on a stone ___.",
+     "answer": "tablet",
+     "uk": "Закон був написаний на кам'яній плиті."
+    }
+   ]
+  },
+  {
+   "english": "tack",
+   "sentences": [
+    {
+     "en": "She pinned the note with a ___.",
+     "answer": "tack",
+     "uk": "Вона пришпилила записку кнопкою."
+    },
+    {
+     "en": "Let's try a different ___.",
+     "answer": "tack",
+     "uk": "Спробуймо інший підхід."
+    },
+    {
+     "en": "He ___ the poster to the wall.",
+     "answer": "tacked",
+     "uk": "Він прикріпив плакат до стіни."
+    }
+   ]
+  },
+  {
+   "english": "tackle",
+   "sentences": [
+    {
+     "en": "We must ___ this problem.",
+     "answer": "tackle",
+     "uk": "Ми маємо взятися за цю проблему."
+    },
+    {
+     "en": "He ___ the player.",
+     "answer": "tackled",
+     "uk": "Він відібрав м'яч у гравця."
+    },
+    {
+     "en": "He took his fishing ___.",
+     "answer": "tackle",
+     "uk": "Він узяв своє рибальське спорядження."
+    }
+   ]
+  },
+  {
+   "english": "tag",
+   "sentences": [
+    {
+     "en": "Cut the price ___ off.",
+     "answer": "tag",
+     "uk": "Відріж цінник."
+    },
+    {
+     "en": "The kids played ___.",
+     "answer": "tag",
+     "uk": "Діти гралися в квача."
+    },
+    {
+     "en": "She ___ me in a photo.",
+     "answer": "tagged",
+     "uk": "Вона позначила мене на фото."
+    }
+   ]
+  },
+  {
+   "english": "tail",
+   "sentences": [
+    {
+     "en": "The dog wagged its ___.",
+     "answer": "tail",
+     "uk": "Собака махав хвостом."
+    },
+    {
+     "en": "Heads or ___?",
+     "answer": "tails",
+     "uk": "Орел чи решка?"
+    },
+    {
+     "en": "The cat has a long ___.",
+     "answer": "tail",
+     "uk": "У кота довгий хвіст."
+    }
+   ]
+  },
+  {
+   "english": "tailor",
+   "sentences": [
+    {
+     "en": "The ___ made me a suit.",
+     "answer": "tailor",
+     "uk": "Кравець пошив мені костюм."
+    },
+    {
+     "en": "We ___ our courses to your needs.",
+     "answer": "tailor",
+     "uk": "Ми адаптуємо наші курси під ваші потреби."
+    },
+    {
+     "en": "He works as a ___.",
+     "answer": "tailor",
+     "uk": "Він працює кравцем."
+    }
+   ]
+  },
+  {
+   "english": "taint",
+   "sentences": [
+    {
+     "en": "The scandal ___ his reputation.",
+     "answer": "tainted",
+     "uk": "Скандал заплямував його репутацію."
+    },
+    {
+     "en": "The water was ___.",
+     "answer": "tainted",
+     "uk": "Вода була забруднена."
+    },
+    {
+     "en": "Don't ___ the food.",
+     "answer": "taint",
+     "uk": "Не зіпсуй їжу."
+    }
+   ]
+  },
+  {
+   "english": "take",
+   "sentences": [
+    {
+     "en": "___ it easy!",
+     "answer": "Take",
+     "uk": "Не переймайся!"
+    },
+    {
+     "en": "I ___ your point.",
+     "answer": "take",
+     "uk": "Я розумію, що ти маєш на увазі."
+    },
+    {
+     "en": "She ___ the news badly.",
+     "answer": "took",
+     "uk": "Вона тяжко сприйняла новину."
+    }
+   ]
+  },
+  {
+   "english": "take a look",
+   "sentences": [
+    {
+     "en": "___ at this!",
+     "answer": "Take a look",
+     "uk": "Поглянь на це!"
+    },
+    {
+     "en": "Let me ___.",
+     "answer": "take a look",
+     "uk": "Дай мені глянути."
+    },
+    {
+     "en": "She ___ at the map.",
+     "answer": "took a look",
+     "uk": "Вона глянула на мапу."
+    }
+   ]
+  },
+  {
+   "english": "take a walk",
+   "sentences": [
+    {
+     "en": "Let's ___ in the park.",
+     "answer": "take a walk",
+     "uk": "Прогуляймося парком."
+    },
+    {
+     "en": "I ___ every evening.",
+     "answer": "take a walk",
+     "uk": "Я гуляю щовечора."
+    },
+    {
+     "en": "We ___ after dinner.",
+     "answer": "took a walk",
+     "uk": "Після вечері ми прогулялися."
+    }
+   ]
+  },
+  {
+   "english": "take aback",
+   "sentences": [
+    {
+     "en": "I was ___ by his words.",
+     "answer": "taken aback",
+     "uk": "Його слова мене приголомшили."
+    },
+    {
+     "en": "She was ___ by the price.",
+     "answer": "taken aback",
+     "uk": "Ціна її збентежила."
+    },
+    {
+     "en": "We were all ___ by the news.",
+     "answer": "taken aback",
+     "uk": "Новина нас усіх приголомшила."
+    }
+   ]
+  },
+  {
+   "english": "take advantage of",
+   "sentences": [
+    {
+     "en": "___ the good weather.",
+     "answer": "Take advantage of",
+     "uk": "Скористайся гарною погодою."
+    },
+    {
+     "en": "He ___ her kindness.",
+     "answer": "took advantage of",
+     "uk": "Він скористався її добротою."
+    },
+    {
+     "en": "Don't let people ___ you.",
+     "answer": "take advantage of",
+     "uk": "Не дозволяй людям користуватися тобою."
+    }
+   ]
+  },
+  {
+   "english": "take after",
+   "sentences": [
+    {
+     "en": "She ___ her mother.",
+     "answer": "takes after",
+     "uk": "Вона вдалася в маму."
+    },
+    {
+     "en": "He ___ his father.",
+     "answer": "takes after",
+     "uk": "Він схожий на батька."
+    },
+    {
+     "en": "Who do you ___?",
+     "answer": "take after",
+     "uk": "На кого ти схожий?"
+    }
+   ]
+  },
+  {
+   "english": "take apart",
+   "sentences": [
+    {
+     "en": "He ___ the radio.",
+     "answer": "took apart",
+     "uk": "Він розібрав радіо."
+    },
+    {
+     "en": "Can you ___ this machine?",
+     "answer": "take apart",
+     "uk": "Можеш розібрати цей механізм?"
+    },
+    {
+     "en": "The kids ___ the toy.",
+     "answer": "took apart",
+     "uk": "Діти розібрали іграшку."
+    }
+   ]
+  },
+  {
+   "english": "take away",
+   "sentences": [
+    {
+     "en": "___ the dirty plates.",
+     "answer": "Take away",
+     "uk": "Прибери брудні тарілки."
+    },
+    {
+     "en": "Two pizzas to ___, please.",
+     "answer": "take away",
+     "uk": "Дві піци з собою, будь ласка."
+    },
+    {
+     "en": "The police ___ his car.",
+     "answer": "took away",
+     "uk": "Поліція забрала його машину."
+    }
+   ]
+  },
+  {
+   "english": "take care",
+   "sentences": [
+    {
+     "en": "___ of yourself!",
+     "answer": "Take care",
+     "uk": "Бережи себе!"
+    },
+    {
+     "en": "She'll ___ of the kids.",
+     "answer": "take care",
+     "uk": "Вона подбає про дітей."
+    },
+    {
+     "en": "I'll ___ of it.",
+     "answer": "take care",
+     "uk": "Я про це подбаю."
+    }
+   ]
+  },
+  {
+   "english": "take down",
+   "sentences": [
+    {
+     "en": "___ my phone number.",
+     "answer": "Take down",
+     "uk": "Запиши мій номер телефону."
+    },
+    {
+     "en": "They ___ the old poster.",
+     "answer": "took down",
+     "uk": "Вони зняли старий плакат."
+    },
+    {
+     "en": "She ___ notes.",
+     "answer": "took down",
+     "uk": "Вона записувала нотатки."
+    }
+   ]
+  },
+  {
+   "english": "take in",
+   "sentences": [
+    {
+     "en": "It's too much to ___.",
+     "answer": "take in",
+     "uk": "Це забагато, щоб осягнути."
+    },
+    {
+     "en": "She ___ a stray cat.",
+     "answer": "took in",
+     "uk": "Вона прихистила бездомного кота."
+    },
+    {
+     "en": "Don't be ___ by his lies.",
+     "answer": "taken in",
+     "uk": "Не дай себе обдурити його брехнею."
+    }
+   ]
+  },
+  {
+   "english": "take off",
+   "sentences": [
+    {
+     "en": "The plane ___ at six.",
+     "answer": "took off",
+     "uk": "Літак злетів о шостій."
+    },
+    {
+     "en": "___ your shoes, please.",
+     "answer": "Take off",
+     "uk": "Зніми взуття, будь ласка."
+    },
+    {
+     "en": "Her career really ___.",
+     "answer": "took off",
+     "uk": "Її кар'єра стрімко пішла вгору."
+    }
+   ]
+  },
+  {
+   "english": "take on",
+   "sentences": [
+    {
+     "en": "She ___ too much work.",
+     "answer": "takes on",
+     "uk": "Вона бере на себе забагато роботи."
+    },
+    {
+     "en": "We'll ___ the champions.",
+     "answer": "take on",
+     "uk": "Ми зіграємо з чемпіонами."
+    },
+    {
+     "en": "The company is ___ new staff.",
+     "answer": "taking on",
+     "uk": "Компанія набирає нових працівників."
+    }
+   ]
+  },
+  {
+   "english": "take over",
+   "sentences": [
+    {
+     "en": "She will ___ as director.",
+     "answer": "take over",
+     "uk": "Вона обійме посаду директора."
+    },
+    {
+     "en": "A big company ___ our firm.",
+     "answer": "took over",
+     "uk": "Велика компанія поглинула нашу фірму."
+    },
+    {
+     "en": "Can you ___ for an hour?",
+     "answer": "take over",
+     "uk": "Можеш підмінити мене на годину?"
+    }
+   ]
+  },
+  {
+   "english": "take part",
+   "sentences": [
+    {
+     "en": "Everyone can ___.",
+     "answer": "take part",
+     "uk": "Участь може взяти кожен."
+    },
+    {
+     "en": "She ___ in the race.",
+     "answer": "took part",
+     "uk": "Вона взяла участь у перегонах."
+    },
+    {
+     "en": "Do you want to ___?",
+     "answer": "take part",
+     "uk": "Хочеш узяти участь?"
+    }
+   ]
+  },
+  {
+   "english": "take place",
+   "sentences": [
+    {
+     "en": "The wedding will ___ in May.",
+     "answer": "take place",
+     "uk": "Весілля відбудеться в травні."
+    },
+    {
+     "en": "Where did the accident ___?",
+     "answer": "take place",
+     "uk": "Де сталася аварія?"
+    },
+    {
+     "en": "The concert ___ in the park.",
+     "answer": "took place",
+     "uk": "Концерт відбувся в парку."
+    }
+   ]
+  }
+ ]
+}

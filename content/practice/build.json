@@ -1,0 +1,4676 @@
+{
+ "mode": "build",
+ "tasks": [
+  {
+   "id": "b001",
+   "uk": "Я живу тут уже п'ять років.",
+   "en": "I have lived here for five years.",
+   "extra": [
+    "since",
+    "am"
+   ]
+  },
+  {
+   "id": "b002",
+   "uk": "Якби я мав більше часу, я б вивчив японську.",
+   "en": "If I had more time, I would learn Japanese.",
+   "extra": [
+    "will",
+    "have"
+   ],
+   "alternatives": [
+    "I would learn Japanese if I had more time."
+   ]
+  },
+  {
+   "id": "b003",
+   "uk": "Ти коли-небудь був у Лондоні?",
+   "en": "Have you ever been to London?",
+   "extra": [
+    "did",
+    "was"
+   ]
+  },
+  {
+   "id": "b004",
+   "uk": "Вона не звикла вставати так рано.",
+   "en": "She isn't used to getting up so early.",
+   "extra": [
+    "use",
+    "get"
+   ]
+  },
+  {
+   "id": "b005",
+   "uk": "Мені не потрібно було йти туди.",
+   "en": "I didn't need to go there.",
+   "extra": [
+    "needn't",
+    "went"
+   ]
+  },
+  {
+   "id": "b006",
+   "uk": "Коли я прийшов, фільм уже почався.",
+   "en": "When I arrived, the film had already started.",
+   "extra": [
+    "has",
+    "was"
+   ],
+   "alternatives": [
+    "The film had already started when I arrived."
+   ]
+  },
+  {
+   "id": "b007",
+   "uk": "Як довго ти вивчаєш англійську?",
+   "en": "How long have you been learning English?",
+   "extra": [
+    "do",
+    "since"
+   ]
+  },
+  {
+   "id": "b008",
+   "uk": "Цей міст був побудований сто років тому.",
+   "en": "This bridge was built a hundred years ago.",
+   "extra": [
+    "before",
+    "is"
+   ]
+  },
+  {
+   "id": "b009",
+   "uk": "Я не знаю, де він живе.",
+   "en": "I don't know where he lives.",
+   "extra": [
+    "does",
+    "live"
+   ]
+  },
+  {
+   "id": "b010",
+   "uk": "Можеш сказати мені, котра година?",
+   "en": "Can you tell me what time it is?",
+   "extra": [
+    "say",
+    "does"
+   ]
+  },
+  {
+   "id": "b011",
+   "uk": "Ти мав сказати мені раніше.",
+   "en": "You should have told me earlier.",
+   "extra": [
+    "tell",
+    "had"
+   ]
+  },
+  {
+   "id": "b012",
+   "uk": "Ми з нетерпінням чекаємо на зустріч з вами.",
+   "en": "We are looking forward to meeting you.",
+   "extra": [
+    "meet",
+    "for"
+   ]
+  },
+  {
+   "id": "b013",
+   "uk": "Він завжди запізнюється на роботу.",
+   "en": "He is always late for work.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b014",
+   "uk": "Я б волів, щоб ти тут не курив.",
+   "en": "I would rather you didn't smoke here.",
+   "extra": [
+    "don't",
+    "to"
+   ]
+  },
+  {
+   "id": "b015",
+   "uk": "Скільки коштує цей квиток?",
+   "en": "How much does this ticket cost?",
+   "extra": [
+    "many",
+    "is"
+   ]
+  },
+  {
+   "id": "b016",
+   "uk": "Вона сказала мені, що втомилася.",
+   "en": "She told me that she was tired.",
+   "extra": [
+    "said",
+    "is"
+   ]
+  },
+  {
+   "id": "b017",
+   "uk": "Нам не дозволяють користуватися телефонами на уроці.",
+   "en": "We aren't allowed to use phones in class.",
+   "extra": [
+    "let",
+    "using"
+   ]
+  },
+  {
+   "id": "b018",
+   "uk": "Я ніколи не бачив такого гарного заходу сонця.",
+   "en": "I have never seen such a beautiful sunset.",
+   "extra": [
+    "so",
+    "saw"
+   ]
+  },
+  {
+   "id": "b019",
+   "uk": "Чим більше ти читаєш, тим більше знаєш.",
+   "en": "The more you read, the more you know.",
+   "extra": [
+    "most",
+    "than"
+   ]
+  },
+  {
+   "id": "b020",
+   "uk": "Шкода, що я не пішов на вечірку.",
+   "en": "I wish I had gone to the party.",
+   "extra": [
+    "went",
+    "would"
+   ]
+  },
+  {
+   "id": "b021",
+   "uk": "Його машину вкрали минулої ночі.",
+   "en": "His car was stolen last night.",
+   "extra": [
+    "stole",
+    "in"
+   ]
+  },
+  {
+   "id": "b022",
+   "uk": "Тобі варто звернутися до лікаря.",
+   "en": "You should see a doctor.",
+   "extra": [
+    "to",
+    "seeing"
+   ]
+  },
+  {
+   "id": "b023",
+   "uk": "Я вже двічі тобі це пояснював.",
+   "en": "I have already explained it to you twice.",
+   "extra": [
+    "explain",
+    "two"
+   ],
+   "alternatives": [
+    "I have explained it to you twice already."
+   ]
+  },
+  {
+   "id": "b024",
+   "uk": "Він говорить так швидко, що я його не розумію.",
+   "en": "He speaks so fast that I can't understand him.",
+   "extra": [
+    "such",
+    "very"
+   ]
+  },
+  {
+   "id": "b025",
+   "uk": "Не забудь вимкнути світло.",
+   "en": "Don't forget to turn off the light.",
+   "extra": [
+    "turning",
+    "of"
+   ],
+   "alternatives": [
+    "Don't forget to turn the light off."
+   ]
+  },
+  {
+   "id": "b026",
+   "uk": "Де ти був, коли я тобі подзвонив?",
+   "en": "Where were you when I called you?",
+   "extra": [
+    "was",
+    "did"
+   ]
+  },
+  {
+   "id": "b027",
+   "uk": "Цю книжку варто прочитати.",
+   "en": "This book is worth reading.",
+   "extra": [
+    "to",
+    "read"
+   ]
+  },
+  {
+   "id": "b028",
+   "uk": "Раніше я працював уночі.",
+   "en": "I used to work at night.",
+   "extra": [
+    "was",
+    "working"
+   ]
+  },
+  {
+   "id": "b029",
+   "uk": "Хтось залишив двері відчиненими.",
+   "en": "Somebody left the door open.",
+   "extra": [
+    "opened",
+    "has"
+   ]
+  },
+  {
+   "id": "b030",
+   "uk": "Я не такий високий, як мій брат.",
+   "en": "I am not as tall as my brother.",
+   "extra": [
+    "than",
+    "more"
+   ]
+  },
+  {
+   "id": "b031",
+   "uk": "Ви не знаєте, де вокзал?",
+   "en": "Do you know where the station is?",
+   "extra": [
+    "does",
+    "it"
+   ]
+  },
+  {
+   "id": "b032",
+   "uk": "Що означає це слово?",
+   "en": "What does this word mean?",
+   "extra": [
+    "is",
+    "means"
+   ]
+  },
+  {
+   "id": "b033",
+   "uk": "Я щойно закінчив звіт.",
+   "en": "I have just finished the report.",
+   "extra": [
+    "yet",
+    "did"
+   ]
+  },
+  {
+   "id": "b034",
+   "uk": "Ти вже бачив цей фільм?",
+   "en": "Have you already seen this film?",
+   "extra": [
+    "saw",
+    "did"
+   ],
+   "alternatives": [
+    "Have you seen this film already?"
+   ]
+  },
+  {
+   "id": "b035",
+   "uk": "Вона ще не повернулася додому.",
+   "en": "She hasn't come back home yet.",
+   "extra": [
+    "already",
+    "didn't"
+   ]
+  },
+  {
+   "id": "b036",
+   "uk": "Ми знайомі з дитинства.",
+   "en": "We have known each other since childhood.",
+   "extra": [
+    "for",
+    "are"
+   ]
+  },
+  {
+   "id": "b037",
+   "uk": "Скільки ти вже тут живеш?",
+   "en": "How long have you lived here?",
+   "extra": [
+    "do",
+    "since"
+   ]
+  },
+  {
+   "id": "b038",
+   "uk": "Я ніколи не був у Парижі.",
+   "en": "I have never been to Paris.",
+   "extra": [
+    "ever",
+    "in"
+   ]
+  },
+  {
+   "id": "b039",
+   "uk": "Коли ти востаннє бачив свого брата?",
+   "en": "When did you last see your brother?",
+   "extra": [
+    "have",
+    "saw"
+   ]
+  },
+  {
+   "id": "b040",
+   "uk": "Він пішов годину тому.",
+   "en": "He left an hour ago.",
+   "extra": [
+    "has",
+    "since"
+   ]
+  },
+  {
+   "id": "b041",
+   "uk": "Ми переїхали сюди два роки тому.",
+   "en": "We moved here two years ago.",
+   "extra": [
+    "have",
+    "since"
+   ]
+  },
+  {
+   "id": "b042",
+   "uk": "Вона працює тут з травня.",
+   "en": "She has worked here since May.",
+   "extra": [
+    "for",
+    "works"
+   ]
+  },
+  {
+   "id": "b043",
+   "uk": "Я чекаю на тебе вже пів години.",
+   "en": "I have been waiting for you for half an hour.",
+   "extra": [
+    "since",
+    "am"
+   ]
+  },
+  {
+   "id": "b044",
+   "uk": "Коли я прийшов, усі вже поїли.",
+   "en": "When I arrived, everyone had already eaten.",
+   "extra": [
+    "has",
+    "ate"
+   ],
+   "alternatives": [
+    "Everyone had already eaten when I arrived."
+   ]
+  },
+  {
+   "id": "b045",
+   "uk": "Він сказав, що втомився.",
+   "en": "He said that he was tired.",
+   "extra": [
+    "told",
+    "has"
+   ]
+  },
+  {
+   "id": "b046",
+   "uk": "Вона запитала, де я живу.",
+   "en": "She asked me where I lived.",
+   "extra": [
+    "do",
+    "said"
+   ]
+  },
+  {
+   "id": "b047",
+   "uk": "Я думав, що ти вже поїхав.",
+   "en": "I thought you had already left.",
+   "extra": [
+    "have",
+    "leaved"
+   ]
+  },
+  {
+   "id": "b048",
+   "uk": "Ми саме вечеряли, коли подзвонив телефон.",
+   "en": "We were having dinner when the phone rang.",
+   "extra": [
+    "had",
+    "ringed"
+   ]
+  },
+  {
+   "id": "b049",
+   "uk": "Що ти робив учора о восьмій?",
+   "en": "What were you doing at eight yesterday?",
+   "extra": [
+    "did",
+    "in"
+   ],
+   "alternatives": [
+    "What were you doing yesterday at eight?"
+   ]
+  },
+  {
+   "id": "b050",
+   "uk": "Раніше він грав у футбол.",
+   "en": "He used to play football.",
+   "extra": [
+    "playing",
+    "use"
+   ]
+  },
+  {
+   "id": "b051",
+   "uk": "Я звик рано вставати.",
+   "en": "I am used to getting up early.",
+   "extra": [
+    "get",
+    "use"
+   ]
+  },
+  {
+   "id": "b052",
+   "uk": "Вона щойно вийшла.",
+   "en": "She has just gone out.",
+   "extra": [
+    "went",
+    "yet"
+   ]
+  },
+  {
+   "id": "b053",
+   "uk": "Думаю, завтра буде дощ.",
+   "en": "I think it will rain tomorrow.",
+   "extra": [
+    "is",
+    "rains"
+   ],
+   "alternatives": [
+    "I think tomorrow it will rain."
+   ]
+  },
+  {
+   "id": "b054",
+   "uk": "Ми збираємося поїхати в Італію влітку.",
+   "en": "We are going to travel to Italy in summer.",
+   "extra": [
+    "will",
+    "on"
+   ],
+   "alternatives": [
+    "In summer we are going to travel to Italy."
+   ]
+  },
+  {
+   "id": "b055",
+   "uk": "Я зателефоную тобі, коли приїду.",
+   "en": "I will call you when I arrive.",
+   "extra": [
+    "would",
+    "arrived"
+   ]
+  },
+  {
+   "id": "b056",
+   "uk": "Потяг відходить о шостій.",
+   "en": "The train leaves at six.",
+   "extra": [
+    "in",
+    "leave"
+   ]
+  },
+  {
+   "id": "b057",
+   "uk": "Цього часу завтра я летітиму до Лондона.",
+   "en": "This time tomorrow I will be flying to London.",
+   "extra": [
+    "am",
+    "fly"
+   ],
+   "alternatives": [
+    "I will be flying to London this time tomorrow."
+   ]
+  },
+  {
+   "id": "b058",
+   "uk": "До кінця року я закінчу книжку.",
+   "en": "I will have finished the book by the end of the year.",
+   "extra": [
+    "until",
+    "finish"
+   ],
+   "alternatives": [
+    "By the end of the year I will have finished the book."
+   ]
+  },
+  {
+   "id": "b059",
+   "uk": "Я допоможу тобі з валізою.",
+   "en": "I will help you with your suitcase.",
+   "extra": [
+    "would",
+    "helped"
+   ]
+  },
+  {
+   "id": "b060",
+   "uk": "Що ти робиш у суботу ввечері?",
+   "en": "What are you doing on Saturday evening?",
+   "extra": [
+    "do",
+    "in"
+   ]
+  },
+  {
+   "id": "b061",
+   "uk": "Якщо буде гарна погода, ми підемо на пляж.",
+   "en": "If the weather is nice, we will go to the beach.",
+   "extra": [
+    "would",
+    "going"
+   ],
+   "alternatives": [
+    "We will go to the beach if the weather is nice."
+   ]
+  },
+  {
+   "id": "b062",
+   "uk": "Якби я був на твоєму місці, я б погодився.",
+   "en": "If I were you, I would agree.",
+   "extra": [
+    "will",
+    "am"
+   ],
+   "alternatives": [
+    "I would agree if I were you."
+   ]
+  },
+  {
+   "id": "b063",
+   "uk": "Якби ми вийшли раніше, ми б встигли.",
+   "en": "If we had left earlier, we would have made it.",
+   "extra": [
+    "will",
+    "leave"
+   ],
+   "alternatives": [
+    "We would have made it if we had left earlier."
+   ]
+  },
+  {
+   "id": "b064",
+   "uk": "Шкода, що в мене немає машини.",
+   "en": "I wish I had a car.",
+   "extra": [
+    "have",
+    "would"
+   ]
+  },
+  {
+   "id": "b065",
+   "uk": "Шкода, що я не послухав твоєї поради.",
+   "en": "I wish I had listened to your advice.",
+   "extra": [
+    "have",
+    "would"
+   ]
+  },
+  {
+   "id": "b066",
+   "uk": "Якщо не поквапишся, запізнишся.",
+   "en": "If you don't hurry, you will be late.",
+   "extra": [
+    "won't",
+    "would"
+   ],
+   "alternatives": [
+    "You will be late if you don't hurry."
+   ]
+  },
+  {
+   "id": "b067",
+   "uk": "Що б ти зробив, якби виграв мільйон?",
+   "en": "What would you do if you won a million?",
+   "extra": [
+    "will",
+    "win"
+   ]
+  },
+  {
+   "id": "b068",
+   "uk": "Візьми парасольку, на випадок якщо піде дощ.",
+   "en": "Take an umbrella in case it rains.",
+   "extra": [
+    "will",
+    "if"
+   ]
+  },
+  {
+   "id": "b069",
+   "uk": "Цей замок був збудований у п'ятнадцятому столітті.",
+   "en": "This castle was built in the fifteenth century.",
+   "extra": [
+    "is",
+    "on"
+   ]
+  },
+  {
+   "id": "b070",
+   "uk": "Мою машину зараз ремонтують.",
+   "en": "My car is being repaired now.",
+   "extra": [
+    "repairs",
+    "was"
+   ],
+   "alternatives": [
+    "My car is now being repaired."
+   ]
+  },
+  {
+   "id": "b071",
+   "uk": "Лист уже надіслали.",
+   "en": "The letter has already been sent.",
+   "extra": [
+    "was",
+    "sending"
+   ]
+  },
+  {
+   "id": "b072",
+   "uk": "Англійською розмовляють у багатьох країнах.",
+   "en": "English is spoken in many countries.",
+   "extra": [
+    "speaks",
+    "much"
+   ]
+  },
+  {
+   "id": "b073",
+   "uk": "Злодія спіймали вчора ввечері.",
+   "en": "The thief was caught last night.",
+   "extra": [
+    "catched",
+    "is"
+   ],
+   "alternatives": [
+    "Last night the thief was caught."
+   ]
+  },
+  {
+   "id": "b074",
+   "uk": "Мене запросили на весілля.",
+   "en": "I have been invited to the wedding.",
+   "extra": [
+    "was",
+    "on"
+   ]
+  },
+  {
+   "id": "b075",
+   "uk": "Нам сказали почекати тут.",
+   "en": "We were told to wait here.",
+   "extra": [
+    "said",
+    "waiting"
+   ]
+  },
+  {
+   "id": "b076",
+   "uk": "Вечерю подадуть о сьомій.",
+   "en": "Dinner will be served at seven.",
+   "extra": [
+    "is",
+    "in"
+   ]
+  },
+  {
+   "id": "b077",
+   "uk": "Ви не знаєте, котра година?",
+   "en": "Do you know what time it is?",
+   "extra": [
+    "does",
+    "are"
+   ]
+  },
+  {
+   "id": "b078",
+   "uk": "Можете сказати, де найближча аптека?",
+   "en": "Can you tell me where the nearest pharmacy is?",
+   "extra": [
+    "does",
+    "say"
+   ]
+  },
+  {
+   "id": "b079",
+   "uk": "Цікаво, чому він не прийшов.",
+   "en": "I wonder why he didn't come.",
+   "extra": [
+    "did",
+    "doesn't"
+   ]
+  },
+  {
+   "id": "b080",
+   "uk": "Скільки часу займає дорога до роботи?",
+   "en": "How long does it take to get to work?",
+   "extra": [
+    "much",
+    "takes"
+   ]
+  },
+  {
+   "id": "b081",
+   "uk": "Кому належить ця сумка?",
+   "en": "Who does this bag belong to?",
+   "extra": [
+    "whom",
+    "belongs"
+   ]
+  },
+  {
+   "id": "b082",
+   "uk": "Про що ви говорите?",
+   "en": "What are you talking about?",
+   "extra": [
+    "on",
+    "speak"
+   ]
+  },
+  {
+   "id": "b083",
+   "uk": "Як часто ти ходиш у спортзал?",
+   "en": "How often do you go to the gym?",
+   "extra": [
+    "much",
+    "goes"
+   ]
+  },
+  {
+   "id": "b084",
+   "uk": "Чому ти не сказав мені правду?",
+   "en": "Why didn't you tell me the truth?",
+   "extra": [
+    "say",
+    "told"
+   ]
+  },
+  {
+   "id": "b085",
+   "uk": "Хто написав цю книжку?",
+   "en": "Who wrote this book?",
+   "extra": [
+    "did",
+    "written"
+   ]
+  },
+  {
+   "id": "b086",
+   "uk": "Що сталося з твоїм телефоном?",
+   "en": "What happened to your phone?",
+   "extra": [
+    "did",
+    "happen"
+   ]
+  },
+  {
+   "id": "b087",
+   "uk": "На кого ти чекаєш?",
+   "en": "Who are you waiting for?",
+   "extra": [
+    "on",
+    "wait"
+   ]
+  },
+  {
+   "id": "b088",
+   "uk": "Яка сьогодні погода?",
+   "en": "What is the weather like today?",
+   "extra": [
+    "how",
+    "does"
+   ]
+  },
+  {
+   "id": "b089",
+   "uk": "Тобі варто більше відпочивати.",
+   "en": "You should rest more.",
+   "extra": [
+    "ought",
+    "to"
+   ]
+  },
+  {
+   "id": "b090",
+   "uk": "Тобі не обов'язково приходити завтра.",
+   "en": "You don't have to come tomorrow.",
+   "extra": [
+    "mustn't",
+    "must"
+   ]
+  },
+  {
+   "id": "b091",
+   "uk": "Тут не можна палити.",
+   "en": "You mustn't smoke here.",
+   "extra": [
+    "don't",
+    "to"
+   ]
+  },
+  {
+   "id": "b092",
+   "uk": "Він, мабуть, уже вдома.",
+   "en": "He must be at home already.",
+   "extra": [
+    "can",
+    "mustn't"
+   ],
+   "alternatives": [
+    "He must already be at home."
+   ]
+  },
+  {
+   "id": "b093",
+   "uk": "Вона не могла цього сказати.",
+   "en": "She can't have said that.",
+   "extra": [
+    "mustn't",
+    "told"
+   ]
+  },
+  {
+   "id": "b094",
+   "uk": "Мені довелося працювати допізна.",
+   "en": "I had to work late.",
+   "extra": [
+    "must",
+    "have"
+   ]
+  },
+  {
+   "id": "b095",
+   "uk": "Можна мені скористатися вашим телефоном?",
+   "en": "May I use your phone?",
+   "extra": [
+    "must",
+    "using"
+   ]
+  },
+  {
+   "id": "b096",
+   "uk": "Тобі слід було мене попередити.",
+   "en": "You should have warned me.",
+   "extra": [
+    "must",
+    "warn"
+   ]
+  },
+  {
+   "id": "b097",
+   "uk": "Я не вмів плавати до десяти років.",
+   "en": "I couldn't swim until I was ten.",
+   "extra": [
+    "can't",
+    "since"
+   ]
+  },
+  {
+   "id": "b098",
+   "uk": "Нам не треба було поспішати.",
+   "en": "We didn't need to hurry.",
+   "extra": [
+    "mustn't",
+    "needn't"
+   ]
+  },
+  {
+   "id": "b099",
+   "uk": "Я з нетерпінням чекаю на відпустку.",
+   "en": "I am looking forward to my holiday.",
+   "extra": [
+    "for",
+    "waiting"
+   ]
+  },
+  {
+   "id": "b100",
+   "uk": "Він кинув палити минулого року.",
+   "en": "He stopped smoking last year.",
+   "extra": [
+    "to",
+    "smoke"
+   ],
+   "alternatives": [
+    "Last year he stopped smoking."
+   ]
+  },
+  {
+   "id": "b101",
+   "uk": "Мені подобається гуляти під дощем.",
+   "en": "I enjoy walking in the rain.",
+   "extra": [
+    "to",
+    "walk"
+   ]
+  },
+  {
+   "id": "b102",
+   "uk": "Вона вирішила змінити роботу.",
+   "en": "She decided to change her job.",
+   "extra": [
+    "changing",
+    "for"
+   ]
+  },
+  {
+   "id": "b103",
+   "uk": "Не забудь замкнути двері.",
+   "en": "Don't forget to lock the door.",
+   "extra": [
+    "locking",
+    "about"
+   ]
+  },
+  {
+   "id": "b104",
+   "uk": "Я пам'ятаю, як зустрів її вперше.",
+   "en": "I remember meeting her for the first time.",
+   "extra": [
+    "to",
+    "met"
+   ]
+  },
+  {
+   "id": "b105",
+   "uk": "Він уникає відповідати на мої запитання.",
+   "en": "He avoids answering my questions.",
+   "extra": [
+    "to",
+    "answer"
+   ]
+  },
+  {
+   "id": "b106",
+   "uk": "Вона дозволила мені взяти її машину.",
+   "en": "She let me take her car.",
+   "extra": [
+    "to",
+    "taking"
+   ]
+  },
+  {
+   "id": "b107",
+   "uk": "Батьки змусили мене вибачитися.",
+   "en": "My parents made me apologise.",
+   "extra": [
+    "to",
+    "apologising"
+   ]
+  },
+  {
+   "id": "b108",
+   "uk": "Я хочу, щоб ти мені допоміг.",
+   "en": "I want you to help me.",
+   "extra": [
+    "that",
+    "helping"
+   ]
+  },
+  {
+   "id": "b109",
+   "uk": "Я звикла до шуму.",
+   "en": "I got used to the noise.",
+   "extra": [
+    "use",
+    "for"
+   ]
+  },
+  {
+   "id": "b110",
+   "uk": "Нема сенсу чекати.",
+   "en": "There is no point in waiting.",
+   "extra": [
+    "to",
+    "wait"
+   ]
+  },
+  {
+   "id": "b111",
+   "uk": "Цей тест складніший, ніж минулий.",
+   "en": "This test is more difficult than the last one.",
+   "extra": [
+    "then",
+    "most"
+   ]
+  },
+  {
+   "id": "b112",
+   "uk": "Вона найрозумніша людина, яку я знаю.",
+   "en": "She is the cleverest person I know.",
+   "extra": [
+    "more",
+    "than"
+   ]
+  },
+  {
+   "id": "b113",
+   "uk": "Він не такий високий, як його батько.",
+   "en": "He isn't as tall as his father.",
+   "extra": [
+    "than",
+    "more"
+   ]
+  },
+  {
+   "id": "b114",
+   "uk": "Чим раніше, тим краще.",
+   "en": "The sooner, the better.",
+   "extra": [
+    "soon",
+    "more"
+   ]
+  },
+  {
+   "id": "b115",
+   "uk": "Сьогодні набагато тепліше, ніж учора.",
+   "en": "It is much warmer today than yesterday.",
+   "extra": [
+    "more",
+    "very"
+   ],
+   "alternatives": [
+    "Today it is much warmer than yesterday."
+   ]
+  },
+  {
+   "id": "b116",
+   "uk": "Це найгірший фільм, який я бачив.",
+   "en": "It is the worst film I have seen.",
+   "extra": [
+    "baddest",
+    "worse"
+   ]
+  },
+  {
+   "id": "b117",
+   "uk": "Мій брат старший за мене на два роки.",
+   "en": "My brother is two years older than me.",
+   "extra": [
+    "elder",
+    "then"
+   ]
+  },
+  {
+   "id": "b118",
+   "uk": "Це жінка, яка допомогла мені.",
+   "en": "This is the woman who helped me.",
+   "extra": [
+    "which",
+    "whom"
+   ]
+  },
+  {
+   "id": "b119",
+   "uk": "Це будинок, де я народився.",
+   "en": "This is the house where I was born.",
+   "extra": [
+    "which",
+    "when"
+   ]
+  },
+  {
+   "id": "b120",
+   "uk": "Хлопець, чий телефон ти знайшов, чекає тут.",
+   "en": "The boy whose phone you found is waiting here.",
+   "extra": [
+    "who",
+    "which"
+   ]
+  },
+  {
+   "id": "b121",
+   "uk": "Книжка, яку ти мені дав, дуже цікава.",
+   "en": "The book you gave me is very interesting.",
+   "extra": [
+    "who",
+    "interested"
+   ]
+  },
+  {
+   "id": "b122",
+   "uk": "Усе, що тобі потрібно, — це відпочинок.",
+   "en": "All you need is a rest.",
+   "extra": [
+    "what",
+    "are"
+   ]
+  },
+  {
+   "id": "b123",
+   "uk": "У мене мало вільного часу.",
+   "en": "I have little free time.",
+   "extra": [
+    "few",
+    "many"
+   ]
+  },
+  {
+   "id": "b124",
+   "uk": "У холодильнику немає молока.",
+   "en": "There isn't any milk in the fridge.",
+   "extra": [
+    "some",
+    "no"
+   ]
+  },
+  {
+   "id": "b125",
+   "uk": "Кілька моїх друзів живуть за кордоном.",
+   "en": "A few of my friends live abroad.",
+   "extra": [
+    "little",
+    "lives"
+   ]
+  },
+  {
+   "id": "b126",
+   "uk": "Мені потрібна порада.",
+   "en": "I need some advice.",
+   "extra": [
+    "an",
+    "advices"
+   ]
+  },
+  {
+   "id": "b127",
+   "uk": "Скільки грошей у тебе є?",
+   "en": "How much money do you have?",
+   "extra": [
+    "many",
+    "has"
+   ]
+  },
+  {
+   "id": "b128",
+   "uk": "Він грає на гітарі щодня.",
+   "en": "He plays the guitar every day.",
+   "extra": [
+    "at",
+    "on"
+   ],
+   "alternatives": [
+    "Every day he plays the guitar."
+   ]
+  },
+  {
+   "id": "b129",
+   "uk": "Мені подобається музика вісімдесятих.",
+   "en": "I like the music of the eighties.",
+   "extra": [
+    "a",
+    "on"
+   ]
+  },
+  {
+   "id": "b130",
+   "uk": "Мені потрібно, щоб хтось полагодив дах.",
+   "en": "I need to have the roof repaired.",
+   "extra": [
+    "repair",
+    "make"
+   ]
+  },
+  {
+   "id": "b131",
+   "uk": "Нам треба купити хліба й молока.",
+   "en": "We need to buy some bread and milk.",
+   "extra": [
+    "a",
+    "many"
+   ]
+  },
+  {
+   "id": "b132",
+   "uk": "Вона розмовляє англійською краще за мене.",
+   "en": "She speaks English better than me.",
+   "extra": [
+    "good",
+    "then"
+   ]
+  },
+  {
+   "id": "b133",
+   "uk": "Він поводився так, ніби нічого не сталося.",
+   "en": "He behaved as if nothing had happened.",
+   "extra": [
+    "like",
+    "has"
+   ]
+  },
+  {
+   "id": "b134",
+   "uk": "Хоча було холодно, ми пішли купатися.",
+   "en": "Although it was cold, we went swimming.",
+   "extra": [
+    "despite",
+    "swim"
+   ],
+   "alternatives": [
+    "We went swimming although it was cold."
+   ]
+  },
+  {
+   "id": "b135",
+   "uk": "Незважаючи на дощ, матч продовжили.",
+   "en": "Despite the rain, the match continued.",
+   "extra": [
+    "although",
+    "of"
+   ],
+   "alternatives": [
+    "The match continued despite the rain."
+   ]
+  },
+  {
+   "id": "b136",
+   "uk": "Мені так сподобався фільм, що я подивився його двічі.",
+   "en": "I liked the film so much that I watched it twice.",
+   "extra": [
+    "such",
+    "two"
+   ]
+  },
+  {
+   "id": "b137",
+   "uk": "Була така гарна погода, що ми пішли гуляти.",
+   "en": "The weather was so nice that we went for a walk.",
+   "extra": [
+    "such",
+    "to"
+   ]
+  },
+  {
+   "id": "b138",
+   "uk": "Він надто молодий, щоб водити машину.",
+   "en": "He is too young to drive a car.",
+   "extra": [
+    "enough",
+    "very"
+   ]
+  },
+  {
+   "id": "b139",
+   "uk": "Вона достатньо доросла, щоб жити сама.",
+   "en": "She is old enough to live alone.",
+   "extra": [
+    "too",
+    "very"
+   ]
+  },
+  {
+   "id": "b140",
+   "uk": "Я народився в березні.",
+   "en": "I was born in March.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b141",
+   "uk": "Зустріньмося в понеділок уранці.",
+   "en": "Let's meet on Monday morning.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b142",
+   "uk": "Магазин відкривається о дев'ятій.",
+   "en": "The shop opens at nine.",
+   "extra": [
+    "in",
+    "on"
+   ]
+  },
+  {
+   "id": "b143",
+   "uk": "Ми будемо вдома не пізніше шостої.",
+   "en": "We will be at home by six.",
+   "extra": [
+    "until",
+    "in"
+   ]
+  },
+  {
+   "id": "b144",
+   "uk": "Я працюватиму до п'ятої.",
+   "en": "I will work until five.",
+   "extra": [
+    "by",
+    "to"
+   ]
+  },
+  {
+   "id": "b145",
+   "uk": "Він живе на третьому поверсі.",
+   "en": "He lives on the third floor.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b146",
+   "uk": "Ключі на столі біля дверей.",
+   "en": "The keys are on the table by the door.",
+   "extra": [
+    "in",
+    "of"
+   ]
+  },
+  {
+   "id": "b147",
+   "uk": "Вона сидить позаду мене.",
+   "en": "She is sitting behind me.",
+   "extra": [
+    "after",
+    "back"
+   ]
+  },
+  {
+   "id": "b148",
+   "uk": "Кіт сховався під ліжком.",
+   "en": "The cat hid under the bed.",
+   "extra": [
+    "below",
+    "down"
+   ]
+  },
+  {
+   "id": "b149",
+   "uk": "Ми йшли вздовж річки.",
+   "en": "We walked along the river.",
+   "extra": [
+    "across",
+    "through"
+   ]
+  },
+  {
+   "id": "b150",
+   "uk": "Він перейшов через дорогу.",
+   "en": "He walked across the road.",
+   "extra": [
+    "along",
+    "through"
+   ]
+  },
+  {
+   "id": "b151",
+   "uk": "Потяг проїхав через тунель.",
+   "en": "The train went through the tunnel.",
+   "extra": [
+    "across",
+    "along"
+   ]
+  },
+  {
+   "id": "b152",
+   "uk": "Я зустріну тебе біля входу.",
+   "en": "I will meet you at the entrance.",
+   "extra": [
+    "in",
+    "on"
+   ]
+  },
+  {
+   "id": "b153",
+   "uk": "Під час уроку в мене задзвонив телефон.",
+   "en": "My phone rang during the lesson.",
+   "extra": [
+    "while",
+    "for"
+   ],
+   "alternatives": [
+    "During the lesson my phone rang."
+   ]
+  },
+  {
+   "id": "b154",
+   "uk": "Поки я спав, ішов сніг.",
+   "en": "It was snowing while I was sleeping.",
+   "extra": [
+    "during",
+    "for"
+   ],
+   "alternatives": [
+    "While I was sleeping it was snowing."
+   ]
+  },
+  {
+   "id": "b155",
+   "uk": "Будь ласка, вимкни телевізор.",
+   "en": "Please turn off the TV.",
+   "extra": [
+    "out",
+    "down"
+   ],
+   "alternatives": [
+    "Please turn the TV off."
+   ]
+  },
+  {
+   "id": "b156",
+   "uk": "Можеш підібрати мене о сьомій?",
+   "en": "Can you pick me up at seven?",
+   "extra": [
+    "take",
+    "in"
+   ]
+  },
+  {
+   "id": "b157",
+   "uk": "Вона доглядає за своєю бабусею.",
+   "en": "She looks after her grandmother.",
+   "extra": [
+    "for",
+    "at"
+   ]
+  },
+  {
+   "id": "b158",
+   "uk": "Я шукаю свої окуляри.",
+   "en": "I am looking for my glasses.",
+   "extra": [
+    "after",
+    "at"
+   ]
+  },
+  {
+   "id": "b159",
+   "uk": "Він кинув навчання в університеті.",
+   "en": "He dropped out of university.",
+   "extra": [
+    "off",
+    "from"
+   ]
+  },
+  {
+   "id": "b160",
+   "uk": "Нам закінчився цукор.",
+   "en": "We have run out of sugar.",
+   "extra": [
+    "off",
+    "from"
+   ]
+  },
+  {
+   "id": "b161",
+   "uk": "Я не можу терпіти його грубість.",
+   "en": "I can't put up with his rudeness.",
+   "extra": [
+    "stand",
+    "for"
+   ]
+  },
+  {
+   "id": "b162",
+   "uk": "Хто вигадав цю ідею?",
+   "en": "Who came up with this idea?",
+   "extra": [
+    "for",
+    "to"
+   ]
+  },
+  {
+   "id": "b163",
+   "uk": "Вона схожа на свою маму.",
+   "en": "She takes after her mother.",
+   "extra": [
+    "look",
+    "of"
+   ]
+  },
+  {
+   "id": "b164",
+   "uk": "Ми вирушили рано вранці.",
+   "en": "We set off early in the morning.",
+   "extra": [
+    "up",
+    "on"
+   ]
+  },
+  {
+   "id": "b165",
+   "uk": "Він відклав зустріч на наступний тиждень.",
+   "en": "He put off the meeting until next week.",
+   "extra": [
+    "on",
+    "for"
+   ],
+   "alternatives": [
+    "He put the meeting off until next week."
+   ]
+  },
+  {
+   "id": "b166",
+   "uk": "Заповніть, будь ласка, цю анкету.",
+   "en": "Please fill in this form.",
+   "extra": [
+    "on",
+    "up"
+   ],
+   "alternatives": [
+    "Please fill this form in."
+   ]
+  },
+  {
+   "id": "b167",
+   "uk": "Я випадково зустрів старого друга.",
+   "en": "I ran into an old friend.",
+   "extra": [
+    "met",
+    "at"
+   ]
+  },
+  {
+   "id": "b168",
+   "uk": "Не здавайся так легко.",
+   "en": "Don't give up so easily.",
+   "extra": [
+    "in",
+    "off"
+   ]
+  },
+  {
+   "id": "b169",
+   "uk": "Вони розійшлися минулого місяця.",
+   "en": "They broke up last month.",
+   "extra": [
+    "down",
+    "off"
+   ],
+   "alternatives": [
+    "Last month they broke up."
+   ]
+  },
+  {
+   "id": "b170",
+   "uk": "Машина зламалася посеред дороги.",
+   "en": "The car broke down in the middle of the road.",
+   "extra": [
+    "up",
+    "at"
+   ]
+  },
+  {
+   "id": "b171",
+   "uk": "Я ладнаю з усіма колегами.",
+   "en": "I get on well with all my colleagues.",
+   "extra": [
+    "in",
+    "good"
+   ]
+  },
+  {
+   "id": "b172",
+   "uk": "Приміряй цю сукню.",
+   "en": "Try on this dress.",
+   "extra": [
+    "at",
+    "out"
+   ],
+   "alternatives": [
+    "Try this dress on."
+   ]
+  },
+  {
+   "id": "b173",
+   "uk": "Я виріс у маленькому місті.",
+   "en": "I grew up in a small town.",
+   "extra": [
+    "at",
+    "down"
+   ]
+  },
+  {
+   "id": "b174",
+   "uk": "Він сказав, що подзвонить завтра.",
+   "en": "He said he would call the next day.",
+   "extra": [
+    "will",
+    "told"
+   ]
+  },
+  {
+   "id": "b175",
+   "uk": "Вона сказала мені не хвилюватися.",
+   "en": "She told me not to worry.",
+   "extra": [
+    "said",
+    "don't"
+   ]
+  },
+  {
+   "id": "b176",
+   "uk": "Він запитав, чи мені подобається робота.",
+   "en": "He asked if I liked my job.",
+   "extra": [
+    "do",
+    "that"
+   ]
+  },
+  {
+   "id": "b177",
+   "uk": "Мене запитали, скільки мені років.",
+   "en": "They asked me how old I was.",
+   "extra": [
+    "am",
+    "what"
+   ]
+  },
+  {
+   "id": "b178",
+   "uk": "Вона пообіцяла, що більше не запізниться.",
+   "en": "She promised she wouldn't be late again.",
+   "extra": [
+    "won't",
+    "more"
+   ]
+  },
+  {
+   "id": "b179",
+   "uk": "Він порадив мені звернутися до лікаря.",
+   "en": "He advised me to see a doctor.",
+   "extra": [
+    "advice",
+    "seeing"
+   ]
+  },
+  {
+   "id": "b180",
+   "uk": "Вчитель попросив нас відкрити книжки.",
+   "en": "The teacher asked us to open our books.",
+   "extra": [
+    "said",
+    "opening"
+   ]
+  },
+  {
+   "id": "b181",
+   "uk": "Ця валіза надто важка, щоб її нести.",
+   "en": "This suitcase is too heavy to carry.",
+   "extra": [
+    "enough",
+    "very"
+   ]
+  },
+  {
+   "id": "b182",
+   "uk": "У нас недостатньо часу.",
+   "en": "We don't have enough time.",
+   "extra": [
+    "too",
+    "much"
+   ]
+  },
+  {
+   "id": "b183",
+   "uk": "Він недостатньо сильний, щоб підняти це.",
+   "en": "He isn't strong enough to lift it.",
+   "extra": [
+    "too",
+    "so"
+   ]
+  },
+  {
+   "id": "b184",
+   "uk": "Надворі так холодно!",
+   "en": "It is so cold outside!",
+   "extra": [
+    "such",
+    "much"
+   ]
+  },
+  {
+   "id": "b185",
+   "uk": "Це така цікава книжка!",
+   "en": "It is such an interesting book!",
+   "extra": [
+    "so",
+    "a"
+   ]
+  },
+  {
+   "id": "b186",
+   "uk": "Кава надто гаряча, щоб пити.",
+   "en": "The coffee is too hot to drink.",
+   "extra": [
+    "enough",
+    "very"
+   ]
+  },
+  {
+   "id": "b187",
+   "uk": "Мій брат — лікар.",
+   "en": "My brother is a doctor.",
+   "extra": [
+    "the",
+    "an"
+   ]
+  },
+  {
+   "id": "b188",
+   "uk": "Сонце сідає на заході.",
+   "en": "The sun sets in the west.",
+   "extra": [
+    "a",
+    "on"
+   ]
+  },
+  {
+   "id": "b189",
+   "uk": "Я граю на піаніно.",
+   "en": "I play the piano.",
+   "extra": [
+    "on",
+    "a"
+   ]
+  },
+  {
+   "id": "b190",
+   "uk": "Вона ходить до школи пішки.",
+   "en": "She walks to school.",
+   "extra": [
+    "the",
+    "goes"
+   ]
+  },
+  {
+   "id": "b191",
+   "uk": "Життя занадто коротке.",
+   "en": "Life is too short.",
+   "extra": [
+    "the",
+    "very"
+   ]
+  },
+  {
+   "id": "b192",
+   "uk": "Обидва мої брати живуть у Києві.",
+   "en": "Both of my brothers live in Kyiv.",
+   "extra": [
+    "each",
+    "lives"
+   ]
+  },
+  {
+   "id": "b193",
+   "uk": "Жоден із варіантів не підходить.",
+   "en": "None of the options is suitable.",
+   "extra": [
+    "no",
+    "any"
+   ]
+  },
+  {
+   "id": "b194",
+   "uk": "Кожен учень отримав книжку.",
+   "en": "Every student got a book.",
+   "extra": [
+    "all",
+    "the"
+   ]
+  },
+  {
+   "id": "b195",
+   "uk": "Усі мої друзі були там.",
+   "en": "All my friends were there.",
+   "extra": [
+    "every",
+    "was"
+   ]
+  },
+  {
+   "id": "b196",
+   "uk": "У кожної кімнати є балкон.",
+   "en": "Each room has a balcony.",
+   "extra": [
+    "all",
+    "have"
+   ]
+  },
+  {
+   "id": "b197",
+   "uk": "Хтось залишив сумку в автобусі.",
+   "en": "Somebody left a bag on the bus.",
+   "extra": [
+    "anybody",
+    "in"
+   ]
+  },
+  {
+   "id": "b198",
+   "uk": "Я нічого не чув.",
+   "en": "I didn't hear anything.",
+   "extra": [
+    "nothing",
+    "something"
+   ]
+  },
+  {
+   "id": "b199",
+   "uk": "Тут нікого немає.",
+   "en": "There is nobody here.",
+   "extra": [
+    "anybody",
+    "isn't"
+   ]
+  },
+  {
+   "id": "b200",
+   "uk": "Не міг би ти говорити тихіше?",
+   "en": "Could you speak more quietly?",
+   "extra": [
+    "quiet",
+    "most"
+   ]
+  },
+  {
+   "id": "b201",
+   "uk": "Мені потрібно трохи більше часу.",
+   "en": "I need a bit more time.",
+   "extra": [
+    "few",
+    "many"
+   ]
+  },
+  {
+   "id": "b202",
+   "uk": "Ми запізнилися через затор.",
+   "en": "We were late because of the traffic jam.",
+   "extra": [
+    "since",
+    "for"
+   ]
+  },
+  {
+   "id": "b203",
+   "uk": "Він пішов, не попрощавшись.",
+   "en": "He left without saying goodbye.",
+   "extra": [
+    "to",
+    "say"
+   ]
+  },
+  {
+   "id": "b204",
+   "uk": "Я вчу англійську, щоб знайти кращу роботу.",
+   "en": "I am learning English to find a better job.",
+   "extra": [
+    "for",
+    "good"
+   ]
+  },
+  {
+   "id": "b205",
+   "uk": "Замість того щоб працювати, він дивився телевізор.",
+   "en": "Instead of working, he watched TV.",
+   "extra": [
+    "to",
+    "work"
+   ],
+   "alternatives": [
+    "He watched TV instead of working."
+   ]
+  },
+  {
+   "id": "b206",
+   "uk": "Окрім англійської, вона знає французьку.",
+   "en": "Apart from English, she knows French.",
+   "extra": [
+    "except",
+    "of"
+   ],
+   "alternatives": [
+    "She knows French apart from English."
+   ]
+  },
+  {
+   "id": "b207",
+   "uk": "Мені подобаються всі фрукти, крім бананів.",
+   "en": "I like all fruit except bananas.",
+   "extra": [
+    "besides",
+    "of"
+   ]
+  },
+  {
+   "id": "b208",
+   "uk": "Відколи ти тут працюєш?",
+   "en": "How long have you been working here?",
+   "extra": [
+    "since",
+    "do"
+   ]
+  },
+  {
+   "id": "b209",
+   "uk": "Мені здається, ти помиляєшся.",
+   "en": "It seems to me that you are wrong.",
+   "extra": [
+    "like",
+    "have"
+   ]
+  },
+  {
+   "id": "b210",
+   "uk": "Ніхто не знав, що сказати.",
+   "en": "Nobody knew what to say.",
+   "extra": [
+    "anybody",
+    "tell"
+   ]
+  },
+  {
+   "id": "b211",
+   "uk": "Я не знаю, що робити.",
+   "en": "I don't know what to do.",
+   "extra": [
+    "make",
+    "doing"
+   ]
+  },
+  {
+   "id": "b212",
+   "uk": "Вона не знала, куди йти.",
+   "en": "She didn't know where to go.",
+   "extra": [
+    "what",
+    "going"
+   ]
+  },
+  {
+   "id": "b213",
+   "uk": "Це не варто таких грошей.",
+   "en": "It isn't worth the money.",
+   "extra": [
+    "cost",
+    "price"
+   ]
+  },
+  {
+   "id": "b214",
+   "uk": "Мені байдуже, що вони думають.",
+   "en": "I don't care what they think.",
+   "extra": [
+    "about",
+    "mind"
+   ]
+  },
+  {
+   "id": "b215",
+   "uk": "Це залежить від погоди.",
+   "en": "It depends on the weather.",
+   "extra": [
+    "of",
+    "from"
+   ]
+  },
+  {
+   "id": "b216",
+   "uk": "Я погоджуюся з тобою.",
+   "en": "I agree with you.",
+   "extra": [
+    "am",
+    "to"
+   ]
+  },
+  {
+   "id": "b217",
+   "uk": "Мені шкода, що так сталося.",
+   "en": "I am sorry that it happened.",
+   "extra": [
+    "pity",
+    "was"
+   ]
+  },
+  {
+   "id": "b218",
+   "uk": "Він боїться висоти.",
+   "en": "He is afraid of heights.",
+   "extra": [
+    "from",
+    "fears"
+   ]
+  },
+  {
+   "id": "b219",
+   "uk": "Вона пишається своїм сином.",
+   "en": "She is proud of her son.",
+   "extra": [
+    "with",
+    "for"
+   ]
+  },
+  {
+   "id": "b220",
+   "uk": "Я втомився від цієї роботи.",
+   "en": "I am tired of this job.",
+   "extra": [
+    "from",
+    "with"
+   ]
+  },
+  {
+   "id": "b221",
+   "uk": "Ми задоволені результатом.",
+   "en": "We are satisfied with the result.",
+   "extra": [
+    "of",
+    "for"
+   ]
+  },
+  {
+   "id": "b222",
+   "uk": "Він добре знається на комп'ютерах.",
+   "en": "He is good at computers.",
+   "extra": [
+    "in",
+    "on"
+   ]
+  },
+  {
+   "id": "b223",
+   "uk": "Я зацікавлений у цій пропозиції.",
+   "en": "I am interested in this offer.",
+   "extra": [
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "b224",
+   "uk": "Вона вийшла заміж за лікаря.",
+   "en": "She got married to a doctor.",
+   "extra": [
+    "with",
+    "for"
+   ]
+  },
+  {
+   "id": "b225",
+   "uk": "Це нагадує мені про дитинство.",
+   "en": "It reminds me of my childhood.",
+   "extra": [
+    "remembers",
+    "on"
+   ]
+  },
+  {
+   "id": "b226",
+   "uk": "Він звинуватив мене в брехні.",
+   "en": "He accused me of lying.",
+   "extra": [
+    "for",
+    "lie"
+   ]
+  },
+  {
+   "id": "b227",
+   "uk": "Дякую за допомогу.",
+   "en": "Thank you for your help.",
+   "extra": [
+    "on",
+    "about"
+   ]
+  },
+  {
+   "id": "b228",
+   "uk": "Вибачте за запізнення.",
+   "en": "Sorry for being late.",
+   "extra": [
+    "about",
+    "be"
+   ]
+  },
+  {
+   "id": "b229",
+   "uk": "Я мрію про подорож до Японії.",
+   "en": "I dream about travelling to Japan.",
+   "extra": [
+    "for",
+    "travel"
+   ]
+  },
+  {
+   "id": "b230",
+   "uk": "Вона вміє слухати.",
+   "en": "She is a good listener.",
+   "extra": [
+    "hearer",
+    "listen"
+   ]
+  },
+  {
+   "id": "b231",
+   "uk": "Час летить так швидко.",
+   "en": "Time flies so fast.",
+   "extra": [
+    "fly",
+    "such"
+   ]
+  },
+  {
+   "id": "b232",
+   "uk": "Мені потрібна твоя допомога.",
+   "en": "I need your help.",
+   "extra": [
+    "helping",
+    "am"
+   ]
+  },
+  {
+   "id": "b233",
+   "uk": "Скільки це коштує?",
+   "en": "How much does it cost?",
+   "extra": [
+    "many",
+    "costs"
+   ]
+  },
+  {
+   "id": "b234",
+   "uk": "Котра зараз година?",
+   "en": "What time is it now?",
+   "extra": [
+    "how",
+    "does"
+   ]
+  },
+  {
+   "id": "b235",
+   "uk": "Як справи на роботі?",
+   "en": "How are things at work?",
+   "extra": [
+    "what",
+    "in"
+   ]
+  },
+  {
+   "id": "b236",
+   "uk": "Не зважай на нього.",
+   "en": "Don't pay attention to him.",
+   "extra": [
+    "make",
+    "on"
+   ]
+  },
+  {
+   "id": "b237",
+   "uk": "Бережи себе.",
+   "en": "Take care of yourself.",
+   "extra": [
+    "about",
+    "you"
+   ]
+  },
+  {
+   "id": "b238",
+   "uk": "Через нього я прочекав цілу годину.",
+   "en": "He kept me waiting for an hour.",
+   "extra": [
+    "let",
+    "wait"
+   ]
+  },
+  {
+   "id": "b239",
+   "uk": "Я не проти почекати.",
+   "en": "I don't mind waiting.",
+   "extra": [
+    "to",
+    "wait"
+   ]
+  },
+  {
+   "id": "b240",
+   "uk": "Ти не проти, якщо я сяду тут?",
+   "en": "Do you mind if I sit here?",
+   "extra": [
+    "will",
+    "sat"
+   ]
+  },
+  {
+   "id": "b241",
+   "uk": "Вона запропонувала піти в кіно.",
+   "en": "She suggested going to the cinema.",
+   "extra": [
+    "go",
+    "us"
+   ]
+  },
+  {
+   "id": "b242",
+   "uk": "Я працюю в цій компанії три роки.",
+   "en": "I have worked for this company for three years.",
+   "extra": [
+    "since",
+    "am"
+   ]
+  },
+  {
+   "id": "b243",
+   "uk": "Мене запросили на співбесіду.",
+   "en": "I have been invited to an interview.",
+   "extra": [
+    "on",
+    "was"
+   ]
+  },
+  {
+   "id": "b244",
+   "uk": "Вона відповідає за маркетинг.",
+   "en": "She is responsible for marketing.",
+   "extra": [
+    "of",
+    "on"
+   ]
+  },
+  {
+   "id": "b245",
+   "uk": "Нам треба закінчити проєкт не пізніше п'ятниці.",
+   "en": "We need to finish the project by Friday.",
+   "extra": [
+    "until",
+    "finishing"
+   ]
+  },
+  {
+   "id": "b246",
+   "uk": "Він попросив підвищення зарплати.",
+   "en": "He asked for a pay rise.",
+   "extra": [
+    "about",
+    "salary"
+   ]
+  },
+  {
+   "id": "b247",
+   "uk": "Мій начальник у відпустці.",
+   "en": "My boss is on holiday.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b248",
+   "uk": "Я працюю з дому по понеділках.",
+   "en": "I work from home on Mondays.",
+   "extra": [
+    "at",
+    "in"
+   ],
+   "alternatives": [
+    "On Mondays I work from home."
+   ]
+  },
+  {
+   "id": "b249",
+   "uk": "Зустріч перенесли на завтра.",
+   "en": "The meeting has been moved to tomorrow.",
+   "extra": [
+    "on",
+    "was"
+   ]
+  },
+  {
+   "id": "b250",
+   "uk": "Хто відповідає за цей відділ?",
+   "en": "Who is in charge of this department?",
+   "extra": [
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "b251",
+   "uk": "Мені довелося залишитися на роботі допізна.",
+   "en": "I had to stay late at work.",
+   "extra": [
+    "must",
+    "in"
+   ]
+  },
+  {
+   "id": "b252",
+   "uk": "Вона звільнилася, щоб відкрити власний бізнес.",
+   "en": "She quit her job to start her own business.",
+   "extra": [
+    "for",
+    "opening"
+   ]
+  },
+  {
+   "id": "b253",
+   "uk": "Його звільнили за запізнення.",
+   "en": "He was fired for being late.",
+   "extra": [
+    "of",
+    "be"
+   ]
+  },
+  {
+   "id": "b254",
+   "uk": "Я надіслав резюме в п'ять компаній.",
+   "en": "I sent my CV to five companies.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b255",
+   "uk": "Ми шукаємо досвідченого дизайнера.",
+   "en": "We are looking for an experienced designer.",
+   "extra": [
+    "after",
+    "a"
+   ]
+  },
+  {
+   "id": "b256",
+   "uk": "Цю роботу треба зробити сьогодні.",
+   "en": "This work has to be done today.",
+   "extra": [
+    "make",
+    "did"
+   ]
+  },
+  {
+   "id": "b257",
+   "uk": "У мене багато роботи цього тижня.",
+   "en": "I have a lot of work this week.",
+   "extra": [
+    "many",
+    "works"
+   ]
+  },
+  {
+   "id": "b258",
+   "uk": "Ми забронювали номер з видом на море.",
+   "en": "We booked a room with a sea view.",
+   "extra": [
+    "of",
+    "on"
+   ]
+  },
+  {
+   "id": "b259",
+   "uk": "Наш рейс затримали на дві години.",
+   "en": "Our flight was delayed by two hours.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b260",
+   "uk": "Потяг прибуває на другу платформу.",
+   "en": "The train arrives at platform two.",
+   "extra": [
+    "in",
+    "to"
+   ]
+  },
+  {
+   "id": "b261",
+   "uk": "Скільки коштує квиток до Львова?",
+   "en": "How much is a ticket to Lviv?",
+   "extra": [
+    "many",
+    "on"
+   ]
+  },
+  {
+   "id": "b262",
+   "uk": "Я загубив паспорт в аеропорту.",
+   "en": "I lost my passport at the airport.",
+   "extra": [
+    "by",
+    "on"
+   ]
+  },
+  {
+   "id": "b263",
+   "uk": "Не забудь узяти зарядку для телефона.",
+   "en": "Don't forget to take your phone charger.",
+   "extra": [
+    "taking",
+    "about"
+   ]
+  },
+  {
+   "id": "b264",
+   "uk": "Ми поїхали на море машиною.",
+   "en": "We went to the seaside by car.",
+   "extra": [
+    "on",
+    "with"
+   ]
+  },
+  {
+   "id": "b265",
+   "uk": "Вони подорожують Європою вже місяць.",
+   "en": "They have been travelling around Europe for a month.",
+   "extra": [
+    "since",
+    "are"
+   ]
+  },
+  {
+   "id": "b266",
+   "uk": "Де тут найближча станція метро?",
+   "en": "Where is the nearest metro station?",
+   "extra": [
+    "nearer",
+    "near"
+   ]
+  },
+  {
+   "id": "b267",
+   "uk": "Нам довелося чекати в черзі годину.",
+   "en": "We had to wait in a queue for an hour.",
+   "extra": [
+    "on",
+    "during"
+   ]
+  },
+  {
+   "id": "b268",
+   "uk": "Готель був набагато кращим, ніж ми очікували.",
+   "en": "The hotel was much better than we expected.",
+   "extra": [
+    "more",
+    "then"
+   ]
+  },
+  {
+   "id": "b269",
+   "uk": "Ми пропустили останній автобус.",
+   "en": "We missed the last bus.",
+   "extra": [
+    "lost",
+    "latest"
+   ]
+  },
+  {
+   "id": "b270",
+   "uk": "Як дістатися до центру міста?",
+   "en": "How do I get to the city centre?",
+   "extra": [
+    "what",
+    "in"
+   ]
+  },
+  {
+   "id": "b271",
+   "uk": "Я ніколи раніше не літав літаком.",
+   "en": "I have never flown before.",
+   "extra": [
+    "flew",
+    "ever"
+   ]
+  },
+  {
+   "id": "b272",
+   "uk": "Візьміть із собою теплий одяг.",
+   "en": "Take some warm clothes with you.",
+   "extra": [
+    "clothing",
+    "yours"
+   ]
+  },
+  {
+   "id": "b273",
+   "uk": "Ми зупинилися в друзів у Берліні.",
+   "en": "We stayed with friends in Berlin.",
+   "extra": [
+    "at",
+    "by"
+   ]
+  },
+  {
+   "id": "b274",
+   "uk": "Мені треба записатися до лікаря.",
+   "en": "I need to make an appointment with the doctor.",
+   "extra": [
+    "do",
+    "at"
+   ]
+  },
+  {
+   "id": "b275",
+   "uk": "У мене болить горло з учорашнього дня.",
+   "en": "I have had a sore throat since yesterday.",
+   "extra": [
+    "for",
+    "am"
+   ]
+  },
+  {
+   "id": "b276",
+   "uk": "Лікар порадив мені більше відпочивати.",
+   "en": "The doctor advised me to rest more.",
+   "extra": [
+    "said",
+    "resting"
+   ]
+  },
+  {
+   "id": "b277",
+   "uk": "Приймай ці таблетки двічі на день.",
+   "en": "Take these pills twice a day.",
+   "extra": [
+    "drink",
+    "in"
+   ]
+  },
+  {
+   "id": "b278",
+   "uk": "Вона застудилася під час походу.",
+   "en": "She caught a cold during the hike.",
+   "extra": [
+    "took",
+    "while"
+   ]
+  },
+  {
+   "id": "b279",
+   "uk": "Він зламав ногу, катаючись на лижах.",
+   "en": "He broke his leg while skiing.",
+   "extra": [
+    "during",
+    "ski"
+   ]
+  },
+  {
+   "id": "b280",
+   "uk": "Я погано почуваюся сьогодні.",
+   "en": "I don't feel well today.",
+   "extra": [
+    "am",
+    "nice"
+   ],
+   "alternatives": [
+    "Today I don't feel well."
+   ]
+  },
+  {
+   "id": "b281",
+   "uk": "Тобі варто кинути палити.",
+   "en": "You should give up smoking.",
+   "extra": [
+    "to",
+    "smoke"
+   ]
+  },
+  {
+   "id": "b282",
+   "uk": "Я намагаюся їсти менше цукру.",
+   "en": "I am trying to eat less sugar.",
+   "extra": [
+    "fewer",
+    "eating"
+   ]
+  },
+  {
+   "id": "b283",
+   "uk": "Він одужав після операції.",
+   "en": "He recovered from the operation.",
+   "extra": [
+    "of",
+    "by"
+   ]
+  },
+  {
+   "id": "b284",
+   "uk": "Скільки годин ти спиш?",
+   "en": "How many hours do you sleep?",
+   "extra": [
+    "much",
+    "sleeps"
+   ]
+  },
+  {
+   "id": "b285",
+   "uk": "Ми познайомилися на вечірці в друзів.",
+   "en": "We met at a friend's party.",
+   "extra": [
+    "on",
+    "knew"
+   ]
+  },
+  {
+   "id": "b286",
+   "uk": "Вони одружені вже десять років.",
+   "en": "They have been married for ten years.",
+   "extra": [
+    "since",
+    "are"
+   ]
+  },
+  {
+   "id": "b287",
+   "uk": "Я закохався в неї з першого погляду.",
+   "en": "I fell in love with her at first sight.",
+   "extra": [
+    "to",
+    "on"
+   ]
+  },
+  {
+   "id": "b288",
+   "uk": "Ми посварилися через дурницю.",
+   "en": "We argued about something silly.",
+   "extra": [
+    "for",
+    "silliest"
+   ]
+  },
+  {
+   "id": "b289",
+   "uk": "Вона ніколи не забуває мій день народження.",
+   "en": "She never forgets my birthday.",
+   "extra": [
+    "doesn't",
+    "forget"
+   ]
+  },
+  {
+   "id": "b290",
+   "uk": "Я сумую за своєю сім'єю.",
+   "en": "I miss my family.",
+   "extra": [
+    "about",
+    "for"
+   ]
+  },
+  {
+   "id": "b291",
+   "uk": "Він мені дуже подобається.",
+   "en": "I like him very much.",
+   "extra": [
+    "many",
+    "he"
+   ]
+  },
+  {
+   "id": "b292",
+   "uk": "Мені нудно на цих зборах.",
+   "en": "I am bored at these meetings.",
+   "extra": [
+    "boring",
+    "on"
+   ]
+  },
+  {
+   "id": "b293",
+   "uk": "Ця новина мене засмутила.",
+   "en": "This news made me sad.",
+   "extra": [
+    "did",
+    "are"
+   ]
+  },
+  {
+   "id": "b294",
+   "uk": "Я радий, що ти прийшов.",
+   "en": "I am glad that you came.",
+   "extra": [
+    "have",
+    "come"
+   ]
+  },
+  {
+   "id": "b295",
+   "uk": "Не сердься на мене.",
+   "en": "Don't be angry with me.",
+   "extra": [
+    "on",
+    "to"
+   ]
+  },
+  {
+   "id": "b296",
+   "uk": "Вона соромилася своєї помилки.",
+   "en": "She was ashamed of her mistake.",
+   "extra": [
+    "shamed",
+    "for"
+   ]
+  },
+  {
+   "id": "b297",
+   "uk": "Він нервує перед іспитом.",
+   "en": "He is nervous about the exam.",
+   "extra": [
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "b298",
+   "uk": "Мені цікаво, що буде далі.",
+   "en": "I wonder what will happen next.",
+   "extra": [
+    "interested",
+    "would"
+   ]
+  },
+  {
+   "id": "b299",
+   "uk": "Я встаю о сьомій щоранку.",
+   "en": "I get up at seven every morning.",
+   "extra": [
+    "in",
+    "on"
+   ],
+   "alternatives": [
+    "Every morning I get up at seven."
+   ]
+  },
+  {
+   "id": "b300",
+   "uk": "Хто сьогодні миє посуд?",
+   "en": "Who is doing the washing-up today?",
+   "extra": [
+    "making",
+    "does"
+   ]
+  },
+  {
+   "id": "b301",
+   "uk": "Нам треба прибрати в квартирі.",
+   "en": "We need to clean the flat.",
+   "extra": [
+    "cleaning",
+    "make"
+   ]
+  },
+  {
+   "id": "b302",
+   "uk": "Кран на кухні знову протікає.",
+   "en": "The kitchen tap is leaking again.",
+   "extra": [
+    "leaks",
+    "more"
+   ]
+  },
+  {
+   "id": "b303",
+   "uk": "Я забув вимкнути праску.",
+   "en": "I forgot to turn off the iron.",
+   "extra": [
+    "turning",
+    "out"
+   ],
+   "alternatives": [
+    "I forgot to turn the iron off."
+   ]
+  },
+  {
+   "id": "b304",
+   "uk": "Мені подобається готувати для друзів.",
+   "en": "I like cooking for my friends.",
+   "extra": [
+    "to",
+    "cook"
+   ]
+  },
+  {
+   "id": "b305",
+   "uk": "Ми зазвичай вечеряємо о сьомій.",
+   "en": "We usually have dinner at seven.",
+   "extra": [
+    "make",
+    "in"
+   ],
+   "alternatives": [
+    "Usually we have dinner at seven."
+   ]
+  },
+  {
+   "id": "b306",
+   "uk": "Вона завжди запізнюється на автобус.",
+   "en": "She always misses the bus.",
+   "extra": [
+    "loses",
+    "late"
+   ]
+  },
+  {
+   "id": "b307",
+   "uk": "Він не любить прокидатися рано.",
+   "en": "He doesn't like waking up early.",
+   "extra": [
+    "don't",
+    "wakes"
+   ]
+  },
+  {
+   "id": "b308",
+   "uk": "Я витрачаю годину на дорогу до роботи.",
+   "en": "It takes me an hour to get to work.",
+   "extra": [
+    "spends",
+    "for"
+   ]
+  },
+  {
+   "id": "b309",
+   "uk": "Що ти зазвичай робиш на вихідних?",
+   "en": "What do you usually do at the weekend?",
+   "extra": [
+    "make",
+    "in"
+   ]
+  },
+  {
+   "id": "b310",
+   "uk": "Я рідко дивлюся телевізор.",
+   "en": "I rarely watch TV.",
+   "extra": [
+    "look",
+    "see"
+   ]
+  },
+  {
+   "id": "b311",
+   "uk": "Можна приміряти ці штани?",
+   "en": "Can I try on these trousers?",
+   "extra": [
+    "at",
+    "this"
+   ],
+   "alternatives": [
+    "Can I try these trousers on?"
+   ]
+  },
+  {
+   "id": "b312",
+   "uk": "Ця куртка мені завелика.",
+   "en": "This jacket is too big for me.",
+   "extra": [
+    "very",
+    "to"
+   ]
+  },
+  {
+   "id": "b313",
+   "uk": "У вас є це в іншому кольорі?",
+   "en": "Do you have this in another colour?",
+   "extra": [
+    "other",
+    "with"
+   ]
+  },
+  {
+   "id": "b314",
+   "uk": "Я хотів би повернути гроші.",
+   "en": "I would like to get my money back.",
+   "extra": [
+    "will",
+    "return"
+   ]
+  },
+  {
+   "id": "b315",
+   "uk": "Я заплатив за квитки карткою.",
+   "en": "I paid for the tickets by card.",
+   "extra": [
+    "with",
+    "on"
+   ]
+  },
+  {
+   "id": "b316",
+   "uk": "Він витрачає всі гроші на одяг.",
+   "en": "He spends all his money on clothes.",
+   "extra": [
+    "for",
+    "clothing"
+   ]
+  },
+  {
+   "id": "b317",
+   "uk": "Вона позичила мені сто гривень.",
+   "en": "She lent me a hundred hryvnias.",
+   "extra": [
+    "borrowed",
+    "to"
+   ]
+  },
+  {
+   "id": "b318",
+   "uk": "Я не можу дозволити собі новий телефон.",
+   "en": "I can't afford a new phone.",
+   "extra": [
+    "allow",
+    "to"
+   ]
+  },
+  {
+   "id": "b319",
+   "uk": "Ці черевики були зі знижкою.",
+   "en": "These shoes were on sale.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b320",
+   "uk": "Скільки я тобі винен?",
+   "en": "How much do I owe you?",
+   "extra": [
+    "many",
+    "to"
+   ]
+  },
+  {
+   "id": "b321",
+   "uk": "Я вчу англійську вже два роки.",
+   "en": "I have been learning English for two years.",
+   "extra": [
+    "since",
+    "am"
+   ]
+  },
+  {
+   "id": "b322",
+   "uk": "Вона склала іспит з першої спроби.",
+   "en": "She passed the exam at the first attempt.",
+   "extra": [
+    "gave",
+    "in"
+   ]
+  },
+  {
+   "id": "b323",
+   "uk": "Він провалив тест з математики.",
+   "en": "He failed his maths test.",
+   "extra": [
+    "lost",
+    "on"
+   ]
+  },
+  {
+   "id": "b324",
+   "uk": "Мені важко запам'ятовувати нові слова.",
+   "en": "I find it hard to remember new words.",
+   "extra": [
+    "remind",
+    "difficulty"
+   ]
+  },
+  {
+   "id": "b325",
+   "uk": "Учитель пояснив нам правило ще раз.",
+   "en": "The teacher explained the rule to us again.",
+   "extra": [
+    "said",
+    "for"
+   ]
+  },
+  {
+   "id": "b326",
+   "uk": "Я повторюю слова щодня.",
+   "en": "I revise new words every day.",
+   "extra": [
+    "repeat",
+    "all"
+   ],
+   "alternatives": [
+    "Every day I revise new words."
+   ]
+  },
+  {
+   "id": "b327",
+   "uk": "Ми маємо написати есе не пізніше понеділка.",
+   "en": "We have to write an essay by Monday.",
+   "extra": [
+    "until",
+    "a"
+   ]
+  },
+  {
+   "id": "b328",
+   "uk": "Вона розмовляє англійською вільно.",
+   "en": "She speaks English fluently.",
+   "extra": [
+    "fluent",
+    "talks"
+   ]
+  },
+  {
+   "id": "b329",
+   "uk": "Я не зрозумів останнє питання.",
+   "en": "I didn't understand the last question.",
+   "extra": [
+    "understood",
+    "latest"
+   ]
+  },
+  {
+   "id": "b330",
+   "uk": "Можна поставити вам запитання?",
+   "en": "May I ask you a question?",
+   "extra": [
+    "make",
+    "to"
+   ]
+  },
+  {
+   "id": "b331",
+   "uk": "Я вважаю, що це чудова ідея.",
+   "en": "I think that it is a great idea.",
+   "extra": [
+    "am",
+    "thinking"
+   ]
+  },
+  {
+   "id": "b332",
+   "uk": "На мою думку, фільм був нудним.",
+   "en": "In my opinion, the film was boring.",
+   "extra": [
+    "on",
+    "bored"
+   ],
+   "alternatives": [
+    "The film was boring in my opinion."
+   ]
+  },
+  {
+   "id": "b333",
+   "uk": "Я не впевнений, що він прийде.",
+   "en": "I am not sure that he will come.",
+   "extra": [
+    "comes",
+    "of"
+   ]
+  },
+  {
+   "id": "b334",
+   "uk": "Ми плануємо переїхати наступного року.",
+   "en": "We are planning to move next year.",
+   "extra": [
+    "moving",
+    "on"
+   ],
+   "alternatives": [
+    "Next year we are planning to move."
+   ]
+  },
+  {
+   "id": "b335",
+   "uk": "Я збираюся почати бігати.",
+   "en": "I am going to start running.",
+   "extra": [
+    "will",
+    "run"
+   ]
+  },
+  {
+   "id": "b336",
+   "uk": "Сподіваюся, що завтра буде сонячно.",
+   "en": "I hope it will be sunny tomorrow.",
+   "extra": [
+    "wish",
+    "sun"
+   ],
+   "alternatives": [
+    "I hope tomorrow it will be sunny."
+   ]
+  },
+  {
+   "id": "b337",
+   "uk": "Я передумав і залишився вдома.",
+   "en": "I changed my mind and stayed at home.",
+   "extra": [
+    "thought",
+    "in"
+   ]
+  },
+  {
+   "id": "b338",
+   "uk": "Мені байдуже, куди ми підемо.",
+   "en": "I don't mind where we go.",
+   "extra": [
+    "matter",
+    "will"
+   ]
+  },
+  {
+   "id": "b339",
+   "uk": "Давай зустрінемося пізніше.",
+   "en": "Let's meet later.",
+   "extra": [
+    "latter",
+    "us"
+   ]
+  },
+  {
+   "id": "b340",
+   "uk": "Не варто турбуватися про це.",
+   "en": "It is not worth worrying about.",
+   "extra": [
+    "worry",
+    "cost"
+   ]
+  },
+  {
+   "id": "b341",
+   "uk": "Цілий день ішов дощ.",
+   "en": "It rained all day.",
+   "extra": [
+    "whole",
+    "was"
+   ]
+  },
+  {
+   "id": "b342",
+   "uk": "Надворі стає темно.",
+   "en": "It is getting dark outside.",
+   "extra": [
+    "doing",
+    "makes"
+   ]
+  },
+  {
+   "id": "b343",
+   "uk": "Учора було на десять градусів тепліше.",
+   "en": "It was ten degrees warmer yesterday.",
+   "extra": [
+    "more",
+    "warm"
+   ],
+   "alternatives": [
+    "Yesterday it was ten degrees warmer."
+   ]
+  },
+  {
+   "id": "b344",
+   "uk": "Взимку тут дуже холодно.",
+   "en": "It is very cold here in winter.",
+   "extra": [
+    "on",
+    "at"
+   ],
+   "alternatives": [
+    "In winter it is very cold here."
+   ]
+  },
+  {
+   "id": "b345",
+   "uk": "Сніг розтанув за один день.",
+   "en": "The snow melted in one day.",
+   "extra": [
+    "during",
+    "melt"
+   ]
+  },
+  {
+   "id": "b346",
+   "uk": "Сонце світить крізь хмари.",
+   "en": "The sun is shining through the clouds.",
+   "extra": [
+    "across",
+    "shines"
+   ]
+  },
+  {
+   "id": "b347",
+   "uk": "Вітер зірвав дах із будинку.",
+   "en": "The wind blew the roof off the house.",
+   "extra": [
+    "from",
+    "blowed"
+   ]
+  },
+  {
+   "id": "b348",
+   "uk": "У горах уже випав сніг.",
+   "en": "It has already snowed in the mountains.",
+   "extra": [
+    "on",
+    "fell"
+   ]
+  },
+  {
+   "id": "b349",
+   "uk": "Ця річка впадає в Чорне море.",
+   "en": "This river flows into the Black Sea.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b350",
+   "uk": "Ліс повний диких тварин.",
+   "en": "The forest is full of wild animals.",
+   "extra": [
+    "with",
+    "wildly"
+   ]
+  },
+  {
+   "id": "b351",
+   "uk": "Вокзал розташований у центрі міста.",
+   "en": "The station is in the city centre.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b352",
+   "uk": "На розі вулиці є кафе.",
+   "en": "There is a café on the corner.",
+   "extra": [
+    "in",
+    "it"
+   ]
+  },
+  {
+   "id": "b353",
+   "uk": "Музей зачинений по понеділках.",
+   "en": "The museum is closed on Mondays.",
+   "extra": [
+    "in",
+    "closes"
+   ]
+  },
+  {
+   "id": "b354",
+   "uk": "У нашому місті багато парків.",
+   "en": "There are many parks in our town.",
+   "extra": [
+    "much",
+    "it"
+   ]
+  },
+  {
+   "id": "b355",
+   "uk": "Ця вулиця завжди переповнена людьми.",
+   "en": "This street is always crowded with people.",
+   "extra": [
+    "of",
+    "by"
+   ]
+  },
+  {
+   "id": "b356",
+   "uk": "Ми живемо недалеко від моря.",
+   "en": "We live not far from the sea.",
+   "extra": [
+    "of",
+    "to"
+   ]
+  },
+  {
+   "id": "b357",
+   "uk": "Бібліотека навпроти школи.",
+   "en": "The library is opposite the school.",
+   "extra": [
+    "front",
+    "to"
+   ]
+  },
+  {
+   "id": "b358",
+   "uk": "Тут не можна паркуватися.",
+   "en": "You can't park here.",
+   "extra": [
+    "to",
+    "parking"
+   ]
+  },
+  {
+   "id": "b359",
+   "uk": "Поверни праворуч біля аптеки.",
+   "en": "Turn right at the pharmacy.",
+   "extra": [
+    "on",
+    "in"
+   ]
+  },
+  {
+   "id": "b360",
+   "uk": "Автобус ходить кожні десять хвилин.",
+   "en": "The bus runs every ten minutes.",
+   "extra": [
+    "each",
+    "all"
+   ]
+  },
+  {
+   "id": "b361",
+   "uk": "Мій телефон розрядився.",
+   "en": "My phone has run out of battery.",
+   "extra": [
+    "off",
+    "from"
+   ]
+  },
+  {
+   "id": "b362",
+   "uk": "Я завантажив фото в інтернет.",
+   "en": "I uploaded the photos to the internet.",
+   "extra": [
+    "downloaded",
+    "on"
+   ]
+  },
+  {
+   "id": "b363",
+   "uk": "Не забудь зберегти файл.",
+   "en": "Don't forget to save the file.",
+   "extra": [
+    "saving",
+    "keep"
+   ]
+  },
+  {
+   "id": "b364",
+   "uk": "Інтернет сьогодні дуже повільний.",
+   "en": "The internet is very slow today.",
+   "extra": [
+    "slowly",
+    "much"
+   ]
+  },
+  {
+   "id": "b365",
+   "uk": "Він проводить забагато часу за комп'ютером.",
+   "en": "He spends too much time on the computer.",
+   "extra": [
+    "many",
+    "in"
+   ]
+  },
+  {
+   "id": "b366",
+   "uk": "Надішли мені посилання, будь ласка.",
+   "en": "Please send me the link.",
+   "extra": [
+    "to",
+    "sent"
+   ],
+   "alternatives": [
+    "Send me the link, please."
+   ]
+  },
+  {
+   "id": "b367",
+   "uk": "Я забув пароль від пошти.",
+   "en": "I forgot my email password.",
+   "extra": [
+    "passport",
+    "mail's"
+   ]
+  },
+  {
+   "id": "b368",
+   "uk": "Цей застосунок допомагає вчити слова.",
+   "en": "This app helps you learn words.",
+   "extra": [
+    "to",
+    "helping"
+   ]
+  },
+  {
+   "id": "b369",
+   "uk": "Мій ноутбук треба полагодити.",
+   "en": "My laptop needs to be repaired.",
+   "extra": [
+    "repairing",
+    "is"
+   ]
+  },
+  {
+   "id": "b370",
+   "uk": "Вимкни, будь ласка, звук на телефоні.",
+   "en": "Please turn off the sound on your phone.",
+   "extra": [
+    "out",
+    "at"
+   ],
+   "alternatives": [
+    "Please turn the sound off on your phone."
+   ]
+  },
+  {
+   "id": "b371",
+   "uk": "Що ти будеш на десерт?",
+   "en": "What will you have for dessert?",
+   "extra": [
+    "on",
+    "desert"
+   ]
+  },
+  {
+   "id": "b372",
+   "uk": "Цей суп занадто солоний.",
+   "en": "This soup is too salty.",
+   "extra": [
+    "much",
+    "salt"
+   ]
+  },
+  {
+   "id": "b373",
+   "uk": "Я не їм м'яса.",
+   "en": "I don't eat meat.",
+   "extra": [
+    "am",
+    "meats"
+   ]
+  },
+  {
+   "id": "b374",
+   "uk": "Можна мені склянку води?",
+   "en": "Can I have a glass of water?",
+   "extra": [
+    "cup",
+    "with"
+   ]
+  },
+  {
+   "id": "b375",
+   "uk": "Вона готує найсмачнішу піцу.",
+   "en": "She makes the most delicious pizza.",
+   "extra": [
+    "more",
+    "does"
+   ]
+  },
+  {
+   "id": "b376",
+   "uk": "Сніданок включено у вартість.",
+   "en": "Breakfast is included in the price.",
+   "extra": [
+    "on",
+    "includes"
+   ]
+  },
+  {
+   "id": "b377",
+   "uk": "Хочеш ще шматочок торта?",
+   "en": "Would you like another piece of cake?",
+   "extra": [
+    "other",
+    "some"
+   ]
+  },
+  {
+   "id": "b378",
+   "uk": "Ми замовили їжу на винос.",
+   "en": "We ordered a takeaway.",
+   "extra": [
+    "on",
+    "took"
+   ]
+  },
+  {
+   "id": "b379",
+   "uk": "Цей ресторан славиться своєю рибою.",
+   "en": "This restaurant is famous for its fish.",
+   "extra": [
+    "of",
+    "it's"
+   ]
+  },
+  {
+   "id": "b380",
+   "uk": "Я голодний як вовк.",
+   "en": "I am as hungry as a wolf.",
+   "extra": [
+    "like",
+    "so"
+   ]
+  },
+  {
+   "id": "b381",
+   "uk": "Я граю в теніс по суботах.",
+   "en": "I play tennis on Saturdays.",
+   "extra": [
+    "the",
+    "at"
+   ],
+   "alternatives": [
+    "On Saturdays I play tennis."
+   ]
+  },
+  {
+   "id": "b382",
+   "uk": "Вона займається йогою щоранку.",
+   "en": "She does yoga every morning.",
+   "extra": [
+    "plays",
+    "makes"
+   ],
+   "alternatives": [
+    "Every morning she does yoga."
+   ]
+  },
+  {
+   "id": "b383",
+   "uk": "Він захоплюється фотографією.",
+   "en": "He is into photography.",
+   "extra": [
+    "in",
+    "on"
+   ]
+  },
+  {
+   "id": "b384",
+   "uk": "Ми ходимо в походи щоліта.",
+   "en": "We go hiking every summer.",
+   "extra": [
+    "to",
+    "hike"
+   ],
+   "alternatives": [
+    "Every summer we go hiking."
+   ]
+  },
+  {
+   "id": "b385",
+   "uk": "Наша команда програла з рахунком нуль-два.",
+   "en": "Our team lost two nil.",
+   "extra": [
+    "lose",
+    "by"
+   ]
+  },
+  {
+   "id": "b386",
+   "uk": "Мені подобається читати перед сном.",
+   "en": "I like reading before bed.",
+   "extra": [
+    "sleep",
+    "going"
+   ]
+  },
+  {
+   "id": "b387",
+   "uk": "Він тренується тричі на тиждень.",
+   "en": "He trains three times a week.",
+   "extra": [
+    "in",
+    "at"
+   ]
+  },
+  {
+   "id": "b388",
+   "uk": "Хто виграв матч?",
+   "en": "Who won the match?",
+   "extra": [
+    "did",
+    "win"
+   ]
+  },
+  {
+   "id": "b389",
+   "uk": "Вона почала малювати минулого року.",
+   "en": "She took up painting last year.",
+   "extra": [
+    "off",
+    "paint"
+   ],
+   "alternatives": [
+    "Last year she took up painting."
+   ]
+  },
+  {
+   "id": "b390",
+   "uk": "Я ніколи не пробував серфінг.",
+   "en": "I have never tried surfing.",
+   "extra": [
+    "ever",
+    "to"
+   ]
+  },
+  {
+   "id": "b391",
+   "uk": "Я прокинувся посеред ночі.",
+   "en": "I woke up in the middle of the night.",
+   "extra": [
+    "at",
+    "on"
+   ]
+  },
+  {
+   "id": "b392",
+   "uk": "Ми побачимося через тиждень.",
+   "en": "We will see each other in a week.",
+   "extra": [
+    "after",
+    "during"
+   ]
+  },
+  {
+   "id": "b393",
+   "uk": "Він приїхав тиждень тому.",
+   "en": "He arrived a week ago.",
+   "extra": [
+    "before",
+    "has"
+   ]
+  },
+  {
+   "id": "b394",
+   "uk": "Я закінчу за п'ять хвилин.",
+   "en": "I will finish in five minutes.",
+   "extra": [
+    "after",
+    "during"
+   ]
+  },
+  {
+   "id": "b395",
+   "uk": "Вона телефонує мамі щовечора.",
+   "en": "She calls her mum every evening.",
+   "extra": [
+    "all",
+    "in"
+   ]
+  },
+  {
+   "id": "b396",
+   "uk": "Ми не бачилися з минулого літа.",
+   "en": "We haven't met since last summer.",
+   "extra": [
+    "for",
+    "from"
+   ]
+  },
+  {
+   "id": "b397",
+   "uk": "Я на хвилинку.",
+   "en": "I will only be a minute.",
+   "extra": [
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "b398",
+   "uk": "Магазин працює цілодобово.",
+   "en": "The shop is open twenty-four hours a day.",
+   "extra": [
+    "opens",
+    "in"
+   ]
+  },
+  {
+   "id": "b399",
+   "uk": "Це трапилося давно.",
+   "en": "It happened a long time ago.",
+   "extra": [
+    "before",
+    "was"
+   ]
+  },
+  {
+   "id": "b400",
+   "uk": "Незабаром почнеться зима.",
+   "en": "Winter will start soon.",
+   "extra": [
+    "early",
+    "begins"
+   ]
+  },
+  {
+   "id": "b401",
+   "uk": "Ціни на житло постійно зростають.",
+   "en": "House prices are constantly rising.",
+   "extra": [
+    "raising",
+    "arising"
+   ]
+  },
+  {
+   "id": "b402",
+   "uk": "Уряд оголосив нові правила.",
+   "en": "The government announced new rules.",
+   "extra": [
+    "announces",
+    "on"
+   ]
+  },
+  {
+   "id": "b403",
+   "uk": "Тисячі людей вийшли на протест.",
+   "en": "Thousands of people joined the protest.",
+   "extra": [
+    "thousand",
+    "in"
+   ]
+  },
+  {
+   "id": "b404",
+   "uk": "Кількість туристів зросла вдвічі.",
+   "en": "The number of tourists has doubled.",
+   "extra": [
+    "amount",
+    "twice"
+   ]
+  },
+  {
+   "id": "b405",
+   "uk": "Більшість людей живе в містах.",
+   "en": "Most people live in cities.",
+   "extra": [
+    "of",
+    "lives"
+   ]
+  },
+  {
+   "id": "b406",
+   "uk": "Багато молодих людей не можуть знайти роботу.",
+   "en": "Many young people can't find a job.",
+   "extra": [
+    "much",
+    "works"
+   ]
+  },
+  {
+   "id": "b407",
+   "uk": "Про це писали в усіх газетах.",
+   "en": "It was in all the newspapers.",
+   "extra": [
+    "on",
+    "at"
+   ]
+  },
+  {
+   "id": "b408",
+   "uk": "Вибори відбудуться наступного місяця.",
+   "en": "The election will take place next month.",
+   "extra": [
+    "in",
+    "make"
+   ]
+  },
+  {
+   "id": "b409",
+   "uk": "Злочинність у місті знизилася.",
+   "en": "Crime in the city has fallen.",
+   "extra": [
+    "felt",
+    "fell"
+   ]
+  },
+  {
+   "id": "b410",
+   "uk": "Цей закон ухвалили в березні.",
+   "en": "This law was passed in March.",
+   "extra": [
+    "on",
+    "passing"
+   ]
+  },
+  {
+   "id": "b411",
+   "uk": "Не можу дочекатися вихідних.",
+   "en": "I can't wait for the weekend.",
+   "extra": [
+    "to",
+    "on"
+   ]
+  },
+  {
+   "id": "b412",
+   "uk": "Як щодо того, щоб піти в кіно?",
+   "en": "How about going to the cinema?",
+   "extra": [
+    "go",
+    "what"
+   ]
+  },
+  {
+   "id": "b413",
+   "uk": "Чому б нам не замовити піцу?",
+   "en": "Why don't we order a pizza?",
+   "extra": [
+    "not",
+    "ordering"
+   ]
+  },
+  {
+   "id": "b414",
+   "uk": "Я краще залишуся вдома.",
+   "en": "I would rather stay at home.",
+   "extra": [
+    "to",
+    "better"
+   ]
+  },
+  {
+   "id": "b415",
+   "uk": "Тобі краще піти до лікаря.",
+   "en": "You had better see a doctor.",
+   "extra": [
+    "to",
+    "would"
+   ]
+  },
+  {
+   "id": "b416",
+   "uk": "Вам не треба було цього робити.",
+   "en": "You didn't have to do that.",
+   "extra": [
+    "mustn't",
+    "make"
+   ]
+  },
+  {
+   "id": "b417",
+   "uk": "Мені знадобилося два дні, щоб це прочитати.",
+   "en": "It took me two days to read it.",
+   "extra": [
+    "spent",
+    "for"
+   ]
+  },
+  {
+   "id": "b418",
+   "uk": "Мені вдалося знайти квитки.",
+   "en": "I managed to find tickets.",
+   "extra": [
+    "succeeded",
+    "finding"
+   ]
+  },
+  {
+   "id": "b419",
+   "uk": "Він відмовився відповідати.",
+   "en": "He refused to answer.",
+   "extra": [
+    "denied",
+    "answering"
+   ]
+  },
+  {
+   "id": "b420",
+   "uk": "Вона заперечувала, що бачила його.",
+   "en": "She denied seeing him.",
+   "extra": [
+    "refused",
+    "to"
+   ]
+  },
+  {
+   "id": "b421",
+   "uk": "Я звик до цього.",
+   "en": "I am used to it.",
+   "extra": [
+    "use",
+    "with"
+   ]
+  },
+  {
+   "id": "b422",
+   "uk": "Цього не може бути!",
+   "en": "It can't be true!",
+   "extra": [
+    "mustn't",
+    "isn't"
+   ]
+  },
+  {
+   "id": "b423",
+   "uk": "Ось чому я запізнився.",
+   "en": "That is why I was late.",
+   "extra": [
+    "because",
+    "what"
+   ]
+  },
+  {
+   "id": "b424",
+   "uk": "Не треба було так хвилюватися.",
+   "en": "You needn't have worried so much.",
+   "extra": [
+    "mustn't",
+    "worry"
+   ]
+  },
+  {
+   "id": "b425",
+   "uk": "Хтось мав би мені сказати.",
+   "en": "Somebody should have told me.",
+   "extra": [
+    "must",
+    "said"
+   ]
+  },
+  {
+   "id": "b426",
+   "uk": "Я хотів би, щоб ти залишився.",
+   "en": "I would like you to stay.",
+   "extra": [
+    "that",
+    "stayed"
+   ]
+  },
+  {
+   "id": "b427",
+   "uk": "Я дам тобі знати завтра.",
+   "en": "I will let you know tomorrow.",
+   "extra": [
+    "give",
+    "make"
+   ]
+  },
+  {
+   "id": "b428",
+   "uk": "Треба було залишити повідомлення.",
+   "en": "You should have left a message.",
+   "extra": [
+    "leave",
+    "must"
+   ]
+  },
+  {
+   "id": "b429",
+   "uk": "Не має значення, що він думає.",
+   "en": "It doesn't matter what he thinks.",
+   "extra": [
+    "mean",
+    "care"
+   ]
+  },
+  {
+   "id": "b430",
+   "uk": "Мені однаково.",
+   "en": "It is all the same to me.",
+   "extra": [
+    "for",
+    "equal"
+   ]
+  },
+  {
+   "id": "b431",
+   "uk": "Скільки часу в тебе це займає?",
+   "en": "How long does it take you?",
+   "extra": [
+    "much",
+    "takes"
+   ]
+  },
+  {
+   "id": "b432",
+   "uk": "Наскільки я знаю, він у відпустці.",
+   "en": "As far as I know, he is on holiday.",
+   "extra": [
+    "long",
+    "in"
+   ]
+  },
+  {
+   "id": "b433",
+   "uk": "Цікаво, де він зараз.",
+   "en": "I wonder where he is now.",
+   "extra": [
+    "was",
+    "what"
+   ]
+  },
+  {
+   "id": "b434",
+   "uk": "Мені здається, що я вас десь бачив.",
+   "en": "I think I have seen you somewhere.",
+   "extra": [
+    "saw",
+    "anywhere"
+   ]
+  },
+  {
+   "id": "b435",
+   "uk": "Він не такий розумний, як думає.",
+   "en": "He isn't as clever as he thinks.",
+   "extra": [
+    "more",
+    "than"
+   ]
+  },
+  {
+   "id": "b436",
+   "uk": "Що довше я чекав, то більше нервував.",
+   "en": "The longer I waited, the more nervous I got.",
+   "extra": [
+    "longest",
+    "most"
+   ]
+  },
+  {
+   "id": "b437",
+   "uk": "Ми з братом однакового зросту.",
+   "en": "My brother and I are the same height.",
+   "extra": [
+    "me",
+    "high"
+   ]
+  },
+  {
+   "id": "b438",
+   "uk": "Вона виглядає молодшою за свій вік.",
+   "en": "She looks younger than her age.",
+   "extra": [
+    "young",
+    "then"
+   ]
+  },
+  {
+   "id": "b439",
+   "uk": "Це трохи дорожче, ніж я думав.",
+   "en": "It is a bit more expensive than I thought.",
+   "extra": [
+    "most",
+    "then"
+   ]
+  },
+  {
+   "id": "b440",
+   "uk": "Я маю більше досвіду, ніж він.",
+   "en": "I have more experience than him.",
+   "extra": [
+    "many",
+    "then"
+   ]
+  },
+  {
+   "id": "b441",
+   "uk": "Він найкращий гравець у команді.",
+   "en": "He is the best player in the team.",
+   "extra": [
+    "better",
+    "at"
+   ]
+  },
+  {
+   "id": "b442",
+   "uk": "Це була найкраща подорож у моєму житті.",
+   "en": "It was the best trip of my life.",
+   "extra": [
+    "on",
+    "better"
+   ]
+  },
+  {
+   "id": "b443",
+   "uk": "Мені ще ніколи не було так весело.",
+   "en": "I have never had so much fun.",
+   "extra": [
+    "such",
+    "many"
+   ]
+  },
+  {
+   "id": "b444",
+   "uk": "Ти вже вирішив, що робитимеш?",
+   "en": "Have you decided what to do yet?",
+   "extra": [
+    "already",
+    "make"
+   ]
+  },
+  {
+   "id": "b445",
+   "uk": "Мене цікавить, скільки це коштує.",
+   "en": "I would like to know how much it costs.",
+   "extra": [
+    "many",
+    "does"
+   ]
+  },
+  {
+   "id": "b446",
+   "uk": "Я не пам'ятаю, де залишив ключі.",
+   "en": "I don't remember where I left my keys.",
+   "extra": [
+    "remind",
+    "did"
+   ]
+  },
+  {
+   "id": "b447",
+   "uk": "Скажи мені, коли будеш готовий.",
+   "en": "Tell me when you are ready.",
+   "extra": [
+    "will",
+    "say"
+   ]
+  },
+  {
+   "id": "b448",
+   "uk": "Подзвони, щойно приїдеш.",
+   "en": "Call me as soon as you arrive.",
+   "extra": [
+    "will",
+    "arrived"
+   ]
+  },
+  {
+   "id": "b449",
+   "uk": "Я чекатиму, поки ти не повернешся.",
+   "en": "I will wait until you come back.",
+   "extra": [
+    "by",
+    "came"
+   ]
+  },
+  {
+   "id": "b450",
+   "uk": "Він пішов, перш ніж я встиг щось сказати.",
+   "en": "He left before I could say anything.",
+   "extra": [
+    "something",
+    "until"
+   ]
+  },
+  {
+   "id": "b451",
+   "uk": "Відколи він переїхав, ми не спілкуємося.",
+   "en": "We haven't talked since he moved.",
+   "extra": [
+    "for",
+    "moving"
+   ]
+  },
+  {
+   "id": "b452",
+   "uk": "Коли я був малим, я боявся темряви.",
+   "en": "When I was little, I was afraid of the dark.",
+   "extra": [
+    "from",
+    "small"
+   ],
+   "alternatives": [
+    "I was afraid of the dark when I was little."
+   ]
+  },
+  {
+   "id": "b453",
+   "uk": "Хоч я й утомився, я не міг заснути.",
+   "en": "Although I was tired, I couldn't fall asleep.",
+   "extra": [
+    "despite",
+    "sleep"
+   ],
+   "alternatives": [
+    "I couldn't fall asleep although I was tired."
+   ]
+  },
+  {
+   "id": "b454",
+   "uk": "Я зробив це, щоб допомогти тобі.",
+   "en": "I did it to help you.",
+   "extra": [
+    "for",
+    "helping"
+   ]
+  },
+  {
+   "id": "b455",
+   "uk": "Він говорив тихо, щоб не розбудити дитину.",
+   "en": "He spoke quietly so as not to wake the baby.",
+   "extra": [
+    "quiet",
+    "for"
+   ]
+  },
+  {
+   "id": "b456",
+   "uk": "Вдягнися тепліше, бо застудишся.",
+   "en": "Dress warmly or you will catch a cold.",
+   "extra": [
+    "warm",
+    "take"
+   ]
+  },
+  {
+   "id": "b457",
+   "uk": "Якщо буде час, я зайду.",
+   "en": "If I have time, I will drop in.",
+   "extra": [
+    "had",
+    "by"
+   ],
+   "alternatives": [
+    "I will drop in if I have time."
+   ]
+  },
+  {
+   "id": "b458",
+   "uk": "Я не піду, якщо ти не підеш.",
+   "en": "I won't go unless you go.",
+   "extra": [
+    "if",
+    "don't"
+   ]
+  },
+  {
+   "id": "b459",
+   "uk": "Навіть якщо він вибачиться, я не пробачу.",
+   "en": "Even if he apologises, I won't forgive him.",
+   "extra": [
+    "will",
+    "though"
+   ]
+  },
+  {
+   "id": "b460",
+   "uk": "Він поводиться так, наче він тут головний.",
+   "en": "He behaves as if he is the boss here.",
+   "extra": [
+    "like",
+    "being"
+   ]
+  },
+  {
+   "id": "b461",
+   "uk": "Скільки б я не старався, нічого не виходить.",
+   "en": "However hard I try, nothing works.",
+   "extra": [
+    "how",
+    "anything"
+   ]
+  },
+  {
+   "id": "b462",
+   "uk": "Хто б не подзвонив, мене немає вдома.",
+   "en": "Whoever calls, I am not at home.",
+   "extra": [
+    "who",
+    "anyone"
+   ]
+  },
+  {
+   "id": "b463",
+   "uk": "Бери що хочеш.",
+   "en": "Take whatever you want.",
+   "extra": [
+    "ever",
+    "wish"
+   ]
+  },
+  {
+   "id": "b464",
+   "uk": "Сідай, де хочеш.",
+   "en": "Sit wherever you like.",
+   "extra": [
+    "ever",
+    "love"
+   ]
+  },
+  {
+   "id": "b465",
+   "uk": "Мені потрібно, щоб хтось мені допоміг.",
+   "en": "I need someone to help me.",
+   "extra": [
+    "anyone",
+    "helping"
+   ]
+  },
+  {
+   "id": "b466",
+   "uk": "Ніхто з нас не знав правди.",
+   "en": "None of us knew the truth.",
+   "extra": [
+    "nobody",
+    "know"
+   ]
+  },
+  {
+   "id": "b467",
+   "uk": "Кожен із нас має свою думку.",
+   "en": "Each of us has our own opinion.",
+   "extra": [
+    "every",
+    "have"
+   ]
+  },
+  {
+   "id": "b468",
+   "uk": "Обидва варіанти мені подобаються.",
+   "en": "I like both options.",
+   "extra": [
+    "either",
+    "two"
+   ]
+  },
+  {
+   "id": "b469",
+   "uk": "Жоден з варіантів мені не підходить.",
+   "en": "Neither option suits me.",
+   "extra": [
+    "either",
+    "none"
+   ]
+  },
+  {
+   "id": "b470",
+   "uk": "Мені не подобається ні той, ні інший.",
+   "en": "I don't like either of them.",
+   "extra": [
+    "neither",
+    "both"
+   ]
+  },
+  {
+   "id": "b471",
+   "uk": "Він або спить, або дивиться телевізор.",
+   "en": "He is either sleeping or watching TV.",
+   "extra": [
+    "neither",
+    "nor"
+   ]
+  },
+  {
+   "id": "b472",
+   "uk": "Вона не п'є ні кави, ні чаю.",
+   "en": "She drinks neither coffee nor tea.",
+   "extra": [
+    "either",
+    "or"
+   ]
+  },
+  {
+   "id": "b473",
+   "uk": "Я теж не знаю.",
+   "en": "I don't know either.",
+   "extra": [
+    "too",
+    "also"
+   ]
+  },
+  {
+   "id": "b474",
+   "uk": "Я теж так думаю.",
+   "en": "I think so too.",
+   "extra": [
+    "also",
+    "it"
+   ]
+  },
+  {
+   "id": "b475",
+   "uk": "Мені потрібно підстригтися.",
+   "en": "I need to get my hair cut.",
+   "extra": [
+    "cutting",
+    "make"
+   ]
+  },
+  {
+   "id": "b476",
+   "uk": "Ми полагодили дах минулого тижня.",
+   "en": "We had the roof repaired last week.",
+   "extra": [
+    "made",
+    "repair"
+   ],
+   "alternatives": [
+    "Last week we had the roof repaired."
+   ]
+  },
+  {
+   "id": "b477",
+   "uk": "Кажуть, що він дуже багатий.",
+   "en": "He is said to be very rich.",
+   "extra": [
+    "says",
+    "being"
+   ]
+  },
+  {
+   "id": "b478",
+   "uk": "Вважається, що цей будинок найстаріший у місті.",
+   "en": "This house is thought to be the oldest in town.",
+   "extra": [
+    "thinks",
+    "older"
+   ]
+  },
+  {
+   "id": "b479",
+   "uk": "Він мав прийти о сьомій.",
+   "en": "He was supposed to come at seven.",
+   "extra": [
+    "suppose",
+    "in"
+   ]
+  },
+  {
+   "id": "b480",
+   "uk": "Не можна не погодитися з тобою.",
+   "en": "I can't help agreeing with you.",
+   "extra": [
+    "agree",
+    "to"
+   ]
+  },
+  {
+   "id": "b481",
+   "uk": "Мене не цікавить, що він скаже.",
+   "en": "I am not interested in what he says.",
+   "extra": [
+    "interesting",
+    "on"
+   ]
+  },
+  {
+   "id": "b482",
+   "uk": "Вона завжди скаржиться на погоду.",
+   "en": "She always complains about the weather.",
+   "extra": [
+    "on",
+    "for"
+   ]
+  },
+  {
+   "id": "b483",
+   "uk": "Я не звик до такої спеки.",
+   "en": "I am not used to such heat.",
+   "extra": [
+    "so",
+    "use"
+   ]
+  },
+  {
+   "id": "b484",
+   "uk": "Він не зміг приїхати через хворобу.",
+   "en": "He couldn't come because of his illness.",
+   "extra": [
+    "since",
+    "for"
+   ]
+  },
+  {
+   "id": "b485",
+   "uk": "Ми вирішили залишитися ще на тиждень.",
+   "en": "We decided to stay another week.",
+   "extra": [
+    "other",
+    "staying"
+   ]
+  },
+  {
+   "id": "b486",
+   "uk": "Вона плакала, дивлячись цей фільм.",
+   "en": "She cried while watching the film.",
+   "extra": [
+    "during",
+    "watched"
+   ]
+  },
+  {
+   "id": "b487",
+   "uk": "Мені довелося позичити гроші в брата.",
+   "en": "I had to borrow money from my brother.",
+   "extra": [
+    "lend",
+    "at"
+   ]
+  },
+  {
+   "id": "b488",
+   "uk": "Я ненавиджу, коли мене перебивають.",
+   "en": "I hate being interrupted.",
+   "extra": [
+    "to",
+    "interrupting"
+   ]
+  },
+  {
+   "id": "b489",
+   "uk": "Мені не дозволили увійти.",
+   "en": "I wasn't allowed to go in.",
+   "extra": [
+    "let",
+    "going"
+   ]
+  },
+  {
+   "id": "b490",
+   "uk": "Він пообіцяв більше так не робити.",
+   "en": "He promised not to do it again.",
+   "extra": [
+    "don't",
+    "more"
+   ]
+  },
+  {
+   "id": "b491",
+   "uk": "Я вдячний тобі за підтримку.",
+   "en": "I am grateful to you for your support.",
+   "extra": [
+    "on",
+    "of"
+   ]
+  },
+  {
+   "id": "b492",
+   "uk": "Цю книжку варто прочитати кожному.",
+   "en": "Everyone should read this book.",
+   "extra": [
+    "every",
+    "ought"
+   ]
+  },
+  {
+   "id": "b493",
+   "uk": "Нам бракує людей.",
+   "en": "We are short of staff.",
+   "extra": [
+    "with",
+    "in"
+   ]
+  },
+  {
+   "id": "b494",
+   "uk": "Мені набридло чекати.",
+   "en": "I am fed up with waiting.",
+   "extra": [
+    "of",
+    "wait"
+   ]
+  },
+  {
+   "id": "b495",
+   "uk": "Не зважаючи на втому, вона продовжувала працювати.",
+   "en": "In spite of being tired, she kept working.",
+   "extra": [
+    "despite",
+    "work"
+   ]
+  },
+  {
+   "id": "b496",
+   "uk": "Він не звик програвати.",
+   "en": "He isn't used to losing.",
+   "extra": [
+    "lose",
+    "use"
+   ]
+  },
+  {
+   "id": "b497",
+   "uk": "Не варто було так багато їсти.",
+   "en": "I shouldn't have eaten so much.",
+   "extra": [
+    "mustn't",
+    "ate"
+   ]
+  },
+  {
+   "id": "b498",
+   "uk": "Я, мабуть, залишив телефон удома.",
+   "en": "I must have left my phone at home.",
+   "extra": [
+    "should",
+    "leave"
+   ]
+  },
+  {
+   "id": "b499",
+   "uk": "Вона не може бути вдома о цій порі.",
+   "en": "She can't be at home at this time.",
+   "extra": [
+    "mustn't",
+    "in"
+   ]
+  },
+  {
+   "id": "b500",
+   "uk": "Цікаво, чи він знає правду.",
+   "en": "I wonder if he knows the truth.",
+   "extra": [
+    "does",
+    "know"
+   ]
+  },
+  {
+   "id": "b501",
+   "uk": "Скажи, будь ласка, де ти купив цю куртку.",
+   "en": "Please tell me where you bought this jacket.",
+   "extra": [
+    "did",
+    "say"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "otherwise",
+   "sentences": [
+    {
+     "en": "Hurry up, ___ we'll be late.",
+     "answer": "otherwise",
+     "uk": "Поквапся, інакше запізнимося."
+    },
+    {
+     "en": "Take an umbrella, ___ you'll get wet.",
+     "answer": "otherwise",
+     "uk": "Візьми парасольку, інакше змокнеш."
+    },
+    {
+     "en": "The room is small but ___ fine.",
+     "answer": "otherwise",
+     "uk": "Кімната маленька, а в іншому — нормальна."
+    }
+   ]
+  },
+  {
+   "english": "ought",
+   "sentences": [
+    {
+     "en": "You ___ to see a doctor.",
+     "answer": "ought",
+     "uk": "Тобі слід звернутися до лікаря."
+    },
+    {
+     "en": "We ___ to leave now.",
+     "answer": "ought",
+     "uk": "Нам уже слід іти."
+    },
+    {
+     "en": "She ___ to know the answer.",
+     "answer": "ought",
+     "uk": "Вона мала б знати відповідь."
+    }
+   ]
+  },
+  {
+   "english": "ounce",
+   "sentences": [
+    {
+     "en": "Add one ___ of butter.",
+     "answer": "ounce",
+     "uk": "Додай одну унцію масла."
+    },
+    {
+     "en": "There's not an ___ of truth in it.",
+     "answer": "ounce",
+     "uk": "У цьому немає ні крихти правди."
+    },
+    {
+     "en": "A letter weighs about an ___.",
+     "answer": "ounce",
+     "uk": "Лист важить близько унції."
+    }
+   ]
+  },
+  {
+   "english": "out loud",
+   "sentences": [
+    {
+     "en": "Read the text ___.",
+     "answer": "out loud",
+     "uk": "Прочитай текст уголос."
+    },
+    {
+     "en": "She laughed ___.",
+     "answer": "out loud",
+     "uk": "Вона засміялася вголос."
+    },
+    {
+     "en": "Don't say it ___!",
+     "answer": "out loud",
+     "uk": "Не кажи цього вголос!"
+    }
+   ]
+  },
+  {
+   "english": "outcome",
+   "sentences": [
+    {
+     "en": "We are waiting for the ___.",
+     "answer": "outcome",
+     "uk": "Ми чекаємо на результат."
+    },
+    {
+     "en": "The ___ of the game was a surprise.",
+     "answer": "outcome",
+     "uk": "Результат гри став несподіванкою."
+    },
+    {
+     "en": "Nobody knows the ___.",
+     "answer": "outcome",
+     "uk": "Ніхто не знає, чим це закінчиться."
+    }
+   ]
+  },
+  {
+   "english": "outdated",
+   "sentences": [
+    {
+     "en": "This phone is ___.",
+     "answer": "outdated",
+     "uk": "Цей телефон застарів."
+    },
+    {
+     "en": "The rules are ___.",
+     "answer": "outdated",
+     "uk": "Правила застарілі."
+    },
+    {
+     "en": "He has ___ ideas.",
+     "answer": "outdated",
+     "uk": "У нього застарілі ідеї."
+    }
+   ]
+  },
+  {
+   "english": "outdoor (outdoors)",
+   "sentences": [
+    {
+     "en": "The kids play ___ all day.",
+     "answer": "outdoors",
+     "uk": "Діти цілий день граються надворі."
+    },
+    {
+     "en": "We ate at an ___ café.",
+     "answer": "outdoor",
+     "uk": "Ми їли в кафе просто неба."
+    },
+    {
+     "en": "She loves ___ sports.",
+     "answer": "outdoor",
+     "uk": "Вона любить види спорту на свіжому повітрі."
+    }
+   ]
+  },
+  {
+   "english": "outer",
+   "sentences": [
+    {
+     "en": "The ___ layer is hard.",
+     "answer": "outer",
+     "uk": "Зовнішній шар твердий."
+    },
+    {
+     "en": "They live on the ___ edge of the city.",
+     "answer": "outer",
+     "uk": "Вони живуть на околиці міста."
+    },
+    {
+     "en": "He dreams of ___ space.",
+     "answer": "outer",
+     "uk": "Він мріє про відкритий космос."
+    }
+   ]
+  },
+  {
+   "english": "outfit",
+   "sentences": [
+    {
+     "en": "I love your ___!",
+     "answer": "outfit",
+     "uk": "Мені подобається твоє вбрання!"
+    },
+    {
+     "en": "She bought a new ___ for the party.",
+     "answer": "outfit",
+     "uk": "Вона купила новий наряд на вечірку."
+    },
+    {
+     "en": "The kids wore cowboy ___.",
+     "answer": "outfits",
+     "uk": "Діти були в ковбойських костюмах."
+    }
+   ]
+  },
+  {
+   "english": "outgoing",
+   "sentences": [
+    {
+     "en": "She is very ___ and friendly.",
+     "answer": "outgoing",
+     "uk": "Вона дуже товариська й привітна."
+    },
+    {
+     "en": "The ___ president gave a speech.",
+     "answer": "outgoing",
+     "uk": "Президент, що йде у відставку, виступив із промовою."
+    },
+    {
+     "en": "Check the ___ calls.",
+     "answer": "outgoing",
+     "uk": "Перевір вихідні дзвінки."
+    }
+   ]
+  },
+  {
+   "english": "outing",
+   "sentences": [
+    {
+     "en": "We went on a family ___.",
+     "answer": "outing",
+     "uk": "Ми вибралися на прогулянку всією родиною."
+    },
+    {
+     "en": "The school ___ was to the zoo.",
+     "answer": "outing",
+     "uk": "Шкільна екскурсія була до зоопарку."
+    },
+    {
+     "en": "It was a nice ___.",
+     "answer": "outing",
+     "uk": "Це була приємна прогулянка."
+    }
+   ]
+  },
+  {
+   "english": "outlaw",
+   "sentences": [
+    {
+     "en": "The ___ hid in the forest.",
+     "answer": "outlaw",
+     "uk": "Розбійник ховався в лісі."
+    },
+    {
+     "en": "Robin Hood was an ___.",
+     "answer": "outlaw",
+     "uk": "Робін Гуд був поза законом."
+    },
+    {
+     "en": "The government ___ the party.",
+     "answer": "outlawed",
+     "uk": "Уряд заборонив партію."
+    }
+   ]
+  },
+  {
+   "english": "outlet",
+   "sentences": [
+    {
+     "en": "Plug it into the ___.",
+     "answer": "outlet",
+     "uk": "Увімкни це в розетку."
+    },
+    {
+     "en": "Sport is a good ___ for stress.",
+     "answer": "outlet",
+     "uk": "Спорт — добрий спосіб зняти стрес."
+    },
+    {
+     "en": "The company has 50 ___.",
+     "answer": "outlets",
+     "uk": "Компанія має 50 торгових точок."
+    }
+   ]
+  },
+  {
+   "english": "outline",
+   "sentences": [
+    {
+     "en": "Give me a short ___ of the plan.",
+     "answer": "outline",
+     "uk": "Коротко виклади мені суть плану."
+    },
+    {
+     "en": "I saw the ___ of a man.",
+     "answer": "outline",
+     "uk": "Я побачив обриси чоловіка."
+    },
+    {
+     "en": "She ___ her ideas.",
+     "answer": "outlined",
+     "uk": "Вона окреслила свої ідеї."
+    }
+   ]
+  },
+  {
+   "english": "outlook",
+   "sentences": [
+    {
+     "en": "She has a positive ___ on life.",
+     "answer": "outlook",
+     "uk": "Вона позитивно дивиться на життя."
+    },
+    {
+     "en": "The economic ___ is good.",
+     "answer": "outlook",
+     "uk": "Економічні перспективи добрі."
+    },
+    {
+     "en": "The weather ___ for tomorrow is rain.",
+     "answer": "outlook",
+     "uk": "Прогноз на завтра — дощ."
+    }
+   ]
+  },
+  {
+   "english": "outnumber",
+   "sentences": [
+    {
+     "en": "Women ___ men in this job.",
+     "answer": "outnumber",
+     "uk": "На цій роботі жінок більше, ніж чоловіків."
+    },
+    {
+     "en": "We were ___ ten to one.",
+     "answer": "outnumbered",
+     "uk": "Їх було вдесятеро більше, ніж нас."
+    },
+    {
+     "en": "Cats ___ dogs in our street.",
+     "answer": "outnumber",
+     "uk": "На нашій вулиці котів більше, ніж собак."
+    }
+   ]
+  },
+  {
+   "english": "output",
+   "sentences": [
+    {
+     "en": "The factory's ___ has doubled.",
+     "answer": "output",
+     "uk": "Виробництво фабрики подвоїлося."
+    },
+    {
+     "en": "Check the ___ of the program.",
+     "answer": "output",
+     "uk": "Перевір результат роботи програми."
+    },
+    {
+     "en": "Her work ___ is amazing.",
+     "answer": "output",
+     "uk": "Її продуктивність вражає."
+    }
+   ]
+  },
+  {
+   "english": "outrage",
+   "sentences": [
+    {
+     "en": "The news caused ___.",
+     "answer": "outrage",
+     "uk": "Новина викликала обурення."
+    },
+    {
+     "en": "It's an ___!",
+     "answer": "outrage",
+     "uk": "Це обурливо!"
+    },
+    {
+     "en": "People were ___ by the prices.",
+     "answer": "outraged",
+     "uk": "Людей обурили ціни."
+    }
+   ]
+  },
+  {
+   "english": "outright",
+   "sentences": [
+    {
+     "en": "She won ___.",
+     "answer": "outright",
+     "uk": "Вона перемогла беззаперечно."
+    },
+    {
+     "en": "He refused ___.",
+     "answer": "outright",
+     "uk": "Він відмовився навідріз."
+    },
+    {
+     "en": "That's an ___ lie.",
+     "answer": "outright",
+     "uk": "Це відверта брехня."
+    }
+   ]
+  },
+  {
+   "english": "outset",
+   "sentences": [
+    {
+     "en": "From the ___, I didn't trust him.",
+     "answer": "outset",
+     "uk": "Від самого початку я йому не довіряв."
+    },
+    {
+     "en": "At the ___, everything went well.",
+     "answer": "outset",
+     "uk": "Спочатку все йшло добре."
+    },
+    {
+     "en": "Tell me at the ___.",
+     "answer": "outset",
+     "uk": "Скажи мені одразу."
+    }
+   ]
+  },
+  {
+   "english": "outskirts",
+   "sentences": [
+    {
+     "en": "They live on the ___ of Kyiv.",
+     "answer": "outskirts",
+     "uk": "Вони живуть на околиці Києва."
+    },
+    {
+     "en": "The factory is on the ___.",
+     "answer": "outskirts",
+     "uk": "Фабрика на околиці."
+    },
+    {
+     "en": "We stayed on the ___ of the town.",
+     "answer": "outskirts",
+     "uk": "Ми зупинилися на околиці міста."
+    }
+   ]
+  },
+  {
+   "english": "outstanding",
+   "sentences": [
+    {
+     "en": "She is an ___ student.",
+     "answer": "outstanding",
+     "uk": "Вона видатна студентка."
+    },
+    {
+     "en": "The view is ___.",
+     "answer": "outstanding",
+     "uk": "Краєвид чудовий."
+    },
+    {
+     "en": "There are ___ bills to pay.",
+     "answer": "outstanding",
+     "uk": "Є неоплачені рахунки."
+    }
+   ]
+  },
+  {
+   "english": "outweigh",
+   "sentences": [
+    {
+     "en": "The benefits ___ the risks.",
+     "answer": "outweigh",
+     "uk": "Переваги переважують ризики."
+    },
+    {
+     "en": "The good ___ the bad.",
+     "answer": "outweighs",
+     "uk": "Добре переважує погане."
+    },
+    {
+     "en": "Cost ___ everything else.",
+     "answer": "outweighs",
+     "uk": "Вартість важливіша за все інше."
+    }
+   ]
+  },
+  {
+   "english": "oven",
+   "sentences": [
+    {
+     "en": "Put the cake in the ___.",
+     "answer": "oven",
+     "uk": "Постав пиріг у духовку."
+    },
+    {
+     "en": "The ___ is hot.",
+     "answer": "oven",
+     "uk": "Духовка гаряча."
+    },
+    {
+     "en": "Bake it in the ___ for an hour.",
+     "answer": "oven",
+     "uk": "Випікай це в духовці годину."
+    }
+   ]
+  },
+  {
+   "english": "over",
+   "sentences": [
+    {
+     "en": "Do it ___ again.",
+     "answer": "over",
+     "uk": "Зроби це ще раз."
+    },
+    {
+     "en": "I had to start all ___.",
+     "answer": "over",
+     "uk": "Мені довелося починати все заново."
+    },
+    {
+     "en": "The film was so good that I watched it ___.",
+     "answer": "over",
+     "uk": "Фільм був такий гарний, що я подивився його знову."
+    }
+   ]
+  },
+  {
+   "english": "overall",
+   "sentences": [
+    {
+     "en": "___, the trip was great.",
+     "answer": "Overall",
+     "uk": "Загалом поїздка була чудовою."
+    },
+    {
+     "en": "The ___ cost is 500 euros.",
+     "answer": "overall",
+     "uk": "Загальна вартість — 500 євро."
+    },
+    {
+     "en": "Who is the ___ winner?",
+     "answer": "overall",
+     "uk": "Хто загальний переможець?"
+    }
+   ]
+  },
+  {
+   "english": "overcome",
+   "sentences": [
+    {
+     "en": "She ___ her fear of flying.",
+     "answer": "overcame",
+     "uk": "Вона подолала страх польотів."
+    },
+    {
+     "en": "We will ___ these problems.",
+     "answer": "overcome",
+     "uk": "Ми подолаємо ці проблеми."
+    },
+    {
+     "en": "He was ___ with emotion.",
+     "answer": "overcome",
+     "uk": "Його переповнювали емоції."
+    }
+   ]
+  },
+  {
+   "english": "overflow",
+   "sentences": [
+    {
+     "en": "The river ___ its banks.",
+     "answer": "overflowed",
+     "uk": "Річка вийшла з берегів."
+    },
+    {
+     "en": "The bath is ___!",
+     "answer": "overflowing",
+     "uk": "Ванна переливається!"
+    },
+    {
+     "en": "The room was full to ___.",
+     "answer": "overflowing",
+     "uk": "Кімната була заповнена вщерть."
+    }
+   ]
+  },
+  {
+   "english": "overhead",
+   "sentences": [
+    {
+     "en": "Planes flew ___.",
+     "answer": "overhead",
+     "uk": "Над головою пролітали літаки."
+    },
+    {
+     "en": "Put your bag in the ___ locker.",
+     "answer": "overhead",
+     "uk": "Поклади сумку на верхню полицю."
+    },
+    {
+     "en": "The ___ costs are high.",
+     "answer": "overhead",
+     "uk": "Накладні витрати високі."
+    }
+   ]
+  },
+  {
+   "english": "overhear",
+   "sentences": [
+    {
+     "en": "I ___ their conversation.",
+     "answer": "overheard",
+     "uk": "Я випадково почув їхню розмову."
+    },
+    {
+     "en": "Be careful, someone may ___ you.",
+     "answer": "overhear",
+     "uk": "Обережно, хтось може тебе почути."
+    },
+    {
+     "en": "She ___ her name.",
+     "answer": "overheard",
+     "uk": "Вона почула своє ім'я."
+    }
+   ]
+  },
+  {
+   "english": "overlap",
+   "sentences": [
+    {
+     "en": "Our holidays ___.",
+     "answer": "overlap",
+     "uk": "Наші відпустки збігаються."
+    },
+    {
+     "en": "The two tasks ___.",
+     "answer": "overlap",
+     "uk": "Ці два завдання частково збігаються."
+    },
+    {
+     "en": "There is some ___ between the subjects.",
+     "answer": "overlap",
+     "uk": "Предмети частково перетинаються."
+    }
+   ]
+  },
+  {
+   "english": "overlook",
+   "sentences": [
+    {
+     "en": "I ___ that mistake.",
+     "answer": "overlooked",
+     "uk": "Я не помітив тієї помилки."
+    },
+    {
+     "en": "The hotel ___ the sea.",
+     "answer": "overlooks",
+     "uk": "З готелю видно море."
+    },
+    {
+     "en": "Don't ___ the small details.",
+     "answer": "overlook",
+     "uk": "Не оминай дрібних деталей."
+    }
+   ]
+  },
+  {
+   "english": "overnight",
+   "sentences": [
+    {
+     "en": "We stayed ___ at a hotel.",
+     "answer": "overnight",
+     "uk": "Ми переночували в готелі."
+    },
+    {
+     "en": "She became famous ___.",
+     "answer": "overnight",
+     "uk": "Вона прославилася за одну ніч."
+    },
+    {
+     "en": "Leave the dough ___.",
+     "answer": "overnight",
+     "uk": "Залиш тісто на ніч."
+    }
+   ]
+  },
+  {
+   "english": "override",
+   "sentences": [
+    {
+     "en": "The manager can ___ the decision.",
+     "answer": "override",
+     "uk": "Менеджер може скасувати рішення."
+    },
+    {
+     "en": "Safety ___ everything.",
+     "answer": "overrides",
+     "uk": "Безпека понад усе."
+    },
+    {
+     "en": "You can ___ the settings.",
+     "answer": "override",
+     "uk": "Налаштування можна змінити вручну."
+    }
+   ]
+  },
+  {
+   "english": "overseas",
+   "sentences": [
+    {
+     "en": "She works ___.",
+     "answer": "overseas",
+     "uk": "Вона працює за кордоном."
+    },
+    {
+     "en": "We have ___ customers.",
+     "answer": "overseas",
+     "uk": "У нас є закордонні клієнти."
+    },
+    {
+     "en": "He travelled ___.",
+     "answer": "overseas",
+     "uk": "Він подорожував за кордон."
+    }
+   ]
+  },
+  {
+   "english": "oversee",
+   "sentences": [
+    {
+     "en": "She will ___ the project.",
+     "answer": "oversee",
+     "uk": "Вона наглядатиме за проєктом."
+    },
+    {
+     "en": "He ___ the workers.",
+     "answer": "oversees",
+     "uk": "Він наглядає за працівниками."
+    },
+    {
+     "en": "Who will ___ the election?",
+     "answer": "oversee",
+     "uk": "Хто спостерігатиме за виборами?"
+    }
+   ]
+  },
+  {
+   "english": "oversight",
+   "sentences": [
+    {
+     "en": "It was an ___, I'm sorry.",
+     "answer": "oversight",
+     "uk": "Це був недогляд, вибачте."
+    },
+    {
+     "en": "The ___ of the project is her job.",
+     "answer": "oversight",
+     "uk": "Нагляд за проєктом — її обов'язок."
+    },
+    {
+     "en": "Due to an ___, your name was missed.",
+     "answer": "oversight",
+     "uk": "Через недогляд твоє ім'я пропустили."
+    }
+   ]
+  },
+  {
+   "english": "overt",
+   "sentences": [
+    {
+     "en": "There was ___ racism.",
+     "answer": "overt",
+     "uk": "Був відкритий расизм."
+    },
+    {
+     "en": "He showed ___ hostility.",
+     "answer": "overt",
+     "uk": "Він виявив явну ворожість."
+    },
+    {
+     "en": "It was an ___ attack.",
+     "answer": "overt",
+     "uk": "Це був відкритий напад."
+    }
+   ]
+  },
+  {
+   "english": "overtake",
+   "sentences": [
+    {
+     "en": "Don't ___ on a bend.",
+     "answer": "overtake",
+     "uk": "Не обганяй на повороті."
+    },
+    {
+     "en": "The car ___ us.",
+     "answer": "overtook",
+     "uk": "Машина нас обігнала."
+    },
+    {
+     "en": "China may ___ the USA.",
+     "answer": "overtake",
+     "uk": "Китай може перегнати США."
+    }
+   ]
+  },
+  {
+   "english": "overthrow",
+   "sentences": [
+    {
+     "en": "They tried to ___ the government.",
+     "answer": "overthrow",
+     "uk": "Вони намагалися повалити уряд."
+    },
+    {
+     "en": "The king was ___.",
+     "answer": "overthrown",
+     "uk": "Короля скинули."
+    },
+    {
+     "en": "The ___ of the regime was quick.",
+     "answer": "overthrow",
+     "uk": "Повалення режиму було швидким."
+    }
+   ]
+  },
+  {
+   "english": "overtime",
+   "sentences": [
+    {
+     "en": "She works ___.",
+     "answer": "overtime",
+     "uk": "Вона працює понаднормово."
+    },
+    {
+     "en": "He gets paid for ___.",
+     "answer": "overtime",
+     "uk": "Йому платять за понаднормову роботу."
+    },
+    {
+     "en": "The game went into ___.",
+     "answer": "overtime",
+     "uk": "Гра перейшла в додатковий час."
+    }
+   ]
+  },
+  {
+   "english": "overturn",
+   "sentences": [
+    {
+     "en": "The car ___ in the crash.",
+     "answer": "overturned",
+     "uk": "В аварії машина перекинулася."
+    },
+    {
+     "en": "The court ___ the decision.",
+     "answer": "overturned",
+     "uk": "Суд скасував рішення."
+    },
+    {
+     "en": "The boat ___ in the storm.",
+     "answer": "overturned",
+     "uk": "Під час бурі човен перекинувся."
+    }
+   ]
+  },
+  {
+   "english": "overview",
+   "sentences": [
+    {
+     "en": "Give me a short ___.",
+     "answer": "overview",
+     "uk": "Дай мені короткий огляд."
+    },
+    {
+     "en": "The book is an ___ of history.",
+     "answer": "overview",
+     "uk": "Книжка — огляд історії."
+    },
+    {
+     "en": "Here is an ___ of the plan.",
+     "answer": "overview",
+     "uk": "Ось загальний опис плану."
+    }
+   ]
+  },
+  {
+   "english": "overwhelm",
+   "sentences": [
+    {
+     "en": "The work ___ me.",
+     "answer": "overwhelms",
+     "uk": "Робота мене пригнічує."
+    },
+    {
+     "en": "She was ___ by the kindness.",
+     "answer": "overwhelmed",
+     "uk": "Її приголомшила така доброта."
+    },
+    {
+     "en": "The army ___ the enemy.",
+     "answer": "overwhelmed",
+     "uk": "Армія розгромила ворога."
+    }
+   ]
+  },
+  {
+   "english": "owe",
+   "sentences": [
+    {
+     "en": "I ___ you ten euros.",
+     "answer": "owe",
+     "uk": "Я винен тобі десять євро."
+    },
+    {
+     "en": "How much do I ___ you?",
+     "answer": "owe",
+     "uk": "Скільки я тобі винен?"
+    },
+    {
+     "en": "I ___ you an apology.",
+     "answer": "owe",
+     "uk": "Я маю перед тобою вибачитися."
+    }
+   ]
+  },
+  {
+   "english": "owl",
+   "sentences": [
+    {
+     "en": "An ___ hooted in the night.",
+     "answer": "owl",
+     "uk": "Уночі ухала сова."
+    },
+    {
+     "en": "He's a night ___.",
+     "answer": "owl",
+     "uk": "Він сова — пізно лягає."
+    },
+    {
+     "en": "The ___ hunts mice.",
+     "answer": "owl",
+     "uk": "Сова полює на мишей."
+    }
+   ]
+  },
+  {
+   "english": "own",
+   "sentences": [
+    {
+     "en": "They ___ a big house.",
+     "answer": "own",
+     "uk": "Вони мають великий будинок."
+    },
+    {
+     "en": "Who ___ this car?",
+     "answer": "owns",
+     "uk": "Кому належить ця машина?"
+    },
+    {
+     "en": "She has her ___ room.",
+     "answer": "own",
+     "uk": "У неї власна кімната."
+    }
+   ]
+  },
+  {
+   "english": "oxygen",
+   "sentences": [
+    {
+     "en": "We need ___ to live.",
+     "answer": "oxygen",
+     "uk": "Нам для життя потрібен кисень."
+    },
+    {
+     "en": "Trees produce ___.",
+     "answer": "oxygen",
+     "uk": "Дерева виробляють кисень."
+    },
+    {
+     "en": "The patient needs ___.",
+     "answer": "oxygen",
+     "uk": "Пацієнтові потрібен кисень."
+    }
+   ]
+  },
+  {
+   "english": "oyster",
+   "sentences": [
+    {
+     "en": "He ate raw ___.",
+     "answer": "oysters",
+     "uk": "Він їв сирі устриці."
+    },
+    {
+     "en": "A pearl was found in the ___.",
+     "answer": "oyster",
+     "uk": "В устриці знайшли перлину."
+    },
+    {
+     "en": "The world is your ___.",
+     "answer": "oyster",
+     "uk": "Увесь світ біля твоїх ніг."
+    }
+   ]
+  },
+  {
+   "english": "pace",
+   "sentences": [
+    {
+     "en": "She walks at a fast ___.",
+     "answer": "pace",
+     "uk": "Вона йде швидким кроком."
+    },
+    {
+     "en": "He ___ up and down the room.",
+     "answer": "paced",
+     "uk": "Він ходив туди-сюди кімнатою."
+    },
+    {
+     "en": "Work at your own ___.",
+     "answer": "pace",
+     "uk": "Працюй у власному темпі."
+    }
+   ]
+  },
+  {
+   "english": "pack",
+   "sentences": [
+    {
+     "en": "___ your bags, we're leaving.",
+     "answer": "Pack",
+     "uk": "Пакуй валізи, ми їдемо."
+    },
+    {
+     "en": "He bought a ___ of cigarettes.",
+     "answer": "pack",
+     "uk": "Він купив пачку цигарок."
+    },
+    {
+     "en": "A ___ of wolves attacked.",
+     "answer": "pack",
+     "uk": "Напала зграя вовків."
+    }
+   ]
+  },
+  {
+   "english": "pad",
+   "sentences": [
+    {
+     "en": "She wrote on a note ___.",
+     "answer": "pad",
+     "uk": "Вона писала в блокноті."
+    },
+    {
+     "en": "He wears knee ___.",
+     "answer": "pads",
+     "uk": "Він носить наколінники."
+    },
+    {
+     "en": "The dog has soft ___ on its feet.",
+     "answer": "pads",
+     "uk": "У собаки м'які подушечки на лапах."
+    }
+   ]
+  },
+  {
+   "english": "paddle",
+   "sentences": [
+    {
+     "en": "We ___ the canoe across the lake.",
+     "answer": "paddled",
+     "uk": "Ми перепливли озеро на каное."
+    },
+    {
+     "en": "He lost his ___.",
+     "answer": "paddle",
+     "uk": "Він загубив весло."
+    },
+    {
+     "en": "The kids ___ in the sea.",
+     "answer": "paddled",
+     "uk": "Діти хлюпалися в морі."
+    }
+   ]
+  },
+  {
+   "english": "pagan",
+   "sentences": [
+    {
+     "en": "They held a ___ festival.",
+     "answer": "pagan",
+     "uk": "Вони влаштували язичницьке свято."
+    },
+    {
+     "en": "The ___ gods were many.",
+     "answer": "pagan",
+     "uk": "Язичницьких богів було багато."
+    },
+    {
+     "en": "He was a ___.",
+     "answer": "pagan",
+     "uk": "Він був язичником."
+    }
+   ]
+  },
+  {
+   "english": "pain",
+   "sentences": [
+    {
+     "en": "I have a ___ in my back.",
+     "answer": "pain",
+     "uk": "У мене болить спина."
+    },
+    {
+     "en": "She cried with ___.",
+     "answer": "pain",
+     "uk": "Вона плакала від болю."
+    },
+    {
+     "en": "He's a real ___.",
+     "answer": "pain",
+     "uk": "Він справжня морока."
+    }
+   ]
+  },
+  {
+   "english": "pair",
+   "sentences": [
+    {
+     "en": "I need a new ___ of shoes.",
+     "answer": "pair",
+     "uk": "Мені потрібна нова пара взуття."
+    },
+    {
+     "en": "Work in ___.",
+     "answer": "pairs",
+     "uk": "Працюйте в парах."
+    },
+    {
+     "en": "They're a lovely ___.",
+     "answer": "pair",
+     "uk": "Вони чудова пара."
+    }
+   ]
+  },
+  {
+   "english": "pal",
+   "sentences": [
+    {
+     "en": "He's my old ___.",
+     "answer": "pal",
+     "uk": "Він мій давній приятель."
+    },
+    {
+     "en": "Hey, ___!",
+     "answer": "pal",
+     "uk": "Гей, друже!"
+    },
+    {
+     "en": "We've been ___ since school.",
+     "answer": "pals",
+     "uk": "Ми приятелюємо ще зі школи."
+    }
+   ]
+  },
+  {
+   "english": "palace",
+   "sentences": [
+    {
+     "en": "The king lives in a ___.",
+     "answer": "palace",
+     "uk": "Король живе в палаці."
+    },
+    {
+     "en": "We visited the royal ___.",
+     "answer": "palace",
+     "uk": "Ми відвідали королівський палац."
+    },
+    {
+     "en": "The ___ has 500 rooms.",
+     "answer": "palace",
+     "uk": "У палаці 500 кімнат."
+    }
+   ]
+  },
+  {
+   "english": "pale",
+   "sentences": [
+    {
+     "en": "You look ___.",
+     "answer": "pale",
+     "uk": "Ти блідий."
+    },
+    {
+     "en": "She wore a ___ blue dress.",
+     "answer": "pale",
+     "uk": "Вона була у блідо-блакитній сукні."
+    },
+    {
+     "en": "He went ___ with fear.",
+     "answer": "pale",
+     "uk": "Він зблід від страху."
+    }
+   ]
+  },
+  {
+   "english": "palm",
+   "sentences": [
+    {
+     "en": "She read my ___.",
+     "answer": "palm",
+     "uk": "Вона ворожила мені по долоні."
+    },
+    {
+     "en": "A ___ tree grows on the beach.",
+     "answer": "palm",
+     "uk": "На пляжі росте пальма."
+    },
+    {
+     "en": "He held the coin in his ___.",
+     "answer": "palm",
+     "uk": "Він тримав монету на долоні."
+    }
+   ]
+  },
+  {
+   "english": "pan",
+   "sentences": [
+    {
+     "en": "Heat the oil in a ___.",
+     "answer": "pan",
+     "uk": "Розігрій олію на сковорідці."
+    },
+    {
+     "en": "She washed the ___.",
+     "answer": "pan",
+     "uk": "Вона помила сковорідку."
+    },
+    {
+     "en": "Put the ___ on the stove.",
+     "answer": "pan",
+     "uk": "Постав сковорідку на плиту."
+    }
+   ]
+  },
+  {
+   "english": "pancake",
+   "sentences": [
+    {
+     "en": "I had a ___ for breakfast.",
+     "answer": "pancake",
+     "uk": "На сніданок я з'їв млинець."
+    },
+    {
+     "en": "She makes great ___.",
+     "answer": "pancakes",
+     "uk": "Вона пече чудові млинці."
+    },
+    {
+     "en": "Put honey on your ___.",
+     "answer": "pancake",
+     "uk": "Полий млинець медом."
+    }
+   ]
+  },
+  {
+   "english": "pant",
+   "sentences": [
+    {
+     "en": "The dog was ___ in the heat.",
+     "answer": "panting",
+     "uk": "Собака важко дихав від спеки."
+    },
+    {
+     "en": "He ___ after running.",
+     "answer": "panted",
+     "uk": "Після бігу він задихався."
+    },
+    {
+     "en": "She arrived ___ and red.",
+     "answer": "panting",
+     "uk": "Вона прибігла захекана й червона."
+    }
+   ]
+  },
+  {
+   "english": "pants",
+   "sentences": [
+    {
+     "en": "He bought new ___.",
+     "answer": "pants",
+     "uk": "Він купив нові штани."
+    },
+    {
+     "en": "These ___ are too long.",
+     "answer": "pants",
+     "uk": "Ці штани задовгі."
+    },
+    {
+     "en": "Put on your ___.",
+     "answer": "pants",
+     "uk": "Вдягни штани."
+    }
+   ]
+  },
+  {
+   "english": "paper",
+   "sentences": [
+    {
+     "en": "Write it on a piece of ___.",
+     "answer": "paper",
+     "uk": "Напиши це на аркуші паперу."
+    },
+    {
+     "en": "He reads the ___ every day.",
+     "answer": "paper",
+     "uk": "Він щодня читає газету."
+    },
+    {
+     "en": "Sign these ___.",
+     "answer": "papers",
+     "uk": "Підпишіть ці документи."
+    }
+   ]
+  },
+  {
+   "english": "paperwork",
+   "sentences": [
+    {
+     "en": "I have a lot of ___.",
+     "answer": "paperwork",
+     "uk": "У мене багато паперової роботи."
+    },
+    {
+     "en": "The ___ takes weeks.",
+     "answer": "paperwork",
+     "uk": "Оформлення документів займає тижні."
+    },
+    {
+     "en": "She hates ___.",
+     "answer": "paperwork",
+     "uk": "Вона ненавидить паперову тяганину."
+    }
+   ]
+  },
+  {
+   "english": "paragraph",
+   "sentences": [
+    {
+     "en": "Read the first ___.",
+     "answer": "paragraph",
+     "uk": "Прочитай перший абзац."
+    },
+    {
+     "en": "Write a short ___.",
+     "answer": "paragraph",
+     "uk": "Напиши короткий абзац."
+    },
+    {
+     "en": "Start a new ___.",
+     "answer": "paragraph",
+     "uk": "Почни з нового абзацу."
+    }
+   ]
+  },
+  {
+   "english": "parcel",
+   "sentences": [
+    {
+     "en": "I got a ___ from my aunt.",
+     "answer": "parcel",
+     "uk": "Я отримав посилку від тітки."
+    },
+    {
+     "en": "Send the ___ by post.",
+     "answer": "parcel",
+     "uk": "Надішли посилку поштою."
+    },
+    {
+     "en": "The ___ was heavy.",
+     "answer": "parcel",
+     "uk": "Посилка була важка."
+    }
+   ]
+  },
+  {
+   "english": "pardon",
+   "sentences": [
+    {
+     "en": "___ me, where is the station?",
+     "answer": "Pardon",
+     "uk": "Перепрошую, де вокзал?"
+    },
+    {
+     "en": "The king ___ him.",
+     "answer": "pardoned",
+     "uk": "Король помилував його."
+    },
+    {
+     "en": "I beg your ___?",
+     "answer": "pardon",
+     "uk": "Перепрошую, що ви сказали?"
+    }
+   ]
+  },
+  {
+   "english": "parlor",
+   "sentences": [
+    {
+     "en": "She works in a beauty ___.",
+     "answer": "parlor",
+     "uk": "Вона працює в салоні краси."
+    },
+    {
+     "en": "We went to an ice cream ___.",
+     "answer": "parlor",
+     "uk": "Ми ходили в кафе-морозиво."
+    },
+    {
+     "en": "The guests sat in the ___.",
+     "answer": "parlor",
+     "uk": "Гості сиділи у вітальні."
+    }
+   ]
+  },
+  {
+   "english": "parrot",
+   "sentences": [
+    {
+     "en": "The ___ can talk.",
+     "answer": "parrot",
+     "uk": "Папуга вміє говорити."
+    },
+    {
+     "en": "She has a green ___.",
+     "answer": "parrot",
+     "uk": "У неї зелений папуга."
+    },
+    {
+     "en": "Don't ___ what I say.",
+     "answer": "parrot",
+     "uk": "Не повторюй за мною, як папуга."
+    }
+   ]
+  },
+  {
+   "english": "parsley",
+   "sentences": [
+    {
+     "en": "Add some ___ to the soup.",
+     "answer": "parsley",
+     "uk": "Додай у суп петрушки."
+    },
+    {
+     "en": "She grows ___ in the garden.",
+     "answer": "parsley",
+     "uk": "Вона вирощує петрушку в городі."
+    },
+    {
+     "en": "Chop the ___.",
+     "answer": "parsley",
+     "uk": "Поріж петрушку."
+    }
+   ]
+  },
+  {
+   "english": "part",
+   "sentences": [
+    {
+     "en": "She got a ___ in the film.",
+     "answer": "part",
+     "uk": "Вона отримала роль у фільмі."
+    },
+    {
+     "en": "He played the ___ of the king.",
+     "answer": "part",
+     "uk": "Він зіграв роль короля."
+    },
+    {
+     "en": "Which ___ of town do you live in?",
+     "answer": "part",
+     "uk": "У якій частині міста ти живеш?"
+    }
+   ]
+  },
+  {
+   "english": "participate",
+   "sentences": [
+    {
+     "en": "Everyone can ___.",
+     "answer": "participate",
+     "uk": "Взяти участь може кожен."
+    },
+    {
+     "en": "She ___ in the competition.",
+     "answer": "participated",
+     "uk": "Вона взяла участь у змаганні."
+    },
+    {
+     "en": "Do you want to ___?",
+     "answer": "participate",
+     "uk": "Хочеш взяти участь?"
+    }
+   ]
+  },
+  {
+   "english": "particle",
+   "sentences": [
+    {
+     "en": "There's a ___ of dust in my eye.",
+     "answer": "particle",
+     "uk": "Мені в око потрапила порошинка."
+    },
+    {
+     "en": "Scientists study tiny ___.",
+     "answer": "particles",
+     "uk": "Науковці вивчають крихітні частинки."
+    },
+    {
+     "en": "Not a ___ of food was left.",
+     "answer": "particle",
+     "uk": "Не лишилося ані крихти їжі."
+    }
+   ]
+  },
+  {
+   "english": "particular",
+   "sentences": [
+    {
+     "en": "Is there a ___ reason?",
+     "answer": "particular",
+     "uk": "Є якась особлива причина?"
+    },
+    {
+     "en": "She is very ___ about food.",
+     "answer": "particular",
+     "uk": "Вона дуже перебірлива в їжі."
+    },
+    {
+     "en": "Nothing in ___.",
+     "answer": "particular",
+     "uk": "Нічого особливого."
+    }
+   ]
+  },
+  {
+   "english": "partisan",
+   "sentences": [
+    {
+     "en": "The ___ fought in the forest.",
+     "answer": "partisans",
+     "uk": "Партизани воювали в лісі."
+    },
+    {
+     "en": "He is a ___ of the old king.",
+     "answer": "partisan",
+     "uk": "Він прихильник старого короля."
+    },
+    {
+     "en": "The debate was very ___.",
+     "answer": "partisan",
+     "uk": "Дебати були дуже упередженими."
+    }
+   ]
+  },
+  {
+   "english": "partition",
+   "sentences": [
+    {
+     "en": "A ___ divides the room.",
+     "answer": "partition",
+     "uk": "Перегородка ділить кімнату."
+    },
+    {
+     "en": "They built a glass ___.",
+     "answer": "partition",
+     "uk": "Вони поставили скляну перегородку."
+    },
+    {
+     "en": "The ___ of the country was in 1947.",
+     "answer": "partition",
+     "uk": "Поділ країни стався 1947 року."
+    }
+   ]
+  },
+  {
+   "english": "part-time",
+   "sentences": [
+    {
+     "en": "She works ___.",
+     "answer": "part-time",
+     "uk": "Вона працює неповний робочий день."
+    },
+    {
+     "en": "He has a ___ job.",
+     "answer": "part-time",
+     "uk": "Він має часткову зайнятість."
+    },
+    {
+     "en": "I study ___.",
+     "answer": "part-time",
+     "uk": "Я навчаюся заочно."
+    }
+   ]
+  },
+  {
+   "english": "pass",
+   "sentences": [
+    {
+     "en": "Can you ___ the salt?",
+     "answer": "pass",
+     "uk": "Можеш передати сіль?"
+    },
+    {
+     "en": "She ___ her exam.",
+     "answer": "passed",
+     "uk": "Вона склала іспит."
+    },
+    {
+     "en": "Time ___ quickly.",
+     "answer": "passes",
+     "uk": "Час минає швидко."
+    }
+   ]
+  },
+  {
+   "english": "pass away",
+   "sentences": [
+    {
+     "en": "My grandmother ___ last year.",
+     "answer": "passed away",
+     "uk": "Торік моя бабуся померла."
+    },
+    {
+     "en": "He ___ peacefully.",
+     "answer": "passed away",
+     "uk": "Він мирно відійшов у засвіти."
+    },
+    {
+     "en": "She ___ at the age of 90.",
+     "answer": "passed away",
+     "uk": "Вона померла у віці 90 років."
+    }
+   ]
+  },
+  {
+   "english": "pass by",
+   "sentences": [
+    {
+     "en": "We ___ your house every day.",
+     "answer": "pass by",
+     "uk": "Щодня ми проходимо повз твій будинок."
+    },
+    {
+     "en": "A car ___.",
+     "answer": "passed by",
+     "uk": "Повз проїхала машина."
+    },
+    {
+     "en": "Don't let life ___.",
+     "answer": "pass by",
+     "uk": "Не дозволяй життю пройти повз тебе."
+    }
+   ]
+  },
+  {
+   "english": "pass off as",
+   "sentences": [
+    {
+     "en": "He tried to ___ a doctor.",
+     "answer": "pass himself off as",
+     "uk": "Він намагався видати себе за лікаря."
+    },
+    {
+     "en": "She ___ a student.",
+     "answer": "passed herself off as",
+     "uk": "Вона видала себе за студентку."
+    },
+    {
+     "en": "He tried to ___ genuine.",
+     "answer": "pass the fake off as",
+     "uk": "Він намагався видати підробку за справжню річ."
+    }
+   ]
+  },
+  {
+   "english": "pass out",
+   "sentences": [
+    {
+     "en": "He ___ from the heat.",
+     "answer": "passed out",
+     "uk": "Він знепритомнів від спеки."
+    },
+    {
+     "en": "I almost ___.",
+     "answer": "passed out",
+     "uk": "Я мало не знепритомнів."
+    },
+    {
+     "en": "The teacher ___ the tests.",
+     "answer": "passed out",
+     "uk": "Учитель роздав контрольні."
+    }
+   ]
+  },
+  {
+   "english": "pass smth on",
+   "sentences": [
+    {
+     "en": "Read this and ___ to Anna.",
+     "answer": "pass it on",
+     "uk": "Прочитай це й передай Анні."
+    },
+    {
+     "en": "Please ___ the message.",
+     "answer": "pass on",
+     "uk": "Будь ласка, передай повідомлення."
+    },
+    {
+     "en": "She ___ the news to everyone.",
+     "answer": "passed on",
+     "uk": "Вона переказала новину всім."
+    }
+   ]
+  },
+  {
+   "english": "pass up",
+   "sentences": [
+    {
+     "en": "Don't ___ this chance!",
+     "answer": "pass up",
+     "uk": "Не проґав цього шансу!"
+    },
+    {
+     "en": "She ___ the offer.",
+     "answer": "passed up",
+     "uk": "Вона відмовилася від пропозиції."
+    },
+    {
+     "en": "I can't ___ free food.",
+     "answer": "pass up",
+     "uk": "Я не можу відмовитися від безкоштовної їжі."
+    }
+   ]
+  },
+  {
+   "english": "passage",
+   "sentences": [
+    {
+     "en": "A narrow ___ led to the garden.",
+     "answer": "passage",
+     "uk": "Вузький прохід вів до саду."
+    },
+    {
+     "en": "Read this ___ from the book.",
+     "answer": "passage",
+     "uk": "Прочитай цей уривок із книжки."
+    },
+    {
+     "en": "The ___ of time changed everything.",
+     "answer": "passage",
+     "uk": "Плин часу змінив усе."
+    }
+   ]
+  },
+  {
+   "english": "passenger",
+   "sentences": [
+    {
+     "en": "The ___ fastened his seat belt.",
+     "answer": "passenger",
+     "uk": "Пасажир пристебнувся."
+    },
+    {
+     "en": "The bus has fifty ___.",
+     "answer": "passengers",
+     "uk": "В автобусі п'ятдесят пасажирів."
+    },
+    {
+     "en": "She sat in the ___ seat.",
+     "answer": "passenger",
+     "uk": "Вона сіла на пасажирське сидіння."
+    }
+   ]
+  },
+  {
+   "english": "passion",
+   "sentences": [
+    {
+     "en": "Music is her ___.",
+     "answer": "passion",
+     "uk": "Музика — її пристрасть."
+    },
+    {
+     "en": "He spoke with ___.",
+     "answer": "passion",
+     "uk": "Він говорив пристрасно."
+    },
+    {
+     "en": "They share a ___ for travel.",
+     "answer": "passion",
+     "uk": "Їх об'єднує пристрасть до подорожей."
+    }
+   ]
+  },
+  {
+   "english": "past",
+   "sentences": [
+    {
+     "en": "We walked ___ the church.",
+     "answer": "past",
+     "uk": "Ми пройшли повз церкву."
+    },
+    {
+     "en": "It's ten ___ five.",
+     "answer": "past",
+     "uk": "Десять хвилин на шосту."
+    },
+    {
+     "en": "Forget the ___.",
+     "answer": "past",
+     "uk": "Забудь минуле."
+    }
+   ]
+  },
+  {
+   "english": "pastime",
+   "sentences": [
+    {
+     "en": "Reading is my favourite ___.",
+     "answer": "pastime",
+     "uk": "Читання — моє улюблене проведення часу."
+    },
+    {
+     "en": "Fishing is a popular ___.",
+     "answer": "pastime",
+     "uk": "Риболовля — популярне дозвілля."
+    },
+    {
+     "en": "Chess is his ___.",
+     "answer": "pastime",
+     "uk": "Шахи — його хобі."
+    }
+   ]
+  },
+  {
+   "english": "pastry",
+   "sentences": [
+    {
+     "en": "She bought a ___ at the bakery.",
+     "answer": "pastry",
+     "uk": "Вона купила тістечко в пекарні."
+    },
+    {
+     "en": "The pie has a crispy ___.",
+     "answer": "pastry",
+     "uk": "У пирога хрустке тісто."
+    },
+    {
+     "en": "French ___ are delicious.",
+     "answer": "pastries",
+     "uk": "Французька випічка смачна."
+    }
+   ]
+  },
+  {
+   "english": "pasture",
+   "sentences": [
+    {
+     "en": "The cows are in the ___.",
+     "answer": "pasture",
+     "uk": "Корови на пасовиську."
+    },
+    {
+     "en": "Sheep graze on the ___.",
+     "answer": "pasture",
+     "uk": "Вівці пасуться на пасовиську."
+    },
+    {
+     "en": "He moved on to greener ___.",
+     "answer": "pastures",
+     "uk": "Він перейшов на краще місце."
+    }
+   ]
+  },
+  {
+   "english": "pat",
+   "sentences": [
+    {
+     "en": "He ___ the dog.",
+     "answer": "patted",
+     "uk": "Він погладив собаку."
+    },
+    {
+     "en": "She ___ me on the back.",
+     "answer": "patted",
+     "uk": "Вона поплескала мене по спині."
+    },
+    {
+     "en": "Give yourself a ___ on the back.",
+     "answer": "pat",
+     "uk": "Похвали себе."
+    }
+   ]
+  },
+  {
+   "english": "patch",
+   "sentences": [
+    {
+     "en": "He has a ___ on his jeans.",
+     "answer": "patch",
+     "uk": "На його джинсах латка."
+    },
+    {
+     "en": "She ___ the hole in the coat.",
+     "answer": "patched",
+     "uk": "Вона залатала дірку на пальті."
+    },
+    {
+     "en": "There's a ___ of ice on the road.",
+     "answer": "patch",
+     "uk": "На дорозі ділянка ожеледі."
+    }
+   ]
+  },
+  {
+   "english": "pathetic",
+   "sentences": [
+    {
+     "en": "That's a ___ excuse.",
+     "answer": "pathetic",
+     "uk": "Це жалюгідне виправдання."
+    },
+    {
+     "en": "He looked ___ in the rain.",
+     "answer": "pathetic",
+     "uk": "Під дощем він мав жалюгідний вигляд."
+    },
+    {
+     "en": "Don't be so ___!",
+     "answer": "pathetic",
+     "uk": "Не будь таким жалюгідним!"
+    }
+   ]
+  },
+  {
+   "english": "patient",
+   "sentences": [
+    {
+     "en": "Be ___ with the children.",
+     "answer": "patient",
+     "uk": "Будь терплячим із дітьми."
+    },
+    {
+     "en": "The doctor saw ten ___ today.",
+     "answer": "patients",
+     "uk": "Сьогодні лікар прийняв десять пацієнтів."
+    },
+    {
+     "en": "The ___ is feeling better.",
+     "answer": "patient",
+     "uk": "Пацієнтові краще."
+    }
+   ]
+  },
+  {
+   "english": "patio",
+   "sentences": [
+    {
+     "en": "We had lunch on the ___.",
+     "answer": "patio",
+     "uk": "Ми обідали у внутрішньому дворику."
+    },
+    {
+     "en": "The house has a nice ___.",
+     "answer": "patio",
+     "uk": "Будинок має гарне патіо."
+    },
+    {
+     "en": "Put the chairs on the ___.",
+     "answer": "patio",
+     "uk": "Постав стільці на терасі."
+    }
+   ]
+  },
+  {
+   "english": "patrol",
+   "sentences": [
+    {
+     "en": "The police ___ the streets.",
+     "answer": "patrol",
+     "uk": "Поліція патрулює вулиці."
+    },
+    {
+     "en": "A ___ car stopped us.",
+     "answer": "patrol",
+     "uk": "Нас зупинила патрульна машина."
+    },
+    {
+     "en": "Soldiers were on ___.",
+     "answer": "patrol",
+     "uk": "Солдати були в патрулі."
+    }
+   ]
+  },
+  {
+   "english": "patron",
+   "sentences": [
+    {
+     "en": "He is a ___ of the arts.",
+     "answer": "patron",
+     "uk": "Він меценат мистецтва."
+    },
+    {
+     "en": "The café has many regular ___.",
+     "answer": "patrons",
+     "uk": "У кафе багато постійних відвідувачів."
+    },
+    {
+     "en": "Saint Nicholas is the ___ saint of children.",
+     "answer": "patron",
+     "uk": "Святий Миколай — покровитель дітей."
+    }
+   ]
+  }
+ ]
+}

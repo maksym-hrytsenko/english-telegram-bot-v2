@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "comprehend",
+   "sentences": [
+    {
+     "en": "I can't ___ why he did that.",
+     "answer": "comprehend",
+     "uk": "Я не можу збагнути, чому він це зробив."
+    },
+    {
+     "en": "The child is too young to ___.",
+     "answer": "comprehend",
+     "uk": "Дитина ще надто мала, щоб зрозуміти."
+    },
+    {
+     "en": "She read the letter but didn't ___ it.",
+     "answer": "comprehend",
+     "uk": "Вона прочитала лист, але не зрозуміла його."
+    }
+   ]
+  },
+  {
+   "english": "comprehensive",
+   "sentences": [
+    {
+     "en": "The book gives a ___ guide to the city.",
+     "answer": "comprehensive",
+     "uk": "Книжка — вичерпний путівник містом."
+    },
+    {
+     "en": "We need a ___ plan.",
+     "answer": "comprehensive",
+     "uk": "Нам потрібен всебічний план."
+    },
+    {
+     "en": "He took out ___ insurance for the car.",
+     "answer": "comprehensive",
+     "uk": "Він оформив на машину повне страхування."
+    }
+   ]
+  },
+  {
+   "english": "compress",
+   "sentences": [
+    {
+     "en": "___ the file before you send it.",
+     "answer": "Compress",
+     "uk": "Стисни файл, перш ніж надсилати."
+    },
+    {
+     "en": "The machine ___ the waste into blocks.",
+     "answer": "compresses",
+     "uk": "Машина пресує відходи в блоки."
+    },
+    {
+     "en": "She ___ a year of work into two months.",
+     "answer": "compressed",
+     "uk": "Вона вклала рік роботи у два місяці."
+    }
+   ]
+  },
+  {
+   "english": "comprise",
+   "sentences": [
+    {
+     "en": "The house ___ three bedrooms and a kitchen.",
+     "answer": "comprises",
+     "uk": "Будинок складається з трьох спалень і кухні."
+    },
+    {
+     "en": "The team ___ ten players.",
+     "answer": "comprises",
+     "uk": "Команда складається з десяти гравців."
+    },
+    {
+     "en": "Women ___ half of the workers.",
+     "answer": "comprise",
+     "uk": "Жінки становлять половину працівників."
+    }
+   ]
+  },
+  {
+   "english": "compulsory",
+   "sentences": [
+    {
+     "en": "School is ___ for children.",
+     "answer": "compulsory",
+     "uk": "Навчання в школі для дітей обов'язкове."
+    },
+    {
+     "en": "Wearing a helmet is ___.",
+     "answer": "compulsory",
+     "uk": "Носити шолом обов'язково."
+    },
+    {
+     "en": "English is a ___ subject.",
+     "answer": "compulsory",
+     "uk": "Англійська — обов'язковий предмет."
+    }
+   ]
+  },
+  {
+   "english": "comrade",
+   "sentences": [
+    {
+     "en": "He fought beside his ___ in the war.",
+     "answer": "comrades",
+     "uk": "Він воював пліч-о-пліч із товаришами."
+    },
+    {
+     "en": "She said goodbye to her old ___.",
+     "answer": "comrade",
+     "uk": "Вона попрощалася зі своїм старим товаришем."
+    },
+    {
+     "en": "They were ___ for many years.",
+     "answer": "comrades",
+     "uk": "Вони багато років були товаришами."
+    }
+   ]
+  },
+  {
+   "english": "conceal",
+   "sentences": [
+    {
+     "en": "He tried to ___ his feelings.",
+     "answer": "conceal",
+     "uk": "Він намагався приховати свої почуття."
+    },
+    {
+     "en": "The money was ___ under the floor.",
+     "answer": "concealed",
+     "uk": "Гроші були заховані під підлогою."
+    },
+    {
+     "en": "She couldn't ___ her joy.",
+     "answer": "conceal",
+     "uk": "Вона не могла приховати радості."
+    }
+   ]
+  },
+  {
+   "english": "concede",
+   "sentences": [
+    {
+     "en": "He had to ___ that she was right.",
+     "answer": "concede",
+     "uk": "Він мусив визнати, що вона мала рацію."
+    },
+    {
+     "en": "The team ___ two goals.",
+     "answer": "conceded",
+     "uk": "Команда пропустила два голи."
+    },
+    {
+     "en": "The candidate ___ defeat.",
+     "answer": "conceded",
+     "uk": "Кандидат визнав поразку."
+    }
+   ]
+  },
+  {
+   "english": "conceive",
+   "sentences": [
+    {
+     "en": "I can't ___ of a world without music.",
+     "answer": "conceive",
+     "uk": "Я не можу уявити світу без музики."
+    },
+    {
+     "en": "The idea was ___ in 2010.",
+     "answer": "conceived",
+     "uk": "Ідею задумали у 2010 році."
+    },
+    {
+     "en": "It's hard to ___ how big the universe is.",
+     "answer": "conceive",
+     "uk": "Важко уявити, який великий Всесвіт."
+    }
+   ]
+  },
+  {
+   "english": "concept",
+   "sentences": [
+    {
+     "en": "The ___ of time is hard to explain.",
+     "answer": "concept",
+     "uk": "Поняття часу важко пояснити."
+    },
+    {
+     "en": "I don't understand this ___.",
+     "answer": "concept",
+     "uk": "Я не розумію цієї концепції."
+    },
+    {
+     "en": "The new car is based on a simple ___.",
+     "answer": "concept",
+     "uk": "Нова машина заснована на простій ідеї."
+    }
+   ]
+  },
+  {
+   "english": "concern",
+   "sentences": [
+    {
+     "en": "Thank you for your ___.",
+     "answer": "concern",
+     "uk": "Дякую за турботу."
+    },
+    {
+     "en": "The rising prices ___ many people.",
+     "answer": "concern",
+     "uk": "Зростання цін непокоїть багатьох."
+    },
+    {
+     "en": "There is growing ___ about pollution.",
+     "answer": "concern",
+     "uk": "Зростає занепокоєння через забруднення."
+    }
+   ]
+  },
+  {
+   "english": "conclude",
+   "sentences": [
+    {
+     "en": "The police ___ that it was an accident.",
+     "answer": "concluded",
+     "uk": "Поліція дійшла висновку, що це був нещасний випадок."
+    },
+    {
+     "en": "He ___ his speech with a joke.",
+     "answer": "concluded",
+     "uk": "Він завершив промову жартом."
+    },
+    {
+     "en": "The meeting ___ at five.",
+     "answer": "concluded",
+     "uk": "Зустріч закінчилася о п'ятій."
+    }
+   ]
+  },
+  {
+   "english": "concrete",
+   "sentences": [
+    {
+     "en": "The floor is made of ___.",
+     "answer": "concrete",
+     "uk": "Підлога бетонна."
+    },
+    {
+     "en": "We need ___ evidence.",
+     "answer": "concrete",
+     "uk": "Нам потрібні конкретні докази."
+    },
+    {
+     "en": "The workers poured the ___.",
+     "answer": "concrete",
+     "uk": "Робітники залили бетон."
+    }
+   ]
+  },
+  {
+   "english": "concur",
+   "sentences": [
+    {
+     "en": "I ___ with your opinion.",
+     "answer": "concur",
+     "uk": "Я погоджуюся з твоєю думкою."
+    },
+    {
+     "en": "The doctors ___ that he needs surgery.",
+     "answer": "concur",
+     "uk": "Лікарі погоджуються, що йому потрібна операція."
+    },
+    {
+     "en": "Both judges ___.",
+     "answer": "concurred",
+     "uk": "Обидва судді погодилися."
+    }
+   ]
+  },
+  {
+   "english": "condemn",
+   "sentences": [
+    {
+     "en": "The world ___ the attack.",
+     "answer": "condemned",
+     "uk": "Світ засудив напад."
+    },
+    {
+     "en": "We ___ all violence.",
+     "answer": "condemn",
+     "uk": "Ми засуджуємо будь-яке насильство."
+    },
+    {
+     "en": "He was ___ to death.",
+     "answer": "condemned",
+     "uk": "Його засудили до смерті."
+    }
+   ]
+  },
+  {
+   "english": "condition",
+   "sentences": [
+    {
+     "en": "The car is in good ___.",
+     "answer": "condition",
+     "uk": "Машина в доброму стані."
+    },
+    {
+     "en": "I'll come on one ___.",
+     "answer": "condition",
+     "uk": "Я прийду за однієї умови."
+    },
+    {
+     "en": "Working ___ here are poor.",
+     "answer": "conditions",
+     "uk": "Умови праці тут погані."
+    }
+   ]
+  },
+  {
+   "english": "conduct",
+   "sentences": [
+    {
+     "en": "The police will ___ an investigation.",
+     "answer": "conduct",
+     "uk": "Поліція проведе розслідування."
+    },
+    {
+     "en": "Her ___ at school is excellent.",
+     "answer": "conduct",
+     "uk": "Її поведінка в школі відмінна."
+    },
+    {
+     "en": "He ___ the orchestra.",
+     "answer": "conducted",
+     "uk": "Він диригував оркестром."
+    }
+   ]
+  },
+  {
+   "english": "cone",
+   "sentences": [
+    {
+     "en": "I'd like an ice cream ___.",
+     "answer": "cone",
+     "uk": "Мені ріжок морозива, будь ласка."
+    },
+    {
+     "en": "The road was closed with traffic ___.",
+     "answer": "cones",
+     "uk": "Дорогу перекрили конусами."
+    },
+    {
+     "en": "A pine ___ fell from the tree.",
+     "answer": "cone",
+     "uk": "З дерева впала соснова шишка."
+    }
+   ]
+  },
+  {
+   "english": "confer",
+   "sentences": [
+    {
+     "en": "The university ___ a degree on her.",
+     "answer": "conferred",
+     "uk": "Університет присвоїв їй ступінь."
+    },
+    {
+     "en": "The title was ___ by the king.",
+     "answer": "conferred",
+     "uk": "Титул надав король."
+    },
+    {
+     "en": "The doctors will ___ before deciding.",
+     "answer": "confer",
+     "uk": "Лікарі порадяться, перш ніж ухвалити рішення."
+    }
+   ]
+  },
+  {
+   "english": "confess",
+   "sentences": [
+    {
+     "en": "He ___ to the crime.",
+     "answer": "confessed",
+     "uk": "Він зізнався у злочині."
+    },
+    {
+     "en": "I must ___ that I was wrong.",
+     "answer": "confess",
+     "uk": "Мушу визнати, що помилявся."
+    },
+    {
+     "en": "She ___ her love to him.",
+     "answer": "confessed",
+     "uk": "Вона зізналася йому в коханні."
+    }
+   ]
+  },
+  {
+   "english": "confide",
+   "sentences": [
+    {
+     "en": "She ___ in her best friend.",
+     "answer": "confided",
+     "uk": "Вона довірилася своїй найкращій подрузі."
+    },
+    {
+     "en": "He ___ his secret to me.",
+     "answer": "confided",
+     "uk": "Він довірив мені свою таємницю."
+    },
+    {
+     "en": "You can ___ in me.",
+     "answer": "confide",
+     "uk": "Можеш мені довіритися."
+    }
+   ]
+  },
+  {
+   "english": "confident",
+   "sentences": [
+    {
+     "en": "I'm ___ we will win.",
+     "answer": "confident",
+     "uk": "Я впевнений, що ми переможемо."
+    },
+    {
+     "en": "She is a ___ speaker.",
+     "answer": "confident",
+     "uk": "Вона впевнена в собі промовиця."
+    },
+    {
+     "en": "He felt ___ before the exam.",
+     "answer": "confident",
+     "uk": "Перед іспитом він почувався впевнено."
+    }
+   ]
+  },
+  {
+   "english": "confine",
+   "sentences": [
+    {
+     "en": "Please ___ your answer to 100 words.",
+     "answer": "confine",
+     "uk": "Будь ласка, обмеж відповідь 100 словами."
+    },
+    {
+     "en": "He was ___ to bed with flu.",
+     "answer": "confined",
+     "uk": "Через грип він був прикутий до ліжка."
+    },
+    {
+     "en": "The prisoners were ___ in small cells.",
+     "answer": "confined",
+     "uk": "В'язнів тримали в тісних камерах."
+    }
+   ]
+  },
+  {
+   "english": "confirm",
+   "sentences": [
+    {
+     "en": "Please ___ your booking.",
+     "answer": "confirm",
+     "uk": "Будь ласка, підтвердіть бронювання."
+    },
+    {
+     "en": "The test ___ the diagnosis.",
+     "answer": "confirmed",
+     "uk": "Аналіз підтвердив діагноз."
+    },
+    {
+     "en": "Can you ___ the time of the meeting?",
+     "answer": "confirm",
+     "uk": "Можеш підтвердити час зустрічі?"
+    }
+   ]
+  },
+  {
+   "english": "conform",
+   "sentences": [
+    {
+     "en": "All products must ___ to safety rules.",
+     "answer": "conform",
+     "uk": "Усі товари мають відповідати правилам безпеки."
+    },
+    {
+     "en": "He refused to ___.",
+     "answer": "conform",
+     "uk": "Він відмовився підлаштовуватися."
+    },
+    {
+     "en": "Teenagers often feel they must ___.",
+     "answer": "conform",
+     "uk": "Підлітки часто відчувають, що мусять бути як усі."
+    }
+   ]
+  },
+  {
+   "english": "confront",
+   "sentences": [
+    {
+     "en": "She decided to ___ her fears.",
+     "answer": "confront",
+     "uk": "Вона вирішила протистояти своїм страхам."
+    },
+    {
+     "en": "He ___ the thief.",
+     "answer": "confronted",
+     "uk": "Він дав відсіч злодієві."
+    },
+    {
+     "en": "We must ___ the problem.",
+     "answer": "confront",
+     "uk": "Ми маємо зіткнутися з проблемою віч-на-віч."
+    }
+   ]
+  },
+  {
+   "english": "confuse",
+   "sentences": [
+    {
+     "en": "Don't ___ me with too many details.",
+     "answer": "confuse",
+     "uk": "Не плутай мене надто великою кількістю подробиць."
+    },
+    {
+     "en": "People often ___ me with my sister.",
+     "answer": "confuse",
+     "uk": "Мене часто плутають із сестрою."
+    },
+    {
+     "en": "The instructions ___ everyone.",
+     "answer": "confused",
+     "uk": "Інструкції всіх заплутали."
+    }
+   ]
+  },
+  {
+   "english": "congestion",
+   "sentences": [
+    {
+     "en": "Traffic ___ is a big problem in the city.",
+     "answer": "congestion",
+     "uk": "Затори — велика проблема в місті."
+    },
+    {
+     "en": "The medicine helps with nasal ___.",
+     "answer": "congestion",
+     "uk": "Ліки допомагають при закладеності носа."
+    },
+    {
+     "en": "There is heavy ___ on the bridge.",
+     "answer": "congestion",
+     "uk": "На мосту сильний затор."
+    }
+   ]
+  },
+  {
+   "english": "congratulate",
+   "sentences": [
+    {
+     "en": "Let me ___ you on your new job.",
+     "answer": "congratulate",
+     "uk": "Дозволь привітати тебе з новою роботою."
+    },
+    {
+     "en": "Everyone ___ her on her wedding.",
+     "answer": "congratulated",
+     "uk": "Усі привітали її з весіллям."
+    },
+    {
+     "en": "I want to ___ the winners.",
+     "answer": "congratulate",
+     "uk": "Я хочу привітати переможців."
+    }
+   ]
+  },
+  {
+   "english": "conjunction",
+   "sentences": [
+    {
+     "en": "\"And\" is a ___.",
+     "answer": "conjunction",
+     "uk": "«And» — сполучник."
+    },
+    {
+     "en": "The police worked in ___ with the army.",
+     "answer": "conjunction",
+     "uk": "Поліція діяла спільно з армією."
+    },
+    {
+     "en": "Use a ___ to join two sentences.",
+     "answer": "conjunction",
+     "uk": "Використай сполучник, щоб поєднати два речення."
+    }
+   ]
+  },
+  {
+   "english": "connect",
+   "sentences": [
+    {
+     "en": "___ the printer to the computer.",
+     "answer": "Connect",
+     "uk": "Під'єднай принтер до комп'ютера."
+    },
+    {
+     "en": "The bridge ___ the two towns.",
+     "answer": "connects",
+     "uk": "Міст з'єднує два міста."
+    },
+    {
+     "en": "I can't ___ to the internet.",
+     "answer": "connect",
+     "uk": "Я не можу під'єднатися до інтернету."
+    }
+   ]
+  },
+  {
+   "english": "conquer",
+   "sentences": [
+    {
+     "en": "The Romans ___ much of Europe.",
+     "answer": "conquered",
+     "uk": "Римляни завоювали більшу частину Європи."
+    },
+    {
+     "en": "She ___ her fear of flying.",
+     "answer": "conquered",
+     "uk": "Вона подолала страх польотів."
+    },
+    {
+     "en": "They wanted to ___ the world.",
+     "answer": "conquer",
+     "uk": "Вони хотіли підкорити світ."
+    }
+   ]
+  },
+  {
+   "english": "conquest",
+   "sentences": [
+    {
+     "en": "The Norman ___ of England took place in 1066.",
+     "answer": "conquest",
+     "uk": "Норманське завоювання Англії відбулося 1066 року."
+    },
+    {
+     "en": "The ___ of space began in the 1950s.",
+     "answer": "conquest",
+     "uk": "Підкорення космосу почалося в 1950-х."
+    },
+    {
+     "en": "He told us about his latest ___.",
+     "answer": "conquest",
+     "uk": "Він розповів нам про своє останнє завоювання."
+    }
+   ]
+  },
+  {
+   "english": "conscience",
+   "sentences": [
+    {
+     "en": "My ___ is clear.",
+     "answer": "conscience",
+     "uk": "Моя совість чиста."
+    },
+    {
+     "en": "He has a guilty ___.",
+     "answer": "conscience",
+     "uk": "У нього нечиста совість."
+    },
+    {
+     "en": "Listen to your ___.",
+     "answer": "conscience",
+     "uk": "Прислухайся до своєї совісті."
+    }
+   ]
+  },
+  {
+   "english": "conscious",
+   "sentences": [
+    {
+     "en": "The patient is ___ now.",
+     "answer": "conscious",
+     "uk": "Пацієнт тепер при тямі."
+    },
+    {
+     "en": "She is very ___ of her weight.",
+     "answer": "conscious",
+     "uk": "Вона дуже переймається своєю вагою."
+    },
+    {
+     "en": "It was a ___ decision.",
+     "answer": "conscious",
+     "uk": "Це було свідоме рішення."
+    }
+   ]
+  },
+  {
+   "english": "consecutive",
+   "sentences": [
+    {
+     "en": "It rained for five ___ days.",
+     "answer": "consecutive",
+     "uk": "Дощ ішов п'ять днів поспіль."
+    },
+    {
+     "en": "They won three ___ games.",
+     "answer": "consecutive",
+     "uk": "Вони виграли три ігри поспіль."
+    },
+    {
+     "en": "This is the second ___ year of growth.",
+     "answer": "consecutive",
+     "uk": "Це другий рік поспіль зростання."
+    }
+   ]
+  },
+  {
+   "english": "consent",
+   "sentences": [
+    {
+     "en": "You need your parents' ___.",
+     "answer": "consent",
+     "uk": "Тобі потрібна згода батьків."
+    },
+    {
+     "en": "She ___ to the operation.",
+     "answer": "consented",
+     "uk": "Вона погодилася на операцію."
+    },
+    {
+     "en": "They married without his ___.",
+     "answer": "consent",
+     "uk": "Вони одружилися без його згоди."
+    }
+   ]
+  },
+  {
+   "english": "consequence",
+   "sentences": [
+    {
+     "en": "Every action has a ___.",
+     "answer": "consequence",
+     "uk": "Кожна дія має наслідок."
+    },
+    {
+     "en": "He must accept the ___ of his decision.",
+     "answer": "consequences",
+     "uk": "Він має прийняти наслідки свого рішення."
+    },
+    {
+     "en": "As a ___, the road was closed.",
+     "answer": "consequence",
+     "uk": "Унаслідок цього дорогу закрили."
+    }
+   ]
+  },
+  {
+   "english": "consequent",
+   "sentences": [
+    {
+     "en": "The storm and the ___ floods destroyed the town.",
+     "answer": "consequent",
+     "uk": "Буря та спричинені нею повені зруйнували місто."
+    },
+    {
+     "en": "The price rise and ___ fall in sales hurt us.",
+     "answer": "consequent",
+     "uk": "Нам зашкодили зростання цін і пов'язане з цим падіння продажів."
+    },
+    {
+     "en": "He lost his job and the ___ income.",
+     "answer": "consequent",
+     "uk": "Він утратив роботу й відповідний дохід."
+    }
+   ]
+  },
+  {
+   "english": "conserve",
+   "sentences": [
+    {
+     "en": "We must ___ water.",
+     "answer": "conserve",
+     "uk": "Ми маємо берегти воду."
+    },
+    {
+     "en": "Turn off the lights to ___ energy.",
+     "answer": "conserve",
+     "uk": "Вимикай світло, щоб заощаджувати енергію."
+    },
+    {
+     "en": "The park helps ___ wildlife.",
+     "answer": "conserve",
+     "uk": "Парк допомагає охороняти дику природу."
+    }
+   ]
+  },
+  {
+   "english": "considerable",
+   "sentences": [
+    {
+     "en": "It costs a ___ amount of money.",
+     "answer": "considerable",
+     "uk": "Це коштує значних грошей."
+    },
+    {
+     "en": "She has ___ experience.",
+     "answer": "considerable",
+     "uk": "Вона має значний досвід."
+    },
+    {
+     "en": "The storm caused ___ damage.",
+     "answer": "considerable",
+     "uk": "Буря завдала істотних збитків."
+    }
+   ]
+  },
+  {
+   "english": "consist of",
+   "sentences": [
+    {
+     "en": "The team ___ five players.",
+     "answer": "consists of",
+     "uk": "Команда складається з п'яти гравців."
+    },
+    {
+     "en": "Breakfast ___ bread and tea.",
+     "answer": "consisted of",
+     "uk": "Сніданок складався з хліба й чаю."
+    },
+    {
+     "en": "Water ___ hydrogen and oxygen.",
+     "answer": "consists of",
+     "uk": "Вода складається з водню й кисню."
+    }
+   ]
+  },
+  {
+   "english": "consistent",
+   "sentences": [
+    {
+     "en": "She is a ___ player.",
+     "answer": "consistent",
+     "uk": "Вона стабільна гравчиня."
+    },
+    {
+     "en": "His story is not ___ with the facts.",
+     "answer": "consistent",
+     "uk": "Його історія не узгоджується з фактами."
+    },
+    {
+     "en": "You need to be ___ with children.",
+     "answer": "consistent",
+     "uk": "З дітьми треба бути послідовним."
+    }
+   ]
+  },
+  {
+   "english": "console",
+   "sentences": [
+    {
+     "en": "She tried to ___ her crying friend.",
+     "answer": "console",
+     "uk": "Вона намагалася втішити подругу, яка плакала."
+    },
+    {
+     "en": "Nothing could ___ him.",
+     "answer": "console",
+     "uk": "Ніщо не могло його втішити."
+    },
+    {
+     "en": "He ___ himself with a cup of tea.",
+     "answer": "consoled",
+     "uk": "Він утішився чашкою чаю."
+    }
+   ]
+  },
+  {
+   "english": "conspicuous",
+   "sentences": [
+    {
+     "en": "She wore a ___ red hat.",
+     "answer": "conspicuous",
+     "uk": "Вона була в помітному червоному капелюсі."
+    },
+    {
+     "en": "He felt ___ in his old clothes.",
+     "answer": "conspicuous",
+     "uk": "У старому одязі він почувався надто помітним."
+    },
+    {
+     "en": "Put the sign in a ___ place.",
+     "answer": "conspicuous",
+     "uk": "Повісь табличку на видному місці."
+    }
+   ]
+  },
+  {
+   "english": "conspire",
+   "sentences": [
+    {
+     "en": "They ___ to kill the king.",
+     "answer": "conspired",
+     "uk": "Вони змовилися вбити короля."
+    },
+    {
+     "en": "Everything seemed to ___ against us.",
+     "answer": "conspire",
+     "uk": "Здавалося, усе змовилося проти нас."
+    },
+    {
+     "en": "The workers ___ to steal money.",
+     "answer": "conspired",
+     "uk": "Робітники змовилися вкрасти гроші."
+    }
+   ]
+  },
+  {
+   "english": "constant",
+   "sentences": [
+    {
+     "en": "The baby needs ___ attention.",
+     "answer": "constant",
+     "uk": "Дитина потребує постійної уваги."
+    },
+    {
+     "en": "There is a ___ noise from the road.",
+     "answer": "constant",
+     "uk": "З дороги долинає постійний шум."
+    },
+    {
+     "en": "Keep the temperature ___.",
+     "answer": "constant",
+     "uk": "Підтримуй сталу температуру."
+    }
+   ]
+  },
+  {
+   "english": "constellation",
+   "sentences": [
+    {
+     "en": "The Great Bear is a ___.",
+     "answer": "constellation",
+     "uk": "Велика Ведмедиця — це сузір'я."
+    },
+    {
+     "en": "Can you find this ___ in the sky?",
+     "answer": "constellation",
+     "uk": "Ти можеш знайти це сузір'я на небі?"
+    },
+    {
+     "en": "Each ___ has a name.",
+     "answer": "constellation",
+     "uk": "Кожне сузір'я має назву."
+    }
+   ]
+  },
+  {
+   "english": "constitute",
+   "sentences": [
+    {
+     "en": "Women ___ half of the population.",
+     "answer": "constitute",
+     "uk": "Жінки становлять половину населення."
+    },
+    {
+     "en": "This does not ___ a crime.",
+     "answer": "constitute",
+     "uk": "Це не є злочином."
+    },
+    {
+     "en": "Ten members ___ the committee.",
+     "answer": "constitute",
+     "uk": "Комітет складається з десяти членів."
+    }
+   ]
+  },
+  {
+   "english": "constrain",
+   "sentences": [
+    {
+     "en": "Lack of money ___ our plans.",
+     "answer": "constrains",
+     "uk": "Брак грошей обмежує наші плани."
+    },
+    {
+     "en": "I felt ___ by the rules.",
+     "answer": "constrained",
+     "uk": "Я почувався скутим правилами."
+    },
+    {
+     "en": "Don't ___ your imagination.",
+     "answer": "constrain",
+     "uk": "Не обмежуй свою уяву."
+    }
+   ]
+  },
+  {
+   "english": "construct",
+   "sentences": [
+    {
+     "en": "They plan to ___ a new bridge.",
+     "answer": "construct",
+     "uk": "Вони планують збудувати новий міст."
+    },
+    {
+     "en": "The house was ___ in 1900.",
+     "answer": "constructed",
+     "uk": "Будинок збудували 1900 року."
+    },
+    {
+     "en": "Try to ___ a sentence with this word.",
+     "answer": "construct",
+     "uk": "Спробуй скласти речення з цим словом."
+    }
+   ]
+  },
+  {
+   "english": "construction (site)",
+   "sentences": [
+    {
+     "en": "He works on a ___.",
+     "answer": "construction site",
+     "uk": "Він працює на будівельному майданчику."
+    },
+    {
+     "en": "Wear a helmet on the ___.",
+     "answer": "construction site",
+     "uk": "На будмайданчику носи каску."
+    },
+    {
+     "en": "There is a noisy ___ next to our house.",
+     "answer": "construction site",
+     "uk": "Поруч із нашим будинком галасливе будівництво."
+    }
+   ]
+  },
+  {
+   "english": "consult",
+   "sentences": [
+    {
+     "en": "You should ___ a doctor.",
+     "answer": "consult",
+     "uk": "Тобі варто звернутися до лікаря."
+    },
+    {
+     "en": "She ___ a dictionary.",
+     "answer": "consulted",
+     "uk": "Вона зазирнула в словник."
+    },
+    {
+     "en": "He didn't ___ me before deciding.",
+     "answer": "consult",
+     "uk": "Він не порадився зі мною, перш ніж вирішити."
+    }
+   ]
+  },
+  {
+   "english": "consume",
+   "sentences": [
+    {
+     "en": "Cars ___ a lot of fuel.",
+     "answer": "consume",
+     "uk": "Машини споживають багато пального."
+    },
+    {
+     "en": "We ___ too much sugar.",
+     "answer": "consume",
+     "uk": "Ми споживаємо забагато цукру."
+    },
+    {
+     "en": "The fire ___ the whole house.",
+     "answer": "consumed",
+     "uk": "Вогонь поглинув увесь будинок."
+    }
+   ]
+  },
+  {
+   "english": "contain",
+   "sentences": [
+    {
+     "en": "This drink ___ a lot of sugar.",
+     "answer": "contains",
+     "uk": "Цей напій містить багато цукру."
+    },
+    {
+     "en": "The box ___ old letters.",
+     "answer": "contained",
+     "uk": "У коробці були старі листи."
+    },
+    {
+     "en": "Does this food ___ nuts?",
+     "answer": "contain",
+     "uk": "Ця їжа містить горіхи?"
+    }
+   ]
+  },
+  {
+   "english": "contaminate",
+   "sentences": [
+    {
+     "en": "Chemicals ___ the river.",
+     "answer": "contaminated",
+     "uk": "Хімікати забруднили річку."
+    },
+    {
+     "en": "Don't ___ the food with dirty hands.",
+     "answer": "contaminate",
+     "uk": "Не забруднюй їжу брудними руками."
+    },
+    {
+     "en": "The water was ___ by oil.",
+     "answer": "contaminated",
+     "uk": "Воду забруднила нафта."
+    }
+   ]
+  },
+  {
+   "english": "contemplate",
+   "sentences": [
+    {
+     "en": "She ___ moving abroad.",
+     "answer": "contemplated",
+     "uk": "Вона обмірковувала переїзд за кордон."
+    },
+    {
+     "en": "He sat and ___ the sea.",
+     "answer": "contemplated",
+     "uk": "Він сидів і споглядав море."
+    },
+    {
+     "en": "I can't ___ life without you.",
+     "answer": "contemplate",
+     "uk": "Я не уявляю життя без тебе."
+    }
+   ]
+  },
+  {
+   "english": "contemporary",
+   "sentences": [
+    {
+     "en": "I like ___ art.",
+     "answer": "contemporary",
+     "uk": "Я люблю сучасне мистецтво."
+    },
+    {
+     "en": "He was a ___ of Shakespeare.",
+     "answer": "contemporary",
+     "uk": "Він був сучасником Шекспіра."
+    },
+    {
+     "en": "This is a ___ novel.",
+     "answer": "contemporary",
+     "uk": "Це сучасний роман."
+    }
+   ]
+  },
+  {
+   "english": "contempt",
+   "sentences": [
+    {
+     "en": "She looked at him with ___.",
+     "answer": "contempt",
+     "uk": "Вона подивилася на нього зневажливо."
+    },
+    {
+     "en": "He has ___ for liars.",
+     "answer": "contempt",
+     "uk": "Він зневажає брехунів."
+    },
+    {
+     "en": "They treated us with ___.",
+     "answer": "contempt",
+     "uk": "Вони поводилися з нами зневажливо."
+    }
+   ]
+  },
+  {
+   "english": "contend",
+   "sentences": [
+    {
+     "en": "Farmers have to ___ with bad weather.",
+     "answer": "contend",
+     "uk": "Фермерам доводиться боротися з поганою погодою."
+    },
+    {
+     "en": "Three teams ___ for the title.",
+     "answer": "contend",
+     "uk": "За титул змагаються три команди."
+    },
+    {
+     "en": "He ___ that he was innocent.",
+     "answer": "contended",
+     "uk": "Він стверджував, що невинний."
+    }
+   ]
+  },
+  {
+   "english": "content",
+   "sentences": [
+    {
+     "en": "The ___ of the box fell out.",
+     "answer": "contents",
+     "uk": "Вміст коробки випав."
+    },
+    {
+     "en": "The ___ of the article is interesting.",
+     "answer": "content",
+     "uk": "Зміст статті цікавий."
+    },
+    {
+     "en": "This food has a high fat ___.",
+     "answer": "content",
+     "uk": "Ця їжа має високий вміст жиру."
+    }
+   ]
+  },
+  {
+   "english": "content with",
+   "sentences": [
+    {
+     "en": "He is ___ his life.",
+     "answer": "content with",
+     "uk": "Він задоволений своїм життям."
+    },
+    {
+     "en": "She was ___ a small salary.",
+     "answer": "content with",
+     "uk": "Її влаштовувала невелика зарплата."
+    },
+    {
+     "en": "I'm ___ what I have.",
+     "answer": "content with",
+     "uk": "Я задоволений тим, що маю."
+    }
+   ]
+  },
+  {
+   "english": "contest",
+   "sentences": [
+    {
+     "en": "She won a singing ___.",
+     "answer": "contest",
+     "uk": "Вона перемогла в співочому конкурсі."
+    },
+    {
+     "en": "He entered a photo ___.",
+     "answer": "contest",
+     "uk": "Він узяв участь у фотоконкурсі."
+    },
+    {
+     "en": "The ___ ended in a draw.",
+     "answer": "contest",
+     "uk": "Змагання закінчилося внічию."
+    }
+   ]
+  },
+  {
+   "english": "contingency",
+   "sentences": [
+    {
+     "en": "We have a plan for every ___.",
+     "answer": "contingency",
+     "uk": "У нас є план на будь-який непередбачений випадок."
+    },
+    {
+     "en": "Keep some money for ___.",
+     "answer": "contingencies",
+     "uk": "Відклади трохи грошей на непередбачені обставини."
+    },
+    {
+     "en": "The army prepared a ___ plan.",
+     "answer": "contingency",
+     "uk": "Армія підготувала запасний план."
+    }
+   ]
+  },
+  {
+   "english": "continue",
+   "sentences": [
+    {
+     "en": "Please ___ reading.",
+     "answer": "continue",
+     "uk": "Будь ласка, читай далі."
+    },
+    {
+     "en": "The rain ___ all day.",
+     "answer": "continued",
+     "uk": "Дощ не припинявся весь день."
+    },
+    {
+     "en": "We will ___ tomorrow.",
+     "answer": "continue",
+     "uk": "Ми продовжимо завтра."
+    }
+   ]
+  },
+  {
+   "english": "contract",
+   "sentences": [
+    {
+     "en": "Metal ___ when it gets cold.",
+     "answer": "contracts",
+     "uk": "Метал стискається, коли охолоджується."
+    },
+    {
+     "en": "Her muscles ___.",
+     "answer": "contracted",
+     "uk": "Її м'язи скоротилися."
+    },
+    {
+     "en": "The economy ___ last year.",
+     "answer": "contracted",
+     "uk": "Торік економіка скоротилася."
+    }
+   ]
+  },
+  {
+   "english": "contradict",
+   "sentences": [
+    {
+     "en": "Don't ___ your mother.",
+     "answer": "contradict",
+     "uk": "Не суперечи мамі."
+    },
+    {
+     "en": "His actions ___ his words.",
+     "answer": "contradict",
+     "uk": "Його вчинки суперечать словам."
+    },
+    {
+     "en": "The two reports ___ each other.",
+     "answer": "contradict",
+     "uk": "Ці два звіти суперечать один одному."
+    }
+   ]
+  },
+  {
+   "english": "contrary",
+   "sentences": [
+    {
+     "en": "___ to popular belief, it's safe.",
+     "answer": "Contrary",
+     "uk": "Усупереч поширеній думці, це безпечно."
+    },
+    {
+     "en": "On the ___, I love it!",
+     "answer": "contrary",
+     "uk": "Навпаки, мені це дуже подобається!"
+    },
+    {
+     "en": "They have ___ opinions.",
+     "answer": "contrary",
+     "uk": "У них протилежні погляди."
+    }
+   ]
+  },
+  {
+   "english": "contribute",
+   "sentences": [
+    {
+     "en": "Everyone ___ ten euros for the gift.",
+     "answer": "contributed",
+     "uk": "Кожен вніс по десять євро на подарунок."
+    },
+    {
+     "en": "Stress can ___ to illness.",
+     "answer": "contribute",
+     "uk": "Стрес може сприяти хворобам."
+    },
+    {
+     "en": "She ___ a lot to the project.",
+     "answer": "contributed",
+     "uk": "Вона зробила великий внесок у проєкт."
+    }
+   ]
+  },
+  {
+   "english": "controversy",
+   "sentences": [
+    {
+     "en": "The new law caused a lot of ___.",
+     "answer": "controversy",
+     "uk": "Новий закон викликав багато суперечок."
+    },
+    {
+     "en": "The film was surrounded by ___.",
+     "answer": "controversy",
+     "uk": "Навколо фільму точилися суперечки."
+    },
+    {
+     "en": "There is ___ about the decision.",
+     "answer": "controversy",
+     "uk": "Щодо рішення немає згоди."
+    }
+   ]
+  },
+  {
+   "english": "convene",
+   "sentences": [
+    {
+     "en": "The president ___ a meeting.",
+     "answer": "convened",
+     "uk": "Президент скликав засідання."
+    },
+    {
+     "en": "The committee will ___ next week.",
+     "answer": "convene",
+     "uk": "Комітет збереться наступного тижня."
+    },
+    {
+     "en": "They ___ in the main hall.",
+     "answer": "convened",
+     "uk": "Вони зібралися в головній залі."
+    }
+   ]
+  },
+  {
+   "english": "convenient",
+   "sentences": [
+    {
+     "en": "Is Monday ___ for you?",
+     "answer": "convenient",
+     "uk": "Тобі зручно в понеділок?"
+    },
+    {
+     "en": "The hotel is in a ___ location.",
+     "answer": "convenient",
+     "uk": "Готель розташований у зручному місці."
+    },
+    {
+     "en": "It's ___ to live near the station.",
+     "answer": "convenient",
+     "uk": "Зручно жити біля вокзалу."
+    }
+   ]
+  },
+  {
+   "english": "conventional",
+   "sentences": [
+    {
+     "en": "She prefers ___ medicine.",
+     "answer": "conventional",
+     "uk": "Вона віддає перевагу традиційній медицині."
+    },
+    {
+     "en": "He's very ___ in his ideas.",
+     "answer": "conventional",
+     "uk": "Він дуже консервативний у своїх поглядах."
+    },
+    {
+     "en": "This is a ___ oven.",
+     "answer": "conventional",
+     "uk": "Це звичайна духовка."
+    }
+   ]
+  },
+  {
+   "english": "converge",
+   "sentences": [
+    {
+     "en": "The two roads ___ near the river.",
+     "answer": "converge",
+     "uk": "Дві дороги сходяться біля річки."
+    },
+    {
+     "en": "Crowds ___ on the square.",
+     "answer": "converged",
+     "uk": "Натовпи зійшлися на площі."
+    },
+    {
+     "en": "Our views began to ___.",
+     "answer": "converge",
+     "uk": "Наші погляди почали зближуватися."
+    }
+   ]
+  },
+  {
+   "english": "converse",
+   "sentences": [
+    {
+     "en": "They ___ in French.",
+     "answer": "conversed",
+     "uk": "Вони розмовляли французькою."
+    },
+    {
+     "en": "It was nice to ___ with her.",
+     "answer": "converse",
+     "uk": "Було приємно з нею поспілкуватися."
+    },
+    {
+     "en": "We ___ for hours.",
+     "answer": "conversed",
+     "uk": "Ми розмовляли годинами."
+    }
+   ]
+  },
+  {
+   "english": "convert",
+   "sentences": [
+    {
+     "en": "They ___ the barn into a house.",
+     "answer": "converted",
+     "uk": "Вони переробили сарай на житловий будинок."
+    },
+    {
+     "en": "Can you ___ euros into dollars?",
+     "answer": "convert",
+     "uk": "Можеш перевести євро в долари?"
+    },
+    {
+     "en": "He ___ to Buddhism.",
+     "answer": "converted",
+     "uk": "Він навернувся до буддизму."
+    }
+   ]
+  },
+  {
+   "english": "convey",
+   "sentences": [
+    {
+     "en": "Words can't ___ how I feel.",
+     "answer": "convey",
+     "uk": "Слова не можуть передати того, що я відчуваю."
+    },
+    {
+     "en": "Please ___ my thanks to your mother.",
+     "answer": "convey",
+     "uk": "Будь ласка, передай подяку своїй мамі."
+    },
+    {
+     "en": "The pipes ___ water to the city.",
+     "answer": "convey",
+     "uk": "Труби подають воду до міста."
+    }
+   ]
+  },
+  {
+   "english": "convict",
+   "sentences": [
+    {
+     "en": "The jury ___ him of murder.",
+     "answer": "convicted",
+     "uk": "Присяжні визнали його винним у вбивстві."
+    },
+    {
+     "en": "There's not enough evidence to ___ her.",
+     "answer": "convict",
+     "uk": "Недостатньо доказів, щоб її засудити."
+    },
+    {
+     "en": "The ___ escaped from prison.",
+     "answer": "convict",
+     "uk": "Засуджений утік із в'язниці."
+    }
+   ]
+  },
+  {
+   "english": "conviction",
+   "sentences": [
+    {
+     "en": "She spoke with great ___.",
+     "answer": "conviction",
+     "uk": "Вона говорила дуже переконано."
+    },
+    {
+     "en": "He has a ___ for theft.",
+     "answer": "conviction",
+     "uk": "Він має судимість за крадіжку."
+    },
+    {
+     "en": "It is my ___ that honesty matters.",
+     "answer": "conviction",
+     "uk": "Я переконаний, що чесність важлива."
+    }
+   ]
+  },
+  {
+   "english": "convince",
+   "sentences": [
+    {
+     "en": "I couldn't ___ him to stay.",
+     "answer": "convince",
+     "uk": "Я не зміг переконати його залишитися."
+    },
+    {
+     "en": "She ___ me that she was right.",
+     "answer": "convinced",
+     "uk": "Вона переконала мене, що має рацію."
+    },
+    {
+     "en": "You don't have to ___ me.",
+     "answer": "convince",
+     "uk": "Мене не треба переконувати."
+    }
+   ]
+  },
+  {
+   "english": "cookie",
+   "sentences": [
+    {
+     "en": "Would you like a ___?",
+     "answer": "cookie",
+     "uk": "Хочеш печиво?"
+    },
+    {
+     "en": "She baked chocolate ___.",
+     "answer": "cookies",
+     "uk": "Вона спекла шоколадне печиво."
+    },
+    {
+     "en": "The ___ jar is empty.",
+     "answer": "cookie",
+     "uk": "Банка з печивом порожня."
+    }
+   ]
+  },
+  {
+   "english": "cool",
+   "sentences": [
+    {
+     "en": "It's ___ this evening.",
+     "answer": "cool",
+     "uk": "Сьогодні ввечері прохолодно."
+    },
+    {
+     "en": "Keep ___ and don't panic.",
+     "answer": "cool",
+     "uk": "Зберігай спокій і не панікуй."
+    },
+    {
+     "en": "Let the cake ___ before cutting.",
+     "answer": "cool",
+     "uk": "Дай торту охолонути, перш ніж різати."
+    }
+   ]
+  },
+  {
+   "english": "cool down",
+   "sentences": [
+    {
+     "en": "Wait for the soup to ___.",
+     "answer": "cool down",
+     "uk": "Зачекай, поки суп охолоне."
+    },
+    {
+     "en": "He needs time to ___.",
+     "answer": "cool down",
+     "uk": "Йому потрібен час, щоб заспокоїтися."
+    },
+    {
+     "en": "After the run we ___ slowly.",
+     "answer": "cooled down",
+     "uk": "Після бігу ми поступово відновили дихання."
+    }
+   ]
+  },
+  {
+   "english": "cooperate",
+   "sentences": [
+    {
+     "en": "The two countries ___ on security.",
+     "answer": "cooperate",
+     "uk": "Дві країни співпрацюють у сфері безпеки."
+    },
+    {
+     "en": "He refused to ___ with the police.",
+     "answer": "cooperate",
+     "uk": "Він відмовився співпрацювати з поліцією."
+    },
+    {
+     "en": "If we ___, we'll finish faster.",
+     "answer": "cooperate",
+     "uk": "Якщо ми співпрацюватимемо, то закінчимо швидше."
+    }
+   ]
+  },
+  {
+   "english": "cope with",
+   "sentences": [
+    {
+     "en": "She can't ___ the stress.",
+     "answer": "cope with",
+     "uk": "Вона не може впоратися зі стресом."
+    },
+    {
+     "en": "How do you ___ so much work?",
+     "answer": "cope with",
+     "uk": "Як ти справляєшся з такою кількістю роботи?"
+    },
+    {
+     "en": "He ___ the problem well.",
+     "answer": "coped with",
+     "uk": "Він добре впорався з проблемою."
+    }
+   ]
+  },
+  {
+   "english": "copper",
+   "sentences": [
+    {
+     "en": "The pipes are made of ___.",
+     "answer": "copper",
+     "uk": "Труби зроблені з міді."
+    },
+    {
+     "en": "She has a ___ pot.",
+     "answer": "copper",
+     "uk": "У неї мідна каструля."
+    },
+    {
+     "en": "The price of ___ has gone up.",
+     "answer": "copper",
+     "uk": "Ціна на мідь зросла."
+    }
+   ]
+  },
+  {
+   "english": "cord",
+   "sentences": [
+    {
+     "en": "Tie the box with a ___.",
+     "answer": "cord",
+     "uk": "Перев'яжи коробку шнурком."
+    },
+    {
+     "en": "The phone ___ is too short.",
+     "answer": "cord",
+     "uk": "Шнур телефону закороткий."
+    },
+    {
+     "en": "Pull the ___ to open the curtain.",
+     "answer": "cord",
+     "uk": "Потягни за шнур, щоб відкрити завісу."
+    }
+   ]
+  },
+  {
+   "english": "core",
+   "sentences": [
+    {
+     "en": "The ___ of the apple is not edible.",
+     "answer": "core",
+     "uk": "Серцевина яблука неїстівна."
+    },
+    {
+     "en": "This is the ___ of the problem.",
+     "answer": "core",
+     "uk": "У цьому суть проблеми."
+    },
+    {
+     "en": "The Earth's ___ is very hot.",
+     "answer": "core",
+     "uk": "Ядро Землі дуже гаряче."
+    }
+   ]
+  },
+  {
+   "english": "cork",
+   "sentences": [
+    {
+     "en": "He pulled the ___ out of the bottle.",
+     "answer": "cork",
+     "uk": "Він витягнув корок із пляшки."
+    },
+    {
+     "en": "The board is made of ___.",
+     "answer": "cork",
+     "uk": "Дошка зроблена з корку."
+    },
+    {
+     "en": "Put the ___ back in the wine.",
+     "answer": "cork",
+     "uk": "Закоркуй вино назад."
+    }
+   ]
+  },
+  {
+   "english": "corn",
+   "sentences": [
+    {
+     "en": "The farmer grows ___.",
+     "answer": "corn",
+     "uk": "Фермер вирощує кукурудзу."
+    },
+    {
+     "en": "We ate grilled ___ on the beach.",
+     "answer": "corn",
+     "uk": "На пляжі ми їли смажену кукурудзу."
+    },
+    {
+     "en": "Chickens eat ___.",
+     "answer": "corn",
+     "uk": "Кури їдять зерно."
+    }
+   ]
+  },
+  {
+   "english": "corner",
+   "sentences": [
+    {
+     "en": "The shop is on the ___.",
+     "answer": "corner",
+     "uk": "Магазин на розі."
+    },
+    {
+     "en": "Put the lamp in the ___.",
+     "answer": "corner",
+     "uk": "Постав лампу в куток."
+    },
+    {
+     "en": "Turn left at the next ___.",
+     "answer": "corner",
+     "uk": "На наступному розі поверни ліворуч."
+    }
+   ]
+  },
+  {
+   "english": "corps",
+   "sentences": [
+    {
+     "en": "He joined the Peace ___.",
+     "answer": "Corps",
+     "uk": "Він вступив до Корпусу миру."
+    },
+    {
+     "en": "The Marine ___ landed on the beach.",
+     "answer": "Corps",
+     "uk": "Морська піхота висадилася на пляжі."
+    },
+    {
+     "en": "She is a member of the press ___.",
+     "answer": "corps",
+     "uk": "Вона член журналістського пулу."
+    }
+   ]
+  },
+  {
+   "english": "corpse",
+   "sentences": [
+    {
+     "en": "The police found a ___ in the river.",
+     "answer": "corpse",
+     "uk": "Поліція знайшла в річці труп."
+    },
+    {
+     "en": "The ___ was taken to the hospital.",
+     "answer": "corpse",
+     "uk": "Тіло відвезли до лікарні."
+    },
+    {
+     "en": "He looked as pale as a ___.",
+     "answer": "corpse",
+     "uk": "Він був блідий, як мрець."
+    }
+   ]
+  },
+  {
+   "english": "correct",
+   "sentences": [
+    {
+     "en": "Your answer is ___.",
+     "answer": "correct",
+     "uk": "Твоя відповідь правильна."
+    },
+    {
+     "en": "The teacher ___ my mistakes.",
+     "answer": "corrected",
+     "uk": "Учитель виправив мої помилки."
+    },
+    {
+     "en": "Please ___ me if I'm wrong.",
+     "answer": "correct",
+     "uk": "Будь ласка, виправ мене, якщо я помиляюся."
+    }
+   ]
+  },
+  {
+   "english": "correlate",
+   "sentences": [
+    {
+     "en": "Income and health often ___.",
+     "answer": "correlate",
+     "uk": "Дохід і здоров'я часто пов'язані."
+    },
+    {
+     "en": "Scientists tried to ___ the data.",
+     "answer": "correlate",
+     "uk": "Науковці намагалися співвіднести дані."
+    },
+    {
+     "en": "His grades ___ with the time he studies.",
+     "answer": "correlate",
+     "uk": "Його оцінки залежать від часу, який він приділяє навчанню."
+    }
+   ]
+  },
+  {
+   "english": "correspond",
+   "sentences": [
+    {
+     "en": "His words don't ___ with his actions.",
+     "answer": "correspond",
+     "uk": "Його слова не відповідають його вчинкам."
+    },
+    {
+     "en": "We ___ by letter for years.",
+     "answer": "corresponded",
+     "uk": "Ми роками листувалися."
+    },
+    {
+     "en": "Each number ___ to a letter.",
+     "answer": "corresponds",
+     "uk": "Кожне число відповідає літері."
+    }
+   ]
+  },
+  {
+   "english": "corrupt",
+   "sentences": [
+    {
+     "en": "The ___ officials took bribes.",
+     "answer": "corrupt",
+     "uk": "Корумповані чиновники брали хабарі."
+    },
+    {
+     "en": "Power can ___ people.",
+     "answer": "corrupt",
+     "uk": "Влада може зіпсувати людей."
+    },
+    {
+     "en": "The file is ___.",
+     "answer": "corrupt",
+     "uk": "Файл пошкоджений."
+    }
+   ]
+  },
+  {
+   "english": "cost (cost, cost)",
+   "sentences": [
+    {
+     "en": "How much does it ___?",
+     "answer": "cost",
+     "uk": "Скільки це коштує?"
+    },
+    {
+     "en": "The trip ___ me a lot of money.",
+     "answer": "cost",
+     "uk": "Поїздка коштувала мені багато грошей."
+    },
+    {
+     "en": "The ___ of living is rising.",
+     "answer": "cost",
+     "uk": "Вартість життя зростає."
+    }
+   ]
+  },
+  {
+   "english": "cotton",
+   "sentences": [
+    {
+     "en": "This shirt is made of ___.",
+     "answer": "cotton",
+     "uk": "Ця сорочка з бавовни."
+    },
+    {
+     "en": "She wiped her face with ___ wool.",
+     "answer": "cotton",
+     "uk": "Вона витерла обличчя ватою."
+    },
+    {
+     "en": "They grow ___ in the south.",
+     "answer": "cotton",
+     "uk": "На півдні вирощують бавовну."
+    }
+   ]
+  },
+  {
+   "english": "couch",
+   "sentences": [
+    {
+     "en": "He fell asleep on the ___.",
+     "answer": "couch",
+     "uk": "Він заснув на дивані."
+    },
+    {
+     "en": "We bought a new ___.",
+     "answer": "couch",
+     "uk": "Ми купили новий диван."
+    },
+    {
+     "en": "Don't sit on the ___ all day.",
+     "answer": "couch",
+     "uk": "Не сиди на дивані цілий день."
+    }
+   ]
+  }
+ ]
+}

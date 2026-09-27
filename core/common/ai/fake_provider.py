@@ -1,4 +1,6 @@
-from core.common.ai.provider import Exercise, Feedback, RuleExplanation
+import re
+
+from core.common.ai.provider import WORD_OK, WORD_UNKNOWN, Exercise, Feedback, FillBlankSentence, RuleExplanation, WordCheck
 
 
 class FakeProvider:
@@ -8,6 +10,9 @@ class FakeProvider:
     (no ANTHROPIC_API_KEY configured yet), so the whole conversation flow can
     be exercised end-to-end before the real Claude API key exists.
     """
+
+    # Lets callers avoid persisting its placeholder output as real content.
+    is_fake = True
 
     def generate_example(self, word: str, translation: str) -> str:
         return f"This is an example sentence with the word '{word}'."
@@ -23,6 +28,14 @@ class FakeProvider:
 
     def translate(self, word: str) -> str:
         return f"переклад: {word}"
+
+    def check_word(self, text: str) -> WordCheck:
+        """Latin letters with at least one vowel pass as a correct word;
+        anything else is "not a word". Never reports a typo (tests stub that)."""
+        word = " ".join(text.strip().lower().split())
+        if not re.fullmatch(r"[a-z]+(?:[ '-][a-z]+)*", word) or not re.search(r"[aeiouy]", word):
+            return WordCheck(status=WORD_UNKNOWN)
+        return WordCheck(status=WORD_OK, word=word, translation=f"переклад: {word}")
 
     def explain_grammar_rule(self, topic: str) -> RuleExplanation:
         return RuleExplanation(
@@ -53,8 +66,65 @@ class FakeProvider:
         ok = bool(answer.strip())
         return Feedback(correct=ok, message="OK" if ok else "Порожня відповідь.")
 
-    def generate_word_clue(self, word: str) -> str:
-        return f"[test mode] a hint pointing at: {word[0]}..."
+    def generate_fill_blank_sentence(self, word: str, translation: str) -> FillBlankSentence:
+        return FillBlankSentence(
+            sentence="[test mode] This is a ___ sentence.",
+            answer=word,
+            translation=f"[test mode] Це речення зі словом «{translation}».",
+        )
 
-    def generate_fill_blank_sentence(self, word: str) -> str:
-        return f"[test mode] This is a ___ sentence for testing '{word}'."
+    def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]:
+        return [
+            FillBlankSentence(
+                sentence=f"[test mode] Sentence {i} with a ___.",
+                answer=word,
+                translation=f"[test mode] Речення {i} зі словом «{translation}».",
+            )
+            for i in range(1, count + 1)
+        ]
+
+    def generate_practice_tasks(self, mode: str, examples: list[dict], avoid: list[str], count: int) -> list[dict]:
+        """Valid placeholder tasks of every practice type, numbered so they differ."""
+        return [_FAKE_PRACTICE_TASKS[mode](n) for n in range(1, count + 1)]
+
+
+_NUMBERS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+
+
+def _n(n: int) -> str:
+    return _NUMBERS[(n - 1) % len(_NUMBERS)] + ("" if n <= len(_NUMBERS) else str(n))
+
+
+_FAKE_PRACTICE_TASKS = {
+    "build": lambda n: {"uk": f"[test mode] Речення {n}.", "en": f"This is test sentence {_n(n)}.", "extra": ["are"]},
+    "dictation": lambda n: {"en": f"This is test dictation {_n(n)}.", "uk": f"[test mode] Диктант {n}."},
+    "find_error": lambda n: {
+        "sentence": f"She go to test {_n(n)} every day.",
+        "error": "go",
+        "options": ["goes", "going", "gone"],
+        "answer": "goes",
+        "explanation": "[test mode] he/she/it + -s.",
+        "uk": f"[test mode] Вона ходить на тест {n} щодня.",
+    },
+    "definition": lambda n: {
+        "definition": f"[test mode] definition number {n}",
+        "options": ["alpha", "beta", "gamma", "delta"],
+        "answer": "alpha",
+        "uk": "альфа",
+    },
+    "collocation": lambda n: {
+        "sentence": f"[test mode {n}] Please ___ a decision.",
+        "options": ["make", "do", "take", "have"],
+        "answer": "make",
+        "phrase": f"make a decision {n}",
+        "uk": "ухвалити рішення",
+    },
+    "dialogue": lambda n: {
+        "situation": f"[test mode] Ситуація {n}",
+        "lines": ["Anna: How are you?", "You: ___"],
+        "options": ["Fine, thanks!", "Yes, I am.", "It is Monday."],
+        "answer": "Fine, thanks!",
+        "explanation": "[test mode] Звичайна відповідь.",
+    },
+    "blitz": lambda n: {"q": f"[test mode] question {n}", "options": ["a", "b", "c", "d"], "answer": "a"},
+}

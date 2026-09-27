@@ -1,0 +1,6505 @@
+{
+ "mode": "collocation",
+ "tasks": [
+  {
+   "id": "c001",
+   "sentence": "I think you've ___ a mistake in the last line.",
+   "options": [
+    "made",
+    "done",
+    "taken",
+    "had"
+   ],
+   "answer": "made",
+   "phrase": "make a mistake",
+   "uk": "зробити помилку"
+  },
+  {
+   "id": "c002",
+   "sentence": "Could you ___ me a favour?",
+   "options": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "answer": "do",
+   "phrase": "do someone a favour",
+   "uk": "зробити комусь послугу"
+  },
+  {
+   "id": "c003",
+   "sentence": "Please ___ attention to the details.",
+   "options": [
+    "pay",
+    "make",
+    "put",
+    "take"
+   ],
+   "answer": "pay",
+   "phrase": "pay attention",
+   "uk": "звертати увагу"
+  },
+  {
+   "id": "c004",
+   "sentence": "We need to ___ a decision by Friday.",
+   "options": [
+    "make",
+    "do",
+    "have",
+    "give"
+   ],
+   "answer": "make",
+   "phrase": "make a decision",
+   "uk": "ухвалити рішення"
+  },
+  {
+   "id": "c005",
+   "sentence": "Let's ___ a break — I'm exhausted.",
+   "options": [
+    "take",
+    "do",
+    "make",
+    "put"
+   ],
+   "answer": "take",
+   "phrase": "take a break",
+   "uk": "зробити перерву"
+  },
+  {
+   "id": "c006",
+   "sentence": "She ___ her best, but it wasn't enough.",
+   "options": [
+    "did",
+    "made",
+    "took",
+    "put"
+   ],
+   "answer": "did",
+   "phrase": "do your best",
+   "uk": "зробити все можливе"
+  },
+  {
+   "id": "c007",
+   "sentence": "It's hard to ___ friends in a new city.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "win"
+   ],
+   "answer": "make",
+   "phrase": "make friends",
+   "uk": "заводити друзів"
+  },
+  {
+   "id": "c008",
+   "sentence": "My grandfather ___ a lot of money from his business.",
+   "options": [
+    "made",
+    "did",
+    "won",
+    "took"
+   ],
+   "answer": "made",
+   "phrase": "make money",
+   "uk": "заробляти гроші"
+  },
+  {
+   "id": "c009",
+   "sentence": "I usually ___ the housework on Saturdays.",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "phrase": "do the housework",
+   "uk": "робити хатню роботу"
+  },
+  {
+   "id": "c010",
+   "sentence": "The neighbours ___ a lot of noise last night.",
+   "options": [
+    "made",
+    "did",
+    "gave",
+    "took"
+   ],
+   "answer": "made",
+   "phrase": "make (a) noise",
+   "uk": "шуміти"
+  },
+  {
+   "id": "c011",
+   "sentence": "Can I ___ a photo of you?",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "get"
+   ],
+   "answer": "take",
+   "phrase": "take a photo",
+   "uk": "сфотографувати"
+  },
+  {
+   "id": "c012",
+   "sentence": "We ___ a great time at the party.",
+   "options": [
+    "had",
+    "spent",
+    "made",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have a great time",
+   "uk": "чудово провести час"
+  },
+  {
+   "id": "c013",
+   "sentence": "Hurry up or we'll ___ the train!",
+   "options": [
+    "miss",
+    "lose",
+    "skip",
+    "leave"
+   ],
+   "answer": "miss",
+   "phrase": "miss the train",
+   "uk": "запізнитися на потяг"
+  },
+  {
+   "id": "c014",
+   "sentence": "She's very good ___ languages.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "with"
+   ],
+   "answer": "at",
+   "phrase": "be good at",
+   "uk": "бути вправним у чомусь"
+  },
+  {
+   "id": "c015",
+   "sentence": "My little brother is afraid ___ spiders.",
+   "options": [
+    "of",
+    "from",
+    "before",
+    "about"
+   ],
+   "answer": "of",
+   "phrase": "be afraid of",
+   "uk": "боятися"
+  },
+  {
+   "id": "c016",
+   "sentence": "It all depends ___ the weather.",
+   "options": [
+    "on",
+    "of",
+    "from",
+    "at"
+   ],
+   "answer": "on",
+   "phrase": "depend on",
+   "uk": "залежати від"
+  },
+  {
+   "id": "c017",
+   "sentence": "Are you interested ___ joining our club?",
+   "options": [
+    "in",
+    "on",
+    "about",
+    "for"
+   ],
+   "answer": "in",
+   "phrase": "be interested in",
+   "uk": "цікавитися"
+  },
+  {
+   "id": "c018",
+   "sentence": "He apologised ___ being late.",
+   "options": [
+    "for",
+    "about",
+    "of",
+    "on"
+   ],
+   "answer": "for",
+   "phrase": "apologise for",
+   "uk": "вибачатися за"
+  },
+  {
+   "id": "c019",
+   "sentence": "We arrived ___ the hotel after midnight.",
+   "options": [
+    "at",
+    "to",
+    "in",
+    "on"
+   ],
+   "answer": "at",
+   "phrase": "arrive at",
+   "uk": "прибути до (місця)"
+  },
+  {
+   "id": "c020",
+   "sentence": "I drink my coffee ___ — no milk, no sugar.",
+   "options": [
+    "black",
+    "dark",
+    "clean",
+    "empty"
+   ],
+   "answer": "black",
+   "phrase": "black coffee",
+   "uk": "чорна кава"
+  },
+  {
+   "id": "c021",
+   "sentence": "There was ___ traffic on the way to work.",
+   "options": [
+    "heavy",
+    "strong",
+    "big",
+    "thick"
+   ],
+   "answer": "heavy",
+   "phrase": "heavy traffic",
+   "uk": "щільний рух, затори"
+  },
+  {
+   "id": "c022",
+   "sentence": "He has a very ___ opinion of himself.",
+   "options": [
+    "high",
+    "big",
+    "tall",
+    "great"
+   ],
+   "answer": "high",
+   "phrase": "have a high opinion of",
+   "uk": "бути високої думки про"
+  },
+  {
+   "id": "c023",
+   "sentence": "Can you ___ me the truth, please?",
+   "options": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "phrase": "tell the truth",
+   "uk": "казати правду"
+  },
+  {
+   "id": "c024",
+   "sentence": "Please ___ your phones off before the film starts.",
+   "options": [
+    "switch",
+    "put",
+    "close",
+    "make"
+   ],
+   "answer": "switch",
+   "phrase": "switch off",
+   "uk": "вимикати"
+  },
+  {
+   "id": "c025",
+   "sentence": "He ___ his driving test on the third attempt.",
+   "options": [
+    "passed",
+    "made",
+    "won",
+    "gave"
+   ],
+   "answer": "passed",
+   "phrase": "pass a test",
+   "uk": "скласти іспит"
+  },
+  {
+   "id": "c026",
+   "sentence": "Let me ___ you a call tomorrow.",
+   "options": [
+    "give",
+    "make",
+    "do",
+    "send"
+   ],
+   "answer": "give",
+   "phrase": "give someone a call",
+   "uk": "зателефонувати комусь"
+  },
+  {
+   "id": "c027",
+   "sentence": "It's time to ___ the table for dinner.",
+   "options": [
+    "set",
+    "put",
+    "make",
+    "do"
+   ],
+   "answer": "set",
+   "phrase": "set the table",
+   "uk": "накривати на стіл"
+  },
+  {
+   "id": "c028",
+   "sentence": "She ___ her promise and came to the party.",
+   "options": [
+    "kept",
+    "held",
+    "saved",
+    "did"
+   ],
+   "answer": "kept",
+   "phrase": "keep a promise",
+   "uk": "дотримати обіцянки"
+  },
+  {
+   "id": "c029",
+   "sentence": "We ___ an agreement after hours of discussion.",
+   "options": [
+    "reached",
+    "did",
+    "took",
+    "gave"
+   ],
+   "answer": "reached",
+   "phrase": "reach an agreement",
+   "uk": "дійти згоди"
+  },
+  {
+   "id": "c030",
+   "sentence": "Can you keep an ___ on my bag for a minute?",
+   "options": [
+    "eye",
+    "look",
+    "view",
+    "watch"
+   ],
+   "answer": "eye",
+   "phrase": "keep an eye on",
+   "uk": "наглядати за"
+  },
+  {
+   "id": "c031",
+   "sentence": "I don't want to ___ any risks with my health.",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "have"
+   ],
+   "answer": "take",
+   "phrase": "take a risk",
+   "uk": "ризикувати"
+  },
+  {
+   "id": "c032",
+   "sentence": "She ___ a lot of effort into this project.",
+   "options": [
+    "put",
+    "made",
+    "gave",
+    "did"
+   ],
+   "answer": "put",
+   "phrase": "put effort into",
+   "uk": "докладати зусиль"
+  },
+  {
+   "id": "c033",
+   "sentence": "Can I ___ a suggestion?",
+   "options": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": "make",
+   "phrase": "make a suggestion",
+   "uk": "внести пропозицію"
+  },
+  {
+   "id": "c034",
+   "sentence": "I need to ___ a phone call before we leave.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "answer": "make",
+   "phrase": "make a phone call",
+   "uk": "зателефонувати"
+  },
+  {
+   "id": "c035",
+   "sentence": "Don't ___ fun of your little brother.",
+   "options": [
+    "make",
+    "do",
+    "have",
+    "take"
+   ],
+   "answer": "make",
+   "phrase": "make fun of",
+   "uk": "глузувати з"
+  },
+  {
+   "id": "c036",
+   "sentence": "She ___ an effort to be polite, but she was angry.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "had"
+   ],
+   "answer": "made",
+   "phrase": "make an effort",
+   "uk": "докласти зусиль"
+  },
+  {
+   "id": "c037",
+   "sentence": "I'm sorry, I didn't mean to ___ you cry.",
+   "options": [
+    "make",
+    "do",
+    "get",
+    "let"
+   ],
+   "answer": "make",
+   "phrase": "make someone cry",
+   "uk": "довести до сліз"
+  },
+  {
+   "id": "c038",
+   "sentence": "We ___ a lot of progress with the project this week.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "had"
+   ],
+   "answer": "made",
+   "phrase": "make progress",
+   "uk": "досягти прогресу"
+  },
+  {
+   "id": "c039",
+   "sentence": "He ___ a promise to call every day.",
+   "options": [
+    "made",
+    "did",
+    "gave",
+    "took"
+   ],
+   "answer": "made",
+   "phrase": "make a promise",
+   "uk": "пообіцяти"
+  },
+  {
+   "id": "c040",
+   "sentence": "Could you ___ room for one more person?",
+   "options": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": "make",
+   "phrase": "make room",
+   "uk": "звільнити місце"
+  },
+  {
+   "id": "c041",
+   "sentence": "It doesn't ___ sense to me.",
+   "options": [
+    "make",
+    "do",
+    "have",
+    "give"
+   ],
+   "answer": "make",
+   "phrase": "make sense",
+   "uk": "мати сенс"
+  },
+  {
+   "id": "c042",
+   "sentence": "I've ___ an appointment with the dentist.",
+   "options": [
+    "made",
+    "done",
+    "taken",
+    "had"
+   ],
+   "answer": "made",
+   "phrase": "make an appointment",
+   "uk": "записатися на прийом"
+  },
+  {
+   "id": "c043",
+   "sentence": "She ___ a complaint about the noise.",
+   "options": [
+    "made",
+    "did",
+    "gave",
+    "took"
+   ],
+   "answer": "made",
+   "phrase": "make a complaint",
+   "uk": "поскаржитися"
+  },
+  {
+   "id": "c044",
+   "sentence": "Let's ___ a list of things to buy.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "have"
+   ],
+   "answer": "make",
+   "phrase": "make a list",
+   "uk": "скласти список"
+  },
+  {
+   "id": "c045",
+   "sentence": "The film ___ a big impression on me.",
+   "options": [
+    "made",
+    "did",
+    "gave",
+    "took"
+   ],
+   "answer": "made",
+   "phrase": "make an impression",
+   "uk": "справити враження"
+  },
+  {
+   "id": "c046",
+   "sentence": "It will ___ a difference if you practise every day.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "give"
+   ],
+   "answer": "make",
+   "phrase": "make a difference",
+   "uk": "мати значення, змінити ситуацію"
+  },
+  {
+   "id": "c047",
+   "sentence": "They ___ an excuse and left early.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "told"
+   ],
+   "answer": "made",
+   "phrase": "make an excuse",
+   "uk": "вигадати відмовку"
+  },
+  {
+   "id": "c048",
+   "sentence": "We have to ___ a choice.",
+   "options": [
+    "make",
+    "do",
+    "take",
+    "get"
+   ],
+   "answer": "make",
+   "phrase": "make a choice",
+   "uk": "зробити вибір"
+  },
+  {
+   "id": "c049",
+   "sentence": "I usually ___ the bed as soon as I get up.",
+   "options": [
+    "make",
+    "do",
+    "put",
+    "set"
+   ],
+   "answer": "make",
+   "phrase": "make the bed",
+   "uk": "застелити ліжко"
+  },
+  {
+   "id": "c050",
+   "sentence": "Could you ___ the washing-up tonight?",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "phrase": "do the washing-up",
+   "uk": "помити посуд"
+  },
+  {
+   "id": "c051",
+   "sentence": "I ___ some exercise every morning.",
+   "options": [
+    "do",
+    "make",
+    "play",
+    "take up"
+   ],
+   "answer": "do",
+   "phrase": "do exercise",
+   "uk": "робити вправи"
+  },
+  {
+   "id": "c052",
+   "sentence": "Scientists are ___ research into the virus.",
+   "options": [
+    "doing",
+    "making",
+    "taking",
+    "having"
+   ],
+   "answer": "doing",
+   "phrase": "do research",
+   "uk": "проводити дослідження"
+  },
+  {
+   "id": "c053",
+   "sentence": "The storm ___ a lot of damage to the town.",
+   "options": [
+    "did",
+    "made",
+    "gave",
+    "took"
+   ],
+   "answer": "did",
+   "phrase": "do damage",
+   "uk": "завдати шкоди"
+  },
+  {
+   "id": "c054",
+   "sentence": "You've ___ a great job — well done!",
+   "options": [
+    "done",
+    "made",
+    "taken",
+    "had"
+   ],
+   "answer": "done",
+   "phrase": "do a good job",
+   "uk": "добре попрацювати"
+  },
+  {
+   "id": "c055",
+   "sentence": "I'll ___ the shopping on my way home.",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "go"
+   ],
+   "answer": "do",
+   "phrase": "do the shopping",
+   "uk": "зробити покупки"
+  },
+  {
+   "id": "c056",
+   "sentence": "We ___ business with several Polish companies.",
+   "options": [
+    "do",
+    "make",
+    "have",
+    "take"
+   ],
+   "answer": "do",
+   "phrase": "do business",
+   "uk": "вести бізнес"
+  },
+  {
+   "id": "c057",
+   "sentence": "This medicine will ___ you good.",
+   "options": [
+    "do",
+    "make",
+    "give",
+    "take"
+   ],
+   "answer": "do",
+   "phrase": "do someone good",
+   "uk": "піти на користь"
+  },
+  {
+   "id": "c058",
+   "sentence": "Could you ___ the ironing, please?",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "phrase": "do the ironing",
+   "uk": "попрасувати"
+  },
+  {
+   "id": "c059",
+   "sentence": "I have to ___ a course in first aid.",
+   "options": [
+    "do",
+    "make",
+    "get",
+    "give"
+   ],
+   "answer": "do",
+   "phrase": "do a course",
+   "uk": "пройти курс"
+  },
+  {
+   "id": "c060",
+   "sentence": "She ___ her hair before the party.",
+   "options": [
+    "did",
+    "made",
+    "took",
+    "put"
+   ],
+   "answer": "did",
+   "phrase": "do your hair",
+   "uk": "зробити зачіску"
+  },
+  {
+   "id": "c061",
+   "sentence": "Please ___ a seat — the doctor will see you soon.",
+   "options": [
+    "take",
+    "get",
+    "make",
+    "sit"
+   ],
+   "answer": "take",
+   "phrase": "take a seat",
+   "uk": "сісти"
+  },
+  {
+   "id": "c062",
+   "sentence": "It ___ me an hour to get here.",
+   "options": [
+    "took",
+    "made",
+    "had",
+    "did"
+   ],
+   "answer": "took",
+   "phrase": "take time",
+   "uk": "займати (час)"
+  },
+  {
+   "id": "c063",
+   "sentence": "We ___ turns driving the car.",
+   "options": [
+    "took",
+    "made",
+    "had",
+    "did"
+   ],
+   "answer": "took",
+   "phrase": "take turns",
+   "uk": "робити по черзі"
+  },
+  {
+   "id": "c064",
+   "sentence": "Don't ___ it personally — he's rude to everyone.",
+   "options": [
+    "take",
+    "make",
+    "get",
+    "have"
+   ],
+   "answer": "take",
+   "phrase": "take something personally",
+   "uk": "сприймати особисто"
+  },
+  {
+   "id": "c065",
+   "sentence": "Who's going to ___ care of the dog?",
+   "options": [
+    "take",
+    "have",
+    "make",
+    "keep"
+   ],
+   "answer": "take",
+   "phrase": "take care of",
+   "uk": "подбати про"
+  },
+  {
+   "id": "c066",
+   "sentence": "The meeting will ___ place on Monday.",
+   "options": [
+    "take",
+    "have",
+    "make",
+    "get"
+   ],
+   "answer": "take",
+   "phrase": "take place",
+   "uk": "відбуватися"
+  },
+  {
+   "id": "c067",
+   "sentence": "He ___ part in the competition.",
+   "options": [
+    "took",
+    "had",
+    "made",
+    "did"
+   ],
+   "answer": "took",
+   "phrase": "take part in",
+   "uk": "брати участь"
+  },
+  {
+   "id": "c068",
+   "sentence": "I'll ___ your advice and see a doctor.",
+   "options": [
+    "take",
+    "make",
+    "have",
+    "do"
+   ],
+   "answer": "take",
+   "phrase": "take someone's advice",
+   "uk": "прислухатися до поради"
+  },
+  {
+   "id": "c069",
+   "sentence": "You should ___ advantage of the sale.",
+   "options": [
+    "take",
+    "make",
+    "have",
+    "get"
+   ],
+   "answer": "take",
+   "phrase": "take advantage of",
+   "uk": "скористатися"
+  },
+  {
+   "id": "c070",
+   "sentence": "I forgot to ___ my medicine this morning.",
+   "options": [
+    "take",
+    "drink",
+    "eat",
+    "make"
+   ],
+   "answer": "take",
+   "phrase": "take medicine",
+   "uk": "приймати ліки"
+  },
+  {
+   "id": "c071",
+   "sentence": "Let's ___ a taxi — it's raining.",
+   "options": [
+    "take",
+    "drive",
+    "ride",
+    "go"
+   ],
+   "answer": "take",
+   "phrase": "take a taxi",
+   "uk": "взяти таксі"
+  },
+  {
+   "id": "c072",
+   "sentence": "She ___ a deep breath and jumped.",
+   "options": [
+    "took",
+    "made",
+    "had",
+    "gave"
+   ],
+   "answer": "took",
+   "phrase": "take a deep breath",
+   "uk": "глибоко вдихнути"
+  },
+  {
+   "id": "c073",
+   "sentence": "Please ___ your shoes off at the door.",
+   "options": [
+    "take",
+    "put",
+    "get",
+    "make"
+   ],
+   "answer": "take",
+   "phrase": "take off shoes",
+   "uk": "роззуватися"
+  },
+  {
+   "id": "c074",
+   "sentence": "Can I ___ a look at your notes?",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "give"
+   ],
+   "answer": "take",
+   "phrase": "take a look",
+   "uk": "поглянути"
+  },
+  {
+   "id": "c075",
+   "sentence": "I'll ___ notes during the lecture.",
+   "options": [
+    "take",
+    "do",
+    "give",
+    "have"
+   ],
+   "answer": "take",
+   "phrase": "take notes",
+   "uk": "робити нотатки"
+  },
+  {
+   "id": "c076",
+   "sentence": "The company ___ the blame for the delay.",
+   "options": [
+    "took",
+    "made",
+    "had",
+    "got"
+   ],
+   "answer": "took",
+   "phrase": "take the blame",
+   "uk": "взяти провину на себе"
+  },
+  {
+   "id": "c077",
+   "sentence": "Let's ___ lunch together tomorrow.",
+   "options": [
+    "have",
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "have",
+   "phrase": "have lunch",
+   "uk": "пообідати"
+  },
+  {
+   "id": "c078",
+   "sentence": "I ___ a terrible headache.",
+   "options": [
+    "have",
+    "make",
+    "take",
+    "feel"
+   ],
+   "answer": "have",
+   "phrase": "have a headache",
+   "uk": "мати головний біль"
+  },
+  {
+   "id": "c079",
+   "sentence": "We ___ an argument about politics.",
+   "options": [
+    "had",
+    "made",
+    "took",
+    "did"
+   ],
+   "answer": "had",
+   "phrase": "have an argument",
+   "uk": "посваритися"
+  },
+  {
+   "id": "c080",
+   "sentence": "Did you ___ a good time in Italy?",
+   "options": [
+    "have",
+    "make",
+    "spend",
+    "take"
+   ],
+   "answer": "have",
+   "phrase": "have a good time",
+   "uk": "добре провести час"
+  },
+  {
+   "id": "c081",
+   "sentence": "I ___ no idea where he is.",
+   "options": [
+    "have",
+    "make",
+    "know",
+    "get"
+   ],
+   "answer": "have",
+   "phrase": "have no idea",
+   "uk": "гадки не мати"
+  },
+  {
+   "id": "c082",
+   "sentence": "Let's ___ a chat after the meeting.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "have",
+   "phrase": "have a chat",
+   "uk": "поговорити"
+  },
+  {
+   "id": "c083",
+   "sentence": "You should ___ a rest after work.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "put"
+   ],
+   "answer": "have",
+   "phrase": "have a rest",
+   "uk": "відпочити"
+  },
+  {
+   "id": "c084",
+   "sentence": "He ___ trouble sleeping.",
+   "options": [
+    "has",
+    "makes",
+    "does",
+    "takes"
+   ],
+   "answer": "has",
+   "phrase": "have trouble doing",
+   "uk": "мати проблеми з"
+  },
+  {
+   "id": "c085",
+   "sentence": "We ___ a party for Mum's birthday.",
+   "options": [
+    "had",
+    "did",
+    "took",
+    "made"
+   ],
+   "answer": "had",
+   "phrase": "have a party",
+   "uk": "влаштувати вечірку"
+  },
+  {
+   "id": "c086",
+   "sentence": "I ___ a feeling that something is wrong.",
+   "options": [
+    "have",
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "have",
+   "phrase": "have a feeling",
+   "uk": "мати передчуття"
+  },
+  {
+   "id": "c087",
+   "sentence": "We ___ lost in the old town.",
+   "options": [
+    "got",
+    "made",
+    "did",
+    "had"
+   ],
+   "answer": "got",
+   "phrase": "get lost",
+   "uk": "заблукати"
+  },
+  {
+   "id": "c088",
+   "sentence": "They ___ married last summer.",
+   "options": [
+    "got",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "got",
+   "phrase": "get married",
+   "uk": "одружитися"
+  },
+  {
+   "id": "c089",
+   "sentence": "Hurry up and ___ ready!",
+   "options": [
+    "get",
+    "make",
+    "do",
+    "have"
+   ],
+   "answer": "get",
+   "phrase": "get ready",
+   "uk": "підготуватися"
+  },
+  {
+   "id": "c090",
+   "sentence": "I'll ___ in touch when I arrive.",
+   "options": [
+    "get",
+    "make",
+    "take",
+    "put"
+   ],
+   "answer": "get",
+   "phrase": "get in touch",
+   "uk": "зв'язатися"
+  },
+  {
+   "id": "c091",
+   "sentence": "Don't ___ angry — it was an accident.",
+   "options": [
+    "get",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "get",
+   "phrase": "get angry",
+   "uk": "розсердитися"
+  },
+  {
+   "id": "c092",
+   "sentence": "How do I ___ rid of these ants?",
+   "options": [
+    "get",
+    "make",
+    "take",
+    "put"
+   ],
+   "answer": "get",
+   "phrase": "get rid of",
+   "uk": "позбутися"
+  },
+  {
+   "id": "c093",
+   "sentence": "It's ___ dark — let's go home.",
+   "options": [
+    "getting",
+    "making",
+    "doing",
+    "taking"
+   ],
+   "answer": "getting",
+   "phrase": "get dark",
+   "uk": "темніти"
+  },
+  {
+   "id": "c094",
+   "sentence": "She ___ a job at a bank.",
+   "options": [
+    "got",
+    "made",
+    "did",
+    "became"
+   ],
+   "answer": "got",
+   "phrase": "get a job",
+   "uk": "знайти роботу"
+  },
+  {
+   "id": "c095",
+   "sentence": "You'll ___ used to the weather soon.",
+   "options": [
+    "get",
+    "make",
+    "take",
+    "have"
+   ],
+   "answer": "get",
+   "phrase": "get used to",
+   "uk": "звикнути"
+  },
+  {
+   "id": "c096",
+   "sentence": "Can you ___ me a lift to the station?",
+   "options": [
+    "give",
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "give",
+   "phrase": "give someone a lift",
+   "uk": "підвезти"
+  },
+  {
+   "id": "c097",
+   "sentence": "He ___ a speech at the wedding.",
+   "options": [
+    "gave",
+    "told",
+    "said",
+    "put"
+   ],
+   "answer": "gave",
+   "phrase": "give a speech",
+   "uk": "виголосити промову"
+  },
+  {
+   "id": "c098",
+   "sentence": "She ___ birth to twins.",
+   "options": [
+    "gave",
+    "made",
+    "took",
+    "did"
+   ],
+   "answer": "gave",
+   "phrase": "give birth",
+   "uk": "народити"
+  },
+  {
+   "id": "c099",
+   "sentence": "Can you ___ me an example?",
+   "options": [
+    "give",
+    "make",
+    "do",
+    "say"
+   ],
+   "answer": "give",
+   "phrase": "give an example",
+   "uk": "навести приклад"
+  },
+  {
+   "id": "c100",
+   "sentence": "I'll ___ it a try.",
+   "options": [
+    "give",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "give",
+   "phrase": "give it a try",
+   "uk": "спробувати"
+  },
+  {
+   "id": "c101",
+   "sentence": "The police officer ___ me a warning.",
+   "options": [
+    "gave",
+    "made",
+    "told",
+    "said"
+   ],
+   "answer": "gave",
+   "phrase": "give a warning",
+   "uk": "зробити попередження"
+  },
+  {
+   "id": "c102",
+   "sentence": "Could you ___ me some advice?",
+   "options": [
+    "give",
+    "make",
+    "do",
+    "say"
+   ],
+   "answer": "give",
+   "phrase": "give advice",
+   "uk": "дати пораду"
+  },
+  {
+   "id": "c103",
+   "sentence": "Can you ___ a secret?",
+   "options": [
+    "keep",
+    "hold",
+    "save",
+    "protect"
+   ],
+   "answer": "keep",
+   "phrase": "keep a secret",
+   "uk": "зберегти таємницю"
+  },
+  {
+   "id": "c104",
+   "sentence": "Let's ___ in touch after school.",
+   "options": [
+    "keep",
+    "make",
+    "hold",
+    "take"
+   ],
+   "answer": "keep",
+   "phrase": "keep in touch",
+   "uk": "підтримувати зв'язок"
+  },
+  {
+   "id": "c105",
+   "sentence": "___ calm and listen to me.",
+   "options": [
+    "Keep",
+    "Hold",
+    "Save",
+    "Put"
+   ],
+   "answer": "Keep",
+   "phrase": "keep calm",
+   "uk": "зберігати спокій"
+  },
+  {
+   "id": "c106",
+   "sentence": "I ___ a cold last week.",
+   "options": [
+    "caught",
+    "took",
+    "made",
+    "did"
+   ],
+   "answer": "caught",
+   "phrase": "catch a cold",
+   "uk": "застудитися"
+  },
+  {
+   "id": "c107",
+   "sentence": "We ran to ___ the last bus.",
+   "options": [
+    "catch",
+    "keep",
+    "hold",
+    "save"
+   ],
+   "answer": "catch",
+   "phrase": "catch a bus",
+   "uk": "встигнути на автобус"
+  },
+  {
+   "id": "c108",
+   "sentence": "I didn't ___ his name — can you repeat it?",
+   "options": [
+    "catch",
+    "take",
+    "keep",
+    "hold"
+   ],
+   "answer": "catch",
+   "phrase": "catch someone's name",
+   "uk": "розчути ім'я"
+  },
+  {
+   "id": "c109",
+   "sentence": "He ___ the world record in the 100 metres.",
+   "options": [
+    "broke",
+    "made",
+    "won",
+    "lost"
+   ],
+   "answer": "broke",
+   "phrase": "break a record",
+   "uk": "побити рекорд"
+  },
+  {
+   "id": "c110",
+   "sentence": "I hate to ___ the bad news, but...",
+   "options": [
+    "break",
+    "make",
+    "put",
+    "drop"
+   ],
+   "answer": "break",
+   "phrase": "break the news",
+   "uk": "повідомити (погану) новину"
+  },
+  {
+   "id": "c111",
+   "sentence": "You ___ your promise!",
+   "options": [
+    "broke",
+    "lost",
+    "missed",
+    "dropped"
+   ],
+   "answer": "broke",
+   "phrase": "break a promise",
+   "uk": "порушити обіцянку"
+  },
+  {
+   "id": "c112",
+   "sentence": "He ___ the law and went to prison.",
+   "options": [
+    "broke",
+    "cut",
+    "crossed",
+    "lost"
+   ],
+   "answer": "broke",
+   "phrase": "break the law",
+   "uk": "порушити закон"
+  },
+  {
+   "id": "c113",
+   "sentence": "Try not to ___ your temper.",
+   "options": [
+    "lose",
+    "miss",
+    "break",
+    "drop"
+   ],
+   "answer": "lose",
+   "phrase": "lose your temper",
+   "uk": "втратити самовладання"
+  },
+  {
+   "id": "c114",
+   "sentence": "I've ___ weight since I started running.",
+   "options": [
+    "lost",
+    "missed",
+    "fell",
+    "cut"
+   ],
+   "answer": "lost",
+   "phrase": "lose weight",
+   "uk": "схуднути"
+  },
+  {
+   "id": "c115",
+   "sentence": "Don't ___ your time on social media.",
+   "options": [
+    "waste",
+    "lose",
+    "miss",
+    "pass"
+   ],
+   "answer": "waste",
+   "phrase": "waste time",
+   "uk": "марнувати час"
+  },
+  {
+   "id": "c116",
+   "sentence": "Taking the motorway will ___ us time.",
+   "options": [
+    "save",
+    "keep",
+    "win",
+    "earn"
+   ],
+   "answer": "save",
+   "phrase": "save time",
+   "uk": "заощадити час"
+  },
+  {
+   "id": "c117",
+   "sentence": "We ___ the weekend at the seaside.",
+   "options": [
+    "spent",
+    "made",
+    "took",
+    "did"
+   ],
+   "answer": "spent",
+   "phrase": "spend the weekend",
+   "uk": "провести вихідні"
+  },
+  {
+   "id": "c118",
+   "sentence": "Let me ___ you a compliment.",
+   "options": [
+    "pay",
+    "make",
+    "tell",
+    "do"
+   ],
+   "answer": "pay",
+   "phrase": "pay a compliment",
+   "uk": "зробити комплімент"
+  },
+  {
+   "id": "c119",
+   "sentence": "We ___ him a visit last Sunday.",
+   "options": [
+    "paid",
+    "made",
+    "gave",
+    "did"
+   ],
+   "answer": "paid",
+   "phrase": "pay someone a visit",
+   "uk": "відвідати когось"
+  },
+  {
+   "id": "c120",
+   "sentence": "Can you ___ me the time?",
+   "options": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "phrase": "tell the time",
+   "uk": "сказати, котра година"
+  },
+  {
+   "id": "c121",
+   "sentence": "Don't ___ lies to me!",
+   "options": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "phrase": "tell lies",
+   "uk": "брехати"
+  },
+  {
+   "id": "c122",
+   "sentence": "My grandmother loves to ___ stories.",
+   "options": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "phrase": "tell a story",
+   "uk": "розповідати історію"
+  },
+  {
+   "id": "c123",
+   "sentence": "Did you ___ goodbye to your friends?",
+   "options": [
+    "say",
+    "tell",
+    "speak",
+    "talk"
+   ],
+   "answer": "say",
+   "phrase": "say goodbye",
+   "uk": "попрощатися"
+  },
+  {
+   "id": "c124",
+   "sentence": "He didn't ___ a word all evening.",
+   "options": [
+    "say",
+    "tell",
+    "talk",
+    "do"
+   ],
+   "answer": "say",
+   "phrase": "not say a word",
+   "uk": "не сказати ні слова"
+  },
+  {
+   "id": "c125",
+   "sentence": "If you have a question, ___ your hand.",
+   "options": [
+    "raise",
+    "rise",
+    "arise",
+    "grow"
+   ],
+   "answer": "raise",
+   "phrase": "raise your hand",
+   "uk": "підняти руку"
+  },
+  {
+   "id": "c126",
+   "sentence": "They're ___ money for the hospital.",
+   "options": [
+    "raising",
+    "rising",
+    "arising",
+    "growing"
+   ],
+   "answer": "raising",
+   "phrase": "raise money",
+   "uk": "збирати кошти"
+  },
+  {
+   "id": "c127",
+   "sentence": "She ___ her own business.",
+   "options": [
+    "runs",
+    "drives",
+    "goes",
+    "does"
+   ],
+   "answer": "runs",
+   "phrase": "run a business",
+   "uk": "керувати бізнесом"
+  },
+  {
+   "id": "c128",
+   "sentence": "We've ___ out of milk.",
+   "options": [
+    "run",
+    "gone",
+    "got",
+    "come"
+   ],
+   "answer": "run",
+   "phrase": "run out of",
+   "uk": "вичерпатися, закінчитися"
+  },
+  {
+   "id": "c129",
+   "sentence": "___ the line, please — I'll put you through.",
+   "options": [
+    "Hold",
+    "Keep",
+    "Stay",
+    "Wait"
+   ],
+   "answer": "Hold",
+   "phrase": "hold the line",
+   "uk": "не кладіть слухавку"
+  },
+  {
+   "id": "c130",
+   "sentence": "The school ___ a meeting for parents.",
+   "options": [
+    "held",
+    "kept",
+    "made",
+    "did"
+   ],
+   "answer": "held",
+   "phrase": "hold a meeting",
+   "uk": "проводити збори"
+  },
+  {
+   "id": "c131",
+   "sentence": "Can you ___ your breath for a minute?",
+   "options": [
+    "hold",
+    "keep",
+    "save",
+    "stop"
+   ],
+   "answer": "hold",
+   "phrase": "hold your breath",
+   "uk": "затримати подих"
+  },
+  {
+   "id": "c132",
+   "sentence": "We worked hard to ___ the deadline.",
+   "options": [
+    "meet",
+    "catch",
+    "reach",
+    "keep"
+   ],
+   "answer": "meet",
+   "phrase": "meet a deadline",
+   "uk": "вкластися в термін"
+  },
+  {
+   "id": "c133",
+   "sentence": "You ___ the point — it's not about money.",
+   "options": [
+    "missed",
+    "lost",
+    "failed",
+    "dropped"
+   ],
+   "answer": "missed",
+   "phrase": "miss the point",
+   "uk": "не зрозуміти суті"
+  },
+  {
+   "id": "c134",
+   "sentence": "I really ___ you when you're away.",
+   "options": [
+    "miss",
+    "lose",
+    "want",
+    "feel"
+   ],
+   "answer": "miss",
+   "phrase": "miss someone",
+   "uk": "сумувати за кимось"
+  },
+  {
+   "id": "c135",
+   "sentence": "The police ___ the alarm too late.",
+   "options": [
+    "raised",
+    "rose",
+    "arose",
+    "put"
+   ],
+   "answer": "raised",
+   "phrase": "raise the alarm",
+   "uk": "підняти тривогу"
+  },
+  {
+   "id": "c136",
+   "sentence": "Let's ___ a goal for next year.",
+   "options": [
+    "set",
+    "put",
+    "make",
+    "lay"
+   ],
+   "answer": "set",
+   "phrase": "set a goal",
+   "uk": "поставити мету"
+  },
+  {
+   "id": "c137",
+   "sentence": "Can you ___ the alarm for 6 a.m.?",
+   "options": [
+    "set",
+    "put",
+    "make",
+    "fix"
+   ],
+   "answer": "set",
+   "phrase": "set an alarm",
+   "uk": "поставити будильник"
+  },
+  {
+   "id": "c138",
+   "sentence": "Parents should ___ a good example.",
+   "options": [
+    "set",
+    "make",
+    "give",
+    "put"
+   ],
+   "answer": "set",
+   "phrase": "set an example",
+   "uk": "подавати приклад"
+  },
+  {
+   "id": "c139",
+   "sentence": "I need a ___ coffee to wake up.",
+   "options": [
+    "strong",
+    "powerful",
+    "heavy",
+    "hard"
+   ],
+   "answer": "strong",
+   "phrase": "strong coffee",
+   "uk": "міцна кава"
+  },
+  {
+   "id": "c140",
+   "sentence": "He's a ___ smoker — twenty cigarettes a day.",
+   "options": [
+    "heavy",
+    "strong",
+    "big",
+    "hard"
+   ],
+   "answer": "heavy",
+   "phrase": "heavy smoker",
+   "uk": "затятий курець"
+  },
+  {
+   "id": "c141",
+   "sentence": "There was a ___ wind all night.",
+   "options": [
+    "strong",
+    "heavy",
+    "big",
+    "thick"
+   ],
+   "answer": "strong",
+   "phrase": "strong wind",
+   "uk": "сильний вітер"
+  },
+  {
+   "id": "c142",
+   "sentence": "She has ___ hair down to her waist.",
+   "options": [
+    "long",
+    "tall",
+    "high",
+    "large"
+   ],
+   "answer": "long",
+   "phrase": "long hair",
+   "uk": "довге волосся"
+  },
+  {
+   "id": "c143",
+   "sentence": "He's a very ___ man — over two metres.",
+   "options": [
+    "tall",
+    "high",
+    "long",
+    "great"
+   ],
+   "answer": "tall",
+   "phrase": "tall man",
+   "uk": "високий чоловік"
+  },
+  {
+   "id": "c144",
+   "sentence": "The prices in this shop are very ___.",
+   "options": [
+    "high",
+    "tall",
+    "expensive",
+    "long"
+   ],
+   "answer": "high",
+   "phrase": "high prices",
+   "uk": "високі ціни"
+  },
+  {
+   "id": "c145",
+   "sentence": "I made a ___ mistake — sorry!",
+   "options": [
+    "silly",
+    "funny",
+    "comic",
+    "humorous"
+   ],
+   "answer": "silly",
+   "phrase": "silly mistake",
+   "uk": "дурна помилка"
+  },
+  {
+   "id": "c146",
+   "sentence": "The room was in ___ darkness.",
+   "options": [
+    "complete",
+    "full",
+    "whole",
+    "fulfilled"
+   ],
+   "answer": "complete",
+   "phrase": "complete darkness",
+   "uk": "повна темрява"
+  },
+  {
+   "id": "c147",
+   "sentence": "I'm in a ___ hurry — can we talk later?",
+   "options": [
+    "terrible",
+    "large",
+    "heavy",
+    "strong"
+   ],
+   "answer": "terrible",
+   "phrase": "in a terrible hurry",
+   "uk": "дуже поспішати"
+  },
+  {
+   "id": "c148",
+   "sentence": "He has a ___ sense of humour.",
+   "options": [
+    "great",
+    "big",
+    "large",
+    "tall"
+   ],
+   "answer": "great",
+   "phrase": "a great sense of humour",
+   "uk": "чудове почуття гумору"
+  },
+  {
+   "id": "c149",
+   "sentence": "She fell into a ___ sleep.",
+   "options": [
+    "deep",
+    "thick",
+    "strong",
+    "high"
+   ],
+   "answer": "deep",
+   "phrase": "deep sleep",
+   "uk": "глибокий сон"
+  },
+  {
+   "id": "c150",
+   "sentence": "There's a ___ chance of rain this afternoon.",
+   "options": [
+    "slight",
+    "thin",
+    "light",
+    "narrow"
+   ],
+   "answer": "slight",
+   "phrase": "slight chance",
+   "uk": "невелика ймовірність"
+  },
+  {
+   "id": "c151",
+   "sentence": "The accident caused ___ damage to the car.",
+   "options": [
+    "serious",
+    "strong",
+    "hard",
+    "big"
+   ],
+   "answer": "serious",
+   "phrase": "serious damage",
+   "uk": "серйозні пошкодження"
+  },
+  {
+   "id": "c152",
+   "sentence": "She's a ___ friend of mine — we've known each other for years.",
+   "options": [
+    "close",
+    "near",
+    "nearby",
+    "narrow"
+   ],
+   "answer": "close",
+   "phrase": "close friend",
+   "uk": "близький друг"
+  },
+  {
+   "id": "c153",
+   "sentence": "It was a ___ decision, but I think it was right.",
+   "options": [
+    "tough",
+    "strong",
+    "heavy",
+    "thick"
+   ],
+   "answer": "tough",
+   "phrase": "tough decision",
+   "uk": "важке рішення"
+  },
+  {
+   "id": "c154",
+   "sentence": "He gave a ___ answer, so I still don't know what he thinks.",
+   "options": [
+    "vague",
+    "thin",
+    "light",
+    "foggy"
+   ],
+   "answer": "vague",
+   "phrase": "vague answer",
+   "uk": "розпливчаста відповідь"
+  },
+  {
+   "id": "c155",
+   "sentence": "We had a ___ discussion about the future of the company.",
+   "options": [
+    "lively",
+    "alive",
+    "living",
+    "live"
+   ],
+   "answer": "lively",
+   "phrase": "lively discussion",
+   "uk": "жвава дискусія"
+  },
+  {
+   "id": "c156",
+   "sentence": "There's a ___ difference between the two phones.",
+   "options": [
+    "huge",
+    "tall",
+    "high",
+    "heavy"
+   ],
+   "answer": "huge",
+   "phrase": "huge difference",
+   "uk": "величезна різниця"
+  },
+  {
+   "id": "c157",
+   "sentence": "She has a ___ memory — she never forgets a face.",
+   "options": [
+    "good",
+    "tall",
+    "high",
+    "thick"
+   ],
+   "answer": "good",
+   "phrase": "good memory",
+   "uk": "гарна пам'ять"
+  },
+  {
+   "id": "c158",
+   "sentence": "You have to pay the ___ price for a room with a view.",
+   "options": [
+    "full",
+    "whole",
+    "complete",
+    "filled"
+   ],
+   "answer": "full",
+   "phrase": "full price",
+   "uk": "повна ціна"
+  },
+  {
+   "id": "c159",
+   "sentence": "He's got a ___ cold and can't come to work.",
+   "options": [
+    "bad",
+    "big",
+    "strong",
+    "hard"
+   ],
+   "answer": "bad",
+   "phrase": "a bad cold",
+   "uk": "сильна застуда"
+  },
+  {
+   "id": "c160",
+   "sentence": "There was ___ silence after his speech.",
+   "options": [
+    "total",
+    "full",
+    "whole",
+    "entire"
+   ],
+   "answer": "total",
+   "phrase": "total silence",
+   "uk": "повна тиша"
+  },
+  {
+   "id": "c161",
+   "sentence": "They live in ___ poverty.",
+   "options": [
+    "extreme",
+    "big",
+    "heavy",
+    "large"
+   ],
+   "answer": "extreme",
+   "phrase": "extreme poverty",
+   "uk": "крайня бідність"
+  },
+  {
+   "id": "c162",
+   "sentence": "That's a ___ question — let me think.",
+   "options": [
+    "good",
+    "well",
+    "nicely",
+    "kind"
+   ],
+   "answer": "good",
+   "phrase": "good question",
+   "uk": "гарне питання"
+  },
+  {
+   "id": "c163",
+   "sentence": "I have a ___ interest in history.",
+   "options": [
+    "keen",
+    "sharp",
+    "hot",
+    "tall"
+   ],
+   "answer": "keen",
+   "phrase": "keen interest",
+   "uk": "живий інтерес"
+  },
+  {
+   "id": "c164",
+   "sentence": "It was a ___ coincidence that we met there.",
+   "options": [
+    "pure",
+    "clear",
+    "clean",
+    "plain"
+   ],
+   "answer": "pure",
+   "phrase": "pure coincidence",
+   "uk": "чистий збіг"
+  },
+  {
+   "id": "c165",
+   "sentence": "He is in ___ health for his age.",
+   "options": [
+    "excellent",
+    "high",
+    "tall",
+    "strong"
+   ],
+   "answer": "excellent",
+   "phrase": "excellent health",
+   "uk": "чудове здоров'я"
+  },
+  {
+   "id": "c166",
+   "sentence": "She speaks with a ___ Scottish accent.",
+   "options": [
+    "strong",
+    "hard",
+    "big",
+    "tall"
+   ],
+   "answer": "strong",
+   "phrase": "strong accent",
+   "uk": "сильний акцент"
+  },
+  {
+   "id": "c167",
+   "sentence": "There was a ___ increase in prices last year.",
+   "options": [
+    "sharp",
+    "acute",
+    "pointed",
+    "keen"
+   ],
+   "answer": "sharp",
+   "phrase": "sharp increase",
+   "uk": "різке зростання"
+  },
+  {
+   "id": "c168",
+   "sentence": "I got a ___ bill for the repairs.",
+   "options": [
+    "huge",
+    "tall",
+    "heavy",
+    "wide"
+   ],
+   "answer": "huge",
+   "phrase": "huge bill",
+   "uk": "величезний рахунок"
+  },
+  {
+   "id": "c169",
+   "sentence": "It's ___ knowledge that he wants to retire.",
+   "options": [
+    "common",
+    "usual",
+    "normal",
+    "ordinary"
+   ],
+   "answer": "common",
+   "phrase": "common knowledge",
+   "uk": "загальновідомий факт"
+  },
+  {
+   "id": "c170",
+   "sentence": "I had a ___ night — the baby cried for hours.",
+   "options": [
+    "sleepless",
+    "sleepy",
+    "asleep",
+    "sleeping"
+   ],
+   "answer": "sleepless",
+   "phrase": "sleepless night",
+   "uk": "безсонна ніч"
+  },
+  {
+   "id": "c171",
+   "sentence": "They're ___ rivals and never agree on anything.",
+   "options": [
+    "bitter",
+    "sour",
+    "salty",
+    "spicy"
+   ],
+   "answer": "bitter",
+   "phrase": "bitter rivals",
+   "uk": "запеклі суперники"
+  },
+  {
+   "id": "c172",
+   "sentence": "There is a ___ danger that the river will flood.",
+   "options": [
+    "real",
+    "true",
+    "right",
+    "correct"
+   ],
+   "answer": "real",
+   "phrase": "real danger",
+   "uk": "реальна небезпека"
+  },
+  {
+   "id": "c173",
+   "sentence": "What's the reason ___ your decision?",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "about"
+   ],
+   "answer": "for",
+   "phrase": "the reason for",
+   "uk": "причина (чогось)"
+  },
+  {
+   "id": "c174",
+   "sentence": "There's been an increase ___ crime.",
+   "options": [
+    "in",
+    "of",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "phrase": "an increase in",
+   "uk": "зростання (чогось)"
+  },
+  {
+   "id": "c175",
+   "sentence": "Is there a solution ___ this problem?",
+   "options": [
+    "to",
+    "of",
+    "on",
+    "at"
+   ],
+   "answer": "to",
+   "phrase": "a solution to",
+   "uk": "розв'язання (проблеми)"
+  },
+  {
+   "id": "c176",
+   "sentence": "What's the difference ___ these two words?",
+   "options": [
+    "between",
+    "among",
+    "of",
+    "from"
+   ],
+   "answer": "between",
+   "phrase": "the difference between",
+   "uk": "різниця між"
+  },
+  {
+   "id": "c177",
+   "sentence": "She has a good relationship ___ her boss.",
+   "options": [
+    "with",
+    "at",
+    "for",
+    "between"
+   ],
+   "answer": "with",
+   "phrase": "a relationship with",
+   "uk": "стосунки з"
+  },
+  {
+   "id": "c178",
+   "sentence": "Do you have any experience ___ teaching?",
+   "options": [
+    "of",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": "of",
+   "phrase": "experience of",
+   "uk": "досвід (чогось)"
+  },
+  {
+   "id": "c179",
+   "sentence": "I have no intention ___ leaving.",
+   "options": [
+    "of",
+    "to",
+    "for",
+    "about"
+   ],
+   "answer": "of",
+   "phrase": "no intention of",
+   "uk": "жодного наміру"
+  },
+  {
+   "id": "c180",
+   "sentence": "There's no need ___ worry.",
+   "options": [
+    "to",
+    "for",
+    "of",
+    "about"
+   ],
+   "answer": "to",
+   "phrase": "no need to",
+   "uk": "немає потреби"
+  },
+  {
+   "id": "c181",
+   "sentence": "I'm not in the mood ___ a party tonight.",
+   "options": [
+    "for",
+    "to",
+    "of",
+    "at"
+   ],
+   "answer": "for",
+   "phrase": "in the mood for",
+   "uk": "у настрої для"
+  },
+  {
+   "id": "c182",
+   "sentence": "Can you give me directions ___ the station?",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "into"
+   ],
+   "answer": "to",
+   "phrase": "directions to",
+   "uk": "як дістатися до"
+  },
+  {
+   "id": "c183",
+   "sentence": "He has a talent ___ music.",
+   "options": [
+    "for",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": "for",
+   "phrase": "a talent for",
+   "uk": "талант до"
+  },
+  {
+   "id": "c184",
+   "sentence": "The demand ___ electric cars is growing.",
+   "options": [
+    "for",
+    "of",
+    "on",
+    "to"
+   ],
+   "answer": "for",
+   "phrase": "demand for",
+   "uk": "попит на"
+  },
+  {
+   "id": "c185",
+   "sentence": "She showed no interest ___ the job.",
+   "options": [
+    "in",
+    "for",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "phrase": "interest in",
+   "uk": "зацікавленість у"
+  },
+  {
+   "id": "c186",
+   "sentence": "I'm a big fan ___ jazz.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": "of",
+   "phrase": "a fan of",
+   "uk": "шанувальник"
+  },
+  {
+   "id": "c187",
+   "sentence": "What's your opinion ___ the new law?",
+   "options": [
+    "of",
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": "of",
+   "phrase": "an opinion of",
+   "uk": "думка про"
+  },
+  {
+   "id": "c188",
+   "sentence": "There's no point ___ arguing.",
+   "options": [
+    "in",
+    "of",
+    "to",
+    "for"
+   ],
+   "answer": "in",
+   "phrase": "there's no point in",
+   "uk": "немає сенсу"
+  },
+  {
+   "id": "c189",
+   "sentence": "He's an expert ___ ancient history.",
+   "options": [
+    "on",
+    "of",
+    "with",
+    "to"
+   ],
+   "answer": "on",
+   "phrase": "an expert on",
+   "uk": "експерт з"
+  },
+  {
+   "id": "c190",
+   "sentence": "I got an invitation ___ their wedding.",
+   "options": [
+    "to",
+    "at",
+    "on",
+    "of"
+   ],
+   "answer": "to",
+   "phrase": "an invitation to",
+   "uk": "запрошення на"
+  },
+  {
+   "id": "c191",
+   "sentence": "She's always ___ time for meetings.",
+   "options": [
+    "on",
+    "at",
+    "by",
+    "to"
+   ],
+   "answer": "on",
+   "phrase": "on time",
+   "uk": "вчасно"
+  },
+  {
+   "id": "c192",
+   "sentence": "The book is ___ sale in all shops.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "phrase": "on sale",
+   "uk": "у продажу"
+  },
+  {
+   "id": "c193",
+   "sentence": "The lift is ___ of order again.",
+   "options": [
+    "out",
+    "off",
+    "down",
+    "away"
+   ],
+   "answer": "out",
+   "phrase": "out of order",
+   "uk": "не працює"
+  },
+  {
+   "id": "c194",
+   "sentence": "I'm ___ a diet, so no cake for me.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "under"
+   ],
+   "answer": "on",
+   "phrase": "on a diet",
+   "uk": "на дієті"
+  },
+  {
+   "id": "c195",
+   "sentence": "He was ___ a bad mood all day.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "with"
+   ],
+   "answer": "in",
+   "phrase": "in a bad mood",
+   "uk": "у поганому настрої"
+  },
+  {
+   "id": "c196",
+   "sentence": "The children were ___ danger.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "under"
+   ],
+   "answer": "in",
+   "phrase": "in danger",
+   "uk": "у небезпеці"
+  },
+  {
+   "id": "c197",
+   "sentence": "The situation is ___ control.",
+   "options": [
+    "under",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "under",
+   "phrase": "under control",
+   "uk": "під контролем"
+  },
+  {
+   "id": "c198",
+   "sentence": "I met him ___ chance at the airport.",
+   "options": [
+    "by",
+    "on",
+    "in",
+    "with"
+   ],
+   "answer": "by",
+   "phrase": "by chance",
+   "uk": "випадково"
+  },
+  {
+   "id": "c199",
+   "sentence": "She knows the poem ___ heart.",
+   "options": [
+    "by",
+    "in",
+    "on",
+    "with"
+   ],
+   "answer": "by",
+   "phrase": "by heart",
+   "uk": "напам'ять"
+  },
+  {
+   "id": "c200",
+   "sentence": "___ my opinion, it's a bad idea.",
+   "options": [
+    "In",
+    "On",
+    "For",
+    "By"
+   ],
+   "answer": "In",
+   "phrase": "in my opinion",
+   "uk": "на мою думку"
+  },
+  {
+   "id": "c201",
+   "sentence": "___ the other hand, it's cheaper.",
+   "options": [
+    "On",
+    "In",
+    "At",
+    "By"
+   ],
+   "answer": "On",
+   "phrase": "on the other hand",
+   "uk": "з іншого боку"
+  },
+  {
+   "id": "c202",
+   "sentence": "___ fact, I've never been there.",
+   "options": [
+    "In",
+    "On",
+    "At",
+    "By"
+   ],
+   "answer": "In",
+   "phrase": "in fact",
+   "uk": "насправді"
+  },
+  {
+   "id": "c203",
+   "sentence": "Are you ___ favour of the plan?",
+   "options": [
+    "in",
+    "on",
+    "for",
+    "at"
+   ],
+   "answer": "in",
+   "phrase": "in favour of",
+   "uk": "на користь, за"
+  },
+  {
+   "id": "c204",
+   "sentence": "___ the whole, I enjoyed the trip.",
+   "options": [
+    "On",
+    "In",
+    "At",
+    "By"
+   ],
+   "answer": "On",
+   "phrase": "on the whole",
+   "uk": "загалом"
+  },
+  {
+   "id": "c205",
+   "sentence": "___ least try it before you say no.",
+   "options": [
+    "At",
+    "In",
+    "On",
+    "By"
+   ],
+   "answer": "At",
+   "phrase": "at least",
+   "uk": "принаймні"
+  },
+  {
+   "id": "c206",
+   "sentence": "Prices went up ___ 10 percent.",
+   "options": [
+    "by",
+    "of",
+    "on",
+    "with"
+   ],
+   "answer": "by",
+   "phrase": "go up by",
+   "uk": "зрости на"
+  },
+  {
+   "id": "c207",
+   "sentence": "I'm ___ holiday next week.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "for"
+   ],
+   "answer": "on",
+   "phrase": "on holiday",
+   "uk": "у відпустці"
+  },
+  {
+   "id": "c208",
+   "sentence": "I can't cope ___ all this work.",
+   "options": [
+    "with",
+    "for",
+    "at",
+    "to"
+   ],
+   "answer": "with",
+   "phrase": "cope with",
+   "uk": "впоратися з"
+  },
+  {
+   "id": "c209",
+   "sentence": "Please deal ___ this problem today.",
+   "options": [
+    "with",
+    "about",
+    "at",
+    "on"
+   ],
+   "answer": "with",
+   "phrase": "deal with",
+   "uk": "розібратися з"
+  },
+  {
+   "id": "c210",
+   "sentence": "She suffers ___ allergies.",
+   "options": [
+    "from",
+    "of",
+    "by",
+    "at"
+   ],
+   "answer": "from",
+   "phrase": "suffer from",
+   "uk": "страждати від"
+  },
+  {
+   "id": "c211",
+   "sentence": "We must protect children ___ danger.",
+   "options": [
+    "from",
+    "of",
+    "off",
+    "out"
+   ],
+   "answer": "from",
+   "phrase": "protect from",
+   "uk": "захищати від"
+  },
+  {
+   "id": "c212",
+   "sentence": "I'd like to thank you ___ your help.",
+   "options": [
+    "for",
+    "about",
+    "of",
+    "on"
+   ],
+   "answer": "for",
+   "phrase": "thank for",
+   "uk": "дякувати за"
+  },
+  {
+   "id": "c213",
+   "sentence": "He's always boasting ___ his car.",
+   "options": [
+    "about",
+    "for",
+    "on",
+    "with"
+   ],
+   "answer": "about",
+   "phrase": "boast about",
+   "uk": "хвалитися"
+  },
+  {
+   "id": "c214",
+   "sentence": "They accused him ___ cheating.",
+   "options": [
+    "of",
+    "for",
+    "in",
+    "with"
+   ],
+   "answer": "of",
+   "phrase": "accuse of",
+   "uk": "звинувачувати в"
+  },
+  {
+   "id": "c215",
+   "sentence": "I prefer tea ___ coffee.",
+   "options": [
+    "to",
+    "than",
+    "from",
+    "as"
+   ],
+   "answer": "to",
+   "phrase": "prefer to",
+   "uk": "віддавати перевагу перед"
+  },
+  {
+   "id": "c216",
+   "sentence": "He was arrested ___ theft.",
+   "options": [
+    "for",
+    "of",
+    "by",
+    "with"
+   ],
+   "answer": "for",
+   "phrase": "arrested for",
+   "uk": "заарештований за"
+  },
+  {
+   "id": "c217",
+   "sentence": "Don't laugh ___ me!",
+   "options": [
+    "at",
+    "on",
+    "over",
+    "to"
+   ],
+   "answer": "at",
+   "phrase": "laugh at",
+   "uk": "сміятися з"
+  },
+  {
+   "id": "c218",
+   "sentence": "She shouted ___ me because I was late.",
+   "options": [
+    "at",
+    "on",
+    "for",
+    "over"
+   ],
+   "answer": "at",
+   "phrase": "shout at",
+   "uk": "кричати на"
+  },
+  {
+   "id": "c219",
+   "sentence": "I've been thinking ___ you a lot.",
+   "options": [
+    "about",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": "about",
+   "phrase": "think about",
+   "uk": "думати про"
+  },
+  {
+   "id": "c220",
+   "sentence": "He reminded me ___ my father.",
+   "options": [
+    "of",
+    "about",
+    "on",
+    "for"
+   ],
+   "answer": "of",
+   "phrase": "remind someone of",
+   "uk": "нагадувати когось"
+  },
+  {
+   "id": "c221",
+   "sentence": "We're very different, but we share a love ___ music.",
+   "options": [
+    "of",
+    "to",
+    "with",
+    "at"
+   ],
+   "answer": "of",
+   "phrase": "a love of",
+   "uk": "любов до"
+  },
+  {
+   "id": "c222",
+   "sentence": "I can't choose ___ the two.",
+   "options": [
+    "between",
+    "among",
+    "of",
+    "within"
+   ],
+   "answer": "between",
+   "phrase": "choose between",
+   "uk": "вибирати між"
+  },
+  {
+   "id": "c223",
+   "sentence": "The house belongs ___ my aunt.",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "of"
+   ],
+   "answer": "to",
+   "phrase": "belong to",
+   "uk": "належати"
+  },
+  {
+   "id": "c224",
+   "sentence": "He's recovering ___ an operation.",
+   "options": [
+    "from",
+    "of",
+    "out",
+    "off"
+   ],
+   "answer": "from",
+   "phrase": "recover from",
+   "uk": "одужувати після"
+  },
+  {
+   "id": "c225",
+   "sentence": "She was charged ___ murder.",
+   "options": [
+    "with",
+    "of",
+    "for",
+    "on"
+   ],
+   "answer": "with",
+   "phrase": "charged with",
+   "uk": "звинувачений у"
+  },
+  {
+   "id": "c226",
+   "sentence": "They were fined ___ parking illegally.",
+   "options": [
+    "for",
+    "of",
+    "with",
+    "on"
+   ],
+   "answer": "for",
+   "phrase": "fined for",
+   "uk": "оштрафований за"
+  },
+  {
+   "id": "c227",
+   "sentence": "Do you believe ___ ghosts?",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "in",
+   "phrase": "believe in",
+   "uk": "вірити в"
+  },
+  {
+   "id": "c228",
+   "sentence": "It all comes down ___ money.",
+   "options": [
+    "to",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": "to",
+   "phrase": "come down to",
+   "uk": "зводитися до"
+  },
+  {
+   "id": "c229",
+   "sentence": "She takes ___ her mother — they're both very calm.",
+   "options": [
+    "after",
+    "over",
+    "on",
+    "up"
+   ],
+   "answer": "after",
+   "phrase": "take after",
+   "uk": "бути схожим на"
+  },
+  {
+   "id": "c230",
+   "sentence": "I'll look ___ your cat while you're away.",
+   "options": [
+    "after",
+    "for",
+    "at",
+    "into"
+   ],
+   "answer": "after",
+   "phrase": "look after",
+   "uk": "доглядати"
+  },
+  {
+   "id": "c231",
+   "sentence": "The police are looking ___ the case.",
+   "options": [
+    "into",
+    "after",
+    "for",
+    "over"
+   ],
+   "answer": "into",
+   "phrase": "look into",
+   "uk": "розслідувати"
+  },
+  {
+   "id": "c232",
+   "sentence": "He apologised ___ the manager.",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "with"
+   ],
+   "answer": "to",
+   "phrase": "apologise to",
+   "uk": "вибачатися перед"
+  },
+  {
+   "id": "c233",
+   "sentence": "She's waiting ___ the results.",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "for",
+   "phrase": "wait for",
+   "uk": "чекати на"
+  },
+  {
+   "id": "c234",
+   "sentence": "I agree ___ everything you said.",
+   "options": [
+    "with",
+    "to",
+    "on",
+    "about"
+   ],
+   "answer": "with",
+   "phrase": "agree with",
+   "uk": "погоджуватися з"
+  },
+  {
+   "id": "c235",
+   "sentence": "I'll pay ___ dinner.",
+   "options": [
+    "for",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "for",
+   "phrase": "pay for",
+   "uk": "платити за"
+  },
+  {
+   "id": "c236",
+   "sentence": "He specialises ___ tax law.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "with"
+   ],
+   "answer": "in",
+   "phrase": "specialise in",
+   "uk": "спеціалізуватися на"
+  },
+  {
+   "id": "c237",
+   "sentence": "They were shocked ___ the news.",
+   "options": [
+    "by",
+    "of",
+    "on",
+    "to"
+   ],
+   "answer": "by",
+   "phrase": "shocked by",
+   "uk": "шокований"
+  },
+  {
+   "id": "c238",
+   "sentence": "I'm not responsible ___ his mistakes.",
+   "options": [
+    "for",
+    "of",
+    "on",
+    "to"
+   ],
+   "answer": "for",
+   "phrase": "responsible for",
+   "uk": "відповідальний за"
+  },
+  {
+   "id": "c239",
+   "sentence": "He's addicted ___ his phone.",
+   "options": [
+    "to",
+    "on",
+    "at",
+    "with"
+   ],
+   "answer": "to",
+   "phrase": "addicted to",
+   "uk": "залежний від"
+  },
+  {
+   "id": "c240",
+   "sentence": "She's allergic ___ nuts.",
+   "options": [
+    "to",
+    "on",
+    "of",
+    "at"
+   ],
+   "answer": "to",
+   "phrase": "allergic to",
+   "uk": "мати алергію на"
+  },
+  {
+   "id": "c241",
+   "sentence": "I'm tired ___ your excuses.",
+   "options": [
+    "of",
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "of",
+   "phrase": "tired of",
+   "uk": "втомився від"
+  },
+  {
+   "id": "c242",
+   "sentence": "The town is famous ___ its cheese.",
+   "options": [
+    "for",
+    "of",
+    "by",
+    "with"
+   ],
+   "answer": "for",
+   "phrase": "famous for",
+   "uk": "відомий завдяки"
+  },
+  {
+   "id": "c243",
+   "sentence": "Are you satisfied ___ the service?",
+   "options": [
+    "with",
+    "of",
+    "at",
+    "on"
+   ],
+   "answer": "with",
+   "phrase": "satisfied with",
+   "uk": "задоволений"
+  },
+  {
+   "id": "c245",
+   "sentence": "She's close ___ her brother.",
+   "options": [
+    "to",
+    "at",
+    "for",
+    "by"
+   ],
+   "answer": "to",
+   "phrase": "close to",
+   "uk": "близький до"
+  },
+  {
+   "id": "c246",
+   "sentence": "The shop is full ___ people.",
+   "options": [
+    "of",
+    "with",
+    "by",
+    "in"
+   ],
+   "answer": "of",
+   "phrase": "full of",
+   "uk": "повний"
+  },
+  {
+   "id": "c247",
+   "sentence": "I'm sure ___ it.",
+   "options": [
+    "of",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "of",
+   "phrase": "sure of",
+   "uk": "впевнений у"
+  },
+  {
+   "id": "c248",
+   "sentence": "Don't be so hard ___ yourself.",
+   "options": [
+    "on",
+    "at",
+    "to",
+    "with"
+   ],
+   "answer": "on",
+   "phrase": "hard on",
+   "uk": "суворий до"
+  },
+  {
+   "id": "c249",
+   "sentence": "It's typical ___ him to be late.",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "with"
+   ],
+   "answer": "of",
+   "phrase": "typical of",
+   "uk": "типово для"
+  },
+  {
+   "id": "c250",
+   "sentence": "He ___ a crime and went to prison.",
+   "options": [
+    "committed",
+    "made",
+    "did",
+    "performed"
+   ],
+   "answer": "committed",
+   "phrase": "commit a crime",
+   "uk": "скоїти злочин"
+  },
+  {
+   "id": "c251",
+   "sentence": "What conclusion can we ___ from these results?",
+   "options": [
+    "draw",
+    "make",
+    "pull",
+    "take"
+   ],
+   "answer": "draw",
+   "phrase": "draw a conclusion",
+   "uk": "зробити висновок"
+  },
+  {
+   "id": "c252",
+   "sentence": "Could you ___ my attention to the last paragraph?",
+   "options": [
+    "draw",
+    "pull",
+    "take",
+    "drag"
+   ],
+   "answer": "draw",
+   "phrase": "draw someone's attention to",
+   "uk": "звернути чиюсь увагу на"
+  },
+  {
+   "id": "c253",
+   "sentence": "She ___ a living as a translator.",
+   "options": [
+    "earns",
+    "wins",
+    "gains",
+    "gets"
+   ],
+   "answer": "earns",
+   "phrase": "earn a living",
+   "uk": "заробляти на життя"
+  },
+  {
+   "id": "c254",
+   "sentence": "You'll ___ valuable experience in this job.",
+   "options": [
+    "gain",
+    "win",
+    "earn",
+    "catch"
+   ],
+   "answer": "gain",
+   "phrase": "gain experience",
+   "uk": "набути досвіду"
+  },
+  {
+   "id": "c255",
+   "sentence": "___ in mind that the shop closes at six.",
+   "options": [
+    "Bear",
+    "Carry",
+    "Hold",
+    "Take"
+   ],
+   "answer": "Bear",
+   "phrase": "bear in mind",
+   "uk": "мати на увазі"
+  },
+  {
+   "id": "c256",
+   "sentence": "We need to ___ this problem before it gets worse.",
+   "options": [
+    "address",
+    "direct",
+    "adress",
+    "point"
+   ],
+   "answer": "address",
+   "phrase": "address a problem",
+   "uk": "розв'язувати проблему"
+  },
+  {
+   "id": "c257",
+   "sentence": "The company ___ a survey of its customers.",
+   "options": [
+    "carried out",
+    "made",
+    "took",
+    "gave"
+   ],
+   "answer": "carried out",
+   "phrase": "carry out a survey",
+   "uk": "провести опитування"
+  },
+  {
+   "id": "c258",
+   "sentence": "The new law was ___ by Parliament last year.",
+   "options": [
+    "passed",
+    "given",
+    "put",
+    "taken"
+   ],
+   "answer": "passed",
+   "phrase": "pass a law",
+   "uk": "ухвалити закон"
+  },
+  {
+   "id": "c259",
+   "sentence": "I ___ my application before the deadline.",
+   "options": [
+    "submitted",
+    "subscribed",
+    "surrendered",
+    "admitted"
+   ],
+   "answer": "submitted",
+   "phrase": "submit an application",
+   "uk": "подати заявку"
+  },
+  {
+   "id": "c260",
+   "sentence": "We ___ touch after she moved to Canada.",
+   "options": [
+    "lost",
+    "missed",
+    "dropped",
+    "broke"
+   ],
+   "answer": "lost",
+   "phrase": "lose touch",
+   "uk": "втратити зв'язок"
+  },
+  {
+   "id": "c261",
+   "sentence": "The company will ___ its new phone in May.",
+   "options": [
+    "launch",
+    "throw",
+    "shoot",
+    "lunch"
+   ],
+   "answer": "launch",
+   "phrase": "launch a product",
+   "uk": "запустити продукт"
+  },
+  {
+   "id": "c262",
+   "sentence": "Everyone has the right to ___ their opinion.",
+   "options": [
+    "express",
+    "press",
+    "speak",
+    "tell"
+   ],
+   "answer": "express",
+   "phrase": "express an opinion",
+   "uk": "висловити думку"
+  },
+  {
+   "id": "c263",
+   "sentence": "They ___ an agreement to work together.",
+   "options": [
+    "signed",
+    "wrote",
+    "marked",
+    "drew"
+   ],
+   "answer": "signed",
+   "phrase": "sign an agreement",
+   "uk": "підписати угоду"
+  },
+  {
+   "id": "c264",
+   "sentence": "The government is ___ pressure to lower taxes.",
+   "options": [
+    "under",
+    "in",
+    "on",
+    "below"
+   ],
+   "answer": "under",
+   "phrase": "under pressure",
+   "uk": "під тиском"
+  },
+  {
+   "id": "c265",
+   "sentence": "I'd like to ___ a toast to the bride and groom.",
+   "options": [
+    "propose",
+    "suggest",
+    "offer",
+    "say"
+   ],
+   "answer": "propose",
+   "phrase": "propose a toast",
+   "uk": "виголосити тост"
+  },
+  {
+   "id": "c266",
+   "sentence": "Can you ___ me a hand with these bags?",
+   "options": [
+    "give",
+    "pass",
+    "hold",
+    "take"
+   ],
+   "answer": "give",
+   "phrase": "give someone a hand",
+   "uk": "допомогти"
+  },
+  {
+   "id": "c267",
+   "sentence": "He ___ his mind and decided to stay.",
+   "options": [
+    "changed",
+    "turned",
+    "moved",
+    "switched"
+   ],
+   "answer": "changed",
+   "phrase": "change your mind",
+   "uk": "передумати"
+  },
+  {
+   "id": "c268",
+   "sentence": "Let's ___ aside our differences and work together.",
+   "options": [
+    "put",
+    "take",
+    "give",
+    "keep"
+   ],
+   "answer": "put",
+   "phrase": "put aside differences",
+   "uk": "відкласти розбіжності"
+  },
+  {
+   "id": "c269",
+   "sentence": "She ___ into tears when she heard the news.",
+   "options": [
+    "burst",
+    "fell",
+    "went",
+    "jumped"
+   ],
+   "answer": "burst",
+   "phrase": "burst into tears",
+   "uk": "розплакатися"
+  },
+  {
+   "id": "c270",
+   "sentence": "The audience ___ out laughing.",
+   "options": [
+    "burst",
+    "fell",
+    "went",
+    "jumped"
+   ],
+   "answer": "burst",
+   "phrase": "burst out laughing",
+   "uk": "вибухнути сміхом"
+  },
+  {
+   "id": "c271",
+   "sentence": "It's hard to ___ a balance between work and family.",
+   "options": [
+    "strike",
+    "hit",
+    "beat",
+    "kick"
+   ],
+   "answer": "strike",
+   "phrase": "strike a balance",
+   "uk": "знайти баланс"
+  },
+  {
+   "id": "c272",
+   "sentence": "Sorry, I didn't ___ to hurt you.",
+   "options": [
+    "mean",
+    "think",
+    "wish",
+    "like"
+   ],
+   "answer": "mean",
+   "phrase": "not mean to",
+   "uk": "не хотіти (ненавмисно)"
+  },
+  {
+   "id": "c273",
+   "sentence": "She ___ the piano beautifully.",
+   "options": [
+    "plays",
+    "does",
+    "makes",
+    "holds"
+   ],
+   "answer": "plays",
+   "phrase": "play the piano",
+   "uk": "грати на фортепіано"
+  },
+  {
+   "id": "c274",
+   "sentence": "I always ___ my promises.",
+   "options": [
+    "keep",
+    "hold",
+    "save",
+    "protect"
+   ],
+   "answer": "keep",
+   "phrase": "keep your promises",
+   "uk": "дотримуватися обіцянок"
+  },
+  {
+   "id": "c275",
+   "sentence": "The team ___ the match 3-0.",
+   "options": [
+    "won",
+    "beat",
+    "earned",
+    "gained"
+   ],
+   "answer": "won",
+   "phrase": "win a match",
+   "uk": "виграти матч"
+  },
+  {
+   "id": "c276",
+   "sentence": "They ___ the other team easily.",
+   "options": [
+    "beat",
+    "won",
+    "earned",
+    "gained"
+   ],
+   "answer": "beat",
+   "phrase": "beat a team",
+   "uk": "перемогти команду"
+  },
+  {
+   "id": "c277",
+   "sentence": "I've ___ a lot of money on this car.",
+   "options": [
+    "spent",
+    "paid",
+    "cost",
+    "charged"
+   ],
+   "answer": "spent",
+   "phrase": "spend money on",
+   "uk": "витратити гроші на"
+  },
+  {
+   "id": "c278",
+   "sentence": "Can I ___ you a question?",
+   "options": [
+    "ask",
+    "make",
+    "do",
+    "say"
+   ],
+   "answer": "ask",
+   "phrase": "ask a question",
+   "uk": "поставити запитання"
+  },
+  {
+   "id": "c279",
+   "sentence": "He ___ his way in the forest.",
+   "options": [
+    "lost",
+    "missed",
+    "dropped",
+    "forgot"
+   ],
+   "answer": "lost",
+   "phrase": "lose your way",
+   "uk": "заблукати"
+  },
+  {
+   "id": "c280",
+   "sentence": "She ___ the bus by a minute.",
+   "options": [
+    "missed",
+    "lost",
+    "passed",
+    "skipped"
+   ],
+   "answer": "missed",
+   "phrase": "miss the bus",
+   "uk": "запізнитися на автобус"
+  },
+  {
+   "id": "c281",
+   "sentence": "We ___ a lot in common.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "hold"
+   ],
+   "answer": "have",
+   "phrase": "have a lot in common",
+   "uk": "мати багато спільного"
+  },
+  {
+   "id": "c282",
+   "sentence": "The river ___ its banks after the storm.",
+   "options": [
+    "burst",
+    "split",
+    "crashed",
+    "cracked"
+   ],
+   "answer": "burst",
+   "phrase": "burst its banks",
+   "uk": "вийти з берегів"
+  },
+  {
+   "id": "c283",
+   "sentence": "It ___ me a fortune to repair the car.",
+   "options": [
+    "cost",
+    "paid",
+    "spent",
+    "charged"
+   ],
+   "answer": "cost",
+   "phrase": "cost a fortune",
+   "uk": "коштувати цілі статки"
+  },
+  {
+   "id": "c284",
+   "sentence": "I'll ___ a word with the manager.",
+   "options": [
+    "have",
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "have",
+   "phrase": "have a word with",
+   "uk": "поговорити з"
+  },
+  {
+   "id": "c285",
+   "sentence": "His new film ___ a lot of attention from the press.",
+   "options": [
+    "attracted",
+    "pulled",
+    "called",
+    "took"
+   ],
+   "answer": "attracted",
+   "phrase": "attract attention",
+   "uk": "привертати увагу"
+  },
+  {
+   "id": "c286",
+   "sentence": "We ___ a meal at a lovely restaurant.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have a meal",
+   "uk": "поїсти"
+  },
+  {
+   "id": "c287",
+   "sentence": "Let's ___ a walk along the river.",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "walk"
+   ],
+   "answer": "take",
+   "phrase": "take a walk",
+   "uk": "прогулятися"
+  },
+  {
+   "id": "c288",
+   "sentence": "She's ___ a bath at the moment.",
+   "options": [
+    "having",
+    "making",
+    "doing",
+    "washing"
+   ],
+   "answer": "having",
+   "phrase": "have a bath",
+   "uk": "приймати ванну"
+  },
+  {
+   "id": "c289",
+   "sentence": "The police ___ the rules strictly.",
+   "options": [
+    "enforce",
+    "force",
+    "push",
+    "press"
+   ],
+   "answer": "enforce",
+   "phrase": "enforce the rules",
+   "uk": "забезпечувати виконання правил"
+  },
+  {
+   "id": "c290",
+   "sentence": "I ___ an interest in photography last year.",
+   "options": [
+    "developed",
+    "made",
+    "did",
+    "built"
+   ],
+   "answer": "developed",
+   "phrase": "develop an interest in",
+   "uk": "зацікавитися"
+  },
+  {
+   "id": "c291",
+   "sentence": "He ___ a heart attack at 50.",
+   "options": [
+    "had",
+    "made",
+    "took",
+    "did"
+   ],
+   "answer": "had",
+   "phrase": "have a heart attack",
+   "uk": "перенести інфаркт"
+  },
+  {
+   "id": "c292",
+   "sentence": "It's easy to ___ on weight in winter.",
+   "options": [
+    "put",
+    "take",
+    "get",
+    "make"
+   ],
+   "answer": "put",
+   "phrase": "put on weight",
+   "uk": "набрати вагу"
+  },
+  {
+   "id": "c293",
+   "sentence": "I've ___ up smoking for good.",
+   "options": [
+    "given",
+    "made",
+    "put",
+    "held"
+   ],
+   "answer": "given",
+   "phrase": "give up smoking",
+   "uk": "кинути палити"
+  },
+  {
+   "id": "c294",
+   "sentence": "He ___ a fine for speeding.",
+   "options": [
+    "got",
+    "earned",
+    "won",
+    "made"
+   ],
+   "answer": "got",
+   "phrase": "get a fine",
+   "uk": "отримати штраф"
+  },
+  {
+   "id": "c295",
+   "sentence": "They ___ an offer on the house.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "put"
+   ],
+   "answer": "made",
+   "phrase": "make an offer",
+   "uk": "зробити пропозицію (ціни)"
+  },
+  {
+   "id": "c296",
+   "sentence": "Can you ___ the difference between them?",
+   "options": [
+    "tell",
+    "say",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "phrase": "tell the difference",
+   "uk": "розрізнити"
+  },
+  {
+   "id": "c297",
+   "sentence": "I can't ___ this noise any longer.",
+   "options": [
+    "stand",
+    "hold",
+    "carry",
+    "keep"
+   ],
+   "answer": "stand",
+   "phrase": "can't stand",
+   "uk": "не терпіти"
+  },
+  {
+   "id": "c298",
+   "sentence": "She ___ a lot of responsibility at work.",
+   "options": [
+    "has",
+    "makes",
+    "does",
+    "holds"
+   ],
+   "answer": "has",
+   "phrase": "have responsibility",
+   "uk": "мати відповідальність"
+  },
+  {
+   "id": "c299",
+   "sentence": "They ___ a family and moved to the country.",
+   "options": [
+    "started",
+    "opened",
+    "made",
+    "did"
+   ],
+   "answer": "started",
+   "phrase": "start a family",
+   "uk": "завести сім'ю"
+  },
+  {
+   "id": "c300",
+   "sentence": "He ___ a bad habit of biting his nails.",
+   "options": [
+    "has",
+    "makes",
+    "does",
+    "takes"
+   ],
+   "answer": "has",
+   "phrase": "have a bad habit",
+   "uk": "мати погану звичку"
+  },
+  {
+   "id": "c301",
+   "sentence": "I ___ into an old friend at the station.",
+   "options": [
+    "ran",
+    "came",
+    "went",
+    "got"
+   ],
+   "answer": "ran",
+   "phrase": "run into someone",
+   "uk": "випадково зустріти"
+  },
+  {
+   "id": "c302",
+   "sentence": "She ___ a speech on climate change.",
+   "options": [
+    "delivered",
+    "told",
+    "spoke",
+    "said"
+   ],
+   "answer": "delivered",
+   "phrase": "deliver a speech",
+   "uk": "виголосити промову"
+  },
+  {
+   "id": "c303",
+   "sentence": "We ___ a long conversation about books.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have a conversation",
+   "uk": "розмовляти"
+  },
+  {
+   "id": "c304",
+   "sentence": "The doctor ___ a diagnosis quickly.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "put"
+   ],
+   "answer": "made",
+   "phrase": "make a diagnosis",
+   "uk": "поставити діагноз"
+  },
+  {
+   "id": "c305",
+   "sentence": "She ___ her mistake and apologised.",
+   "options": [
+    "admitted",
+    "allowed",
+    "let",
+    "permitted"
+   ],
+   "answer": "admitted",
+   "phrase": "admit a mistake",
+   "uk": "визнати помилку"
+  },
+  {
+   "id": "c306",
+   "sentence": "I ___ the opportunity to travel.",
+   "options": [
+    "seized",
+    "caught",
+    "held",
+    "kept"
+   ],
+   "answer": "seized",
+   "phrase": "seize the opportunity",
+   "uk": "скористатися нагодою"
+  },
+  {
+   "id": "c307",
+   "sentence": "It ___ a lot of courage to say that.",
+   "options": [
+    "takes",
+    "makes",
+    "does",
+    "has"
+   ],
+   "answer": "takes",
+   "phrase": "take courage",
+   "uk": "вимагати сміливості"
+  },
+  {
+   "id": "c308",
+   "sentence": "It's ___ unlikely that he'll come.",
+   "options": [
+    "highly",
+    "strongly",
+    "heavily",
+    "deeply"
+   ],
+   "answer": "highly",
+   "phrase": "highly unlikely",
+   "uk": "дуже малоймовірно"
+  },
+  {
+   "id": "c309",
+   "sentence": "I'm ___ sorry for what happened.",
+   "options": [
+    "deeply",
+    "highly",
+    "heavily",
+    "widely"
+   ],
+   "answer": "deeply",
+   "phrase": "deeply sorry",
+   "uk": "щиро шкодувати"
+  },
+  {
+   "id": "c310",
+   "sentence": "I'm ___ aware of the problem.",
+   "options": [
+    "fully",
+    "highly",
+    "heavily",
+    "strongly"
+   ],
+   "answer": "fully",
+   "phrase": "fully aware",
+   "uk": "цілком усвідомлювати"
+  },
+  {
+   "id": "c311",
+   "sentence": "It was ___ cold last night.",
+   "options": [
+    "bitterly",
+    "heavily",
+    "highly",
+    "strongly"
+   ],
+   "answer": "bitterly",
+   "phrase": "bitterly cold",
+   "uk": "дуже холодно"
+  },
+  {
+   "id": "c312",
+   "sentence": "The baby is ___ asleep.",
+   "options": [
+    "fast",
+    "quick",
+    "rapid",
+    "hard"
+   ],
+   "answer": "fast",
+   "phrase": "fast asleep",
+   "uk": "міцно спить"
+  },
+  {
+   "id": "c313",
+   "sentence": "I was ___ awake at 3 a.m.",
+   "options": [
+    "wide",
+    "broad",
+    "large",
+    "long"
+   ],
+   "answer": "wide",
+   "phrase": "wide awake",
+   "uk": "зовсім не спати"
+  },
+  {
+   "id": "c314",
+   "sentence": "She's ___ opposed to the plan.",
+   "options": [
+    "strongly",
+    "heavily",
+    "highly",
+    "widely"
+   ],
+   "answer": "strongly",
+   "phrase": "strongly opposed",
+   "uk": "рішуче проти"
+  },
+  {
+   "id": "c315",
+   "sentence": "He's ___ recognised as the best player.",
+   "options": [
+    "widely",
+    "broadly",
+    "largely",
+    "deeply"
+   ],
+   "answer": "widely",
+   "phrase": "widely recognised",
+   "uk": "широко визнаний"
+  },
+  {
+   "id": "c316",
+   "sentence": "I'm ___ disappointed with the result.",
+   "options": [
+    "bitterly",
+    "heavily",
+    "widely",
+    "highly"
+   ],
+   "answer": "bitterly",
+   "phrase": "bitterly disappointed",
+   "uk": "гірко розчарований"
+  },
+  {
+   "id": "c317",
+   "sentence": "The book is ___ recommended.",
+   "options": [
+    "highly",
+    "deeply",
+    "heavily",
+    "bitterly"
+   ],
+   "answer": "highly",
+   "phrase": "highly recommended",
+   "uk": "дуже рекомендований"
+  },
+  {
+   "id": "c318",
+   "sentence": "I ___ believe that everyone deserves a chance.",
+   "options": [
+    "firmly",
+    "hardly",
+    "heavily",
+    "tightly"
+   ],
+   "answer": "firmly",
+   "phrase": "firmly believe",
+   "uk": "твердо вірити"
+  },
+  {
+   "id": "c319",
+   "sentence": "She was ___ injured in the accident.",
+   "options": [
+    "seriously",
+    "highly",
+    "deeply",
+    "heavily"
+   ],
+   "answer": "seriously",
+   "phrase": "seriously injured",
+   "uk": "серйозно поранений"
+  },
+  {
+   "id": "c320",
+   "sentence": "I'm sick and ___ of this.",
+   "options": [
+    "tired",
+    "ill",
+    "sad",
+    "bad"
+   ],
+   "answer": "tired",
+   "phrase": "sick and tired",
+   "uk": "до смерті набридло"
+  },
+  {
+   "id": "c321",
+   "sentence": "It's ___ important to arrive on time.",
+   "options": [
+    "vitally",
+    "heavily",
+    "widely",
+    "deeply"
+   ],
+   "answer": "vitally",
+   "phrase": "vitally important",
+   "uk": "життєво важливо"
+  },
+  {
+   "id": "c322",
+   "sentence": "You're ___ right.",
+   "options": [
+    "absolutely",
+    "highly",
+    "deeply",
+    "strongly"
+   ],
+   "answer": "absolutely",
+   "phrase": "absolutely right",
+   "uk": "абсолютно правий"
+  },
+  {
+   "id": "c323",
+   "sentence": "He's ___ in love with her.",
+   "options": [
+    "madly",
+    "highly",
+    "strongly",
+    "widely"
+   ],
+   "answer": "madly",
+   "phrase": "madly in love",
+   "uk": "шалено закоханий"
+  },
+  {
+   "id": "c324",
+   "sentence": "I'm ___ grateful for your help.",
+   "options": [
+    "extremely",
+    "widely",
+    "heavily",
+    "largely"
+   ],
+   "answer": "extremely",
+   "phrase": "extremely grateful",
+   "uk": "надзвичайно вдячний"
+  },
+  {
+   "id": "c325",
+   "sentence": "The town is ___ populated.",
+   "options": [
+    "densely",
+    "tightly",
+    "closely",
+    "firmly"
+   ],
+   "answer": "densely",
+   "phrase": "densely populated",
+   "uk": "густонаселений"
+  },
+  {
+   "id": "c326",
+   "sentence": "She was ___ dressed for the party.",
+   "options": [
+    "elegantly",
+    "elegant",
+    "elegance",
+    "elegantness"
+   ],
+   "answer": "elegantly",
+   "phrase": "elegantly dressed",
+   "uk": "елегантно вдягнений"
+  },
+  {
+   "id": "c327",
+   "sentence": "Can I give you a ___ of advice?",
+   "options": [
+    "piece",
+    "slice",
+    "bar",
+    "drop"
+   ],
+   "answer": "piece",
+   "phrase": "a piece of advice",
+   "uk": "порада"
+  },
+  {
+   "id": "c328",
+   "sentence": "I'd like a ___ of bread, please.",
+   "options": [
+    "slice",
+    "bar",
+    "drop",
+    "tube"
+   ],
+   "answer": "slice",
+   "phrase": "a slice of bread",
+   "uk": "скибка хліба"
+  },
+  {
+   "id": "c329",
+   "sentence": "She ate a whole ___ of chocolate.",
+   "options": [
+    "bar",
+    "slice",
+    "loaf",
+    "drop"
+   ],
+   "answer": "bar",
+   "phrase": "a bar of chocolate",
+   "uk": "плитка шоколаду"
+  },
+  {
+   "id": "c330",
+   "sentence": "We bought a ___ of bread.",
+   "options": [
+    "loaf",
+    "bar",
+    "tube",
+    "jar"
+   ],
+   "answer": "loaf",
+   "phrase": "a loaf of bread",
+   "uk": "буханка хліба"
+  },
+  {
+   "id": "c331",
+   "sentence": "Pass me a ___ of toothpaste.",
+   "options": [
+    "tube",
+    "bar",
+    "jar",
+    "loaf"
+   ],
+   "answer": "tube",
+   "phrase": "a tube of toothpaste",
+   "uk": "тюбик зубної пасти"
+  },
+  {
+   "id": "c332",
+   "sentence": "There's a ___ of jam in the fridge.",
+   "options": [
+    "jar",
+    "tube",
+    "bar",
+    "loaf"
+   ],
+   "answer": "jar",
+   "phrase": "a jar of jam",
+   "uk": "банка варення"
+  },
+  {
+   "id": "c333",
+   "sentence": "He drank a ___ of milk.",
+   "options": [
+    "glass",
+    "loaf",
+    "bar",
+    "sheet"
+   ],
+   "answer": "glass",
+   "phrase": "a glass of milk",
+   "uk": "склянка молока"
+  },
+  {
+   "id": "c334",
+   "sentence": "I need a ___ of paper.",
+   "options": [
+    "sheet",
+    "slice",
+    "bar",
+    "loaf"
+   ],
+   "answer": "sheet",
+   "phrase": "a sheet of paper",
+   "uk": "аркуш паперу"
+  },
+  {
+   "id": "c335",
+   "sentence": "The audience gave a ___ of applause.",
+   "options": [
+    "round",
+    "circle",
+    "ring",
+    "piece"
+   ],
+   "answer": "round",
+   "phrase": "a round of applause",
+   "uk": "оплески"
+  },
+  {
+   "id": "c336",
+   "sentence": "We saw a ___ of sheep on the hill.",
+   "options": [
+    "flock",
+    "pack",
+    "swarm",
+    "school"
+   ],
+   "answer": "flock",
+   "phrase": "a flock of sheep",
+   "uk": "отара овець"
+  },
+  {
+   "id": "c337",
+   "sentence": "A ___ of wolves attacked the farm.",
+   "options": [
+    "pack",
+    "flock",
+    "swarm",
+    "school"
+   ],
+   "answer": "pack",
+   "phrase": "a pack of wolves",
+   "uk": "зграя вовків"
+  },
+  {
+   "id": "c338",
+   "sentence": "A ___ of bees flew out of the tree.",
+   "options": [
+    "swarm",
+    "pack",
+    "flock",
+    "herd"
+   ],
+   "answer": "swarm",
+   "phrase": "a swarm of bees",
+   "uk": "рій бджіл"
+  },
+  {
+   "id": "c339",
+   "sentence": "She bought a ___ of flowers for her mum.",
+   "options": [
+    "bunch",
+    "pack",
+    "swarm",
+    "herd"
+   ],
+   "answer": "bunch",
+   "phrase": "a bunch of flowers",
+   "uk": "букет квітів"
+  },
+  {
+   "id": "c340",
+   "sentence": "He has a ___ of keys on his belt.",
+   "options": [
+    "bunch",
+    "flock",
+    "swarm",
+    "slice"
+   ],
+   "answer": "bunch",
+   "phrase": "a bunch of keys",
+   "uk": "в'язка ключів"
+  },
+  {
+   "id": "c341",
+   "sentence": "Can you buy a ___ of crisps?",
+   "options": [
+    "packet",
+    "jar",
+    "loaf",
+    "slice"
+   ],
+   "answer": "packet",
+   "phrase": "a packet of crisps",
+   "uk": "пачка чипсів"
+  },
+  {
+   "id": "c342",
+   "sentence": "I've got a ___ of good news!",
+   "options": [
+    "piece",
+    "slice",
+    "sheet",
+    "bar"
+   ],
+   "answer": "piece",
+   "phrase": "a piece of news",
+   "uk": "новина"
+  },
+  {
+   "id": "c343",
+   "sentence": "A ___ of lightning lit up the sky.",
+   "options": [
+    "flash",
+    "piece",
+    "slice",
+    "bar"
+   ],
+   "answer": "flash",
+   "phrase": "a flash of lightning",
+   "uk": "спалах блискавки"
+  },
+  {
+   "id": "c344",
+   "sentence": "She let out a ___ of relief.",
+   "options": [
+    "sigh",
+    "breath",
+    "piece",
+    "drop"
+   ],
+   "answer": "sigh",
+   "phrase": "a sigh of relief",
+   "uk": "зітхання полегшення"
+  },
+  {
+   "id": "c345",
+   "sentence": "There wasn't a ___ of truth in what he said.",
+   "options": [
+    "grain",
+    "slice",
+    "bar",
+    "loaf"
+   ],
+   "answer": "grain",
+   "phrase": "a grain of truth",
+   "uk": "крихта правди"
+  },
+  {
+   "id": "c346",
+   "sentence": "A ___ of cows was standing in the field.",
+   "options": [
+    "herd",
+    "flock",
+    "swarm",
+    "pack"
+   ],
+   "answer": "herd",
+   "phrase": "a herd of cows",
+   "uk": "стадо корів"
+  },
+  {
+   "id": "c347",
+   "sentence": "We saw a ___ of fish near the boat.",
+   "options": [
+    "school",
+    "herd",
+    "flock",
+    "pack"
+   ],
+   "answer": "school",
+   "phrase": "a school of fish",
+   "uk": "косяк риб"
+  },
+  {
+   "id": "c348",
+   "sentence": "He bought a ___ of cards.",
+   "options": [
+    "pack",
+    "flock",
+    "herd",
+    "swarm"
+   ],
+   "answer": "pack",
+   "phrase": "a pack of cards",
+   "uk": "колода карт"
+  },
+  {
+   "id": "c349",
+   "sentence": "I ___ an exam in chemistry tomorrow.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "write"
+   ],
+   "answer": "have",
+   "phrase": "have an exam",
+   "uk": "мати іспит"
+  },
+  {
+   "id": "c350",
+   "sentence": "She ___ a degree in law from Oxford.",
+   "options": [
+    "has",
+    "makes",
+    "does",
+    "takes"
+   ],
+   "answer": "has",
+   "phrase": "have a degree",
+   "uk": "мати диплом"
+  },
+  {
+   "id": "c351",
+   "sentence": "He ___ his homework in ten minutes.",
+   "options": [
+    "did",
+    "made",
+    "wrote",
+    "took"
+   ],
+   "answer": "did",
+   "phrase": "do homework",
+   "uk": "зробити домашнє завдання"
+  },
+  {
+   "id": "c352",
+   "sentence": "The students have to ___ a presentation on Friday.",
+   "options": [
+    "give",
+    "say",
+    "tell",
+    "speak"
+   ],
+   "answer": "give",
+   "phrase": "give a presentation",
+   "uk": "виступити з презентацією"
+  },
+  {
+   "id": "c353",
+   "sentence": "I'm ___ a meeting at the moment — can I call you back?",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "phrase": "in a meeting",
+   "uk": "на нараді"
+  },
+  {
+   "id": "c354",
+   "sentence": "We need to ___ a solution quickly.",
+   "options": [
+    "find",
+    "make",
+    "take",
+    "do"
+   ],
+   "answer": "find",
+   "phrase": "find a solution",
+   "uk": "знайти рішення"
+  },
+  {
+   "id": "c355",
+   "sentence": "Our boss ___ a lot of pressure on us.",
+   "options": [
+    "puts",
+    "makes",
+    "does",
+    "gives"
+   ],
+   "answer": "puts",
+   "phrase": "put pressure on",
+   "uk": "тиснути на"
+  },
+  {
+   "id": "c356",
+   "sentence": "She ___ her job to travel the world.",
+   "options": [
+    "quit",
+    "stopped",
+    "lost",
+    "finished"
+   ],
+   "answer": "quit",
+   "phrase": "quit a job",
+   "uk": "кинути роботу"
+  },
+  {
+   "id": "c357",
+   "sentence": "He was ___ from his job for stealing.",
+   "options": [
+    "fired",
+    "burned",
+    "shot",
+    "thrown"
+   ],
+   "answer": "fired",
+   "phrase": "be fired",
+   "uk": "бути звільненим"
+  },
+  {
+   "id": "c358",
+   "sentence": "She's ___ leave to look after her baby.",
+   "options": [
+    "on maternity",
+    "in maternity",
+    "at maternity",
+    "by maternity"
+   ],
+   "answer": "on maternity",
+   "phrase": "on maternity leave",
+   "uk": "у декретній відпустці"
+  },
+  {
+   "id": "c359",
+   "sentence": "I work ___ a team of five designers.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "phrase": "work in a team",
+   "uk": "працювати в команді"
+  },
+  {
+   "id": "c360",
+   "sentence": "He works ___ a waiter in a café.",
+   "options": [
+    "as",
+    "like",
+    "for",
+    "by"
+   ],
+   "answer": "as",
+   "phrase": "work as",
+   "uk": "працювати ким"
+  },
+  {
+   "id": "c361",
+   "sentence": "She works ___ a big IT company.",
+   "options": [
+    "for",
+    "as",
+    "by",
+    "to"
+   ],
+   "answer": "for",
+   "phrase": "work for",
+   "uk": "працювати на (компанію)"
+  },
+  {
+   "id": "c362",
+   "sentence": "I'm ___ charge of the marketing department.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "under"
+   ],
+   "answer": "in",
+   "phrase": "in charge of",
+   "uk": "відповідати за"
+  },
+  {
+   "id": "c363",
+   "sentence": "Could you ___ this document in English?",
+   "options": [
+    "translate",
+    "transmit",
+    "transfer",
+    "transform"
+   ],
+   "answer": "translate",
+   "phrase": "translate a document",
+   "uk": "перекласти документ"
+  },
+  {
+   "id": "c364",
+   "sentence": "You must ___ the rules.",
+   "options": [
+    "follow",
+    "go",
+    "come",
+    "hold"
+   ],
+   "answer": "follow",
+   "phrase": "follow the rules",
+   "uk": "дотримуватися правил"
+  },
+  {
+   "id": "c365",
+   "sentence": "We ___ a room at a hotel near the sea.",
+   "options": [
+    "booked",
+    "ordered",
+    "bought",
+    "hired"
+   ],
+   "answer": "booked",
+   "phrase": "book a room",
+   "uk": "забронювати номер"
+  },
+  {
+   "id": "c366",
+   "sentence": "Remember to ___ your seatbelt.",
+   "options": [
+    "fasten",
+    "close",
+    "lock",
+    "tie"
+   ],
+   "answer": "fasten",
+   "phrase": "fasten your seatbelt",
+   "uk": "пристебнути пасок безпеки"
+  },
+  {
+   "id": "c367",
+   "sentence": "The plane will ___ off in ten minutes.",
+   "options": [
+    "take",
+    "get",
+    "go",
+    "lift"
+   ],
+   "answer": "take",
+   "phrase": "take off",
+   "uk": "злітати"
+  },
+  {
+   "id": "c368",
+   "sentence": "Our flight was ___ because of the fog.",
+   "options": [
+    "delayed",
+    "waited",
+    "stayed",
+    "kept"
+   ],
+   "answer": "delayed",
+   "phrase": "a delayed flight",
+   "uk": "затриманий рейс"
+  },
+  {
+   "id": "c369",
+   "sentence": "We ___ the night in a small hotel.",
+   "options": [
+    "spent",
+    "took",
+    "made",
+    "did"
+   ],
+   "answer": "spent",
+   "phrase": "spend the night",
+   "uk": "переночувати"
+  },
+  {
+   "id": "c370",
+   "sentence": "I ___ my luggage at the airport.",
+   "options": [
+    "checked in",
+    "checked on",
+    "checked up",
+    "checked at"
+   ],
+   "answer": "checked in",
+   "phrase": "check in luggage",
+   "uk": "здати багаж"
+  },
+  {
+   "id": "c371",
+   "sentence": "We went ___ a cruise around the Greek islands.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "phrase": "go on a cruise",
+   "uk": "вирушити в круїз"
+  },
+  {
+   "id": "c372",
+   "sentence": "They ___ camping every summer.",
+   "options": [
+    "go",
+    "make",
+    "do",
+    "have"
+   ],
+   "answer": "go",
+   "phrase": "go camping",
+   "uk": "ходити в похід (з наметами)"
+  },
+  {
+   "id": "c373",
+   "sentence": "Let's ___ sightseeing tomorrow.",
+   "options": [
+    "go",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "go",
+   "phrase": "go sightseeing",
+   "uk": "оглядати пам'ятки"
+  },
+  {
+   "id": "c374",
+   "sentence": "It's easy to get ___ in this city.",
+   "options": [
+    "around",
+    "over",
+    "through",
+    "across"
+   ],
+   "answer": "around",
+   "phrase": "get around",
+   "uk": "пересуватися"
+  },
+  {
+   "id": "c375",
+   "sentence": "We ___ a car at the airport.",
+   "options": [
+    "hired",
+    "lent",
+    "borrowed",
+    "owed"
+   ],
+   "answer": "hired",
+   "phrase": "hire a car",
+   "uk": "орендувати машину"
+  },
+  {
+   "id": "c376",
+   "sentence": "The train ___ at 7:15.",
+   "options": [
+    "departs",
+    "goes out",
+    "takes off",
+    "moves out"
+   ],
+   "answer": "departs",
+   "phrase": "the train departs",
+   "uk": "потяг відправляється"
+  },
+  {
+   "id": "c377",
+   "sentence": "I always suffer from jet ___ after long flights.",
+   "options": [
+    "lag",
+    "leg",
+    "log",
+    "lack"
+   ],
+   "answer": "lag",
+   "phrase": "jet lag",
+   "uk": "розлад через зміну часових поясів"
+  },
+  {
+   "id": "c378",
+   "sentence": "Keep your ___ pass with you at all times.",
+   "options": [
+    "boarding",
+    "board",
+    "boarded",
+    "aboard"
+   ],
+   "answer": "boarding",
+   "phrase": "boarding pass",
+   "uk": "посадковий талон"
+  },
+  {
+   "id": "c379",
+   "sentence": "We stayed at a hotel with a sea ___.",
+   "options": [
+    "view",
+    "look",
+    "sight",
+    "vision"
+   ],
+   "answer": "view",
+   "phrase": "a sea view",
+   "uk": "вид на море"
+  },
+  {
+   "id": "c380",
+   "sentence": "I ___ my ankle playing tennis.",
+   "options": [
+    "twisted",
+    "bent",
+    "folded",
+    "curved"
+   ],
+   "answer": "twisted",
+   "phrase": "twist your ankle",
+   "uk": "підвернути ногу"
+  },
+  {
+   "id": "c381",
+   "sentence": "He ___ his leg in a skiing accident.",
+   "options": [
+    "broke",
+    "cracked",
+    "split",
+    "tore"
+   ],
+   "answer": "broke",
+   "phrase": "break a leg",
+   "uk": "зламати ногу"
+  },
+  {
+   "id": "c382",
+   "sentence": "You should ___ a doctor about that cough.",
+   "options": [
+    "see",
+    "meet",
+    "look",
+    "watch"
+   ],
+   "answer": "see",
+   "phrase": "see a doctor",
+   "uk": "звернутися до лікаря"
+  },
+  {
+   "id": "c383",
+   "sentence": "I've ___ a temperature since yesterday.",
+   "options": [
+    "had",
+    "made",
+    "taken",
+    "caught"
+   ],
+   "answer": "had",
+   "phrase": "have a temperature",
+   "uk": "мати температуру"
+  },
+  {
+   "id": "c384",
+   "sentence": "Let me ___ your temperature.",
+   "options": [
+    "take",
+    "make",
+    "have",
+    "do"
+   ],
+   "answer": "take",
+   "phrase": "take someone's temperature",
+   "uk": "поміряти температуру"
+  },
+  {
+   "id": "c385",
+   "sentence": "The doctor ___ me some antibiotics.",
+   "options": [
+    "prescribed",
+    "described",
+    "subscribed",
+    "proscribed"
+   ],
+   "answer": "prescribed",
+   "phrase": "prescribe medicine",
+   "uk": "виписати ліки"
+  },
+  {
+   "id": "c386",
+   "sentence": "She's ___ a strict diet.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "under"
+   ],
+   "answer": "on",
+   "phrase": "on a strict diet",
+   "uk": "на суворій дієті"
+  },
+  {
+   "id": "c387",
+   "sentence": "He was ___ to hospital after the accident.",
+   "options": [
+    "taken",
+    "led",
+    "put",
+    "held"
+   ],
+   "answer": "taken",
+   "phrase": "be taken to hospital",
+   "uk": "бути доставленим до лікарні"
+  },
+  {
+   "id": "c388",
+   "sentence": "I ___ a bad night and feel exhausted.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have a bad night",
+   "uk": "погано спати"
+  },
+  {
+   "id": "c389",
+   "sentence": "Smoking can ___ serious health problems.",
+   "options": [
+    "cause",
+    "make",
+    "do",
+    "give"
+   ],
+   "answer": "cause",
+   "phrase": "cause problems",
+   "uk": "спричиняти проблеми"
+  },
+  {
+   "id": "c390",
+   "sentence": "Try to ___ a healthy lifestyle.",
+   "options": [
+    "lead",
+    "make",
+    "do",
+    "go"
+   ],
+   "answer": "lead",
+   "phrase": "lead a healthy lifestyle",
+   "uk": "вести здоровий спосіб життя"
+  },
+  {
+   "id": "c391",
+   "sentence": "I need to ___ fit before the summer.",
+   "options": [
+    "get",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "get",
+   "phrase": "get fit",
+   "uk": "прийти у форму"
+  },
+  {
+   "id": "c392",
+   "sentence": "Can I ___ by card?",
+   "options": [
+    "pay",
+    "buy",
+    "spend",
+    "cost"
+   ],
+   "answer": "pay",
+   "phrase": "pay by card",
+   "uk": "платити карткою"
+  },
+  {
+   "id": "c393",
+   "sentence": "I paid ___ cash.",
+   "options": [
+    "in",
+    "by",
+    "on",
+    "at"
+   ],
+   "answer": "in",
+   "phrase": "pay in cash",
+   "uk": "платити готівкою"
+  },
+  {
+   "id": "c394",
+   "sentence": "I'm trying to ___ money for a new car.",
+   "options": [
+    "save",
+    "keep",
+    "spare",
+    "hold"
+   ],
+   "answer": "save",
+   "phrase": "save money",
+   "uk": "відкладати гроші"
+  },
+  {
+   "id": "c395",
+   "sentence": "He ___ money from his parents to buy a flat.",
+   "options": [
+    "borrowed",
+    "lent",
+    "owed",
+    "rented"
+   ],
+   "answer": "borrowed",
+   "phrase": "borrow money",
+   "uk": "позичити гроші (у когось)"
+  },
+  {
+   "id": "c396",
+   "sentence": "The bank ___ him the money.",
+   "options": [
+    "lent",
+    "borrowed",
+    "owed",
+    "rented"
+   ],
+   "answer": "lent",
+   "phrase": "lend money",
+   "uk": "позичити гроші (комусь)"
+  },
+  {
+   "id": "c397",
+   "sentence": "They're ___ a sale this weekend.",
+   "options": [
+    "having",
+    "making",
+    "doing",
+    "taking"
+   ],
+   "answer": "having",
+   "phrase": "have a sale",
+   "uk": "проводити розпродаж"
+  },
+  {
+   "id": "c398",
+   "sentence": "Prices have ___ sharply this year.",
+   "options": [
+    "risen",
+    "raised",
+    "arisen",
+    "rose"
+   ],
+   "answer": "risen",
+   "phrase": "prices rise",
+   "uk": "ціни зростають"
+  },
+  {
+   "id": "c399",
+   "sentence": "The shop ___ its prices before Christmas.",
+   "options": [
+    "raised",
+    "rose",
+    "arose",
+    "grew"
+   ],
+   "answer": "raised",
+   "phrase": "raise prices",
+   "uk": "підвищити ціни"
+  },
+  {
+   "id": "c400",
+   "sentence": "It's ___ value for money.",
+   "options": [
+    "good",
+    "big",
+    "high",
+    "strong"
+   ],
+   "answer": "good",
+   "phrase": "good value for money",
+   "uk": "вигідно за свою ціну"
+  },
+  {
+   "id": "c401",
+   "sentence": "The tickets are ___ sale online.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "phrase": "on sale online",
+   "uk": "у продажу онлайн"
+  },
+  {
+   "id": "c402",
+   "sentence": "I can't ___ to go on holiday this year.",
+   "options": [
+    "afford",
+    "allow",
+    "offer",
+    "effort"
+   ],
+   "answer": "afford",
+   "phrase": "can't afford",
+   "uk": "не могти дозволити собі"
+  },
+  {
+   "id": "c403",
+   "sentence": "She ___ a lot of money on clothes.",
+   "options": [
+    "spends",
+    "pays",
+    "costs",
+    "charges"
+   ],
+   "answer": "spends",
+   "phrase": "spend money (clothes)",
+   "uk": "витрачати гроші на одяг"
+  },
+  {
+   "id": "c404",
+   "sentence": "I ___ asleep during the film.",
+   "options": [
+    "fell",
+    "went",
+    "got",
+    "became"
+   ],
+   "answer": "fell",
+   "phrase": "fall asleep",
+   "uk": "заснути"
+  },
+  {
+   "id": "c405",
+   "sentence": "She ___ in love with a French artist.",
+   "options": [
+    "fell",
+    "went",
+    "got",
+    "came"
+   ],
+   "answer": "fell",
+   "phrase": "fall in love",
+   "uk": "закохатися"
+  },
+  {
+   "id": "c406",
+   "sentence": "He ___ ill after eating the fish.",
+   "options": [
+    "fell",
+    "went",
+    "came",
+    "made"
+   ],
+   "answer": "fell",
+   "phrase": "fall ill",
+   "uk": "захворіти"
+  },
+  {
+   "id": "c407",
+   "sentence": "The milk has ___ sour.",
+   "options": [
+    "gone",
+    "fallen",
+    "made",
+    "come"
+   ],
+   "answer": "gone",
+   "phrase": "go sour",
+   "uk": "скиснути"
+  },
+  {
+   "id": "c408",
+   "sentence": "My grandfather is ___ deaf.",
+   "options": [
+    "going",
+    "falling",
+    "coming",
+    "making"
+   ],
+   "answer": "going",
+   "phrase": "go deaf",
+   "uk": "глухнути"
+  },
+  {
+   "id": "c409",
+   "sentence": "Everything ___ wrong on our holiday.",
+   "options": [
+    "went",
+    "got",
+    "became",
+    "fell"
+   ],
+   "answer": "went",
+   "phrase": "go wrong",
+   "uk": "піти не так"
+  },
+  {
+   "id": "c410",
+   "sentence": "Her dream ___ true.",
+   "options": [
+    "came",
+    "went",
+    "got",
+    "became"
+   ],
+   "answer": "came",
+   "phrase": "come true",
+   "uk": "здійснитися"
+  },
+  {
+   "id": "c411",
+   "sentence": "The door ___ open and a man walked in.",
+   "options": [
+    "flew",
+    "jumped",
+    "ran",
+    "went"
+   ],
+   "answer": "flew",
+   "phrase": "fly open",
+   "uk": "розчахнутися"
+  },
+  {
+   "id": "c412",
+   "sentence": "Please ___ the door behind you.",
+   "options": [
+    "shut",
+    "cover",
+    "stop",
+    "end"
+   ],
+   "answer": "shut",
+   "phrase": "shut the door",
+   "uk": "зачинити двері"
+  },
+  {
+   "id": "c413",
+   "sentence": "I ___ my keys at home.",
+   "options": [
+    "left",
+    "forgot",
+    "let",
+    "missed"
+   ],
+   "answer": "left",
+   "phrase": "leave keys",
+   "uk": "залишити ключі"
+  },
+  {
+   "id": "c414",
+   "sentence": "Could you ___ the lights on?",
+   "options": [
+    "turn",
+    "make",
+    "do",
+    "open"
+   ],
+   "answer": "turn",
+   "phrase": "turn the lights on",
+   "uk": "увімкнути світло"
+  },
+  {
+   "id": "c415",
+   "sentence": "Can you ___ the TV down? It's too loud.",
+   "options": [
+    "turn",
+    "make",
+    "put",
+    "get"
+   ],
+   "answer": "turn",
+   "phrase": "turn down the TV",
+   "uk": "зробити тихіше"
+  },
+  {
+   "id": "c416",
+   "sentence": "I ___ the dishwasher every evening.",
+   "options": [
+    "load",
+    "charge",
+    "feed",
+    "put"
+   ],
+   "answer": "load",
+   "phrase": "load the dishwasher",
+   "uk": "завантажувати посудомийку"
+  },
+  {
+   "id": "c417",
+   "sentence": "My phone needs ___.",
+   "options": [
+    "charging",
+    "loading",
+    "filling",
+    "feeding"
+   ],
+   "answer": "charging",
+   "phrase": "charge a phone",
+   "uk": "заряджати телефон"
+  },
+  {
+   "id": "c418",
+   "sentence": "Don't forget to ___ the plants.",
+   "options": [
+    "water",
+    "wet",
+    "pour",
+    "drink"
+   ],
+   "answer": "water",
+   "phrase": "water the plants",
+   "uk": "полити рослини"
+  },
+  {
+   "id": "c419",
+   "sentence": "Can you ___ the dog for a walk?",
+   "options": [
+    "take",
+    "make",
+    "carry",
+    "lead"
+   ],
+   "answer": "take",
+   "phrase": "take the dog for a walk",
+   "uk": "вигуляти собаку"
+  },
+  {
+   "id": "c420",
+   "sentence": "I ___ my teeth twice a day.",
+   "options": [
+    "brush",
+    "wash",
+    "rub",
+    "sweep"
+   ],
+   "answer": "brush",
+   "phrase": "brush your teeth",
+   "uk": "чистити зуби"
+  },
+  {
+   "id": "c421",
+   "sentence": "She ___ her hair every morning.",
+   "options": [
+    "washes",
+    "cleans",
+    "bathes",
+    "showers"
+   ],
+   "answer": "washes",
+   "phrase": "wash your hair",
+   "uk": "мити голову"
+  },
+  {
+   "id": "c422",
+   "sentence": "He ___ his own clothes.",
+   "options": [
+    "irons",
+    "pressures",
+    "flats",
+    "smooths"
+   ],
+   "answer": "irons",
+   "phrase": "iron clothes",
+   "uk": "прасувати одяг"
+  },
+  {
+   "id": "c423",
+   "sentence": "I ___ sorry for him.",
+   "options": [
+    "feel",
+    "make",
+    "do",
+    "have"
+   ],
+   "answer": "feel",
+   "phrase": "feel sorry for",
+   "uk": "співчувати"
+  },
+  {
+   "id": "c424",
+   "sentence": "She ___ a sigh and closed her eyes.",
+   "options": [
+    "gave",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "gave",
+   "phrase": "give a sigh",
+   "uk": "зітхнути"
+  },
+  {
+   "id": "c425",
+   "sentence": "He ___ his head and said nothing.",
+   "options": [
+    "shook",
+    "moved",
+    "turned",
+    "swung"
+   ],
+   "answer": "shook",
+   "phrase": "shake your head",
+   "uk": "похитати головою"
+  },
+  {
+   "id": "c426",
+   "sentence": "She ___ her shoulders.",
+   "options": [
+    "shrugged",
+    "moved",
+    "rose",
+    "pulled"
+   ],
+   "answer": "shrugged",
+   "phrase": "shrug your shoulders",
+   "uk": "знизати плечима"
+  },
+  {
+   "id": "c427",
+   "sentence": "Don't ___ your nose!",
+   "options": [
+    "pick",
+    "take",
+    "dig",
+    "pull"
+   ],
+   "answer": "pick",
+   "phrase": "pick your nose",
+   "uk": "колупатися в носі"
+  },
+  {
+   "id": "c428",
+   "sentence": "The joke ___ everyone laugh.",
+   "options": [
+    "made",
+    "did",
+    "got",
+    "let"
+   ],
+   "answer": "made",
+   "phrase": "make someone laugh",
+   "uk": "розсмішити"
+  },
+  {
+   "id": "c429",
+   "sentence": "She ___ a good impression at the interview.",
+   "options": [
+    "made",
+    "did",
+    "took",
+    "put"
+   ],
+   "answer": "made",
+   "phrase": "make a good impression",
+   "uk": "справити гарне враження"
+  },
+  {
+   "id": "c430",
+   "sentence": "Don't ___ attention to what he says.",
+   "options": [
+    "pay",
+    "give",
+    "make",
+    "put"
+   ],
+   "answer": "pay",
+   "phrase": "pay no attention",
+   "uk": "не звертати уваги"
+  },
+  {
+   "id": "c431",
+   "sentence": "You ___ me a lot of trouble.",
+   "options": [
+    "caused",
+    "made",
+    "did",
+    "put"
+   ],
+   "answer": "caused",
+   "phrase": "cause trouble",
+   "uk": "завдати клопоту"
+  },
+  {
+   "id": "c432",
+   "sentence": "Try to ___ your emotions under control.",
+   "options": [
+    "keep",
+    "save",
+    "stay",
+    "put"
+   ],
+   "answer": "keep",
+   "phrase": "keep emotions under control",
+   "uk": "тримати емоції під контролем"
+  },
+  {
+   "id": "c433",
+   "sentence": "They ___ a fight over nothing.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have a fight",
+   "uk": "побитися, посваритися"
+  },
+  {
+   "id": "c434",
+   "sentence": "I'm going to ___ a complaint to the manager.",
+   "options": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": "make",
+   "phrase": "make a complaint (to)",
+   "uk": "подати скаргу"
+  },
+  {
+   "id": "c435",
+   "sentence": "We ___ time playing cards.",
+   "options": [
+    "passed",
+    "made",
+    "did",
+    "held"
+   ],
+   "answer": "passed",
+   "phrase": "pass time",
+   "uk": "проводити час"
+  },
+  {
+   "id": "c436",
+   "sentence": "Take your ___ — there's no hurry.",
+   "options": [
+    "time",
+    "hour",
+    "moment",
+    "minute"
+   ],
+   "answer": "time",
+   "phrase": "take your time",
+   "uk": "не поспішати"
+  },
+  {
+   "id": "c437",
+   "sentence": "I'll be there ___ no time.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "phrase": "in no time",
+   "uk": "дуже швидко"
+  },
+  {
+   "id": "c438",
+   "sentence": "We arrived just ___ time for the film.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "phrase": "in time for",
+   "uk": "вчасно (завчасно) для"
+  },
+  {
+   "id": "c439",
+   "sentence": "I'll call you ___ a moment.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "phrase": "in a moment",
+   "uk": "за хвилинку"
+  },
+  {
+   "id": "c440",
+   "sentence": "___ the time being, let's stay here.",
+   "options": [
+    "For",
+    "In",
+    "On",
+    "At"
+   ],
+   "answer": "For",
+   "phrase": "for the time being",
+   "uk": "поки що"
+  },
+  {
+   "id": "c441",
+   "sentence": "He visits us ___ time to time.",
+   "options": [
+    "from",
+    "at",
+    "in",
+    "by"
+   ],
+   "answer": "from",
+   "phrase": "from time to time",
+   "uk": "час від часу"
+  },
+  {
+   "id": "c442",
+   "sentence": "It's a ___ of time — he won't change.",
+   "options": [
+    "waste",
+    "lose",
+    "spend",
+    "miss"
+   ],
+   "answer": "waste",
+   "phrase": "a waste of time",
+   "uk": "марна трата часу"
+  },
+  {
+   "id": "c443",
+   "sentence": "I haven't seen her ___ ages.",
+   "options": [
+    "for",
+    "since",
+    "during",
+    "from"
+   ],
+   "answer": "for",
+   "phrase": "for ages",
+   "uk": "цілу вічність"
+  },
+  {
+   "id": "c444",
+   "sentence": "The show starts ___ midnight.",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "answer": "at",
+   "phrase": "at midnight",
+   "uk": "опівночі"
+  },
+  {
+   "id": "c445",
+   "sentence": "It's raining cats and ___!",
+   "options": [
+    "dogs",
+    "mice",
+    "birds",
+    "cows"
+   ],
+   "answer": "dogs",
+   "phrase": "raining cats and dogs",
+   "uk": "ллє як із відра"
+  },
+  {
+   "id": "c446",
+   "sentence": "Don't worry — it's a piece of ___.",
+   "options": [
+    "cake",
+    "bread",
+    "pie",
+    "meat"
+   ],
+   "answer": "cake",
+   "phrase": "a piece of cake",
+   "uk": "простіше простого"
+  },
+  {
+   "id": "c447",
+   "sentence": "I'm feeling a bit under the ___ today.",
+   "options": [
+    "weather",
+    "rain",
+    "sky",
+    "clouds"
+   ],
+   "answer": "weather",
+   "phrase": "under the weather",
+   "uk": "не дуже добре почуватися"
+  },
+  {
+   "id": "c448",
+   "sentence": "Let's call it a ___ and go home.",
+   "options": [
+    "day",
+    "time",
+    "stop",
+    "week"
+   ],
+   "answer": "day",
+   "phrase": "call it a day",
+   "uk": "на сьогодні досить"
+  },
+  {
+   "id": "c449",
+   "sentence": "I'll keep my fingers ___ for you.",
+   "options": [
+    "crossed",
+    "closed",
+    "folded",
+    "tied"
+   ],
+   "answer": "crossed",
+   "phrase": "keep your fingers crossed",
+   "uk": "тримати кулаки"
+  },
+  {
+   "id": "c450",
+   "sentence": "He let the cat out of the ___ — now everyone knows.",
+   "options": [
+    "bag",
+    "box",
+    "house",
+    "room"
+   ],
+   "answer": "bag",
+   "phrase": "let the cat out of the bag",
+   "uk": "проговоритися"
+  },
+  {
+   "id": "c451",
+   "sentence": "Once in a blue ___, we eat out.",
+   "options": [
+    "moon",
+    "sky",
+    "sun",
+    "star"
+   ],
+   "answer": "moon",
+   "phrase": "once in a blue moon",
+   "uk": "дуже рідко"
+  },
+  {
+   "id": "c452",
+   "sentence": "That costs an arm and a ___.",
+   "options": [
+    "leg",
+    "hand",
+    "foot",
+    "head"
+   ],
+   "answer": "leg",
+   "phrase": "cost an arm and a leg",
+   "uk": "коштувати шалених грошей"
+  },
+  {
+   "id": "c453",
+   "sentence": "You hit the ___ on the head.",
+   "options": [
+    "nail",
+    "hammer",
+    "pin",
+    "point"
+   ],
+   "answer": "nail",
+   "phrase": "hit the nail on the head",
+   "uk": "влучити в точку"
+  },
+  {
+   "id": "c454",
+   "sentence": "Let's not beat around the ___.",
+   "options": [
+    "bush",
+    "tree",
+    "house",
+    "garden"
+   ],
+   "answer": "bush",
+   "phrase": "beat around the bush",
+   "uk": "ходити манівцями"
+  },
+  {
+   "id": "c455",
+   "sentence": "I'm all ___ — tell me everything.",
+   "options": [
+    "ears",
+    "eyes",
+    "hands",
+    "mouth"
+   ],
+   "answer": "ears",
+   "phrase": "all ears",
+   "uk": "уважно слухаю"
+  },
+  {
+   "id": "c456",
+   "sentence": "We're in the same ___.",
+   "options": [
+    "boat",
+    "ship",
+    "car",
+    "house"
+   ],
+   "answer": "boat",
+   "phrase": "in the same boat",
+   "uk": "в однаковому становищі"
+  },
+  {
+   "id": "c457",
+   "sentence": "It's not my cup of ___.",
+   "options": [
+    "tea",
+    "coffee",
+    "milk",
+    "water"
+   ],
+   "answer": "tea",
+   "phrase": "not my cup of tea",
+   "uk": "не до вподоби"
+  },
+  {
+   "id": "c458",
+   "sentence": "Better late than ___.",
+   "options": [
+    "never",
+    "ever",
+    "nothing",
+    "soon"
+   ],
+   "answer": "never",
+   "phrase": "better late than never",
+   "uk": "краще пізно, ніж ніколи"
+  },
+  {
+   "id": "c459",
+   "sentence": "He's a pain in the ___.",
+   "options": [
+    "neck",
+    "head",
+    "back",
+    "leg"
+   ],
+   "answer": "neck",
+   "phrase": "a pain in the neck",
+   "uk": "нестерпна людина"
+  },
+  {
+   "id": "c460",
+   "sentence": "She has a heart of ___.",
+   "options": [
+    "gold",
+    "silver",
+    "stone",
+    "iron"
+   ],
+   "answer": "gold",
+   "phrase": "a heart of gold",
+   "uk": "золоте серце"
+  },
+  {
+   "id": "c461",
+   "sentence": "Don't cry over spilt ___.",
+   "options": [
+    "milk",
+    "water",
+    "tea",
+    "juice"
+   ],
+   "answer": "milk",
+   "phrase": "don't cry over spilt milk",
+   "uk": "що з воза впало, те пропало"
+  },
+  {
+   "id": "c462",
+   "sentence": "I got cold ___ and didn't jump.",
+   "options": [
+    "feet",
+    "hands",
+    "legs",
+    "toes"
+   ],
+   "answer": "feet",
+   "phrase": "get cold feet",
+   "uk": "злякатися в останню мить"
+  },
+  {
+   "id": "c463",
+   "sentence": "Keep an ___ out for the bus.",
+   "options": [
+    "eye",
+    "ear",
+    "hand",
+    "look"
+   ],
+   "answer": "eye",
+   "phrase": "keep an eye out for",
+   "uk": "видивлятися"
+  },
+  {
+   "id": "c464",
+   "sentence": "He's the black ___ of the family.",
+   "options": [
+    "sheep",
+    "cat",
+    "dog",
+    "horse"
+   ],
+   "answer": "sheep",
+   "phrase": "the black sheep",
+   "uk": "біла ворона (паршива вівця)"
+  },
+  {
+   "id": "c465",
+   "sentence": "Actions speak louder than ___.",
+   "options": [
+    "words",
+    "voices",
+    "sounds",
+    "deeds"
+   ],
+   "answer": "words",
+   "phrase": "actions speak louder than words",
+   "uk": "судять за вчинками, а не словами"
+  },
+  {
+   "id": "c466",
+   "sentence": "It's on the tip of my ___.",
+   "options": [
+    "tongue",
+    "nose",
+    "finger",
+    "lip"
+   ],
+   "answer": "tongue",
+   "phrase": "on the tip of my tongue",
+   "uk": "крутиться на язиці"
+  },
+  {
+   "id": "c467",
+   "sentence": "That rings a ___ — I've heard the name before.",
+   "options": [
+    "bell",
+    "phone",
+    "alarm",
+    "clock"
+   ],
+   "answer": "bell",
+   "phrase": "ring a bell",
+   "uk": "нагадувати щось знайоме"
+  },
+  {
+   "id": "c468",
+   "sentence": "Let's ___ the ice with a game.",
+   "options": [
+    "break",
+    "crack",
+    "melt",
+    "cut"
+   ],
+   "answer": "break",
+   "phrase": "break the ice",
+   "uk": "розтопити лід (у спілкуванні)"
+  },
+  {
+   "id": "c469",
+   "sentence": "Can you keep it under your ___?",
+   "options": [
+    "hat",
+    "cap",
+    "coat",
+    "bed"
+   ],
+   "answer": "hat",
+   "phrase": "keep it under your hat",
+   "uk": "тримати в секреті"
+  },
+  {
+   "id": "c470",
+   "sentence": "I'm over the ___ about my new job!",
+   "options": [
+    "moon",
+    "sun",
+    "sky",
+    "stars"
+   ],
+   "answer": "moon",
+   "phrase": "over the moon",
+   "uk": "на сьомому небі"
+  },
+  {
+   "id": "c471",
+   "sentence": "She's as busy as a ___.",
+   "options": [
+    "bee",
+    "bird",
+    "mouse",
+    "dog"
+   ],
+   "answer": "bee",
+   "phrase": "as busy as a bee",
+   "uk": "працьовита як бджілка"
+  },
+  {
+   "id": "c472",
+   "sentence": "You can't have your ___ and eat it.",
+   "options": [
+    "cake",
+    "bread",
+    "pie",
+    "sweet"
+   ],
+   "answer": "cake",
+   "phrase": "have your cake and eat it",
+   "uk": "і вовки ситі, і кози цілі"
+  },
+  {
+   "id": "c473",
+   "sentence": "Time ___ when you're having fun.",
+   "options": [
+    "flies",
+    "runs",
+    "walks",
+    "swims"
+   ],
+   "answer": "flies",
+   "phrase": "time flies",
+   "uk": "час летить"
+  },
+  {
+   "id": "c474",
+   "sentence": "She ___ a lot of weight after the illness.",
+   "options": [
+    "lost",
+    "dropped",
+    "missed",
+    "fell"
+   ],
+   "answer": "lost",
+   "phrase": "lose weight (illness)",
+   "uk": "сильно схуднути"
+  },
+  {
+   "id": "c475",
+   "sentence": "He's always ___ jokes about his boss.",
+   "options": [
+    "making",
+    "doing",
+    "saying",
+    "playing"
+   ],
+   "answer": "making",
+   "phrase": "make jokes",
+   "uk": "жартувати"
+  },
+  {
+   "id": "c476",
+   "sentence": "Don't ___ a joke on me!",
+   "options": [
+    "play",
+    "make",
+    "do",
+    "put"
+   ],
+   "answer": "play",
+   "phrase": "play a joke on",
+   "uk": "розіграти когось"
+  },
+  {
+   "id": "c477",
+   "sentence": "I'd like to ___ you to my parents.",
+   "options": [
+    "introduce",
+    "present",
+    "represent",
+    "acquaint"
+   ],
+   "answer": "introduce",
+   "phrase": "introduce someone to",
+   "uk": "познайомити з"
+  },
+  {
+   "id": "c478",
+   "sentence": "Could you ___ the salt, please?",
+   "options": [
+    "pass",
+    "send",
+    "throw",
+    "put"
+   ],
+   "answer": "pass",
+   "phrase": "pass the salt",
+   "uk": "передати сіль"
+  },
+  {
+   "id": "c479",
+   "sentence": "He ___ an oath to tell the truth.",
+   "options": [
+    "took",
+    "made",
+    "gave",
+    "did"
+   ],
+   "answer": "took",
+   "phrase": "take an oath",
+   "uk": "скласти присягу"
+  },
+  {
+   "id": "c480",
+   "sentence": "The fire ___ out in the kitchen.",
+   "options": [
+    "broke",
+    "burst",
+    "fell",
+    "came"
+   ],
+   "answer": "broke",
+   "phrase": "a fire breaks out",
+   "uk": "спалахнула пожежа"
+  },
+  {
+   "id": "c481",
+   "sentence": "I ___ a strange noise outside.",
+   "options": [
+    "heard",
+    "listened",
+    "sounded",
+    "hearing"
+   ],
+   "answer": "heard",
+   "phrase": "hear a noise",
+   "uk": "почути шум"
+  },
+  {
+   "id": "c482",
+   "sentence": "She ___ a glimpse of the famous actor.",
+   "options": [
+    "caught",
+    "took",
+    "made",
+    "did"
+   ],
+   "answer": "caught",
+   "phrase": "catch a glimpse",
+   "uk": "мигцем побачити"
+  },
+  {
+   "id": "c483",
+   "sentence": "He ___ fire to the old papers.",
+   "options": [
+    "set",
+    "put",
+    "made",
+    "lit"
+   ],
+   "answer": "set",
+   "phrase": "set fire to",
+   "uk": "підпалити"
+  },
+  {
+   "id": "c484",
+   "sentence": "The company ___ bankrupt last year.",
+   "options": [
+    "went",
+    "made",
+    "got",
+    "fell"
+   ],
+   "answer": "went",
+   "phrase": "go bankrupt",
+   "uk": "збанкрутувати"
+  },
+  {
+   "id": "c485",
+   "sentence": "I ___ a nap after lunch.",
+   "options": [
+    "took",
+    "made",
+    "did",
+    "slept"
+   ],
+   "answer": "took",
+   "phrase": "take a nap",
+   "uk": "подрімати"
+  },
+  {
+   "id": "c486",
+   "sentence": "Let's ___ a picnic in the park.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "have",
+   "phrase": "have a picnic",
+   "uk": "влаштувати пікнік"
+  },
+  {
+   "id": "c487",
+   "sentence": "It's your turn to ___ the dishes.",
+   "options": [
+    "do",
+    "make",
+    "take",
+    "put"
+   ],
+   "answer": "do",
+   "phrase": "do the dishes",
+   "uk": "мити посуд"
+  },
+  {
+   "id": "c488",
+   "sentence": "He ___ a very good salary.",
+   "options": [
+    "earns",
+    "wins",
+    "gains",
+    "deserves"
+   ],
+   "answer": "earns",
+   "phrase": "earn a salary",
+   "uk": "отримувати зарплату"
+  },
+  {
+   "id": "c489",
+   "sentence": "She ___ the lottery and bought a house.",
+   "options": [
+    "won",
+    "earned",
+    "gained",
+    "beat"
+   ],
+   "answer": "won",
+   "phrase": "win the lottery",
+   "uk": "виграти в лотерею"
+  },
+  {
+   "id": "c490",
+   "sentence": "They ___ a new school in our town.",
+   "options": [
+    "built",
+    "made",
+    "did",
+    "set"
+   ],
+   "answer": "built",
+   "phrase": "build a school",
+   "uk": "побудувати школу"
+  },
+  {
+   "id": "c491",
+   "sentence": "We ___ a lot of fun at the beach.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have fun",
+   "uk": "добре розважитися"
+  },
+  {
+   "id": "c492",
+   "sentence": "Let me ___ a photo of the view.",
+   "options": [
+    "take",
+    "make",
+    "do",
+    "catch"
+   ],
+   "answer": "take",
+   "phrase": "take a photo (view)",
+   "uk": "сфотографувати вид"
+  },
+  {
+   "id": "c493",
+   "sentence": "He ___ his driving licence last year.",
+   "options": [
+    "got",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "got",
+   "phrase": "get a driving licence",
+   "uk": "отримати водійські права"
+  },
+  {
+   "id": "c494",
+   "sentence": "I ___ an email to the manager.",
+   "options": [
+    "sent",
+    "posted",
+    "put",
+    "threw"
+   ],
+   "answer": "sent",
+   "phrase": "send an email",
+   "uk": "надіслати лист"
+  },
+  {
+   "id": "c495",
+   "sentence": "They ___ the room blue.",
+   "options": [
+    "painted",
+    "drew",
+    "dyed",
+    "wrote"
+   ],
+   "answer": "painted",
+   "phrase": "paint a room",
+   "uk": "пофарбувати кімнату"
+  },
+  {
+   "id": "c496",
+   "sentence": "She ___ the phone and called the police.",
+   "options": [
+    "picked up",
+    "took off",
+    "lifted off",
+    "raised on"
+   ],
+   "answer": "picked up",
+   "phrase": "pick up the phone",
+   "uk": "взяти слухавку"
+  },
+  {
+   "id": "c497",
+   "sentence": "The storm ___ a lot of trees.",
+   "options": [
+    "knocked down",
+    "knocked out",
+    "knocked off",
+    "knocked in"
+   ],
+   "answer": "knocked down",
+   "phrase": "knock down trees",
+   "uk": "повалити дерева"
+  },
+  {
+   "id": "c498",
+   "sentence": "Please ___ the form in capital letters.",
+   "options": [
+    "fill in",
+    "fill on",
+    "fill at",
+    "fill to"
+   ],
+   "answer": "fill in",
+   "phrase": "fill in a form",
+   "uk": "заповнити бланк"
+  },
+  {
+   "id": "c499",
+   "sentence": "He ___ the offer because the pay was too low.",
+   "options": [
+    "turned down",
+    "turned off",
+    "turned over",
+    "turned in"
+   ],
+   "answer": "turned down",
+   "phrase": "turn down an offer",
+   "uk": "відхилити пропозицію"
+  },
+  {
+   "id": "c500",
+   "sentence": "We ___ a lot of snow this winter.",
+   "options": [
+    "had",
+    "made",
+    "did",
+    "took"
+   ],
+   "answer": "had",
+   "phrase": "have snow",
+   "uk": "мати сніг (про погоду)"
+  },
+  {
+   "id": "c501",
+   "sentence": "I don't ___ any sense of direction.",
+   "options": [
+    "have",
+    "make",
+    "do",
+    "take"
+   ],
+   "answer": "have",
+   "phrase": "have a sense of direction",
+   "uk": "добре орієнтуватися"
+  }
+ ]
+}

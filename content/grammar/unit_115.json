@@ -1,0 +1,229 @@
+{
+  "unit": 115,
+  "title": "unless, as long as, provided",
+  "version": 2,
+  "theory": [
+    {
+      "title": "unless = except if",
+      "body": "The club is for members only. You can't go in *unless* you are a member.\nThis means: You can't go in except if you are a member. / You can go in only if you are a member.\n*unless = except if*\nSome more examples:\nI'll see you tomorrow unless I have to work late. (= except if I have to work late)\nThere are no buses to the beach. Unless you have a car, it's difficult to get there.\nA: Shall I tell Lisa what happened? B: Not unless she asks you. (= tell her only if she asks you)\nBen hates to complain. He wouldn't complain about something unless it was really bad.\nWe can take a taxi to the restaurant – unless you'd prefer to walk.\nInstead of unless it is often possible to say *if … not*:\nUnless we leave now, we'll be late. / If we don't leave now, we'll …",
+      "title_uk": "unless = якщо не",
+      "body_uk": "The club is for members only. You can't go in *unless* you are a member.\nТобто: не можна увійти, якщо ти не член клубу / можна лише, якщо ти член.\n*unless = якщо не, хіба що*\nЩе приклади:\nI'll see you tomorrow unless I have to work late. (= якщо не доведеться працювати допізна)\nThere are no buses to the beach. Unless you have a car, it's difficult to get there.\nA: Shall I tell Lisa what happened? B: Not unless she asks you. (= лише якщо спитає)\nBen hates to complain. He wouldn't complain about something unless it was really bad.\nWe can take a taxi to the restaurant – unless you'd prefer to walk.\nЗамість unless часто можна сказати *if … not*:\nUnless we leave now, we'll be late. / If we don't leave now, we'll …"
+    },
+    {
+      "title": "as long as / so long as / provided / providing",
+      "body": "You can say *as long as* or *so long as* (= if, on condition that):\nYou can borrow my car as long as / so long as you promise not to drive too fast. (= This is a condition.)\nYou can also say *provided (that)* or *providing (that)*:\nTravelling by car is convenient provided (that) / providing (that) you have somewhere to park.\nProvided (that) / Providing (that) the room is clean, I don't mind which hotel we stay at.",
+      "title_uk": "as long as / so long as / provided / providing",
+      "body_uk": "*as long as* або *so long as* = за умови, що:\nYou can borrow my car as long as / so long as you promise not to drive too fast. (= це умова)\nТакож *provided (that)* або *providing (that)*:\nTravelling by car is convenient provided (that) / providing (that) you have somewhere to park.\nProvided (that) / Providing (that) the room is clean, I don't mind which hotel we stay at."
+    },
+    {
+      "title": "No will after unless / as long as / provided",
+      "body": "When we are talking about the future, we do *not* use will after unless / as long as / so long as / provided / providing. We use a *present* tense (see Unit 25):\nI'm not going out unless it stops raining. (not unless it will stop)\nProviding the weather is good, we're going to have a picnic tomorrow. (not providing the weather will be good)\n\nSee also: if — Units 25, 38–40.",
+      "title_uk": "Без will після unless / as long as / provided",
+      "body_uk": "Говорячи про майбутнє, після unless / as long as / so long as / provided / providing will *не* вживаємо — лише *теперішній* час (юніт 25):\nI'm not going out unless it stops raining. (не unless it will stop)\nProviding the weather is good, we're going to have a picnic tomorrow. (не providing the weather will be good)\n\nДив. також: if — юніти 25, 38–40."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*unless = except if / if … not*\nI'll go unless it rains. = I'll go if it doesn't rain.\nDon't call me unless it's urgent. (= only call if it's urgent)\nunless is already negative: ✗ unless it doesn't rain\n\n*as long as / so long as / provided (that) / providing (that) = only if, on condition that*\nYou can borrow my car as long as you drive carefully.\nI'll lend you the money provided (that) you pay it back.\n\n*Present for the future after all of them (no will)*\nUnless you hurry, you'll be late. (not unless you will hurry)",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*unless = якщо не*\nI'll go unless it rains. = I'll go if it doesn't rain.\nDon't call me unless it's urgent. (= дзвони лише, якщо терміново)\nunless уже заперечне: ✗ unless it doesn't rain\n\n*as long as / so long as / provided (that) / providing (that) = лише якщо, за умови, що*\nYou can borrow my car as long as you drive carefully.\nI'll lend you the money provided (that) you pay it back.\n\n*Після всіх них — теперішній час для майбутнього (без will)*\nUnless you hurry, you'll be late. (не unless you will hurry)"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ I'll come unless I'm not busy. → ✓ I'll come unless I'm busy.\n✗ Unless you will study, you'll fail. → ✓ Unless you study, you'll fail.\n✗ You can go provided you will be back by 10. → ✓ … provided you're back by 10.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ I'll come unless I'm not busy. → ✓ I'll come unless I'm busy.\n✗ Unless you will study, you'll fail. → ✓ Unless you study, you'll fail.\n✗ You can go provided you will be back by 10. → ✓ … provided you're back by 10."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "115.1.2",
+      "type": "transform",
+      "prompt": "Write a new sentence with the same meaning. Use unless.\n\nListen carefully, or you won't know what to do.\nYou won't know what to do …",
+      "prompt_uk": "Напишіть нове речення з тим самим значенням. Вживайте unless.\n\nСлухай уважно, інакше не знатимеш, що робити.\nYou won't know what to do …",
+      "answers": [
+        "You won't know what to do unless you listen carefully."
+      ]
+    },
+    {
+      "ref": "115.1.3",
+      "type": "transform",
+      "prompt": "Write a new sentence with the same meaning. Use unless.\n\nShe must apologise to me, or I'll never speak to her again.",
+      "prompt_uk": "Напишіть нове речення з тим самим значенням. Вживайте unless.\n\nВона мусить вибачитися, інакше я ніколи більше з нею не говоритиму.",
+      "answers": [
+        "I'll never speak to her again unless she apologises.",
+        "I'll never speak to her again unless she apologises to me.",
+        "Unless she apologises to me, I'll never speak to her again.",
+        "Unless she apologises, I'll never speak to her again."
+      ]
+    },
+    {
+      "ref": "115.1.4",
+      "type": "transform",
+      "prompt": "Write a new sentence with the same meaning. Use unless.\n\nYou have to speak very slowly, or he won't understand you.",
+      "prompt_uk": "Напишіть нове речення з тим самим значенням. Вживайте unless.\n\nТреба говорити дуже повільно, інакше він тебе не зрозуміє.",
+      "answers": [
+        "He won't understand you unless you speak very slowly.",
+        "Unless you speak very slowly, he won't understand you."
+      ]
+    },
+    {
+      "ref": "115.1.5",
+      "type": "transform",
+      "prompt": "Write a new sentence with the same meaning. Use unless.\n\nBusiness must improve soon, or the company will have to close.",
+      "prompt_uk": "Напишіть нове речення з тим самим значенням. Вживайте unless.\n\nСправи мають скоро покращитися, інакше компанія закриється.",
+      "answers": [
+        "The company will have to close unless business improves soon.",
+        "Unless business improves soon, the company will have to close."
+      ]
+    },
+    {
+      "ref": "115.1.6",
+      "type": "transform",
+      "prompt": "Write a new sentence with the same meaning. Use unless.\n\nWe need to do something soon, or the problem will get worse.",
+      "prompt_uk": "Напишіть нове речення з тим самим значенням. Вживайте unless.\n\nТреба щось робити, інакше проблема загостриться.",
+      "answers": [
+        "The problem will get worse unless we do something soon.",
+        "Unless we do something soon, the problem will get worse."
+      ]
+    },
+    {
+      "ref": "115.2.2",
+      "type": "transform",
+      "prompt": "Write a sentence with unless.\n\nI don't want to go to the party alone. I'm going only if you go too.\nI'm not going …",
+      "prompt_uk": "Напишіть речення з unless.\n\nЯ не хочу йти на вечірку сам. Піду, лише якщо й ти підеш.\nI'm not going …",
+      "answers": [
+        "I'm not going unless you go too.",
+        "I'm not going to the party unless you go too.",
+        "I'm not going unless you're going too."
+      ]
+    },
+    {
+      "ref": "115.2.3",
+      "type": "transform",
+      "prompt": "Write a sentence with unless.\n\nDon't worry about the dog. It will chase you only if you move suddenly.\nThe dog …",
+      "prompt_uk": "Напишіть речення з unless.\n\nНе бійся собаки. Він погониться за тобою, лише якщо різко рухнешся.\nThe dog …",
+      "answers": [
+        "The dog won't chase you unless you move suddenly.",
+        "The dog will not chase you unless you move suddenly."
+      ]
+    },
+    {
+      "ref": "115.2.4",
+      "type": "transform",
+      "prompt": "Write a sentence with unless.\n\nBen isn't very talkative. He'll speak to you only if you ask him something.\nBen …",
+      "prompt_uk": "Напишіть речення з unless.\n\nБен не балакучий. Він заговорить із тобою, лише якщо ти щось спитаєш.\nBen …",
+      "answers": [
+        "Ben won't speak to you unless you ask him something."
+      ]
+    },
+    {
+      "ref": "115.2.5",
+      "type": "transform",
+      "prompt": "Write a sentence with unless.\n\nToday is a public holiday. The doctor will see you only if it's an emergency.\nThe doctor …",
+      "prompt_uk": "Напишіть речення з unless.\n\nСьогодні святковий день. Лікар прийме лише в невідкладному випадку.\nThe doctor …",
+      "answers": [
+        "The doctor won't see you unless it's an emergency.",
+        "The doctor will not see you unless it's an emergency."
+      ]
+    },
+    {
+      "ref": "115.3.2",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nWe're going to the beach tomorrow ___ the weather is bad.",
+      "prompt_uk": "Який варіант правильний?\n\nЗавтра ми йдемо на пляж, ___ погода буде погана.",
+      "options": [
+        "unless",
+        "providing"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "115.3.3",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nWe're going to the beach tomorrow ___ the weather is good.",
+      "prompt_uk": "Який варіант правильний?\n\nЗавтра ми йдемо на пляж, ___ погода буде гарна.",
+      "options": [
+        "unless",
+        "providing"
+      ],
+      "correct_index": 1
+    },
+    {
+      "ref": "115.3.4",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nI don't mind if you come home late ___ you come in quietly.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ не проти, щоб ти приходив пізно, ___ заходиш тихо.",
+      "options": [
+        "unless",
+        "as long as"
+      ],
+      "correct_index": 1
+    },
+    {
+      "ref": "115.3.5",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nI'm going now ___ you want me to stay.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ вже йду, ___ ти хочеш, щоб я лишився.",
+      "options": [
+        "unless",
+        "provided"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "115.3.6",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nI don't watch TV ___ I have nothing else to do.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ не дивлюся телевізор, ___ мені нема чого робити.",
+      "options": [
+        "unless",
+        "as long as"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "115.3.7",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nChildren are allowed to use the swimming pool ___ they are with an adult.",
+      "prompt_uk": "Який варіант правильний?\n\nДітям можна користуватися басейном, ___ вони з дорослим.",
+      "options": [
+        "unless",
+        "provided"
+      ],
+      "correct_index": 1
+    },
+    {
+      "ref": "115.3.8",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\n___ they are with an adult, children are not allowed to use the swimming pool.",
+      "prompt_uk": "Який варіант правильний?\n\n___ діти з дорослим, їм не можна користуватися басейном.",
+      "options": [
+        "Unless",
+        "Provided"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "115.3.9",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nWe can sit here in the corner ___ you'd rather sit by the window.",
+      "prompt_uk": "Який варіант правильний?\n\nМожемо сісти тут у кутку, ___ ти волієш біля вікна.",
+      "options": [
+        "unless",
+        "as long as"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "115.3.10",
+      "type": "multiple_choice",
+      "prompt": "Which is correct?\n\nA: Our holiday cost a lot of money.\nB: Did it? Well, that doesn't matter ___ you enjoyed yourselves.",
+      "prompt_uk": "Який варіант правильний?\n\nA: Наша відпустка коштувала купу грошей.\nB: Справді? Ну, це неважливо, ___ вам сподобалося.",
+      "options": [
+        "unless",
+        "as long as"
+      ],
+      "correct_index": 1
+    }
+  ]
+}

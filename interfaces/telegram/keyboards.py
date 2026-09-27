@@ -22,9 +22,9 @@ def flashcard_keyboard(index: int, revealed: bool) -> types.InlineKeyboardMarkup
 
 
 def options_keyboard(prefix: str, index: int, options: list[str]) -> types.InlineKeyboardMarkup:
-    """Generic multiple-choice keyboard shared by vocab MC, grammar MC and
-    the game's quick round. `prefix` picks which handler module's callback
-    routing catches the tap, e.g. "v:mc", "g:mc", "gm:qr"."""
+    """Generic multiple-choice keyboard shared by vocab MC and the game's
+    quick round. `prefix` picks which handler module's callback routing
+    catches the tap, e.g. "v:mc", "gm:qr"."""
     markup = types.InlineKeyboardMarkup()
     for i, option in enumerate(options):
         markup.add(types.InlineKeyboardButton(option, callback_data=f"{prefix}:{index}:{i}"))
@@ -40,4 +40,56 @@ def single_button(text: str, callback_data: str) -> types.InlineKeyboardMarkup:
 def buttons_row(buttons: list[tuple[str, str]]) -> types.InlineKeyboardMarkup:
     markup = types.InlineKeyboardMarkup()
     markup.add(*[types.InlineKeyboardButton(text, callback_data=data) for text, data in buttons])
+    return markup
+
+
+def cards_keyboard(word_id: int, revealed: bool, show_audio: bool) -> types.InlineKeyboardMarkup:
+    """`show_audio` reflects whether English text is currently on screen:
+    before reveal only in the en_uk direction (English is the front side),
+    after reveal always (both sides are shown)."""
+    markup = types.InlineKeyboardMarkup()
+    if not revealed:
+        if show_audio:
+            markup.add(types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:cards:say:{word_id}"))
+        markup.add(types.InlineKeyboardButton("Показати", callback_data=f"v:cards:show:{word_id}"))
+    else:
+        if show_audio:
+            markup.add(types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:cards:say:{word_id}"))
+        markup.row(
+            types.InlineKeyboardButton("✅ Вивчив", callback_data=f"v:cards:know:{word_id}"),
+            types.InlineKeyboardButton("🔁 Ще ні", callback_data=f"v:cards:again:{word_id}"),
+        )
+    return markup
+
+
+def cards_round_summary_keyboard(has_remaining: bool) -> types.InlineKeyboardMarkup:
+    buttons = [("Завершити", "v:cards:done")]
+    if has_remaining:
+        buttons.insert(0, ("Ще коло", "v:cards:round"))
+    return buttons_row(buttons)
+
+
+def fill_blank_keyboard(
+    word_id: int, sentence_id: int, options: list[str] | None, show_translation: bool
+) -> types.InlineKeyboardMarkup:
+    """Buttons under a fill-the-blank sentence (SPEC.md 6.2 #4): the whole
+    sentence's translation (until it has been shown), the answer options in
+    the `choice` variant, "не знаю". Options are referred to by position.
+    No "finish" button on every sentence (too easy to hit by accident): the
+    run ends by itself with a summary; the bottom menu is the way out."""
+    markup = types.InlineKeyboardMarkup()
+    if show_translation:
+        markup.add(types.InlineKeyboardButton("🇺🇦 Переклад речення", callback_data=f"v:fb:tr:{sentence_id}"))
+    for i, option in enumerate(options or []):
+        markup.add(types.InlineKeyboardButton(option, callback_data=f"v:fb:pick:{word_id}:{i}"))
+    markup.add(types.InlineKeyboardButton("🤷 Не знаю", callback_data=f"v:fb:skip:{word_id}"))
+    return markup
+
+
+def add_word_suggestions_keyboard(words: list[str]) -> types.InlineKeyboardMarkup:
+    """"Можливо, ви мали на увазі" in the add-word mode; a suggestion is
+    referred to by position (a phrase could overflow callback_data)."""
+    markup = types.InlineKeyboardMarkup()
+    for i, word in enumerate(words):
+        markup.add(types.InlineKeyboardButton(word, callback_data=f"v:add:pick:{i}"))
     return markup

@@ -8,9 +8,9 @@ import config
 from core.common.ai.provider import LLMProvider
 from core.common.models import User
 from core.common.storage.db import Database
-from core.game.repository import GameRepository
 from core.grammar.repository import GrammarRepository
 from core.notifications.repository import NotificationRepository
+from core.practice.repository import PracticeRepository
 from core.vocab.repository import VocabRepository
 
 logger = logging.getLogger(__name__)
@@ -25,7 +25,7 @@ class BotContext:
         db: Database,
         vocab_repo: VocabRepository,
         grammar_repo: GrammarRepository,
-        game_repo: GameRepository,
+        practice_repo: PracticeRepository,
         notif_repo: NotificationRepository,
     ):
         self.bot = bot
@@ -34,7 +34,7 @@ class BotContext:
         self.db = db
         self.vocab_repo = vocab_repo
         self.grammar_repo = grammar_repo
-        self.game_repo = game_repo
+        self.practice_repo = practice_repo
         self.notif_repo = notif_repo
 
 

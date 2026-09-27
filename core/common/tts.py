@@ -12,12 +12,13 @@ from gtts import gTTS
 logger = logging.getLogger(__name__)
 
 
-def synthesize_speech(text: str, lang: str = "en") -> bytes | None:
+def synthesize_speech(text: str, lang: str = "en", slow: bool = False) -> bytes | None:
     """Returns MP3 bytes, or None if generation fails (network error etc.)
-    so callers can show a friendly message instead of crashing."""
+    so callers can show a friendly message instead of crashing. `slow`: the
+    slowed-down reading (dictation's "🐢 Повільніше")."""
     try:
         buffer = io.BytesIO()
-        gTTS(text=text, lang=lang).write_to_fp(buffer)
+        gTTS(text=text, lang=lang, slow=slow).write_to_fp(buffer)
         return buffer.getvalue()
     except Exception:
         logger.exception("TTS generation failed for text=%r", text)

@@ -1,8 +1,10 @@
+import sqlite3
 from datetime import date, datetime
 
+from core.common.storage.db import Database
 from core.vocab.models import STATUS_LEARNING
 from core.vocab.repository import VocabRepository
-from core.vocab.session import build_session_word_pools, get_or_create_today_session
+from core.vocab.session import build_daily_pack, get_or_create_active_pack, get_or_create_today_session
 
 
 def test_word_exists_is_case_insensitive(db):
@@ -22,44 +24,81 @@ def test_get_words_by_ids_preserves_requested_order(db):
     assert [w.english for w in result] == ["c", "a", "b"]
 
 
-def test_session_pools_bootstrap_from_new_words_on_day_one(db):
+def test_daily_pack_is_ten_new_plus_ten_random_learned(db):
+    repo = VocabRepository(db)
+    words = [repo.add_word(1, f"word{i}", f"tr{i}") for i in range(40)]
+    learned_ids = {w.id for w in words[20:35]}
+    for wid in learned_ids:
+        repo.set_learned(wid, True)
+
+    new_pool, learned_pool = build_daily_pack(repo, 1)
+
+    assert [w.id for w in new_pool] == [w.id for w in words[:10]]
+    assert len(learned_pool) == 10
+    assert {w.id for w in learned_pool} <= learned_ids
+
+
+def test_daily_pack_without_learned_words_is_only_new_ones(db):
     repo = VocabRepository(db)
     for i in range(20):
         repo.add_word(1, f"word{i}", f"tr{i}")
-    new_pool, review_pool = build_session_word_pools(repo, 1, date(2026, 1, 1))
-    assert len(review_pool) == 10
+    new_pool, learned_pool = build_daily_pack(repo, 1)
     assert len(new_pool) == 10
-    assert set(w.id for w in new_pool).isdisjoint(w.id for w in review_pool)
+    assert learned_pool == []
 
 
-def test_session_pools_small_vocab_borrows_everything_into_review(db):
+def test_daily_pack_keeps_unlearned_words_until_marked_learned(db):
     repo = VocabRepository(db)
-    for i in range(6):
-        repo.add_word(1, f"word{i}", f"tr{i}")
-    new_pool, review_pool = build_session_word_pools(repo, 1, date(2026, 1, 1))
-    assert len(review_pool) == 6
-    assert len(new_pool) == 0
+    words = [repo.add_word(1, f"word{i}", f"tr{i}") for i in range(25)]
+
+    first, _ = build_daily_pack(repo, 1)
+    second, _ = build_daily_pack(repo, 1)
+    assert [w.id for w in first] == [w.id for w in second]
+
+    repo.set_learned(first[0].id, True)
+    third, learned = build_daily_pack(repo, 1)
+    assert first[0].id not in {w.id for w in third}
+    assert third[-1].id == words[10].id  # the freed slot is filled by the next new word
+    assert [w.id for w in learned] == [first[0].id]
 
 
-def test_session_pools_prioritize_due_words_by_ease_factor(db):
+def test_set_learned_can_be_undone_and_is_counted(db):
     repo = VocabRepository(db)
-    words = [repo.add_word(1, f"word{i}", f"tr{i}") for i in range(20)]
-    today = date(2026, 1, 10)
-    for w in words[:5]:
-        repo.update_srs_fields(
-            w.id,
-            interval=1,
-            ease_factor=1.3,
-            repetitions=1,
-            due_date=today,
-            status=STATUS_LEARNING,
-            last_reviewed_at=datetime(2026, 1, 9),
-        )
-    new_pool, review_pool = build_session_word_pools(repo, 1, today)
-    review_ids = {w.id for w in review_pool}
-    assert all(w.id in review_ids for w in words[:5])
-    assert len(review_pool) == 10
-    assert len(new_pool) == 10
+    w = repo.add_word(1, "a", "a")
+    assert not w.is_learned
+    repo.set_learned(w.id, True)
+    assert repo.get_word(w.id).is_learned
+    assert repo.count_learned(1) == 1
+    repo.set_learned(w.id, False)
+    assert not repo.get_word(w.id).is_learned
+    assert repo.count_learned(1) == 0
+
+
+def test_init_schema_adds_learned_at_to_a_pre_existing_words_table(tmp_path):
+    path = str(tmp_path / "legacy.db")
+    conn = sqlite3.connect(path)
+    conn.executescript(
+        "CREATE TABLE users (id INTEGER PRIMARY KEY, telegram_id INTEGER UNIQUE NOT NULL, "
+        "created_at DATETIME DEFAULT CURRENT_TIMESTAMP);"
+        "CREATE TABLE words (id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, english TEXT NOT NULL, "
+        "translation TEXT NOT NULL, example TEXT, status TEXT NOT NULL DEFAULT 'new', "
+        "interval INTEGER NOT NULL DEFAULT 0, ease_factor REAL NOT NULL DEFAULT 2.5, "
+        "repetitions INTEGER NOT NULL DEFAULT 0, due_date DATE, last_reviewed_at DATETIME, "
+        "created_at DATETIME DEFAULT CURRENT_TIMESTAMP);"
+        "INSERT INTO users (id, telegram_id) VALUES (1, 1);"
+        "INSERT INTO words (user_id, english, translation) VALUES (1, 'old', 'старе');"
+    )
+    conn.commit()
+    conn.close()
+
+    database = Database(path)
+    database.init_schema()
+    database.init_schema()  # idempotent
+
+    repo = VocabRepository(database)
+    word = repo.get_unlearned_words(1, limit=5)[0]
+    assert word.english == "old"
+    assert not word.is_learned
 
 
 def test_get_or_create_today_session_is_idempotent(db):
@@ -98,6 +137,61 @@ def test_count_due(db):
     )
     assert repo.count_due(1, date(2026, 1, 1)) == 1
     assert repo.count_due(1, date(2026, 1, 5)) == 2
+
+
+# ----------------------------------------------------------------------
+# word packs + shared progress (SPEC.md 6.1)
+# ----------------------------------------------------------------------
+
+
+def test_get_or_create_active_pack_is_idempotent_and_not_date_keyed(db):
+    repo = VocabRepository(db)
+    for i in range(12):
+        repo.add_word(1, f"w{i}", f"t{i}")
+    p1 = get_or_create_active_pack(repo, 1)
+    p2 = get_or_create_active_pack(repo, 1)
+    assert p1.id == p2.id
+    assert len(p1.word_ids) == 10  # NEW_WORDS_PER_DAY cap; no learned words yet to add
+
+
+def test_mark_words_learned_stamps_the_whole_list_at_once(db):
+    repo = VocabRepository(db)
+    words = [repo.add_word(1, f"w{i}", f"t{i}") for i in range(4)]
+    assert not any(w.is_learned for w in words)
+
+    repo.mark_words_learned([w.id for w in words[:3]])
+
+    refreshed = [repo.get_word(w.id) for w in words]
+    assert [w.is_learned for w in refreshed] == [True, True, True, False]
+
+
+def test_mark_words_learned_with_an_empty_list_is_a_no_op(db):
+    repo = VocabRepository(db)
+    repo.mark_words_learned([])  # must not raise
+
+
+def test_complete_pack_makes_get_or_create_active_pack_return_a_new_one(db):
+    repo = VocabRepository(db)
+    for i in range(5):
+        repo.add_word(1, f"w{i}", f"t{i}")
+    old_pack = get_or_create_active_pack(repo, 1)
+
+    repo.complete_pack(old_pack.id, datetime(2026, 1, 1))
+
+    assert repo.get_pack(old_pack.id).status == "completed"
+    new_pack = get_or_create_active_pack(repo, 1)
+    assert new_pack.id != old_pack.id
+    assert new_pack.status == "active"
+
+
+def test_get_active_pack_ignores_completed_packs(db):
+    repo = VocabRepository(db)
+    for i in range(3):
+        repo.add_word(1, f"w{i}", f"t{i}")
+    pack = get_or_create_active_pack(repo, 1)
+    repo.complete_pack(pack.id, datetime(2026, 1, 1))
+
+    assert repo.get_active_pack(1) is None
 
 
 def test_current_streak_days(db):

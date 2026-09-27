@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "take it easy",
+   "sentences": [
+    {
+     "en": "___, you've been working too hard.",
+     "answer": "Take it easy",
+     "uk": "Не перенапружуйся, ти забагато працюєш."
+    },
+    {
+     "en": "The doctor told me to ___ for a week.",
+     "answer": "take it easy",
+     "uk": "Лікар сказав мені тиждень відпочивати."
+    },
+    {
+     "en": "___! There's no need to shout.",
+     "answer": "Take it easy",
+     "uk": "Спокійно! Не треба кричати."
+    }
+   ]
+  },
+  {
+   "english": "take a photo",
+   "sentences": [
+    {
+     "en": "Can you ___ of us?",
+     "answer": "take a photo",
+     "uk": "Можете нас сфотографувати?"
+    },
+    {
+     "en": "I ___ of the sunset.",
+     "answer": "took a photo",
+     "uk": "Я сфотографував захід сонця."
+    },
+    {
+     "en": "You can't ___ in the museum.",
+     "answer": "take a photo",
+     "uk": "У музеї не можна фотографувати."
+    }
+   ]
+  },
+  {
+   "english": "take responsibility",
+   "sentences": [
+    {
+     "en": "You must ___ for your actions.",
+     "answer": "take responsibility",
+     "uk": "Ти мусиш відповідати за свої вчинки."
+    },
+    {
+     "en": "Nobody wanted to ___ for the mistake.",
+     "answer": "take responsibility",
+     "uk": "Ніхто не хотів брати відповідальність за помилку."
+    },
+    {
+     "en": "She ___ for the whole project.",
+     "answer": "took responsibility",
+     "uk": "Вона взяла на себе відповідальність за весь проєкт."
+    }
+   ]
+  },
+  {
+   "english": "take into account",
+   "sentences": [
+    {
+     "en": "You should ___ the cost of travel.",
+     "answer": "take into account",
+     "uk": "Тобі варто врахувати вартість дороги."
+    },
+    {
+     "en": "We'll ___ your experience.",
+     "answer": "take into account",
+     "uk": "Ми візьмемо до уваги ваш досвід."
+    },
+    {
+     "en": "They didn't ___ the weather.",
+     "answer": "take into account",
+     "uk": "Вони не врахували погоду."
+    }
+   ]
+  },
+  {
+   "english": "take for granted",
+   "sentences": [
+    {
+     "en": "Don't ___ your parents.",
+     "answer": "take for granted",
+     "uk": "Не сприймай батьків як належне."
+    },
+    {
+     "en": "We often ___ clean water.",
+     "answer": "take for granted",
+     "uk": "Ми часто сприймаємо чисту воду як належне."
+    },
+    {
+     "en": "He ___ that I would help.",
+     "answer": "took it for granted",
+     "uk": "Він вважав само собою зрозумілим, що я допоможу."
+    }
+   ]
+  },
+  {
+   "english": "have fun",
+   "sentences": [
+    {
+     "en": "___ at the party!",
+     "answer": "Have fun",
+     "uk": "Гарно тобі розважитися на вечірці!"
+    },
+    {
+     "en": "We ___ at the beach.",
+     "answer": "had fun",
+     "uk": "Ми чудово розважилися на пляжі."
+    },
+    {
+     "en": "I hope you ___ on your trip.",
+     "answer": "have fun",
+     "uk": "Сподіваюся, ти гарно розважишся в поїздці."
+    }
+   ]
+  },
+  {
+   "english": "have a look",
+   "sentences": [
+    {
+     "en": "Can I ___ at your photos?",
+     "answer": "have a look",
+     "uk": "Можна подивитися твої фото?"
+    },
+    {
+     "en": "Let me ___ at the engine.",
+     "answer": "have a look",
+     "uk": "Дай я погляну на двигун."
+    },
+    {
+     "en": "We ___ around the old town.",
+     "answer": "had a look",
+     "uk": "Ми оглянули старе місто."
+    }
+   ]
+  },
+  {
+   "english": "have a word with",
+   "sentences": [
+    {
+     "en": "Can I ___ you for a minute?",
+     "answer": "have a word with",
+     "uk": "Можна з тобою поговорити хвилинку?"
+    },
+    {
+     "en": "I'll ___ the manager.",
+     "answer": "have a word with",
+     "uk": "Я поговорю з менеджером."
+    },
+    {
+     "en": "She ___ her son about his grades.",
+     "answer": "had a word with",
+     "uk": "Вона поговорила з сином про його оцінки."
+    }
+   ]
+  },
+  {
+   "english": "have no idea",
+   "sentences": [
+    {
+     "en": "I ___ where my keys are.",
+     "answer": "have no idea",
+     "uk": "Гадки не маю, де мої ключі."
+    },
+    {
+     "en": "She ___ what to say.",
+     "answer": "had no idea",
+     "uk": "Вона не знала, що сказати."
+    },
+    {
+     "en": "You ___ how much I missed you!",
+     "answer": "have no idea",
+     "uk": "Ти навіть не уявляєш, як я за тобою сумував!"
+    }
+   ]
+  },
+  {
+   "english": "have a good time",
+   "sentences": [
+    {
+     "en": "Did you ___ in Spain?",
+     "answer": "have a good time",
+     "uk": "Ти добре провів час в Іспанії?"
+    },
+    {
+     "en": "We ___ at the wedding.",
+     "answer": "had a good time",
+     "uk": "Ми добре провели час на весіллі."
+    },
+    {
+     "en": "___ at the concert!",
+     "answer": "Have a good time",
+     "uk": "Гарно проведи час на концерті!"
+    }
+   ]
+  },
+  {
+   "english": "have in common",
+   "sentences": [
+    {
+     "en": "We don't have much ___.",
+     "answer": "in common",
+     "uk": "У нас не так багато спільного."
+    },
+    {
+     "en": "What do these two books ___?",
+     "answer": "have in common",
+     "uk": "Що спільного між цими двома книжками?"
+    },
+    {
+     "en": "My brother and I have a lot ___.",
+     "answer": "in common",
+     "uk": "У нас із братом багато спільного."
+    }
+   ]
+  },
+  {
+   "english": "get in touch",
+   "sentences": [
+    {
+     "en": "I'll ___ with you next week.",
+     "answer": "get in touch",
+     "uk": "Я зв'яжуся з тобою наступного тижня."
+    },
+    {
+     "en": "Please ___ if you have any questions.",
+     "answer": "get in touch",
+     "uk": "Будь ласка, зв'яжіться з нами, якщо маєте запитання."
+    },
+    {
+     "en": "How can I ___ with him?",
+     "answer": "get in touch",
+     "uk": "Як мені з ним зв'язатися?"
+    }
+   ]
+  },
+  {
+   "english": "get the hang of",
+   "sentences": [
+    {
+     "en": "It's hard at first, but you'll ___ it.",
+     "answer": "get the hang of",
+     "uk": "Спочатку важко, але ти наб'єш руку."
+    },
+    {
+     "en": "I'm finally ___ this new software.",
+     "answer": "getting the hang of",
+     "uk": "Я нарешті розбираюся в цій новій програмі."
+    },
+    {
+     "en": "She quickly ___ driving.",
+     "answer": "got the hang of",
+     "uk": "Вона швидко навчилася водити."
+    }
+   ]
+  },
+  {
+   "english": "get on someone's nerves",
+   "sentences": [
+    {
+     "en": "His voice really ___.",
+     "answer": "gets on my nerves",
+     "uk": "Його голос мене страшенно дратує."
+    },
+    {
+     "en": "Stop it, you're ___!",
+     "answer": "getting on my nerves",
+     "uk": "Припини, ти діяш мені на нерви!"
+    },
+    {
+     "en": "The noise started to ___.",
+     "answer": "get on our nerves",
+     "uk": "Шум почав діяти нам на нерви."
+    }
+   ]
+  },
+  {
+   "english": "get to know",
+   "sentences": [
+    {
+     "en": "I'd like to ___ you better.",
+     "answer": "get to know",
+     "uk": "Я хотів би пізнати тебе краще."
+    },
+    {
+     "en": "It takes time to ___ a new city.",
+     "answer": "get to know",
+     "uk": "Щоб освоїтися в новому місті, потрібен час."
+    },
+    {
+     "en": "We ___ each other at university.",
+     "answer": "got to know",
+     "uk": "Ми познайомилися ближче в університеті."
+    }
+   ]
+  },
+  {
+   "english": "get a job",
+   "sentences": [
+    {
+     "en": "She ___ at a bank.",
+     "answer": "got a job",
+     "uk": "Вона влаштувалася на роботу в банк."
+    },
+    {
+     "en": "It's hard to ___ without experience.",
+     "answer": "get a job",
+     "uk": "Без досвіду важко знайти роботу."
+    },
+    {
+     "en": "He wants to ___ in IT.",
+     "answer": "get a job",
+     "uk": "Він хоче влаштуватися на роботу в IT."
+    }
+   ]
+  },
+  {
+   "english": "get married",
+   "sentences": [
+    {
+     "en": "They ___ last summer.",
+     "answer": "got married",
+     "uk": "Вони одружилися минулого літа."
+    },
+    {
+     "en": "When are you going to ___?",
+     "answer": "get married",
+     "uk": "Коли ви збираєтеся одружитися?"
+    },
+    {
+     "en": "My sister is ___ next month.",
+     "answer": "getting married",
+     "uk": "Наступного місяця моя сестра виходить заміж."
+    }
+   ]
+  },
+  {
+   "english": "get divorced",
+   "sentences": [
+    {
+     "en": "Her parents ___ when she was ten.",
+     "answer": "got divorced",
+     "uk": "Її батьки розлучилися, коли їй було десять."
+    },
+    {
+     "en": "They're ___ after twenty years.",
+     "answer": "getting divorced",
+     "uk": "Вони розлучаються після двадцяти років шлюбу."
+    },
+    {
+     "en": "Many couples ___ these days.",
+     "answer": "get divorced",
+     "uk": "Нині багато пар розлучаються."
+    }
+   ]
+  },
+  {
+   "english": "get worse",
+   "sentences": [
+    {
+     "en": "The weather will ___ tonight.",
+     "answer": "get worse",
+     "uk": "Увечері погода погіршиться."
+    },
+    {
+     "en": "My cough is ___.",
+     "answer": "getting worse",
+     "uk": "Мій кашель посилюється."
+    },
+    {
+     "en": "Things ___ after he left.",
+     "answer": "got worse",
+     "uk": "Після того як він пішов, стало гірше."
+    }
+   ]
+  },
+  {
+   "english": "get upset",
+   "sentences": [
+    {
+     "en": "Don't ___, it's only a game.",
+     "answer": "get upset",
+     "uk": "Не засмучуйся, це лише гра."
+    },
+    {
+     "en": "She ___ when I forgot her birthday.",
+     "answer": "got upset",
+     "uk": "Вона засмутилася, коли я забув про її день народження."
+    },
+    {
+     "en": "He ___ easily.",
+     "answer": "gets upset",
+     "uk": "Він легко засмучується."
+    }
+   ]
+  },
+  {
+   "english": "pay attention",
+   "sentences": [
+    {
+     "en": "Please ___ to the teacher.",
+     "answer": "pay attention",
+     "uk": "Будь ласка, уважно слухайте вчителя."
+    },
+    {
+     "en": "I wasn't ___ and missed my stop.",
+     "answer": "paying attention",
+     "uk": "Я не був уважним і проґавив свою зупинку."
+    },
+    {
+     "en": "Nobody ___ to the warning.",
+     "answer": "paid attention",
+     "uk": "Ніхто не звернув уваги на попередження."
+    }
+   ]
+  },
+  {
+   "english": "pay a visit",
+   "sentences": [
+    {
+     "en": "We ___ to my grandparents last weekend.",
+     "answer": "paid a visit",
+     "uk": "Минулих вихідних ми навідали бабусю й дідуся."
+    },
+    {
+     "en": "You should ___ to the doctor.",
+     "answer": "pay a visit",
+     "uk": "Тобі варто навідатися до лікаря."
+    },
+    {
+     "en": "I'll ___ to the new museum.",
+     "answer": "pay a visit",
+     "uk": "Я відвідаю новий музей."
+    }
+   ]
+  },
+  {
+   "english": "pay a compliment",
+   "sentences": [
+    {
+     "en": "He ___ on her dress.",
+     "answer": "paid her a compliment",
+     "uk": "Він зробив їй комплімент щодо сукні."
+    },
+    {
+     "en": "It's nice to ___ to your colleagues.",
+     "answer": "pay a compliment",
+     "uk": "Приємно робити компліменти колегам."
+    },
+    {
+     "en": "He ___ on her cooking.",
+     "answer": "paid a compliment",
+     "uk": "Він зробив комплімент її кулінарним здібностям."
+    }
+   ]
+  },
+  {
+   "english": "keep an eye on",
+   "sentences": [
+    {
+     "en": "Can you ___ my bag?",
+     "answer": "keep an eye on",
+     "uk": "Можеш наглянути за моєю сумкою?"
+    },
+    {
+     "en": "___ the kids while I cook.",
+     "answer": "Keep an eye on",
+     "uk": "Наглянь за дітьми, поки я готую."
+    },
+    {
+     "en": "The police are ___ him.",
+     "answer": "keeping an eye on",
+     "uk": "Поліція стежить за ним."
+    }
+   ]
+  },
+  {
+   "english": "keep in mind",
+   "sentences": [
+    {
+     "en": "___ that the shop closes at six.",
+     "answer": "Keep in mind",
+     "uk": "Май на увазі, що магазин зачиняється о шостій."
+    },
+    {
+     "en": "Please ___ that I'm new here.",
+     "answer": "keep in mind",
+     "uk": "Будь ласка, враховуй, що я тут новенький."
+    },
+    {
+     "en": "I'll ___ for the next time.",
+     "answer": "keep that in mind",
+     "uk": "Я врахую це наступного разу."
+    }
+   ]
+  },
+  {
+   "english": "keep a secret",
+   "sentences": [
+    {
+     "en": "Can you ___?",
+     "answer": "keep a secret",
+     "uk": "Ти вмієш зберігати таємниці?"
+    },
+    {
+     "en": "She can't ___ for a minute.",
+     "answer": "keep a secret",
+     "uk": "Вона не може втримати таємницю й хвилини."
+    },
+    {
+     "en": "I promise to ___.",
+     "answer": "keep the secret",
+     "uk": "Обіцяю зберегти таємницю."
+    }
+   ]
+  },
+  {
+   "english": "keep a promise",
+   "sentences": [
+    {
+     "en": "He always ___.",
+     "answer": "keeps his promises",
+     "uk": "Він завжди дотримує обіцянок."
+    },
+    {
+     "en": "You must ___.",
+     "answer": "keep your promise",
+     "uk": "Ти мусиш дотримати обіцянки."
+    },
+    {
+     "en": "I ___ and came back.",
+     "answer": "kept my promise",
+     "uk": "Я дотримав обіцянки й повернувся."
+    }
+   ]
+  },
+  {
+   "english": "break a promise",
+   "sentences": [
+    {
+     "en": "You ___ again!",
+     "answer": "broke your promise",
+     "uk": "Ти знову порушив обіцянку!"
+    },
+    {
+     "en": "Never ___ to a child.",
+     "answer": "break a promise",
+     "uk": "Ніколи не порушуй обіцянок, даних дитині."
+    },
+    {
+     "en": "I'm sorry I ___.",
+     "answer": "broke my promise",
+     "uk": "Вибач, що я порушив обіцянку."
+    }
+   ]
+  },
+  {
+   "english": "keep calm",
+   "sentences": [
+    {
+     "en": "Try to ___ in an emergency.",
+     "answer": "keep calm",
+     "uk": "У надзвичайній ситуації намагайся зберігати спокій."
+    },
+    {
+     "en": "She ___ during the interview.",
+     "answer": "kept calm",
+     "uk": "Вона зберігала спокій під час співбесіди."
+    },
+    {
+     "en": "___ and carry on.",
+     "answer": "Keep calm",
+     "uk": "Зберігай спокій і продовжуй."
+    }
+   ]
+  },
+  {
+   "english": "lose your temper",
+   "sentences": [
+    {
+     "en": "Don't ___ with the kids.",
+     "answer": "lose your temper",
+     "uk": "Не зривайся на дітях."
+    },
+    {
+     "en": "He ___ and started shouting.",
+     "answer": "lost his temper",
+     "uk": "Він втратив самовладання й почав кричати."
+    },
+    {
+     "en": "I rarely ___.",
+     "answer": "lose my temper",
+     "uk": "Я рідко виходжу з себе."
+    }
+   ]
+  },
+  {
+   "english": "tell the truth",
+   "sentences": [
+    {
+     "en": "Please ___.",
+     "answer": "tell the truth",
+     "uk": "Будь ласка, кажи правду."
+    },
+    {
+     "en": "To ___, I don't remember.",
+     "answer": "tell the truth",
+     "uk": "Правду кажучи, я не пам'ятаю."
+    },
+    {
+     "en": "He never ___.",
+     "answer": "tells the truth",
+     "uk": "Він ніколи не каже правди."
+    }
+   ]
+  },
+  {
+   "english": "tell a lie",
+   "sentences": [
+    {
+     "en": "I've never ___ to you.",
+     "answer": "told a lie",
+     "uk": "Я ніколи тобі не брехав."
+    },
+    {
+     "en": "Don't ___, I know what happened.",
+     "answer": "tell a lie",
+     "uk": "Не бреши, я знаю, що сталося."
+    },
+    {
+     "en": "She ___ to protect her friend.",
+     "answer": "told a lie",
+     "uk": "Вона збрехала, щоб захистити подругу."
+    }
+   ]
+  },
+  {
+   "english": "save time",
+   "sentences": [
+    {
+     "en": "Take a taxi to ___.",
+     "answer": "save time",
+     "uk": "Візьми таксі, щоб заощадити час."
+    },
+    {
+     "en": "This app helps you ___.",
+     "answer": "save time",
+     "uk": "Цей застосунок допомагає заощаджувати час."
+    },
+    {
+     "en": "We ___ by taking the motorway.",
+     "answer": "saved time",
+     "uk": "Ми заощадили час, поїхавши автомагістраллю."
+    }
+   ]
+  },
+  {
+   "english": "waste time",
+   "sentences": [
+    {
+     "en": "Don't ___ on social media.",
+     "answer": "waste time",
+     "uk": "Не марнуй час у соцмережах."
+    },
+    {
+     "en": "We ___ waiting for the bus.",
+     "answer": "wasted time",
+     "uk": "Ми змарнували час, чекаючи на автобус."
+    },
+    {
+     "en": "Stop ___ and start working.",
+     "answer": "wasting time",
+     "uk": "Досить марнувати час, починай працювати."
+    }
+   ]
+  },
+  {
+   "english": "spend time",
+   "sentences": [
+    {
+     "en": "I like to ___ with my family.",
+     "answer": "spend time",
+     "uk": "Я люблю проводити час із родиною."
+    },
+    {
+     "en": "How do you ___ in the evenings?",
+     "answer": "spend your time",
+     "uk": "Як ти проводиш вечори?"
+    },
+    {
+     "en": "We ___ at the beach.",
+     "answer": "spent time",
+     "uk": "Ми провели час на пляжі."
+    }
+   ]
+  },
+  {
+   "english": "run a business",
+   "sentences": [
+    {
+     "en": "She ___ from home.",
+     "answer": "runs a business",
+     "uk": "Вона веде бізнес з дому."
+    },
+    {
+     "en": "It's not easy to ___.",
+     "answer": "run a business",
+     "uk": "Непросто керувати бізнесом."
+    },
+    {
+     "en": "His parents ___ in the city centre.",
+     "answer": "run a business",
+     "uk": "Його батьки мають бізнес у центрі міста."
+    }
+   ]
+  },
+  {
+   "english": "give it a try",
+   "sentences": [
+    {
+     "en": "I've never skied, but I'll ___.",
+     "answer": "give it a try",
+     "uk": "Я ніколи не катався на лижах, але спробую."
+    },
+    {
+     "en": "Why don't you ___?",
+     "answer": "give it a try",
+     "uk": "Чому б тобі не спробувати?"
+    },
+    {
+     "en": "She ___ and loved it.",
+     "answer": "gave it a try",
+     "uk": "Вона спробувала, і їй дуже сподобалося."
+    }
+   ]
+  },
+  {
+   "english": "give someone a hand",
+   "sentences": [
+    {
+     "en": "Can you ___ with these boxes?",
+     "answer": "give me a hand",
+     "uk": "Можеш допомогти мені з цими коробками?"
+    },
+    {
+     "en": "I'll ___ with the cooking.",
+     "answer": "give you a hand",
+     "uk": "Я допоможу тобі з готуванням."
+    },
+    {
+     "en": "My neighbour ___ when my car broke down.",
+     "answer": "gave me a hand",
+     "uk": "Сусід допоміг мені, коли зламалася машина."
+    }
+   ]
+  },
+  {
+   "english": "change your mind",
+   "sentences": [
+    {
+     "en": "If you ___, call me.",
+     "answer": "change your mind",
+     "uk": "Якщо передумаєш, подзвони мені."
+    },
+    {
+     "en": "She ___ at the last minute.",
+     "answer": "changed her mind",
+     "uk": "Вона передумала в останню хвилину."
+    },
+    {
+     "en": "Nothing will ___.",
+     "answer": "change my mind",
+     "uk": "Ніщо не змусить мене передумати."
+    }
+   ]
+  },
+  {
+   "english": "mind your own business",
+   "sentences": [
+    {
+     "en": "___! It's not your problem.",
+     "answer": "Mind your own business",
+     "uk": "Не лізь не у свою справу! Це не твоя проблема."
+    },
+    {
+     "en": "He told me to ___.",
+     "answer": "mind my own business",
+     "uk": "Він сказав мені не пхати носа не у свої справи."
+    },
+    {
+     "en": "I try to ___ at work.",
+     "answer": "mind my own business",
+     "uk": "На роботі я намагаюся не втручатися в чужі справи."
+    }
+   ]
+  },
+  {
+   "english": "speak your mind",
+   "sentences": [
+    {
+     "en": "Don't be afraid to ___.",
+     "answer": "speak your mind",
+     "uk": "Не бійся висловлюватися відверто."
+    },
+    {
+     "en": "She always ___, even to her boss.",
+     "answer": "speaks her mind",
+     "uk": "Вона завжди висловлюється відверто, навіть перед начальником."
+    },
+    {
+     "en": "At the meeting, everyone could ___.",
+     "answer": "speak their mind",
+     "uk": "На зустрічі кожен міг відверто висловити свою думку."
+    }
+   ]
+  },
+  {
+   "english": "come to a conclusion",
+   "sentences": [
+    {
+     "en": "After a long talk, we ___.",
+     "answer": "came to a conclusion",
+     "uk": "Після довгої розмови ми дійшли висновку."
+    },
+    {
+     "en": "It's too early to ___.",
+     "answer": "come to a conclusion",
+     "uk": "Ще зарано робити висновки."
+    },
+    {
+     "en": "The police ___ that it was an accident.",
+     "answer": "came to the conclusion",
+     "uk": "Поліція дійшла висновку, що це був нещасний випадок."
+    }
+   ]
+  },
+  {
+   "english": "reach an agreement",
+   "sentences": [
+    {
+     "en": "The two sides ___ after hours of talks.",
+     "answer": "reached an agreement",
+     "uk": "Після годин переговорів сторони дійшли згоди."
+    },
+    {
+     "en": "We hope to ___ soon.",
+     "answer": "reach an agreement",
+     "uk": "Сподіваємося скоро дійти згоди."
+    },
+    {
+     "en": "They failed to ___.",
+     "answer": "reach an agreement",
+     "uk": "Їм не вдалося домовитися."
+    }
+   ]
+  },
+  {
+   "english": "raise a question",
+   "sentences": [
+    {
+     "en": "The report ___ about safety.",
+     "answer": "raises a question",
+     "uk": "Звіт порушує питання безпеки."
+    },
+    {
+     "en": "She ___ at the meeting.",
+     "answer": "raised a question",
+     "uk": "Вона порушила питання на нараді."
+    },
+    {
+     "en": "This ___ we can't ignore.",
+     "answer": "raises a question",
+     "uk": "Це порушує питання, яке ми не можемо ігнорувати."
+    }
+   ]
+  },
+  {
+   "english": "solve a problem",
+   "sentences": [
+    {
+     "en": "We need to ___ quickly.",
+     "answer": "solve this problem",
+     "uk": "Нам треба швидко розв'язати цю проблему."
+    },
+    {
+     "en": "She ___ that nobody else could.",
+     "answer": "solved a problem",
+     "uk": "Вона розв'язала проблему, з якою ніхто інший не впорався."
+    },
+    {
+     "en": "Talking can help ___.",
+     "answer": "solve the problem",
+     "uk": "Розмова може допомогти розв'язати проблему."
+    }
+   ]
+  },
+  {
+   "english": "draw attention to",
+   "sentences": [
+    {
+     "en": "The campaign ___ the problem of plastic.",
+     "answer": "drew attention to",
+     "uk": "Кампанія привернула увагу до проблеми пластику."
+    },
+    {
+     "en": "I'd like to ___ one important detail.",
+     "answer": "draw attention to",
+     "uk": "Я хотів би звернути вашу увагу на одну важливу деталь."
+    },
+    {
+     "en": "She didn't want to ___ herself.",
+     "answer": "draw attention to",
+     "uk": "Вона не хотіла привертати до себе увагу."
+    }
+   ]
+  },
+  {
+   "english": "face a problem",
+   "sentences": [
+    {
+     "en": "Many families ___ with housing.",
+     "answer": "face a problem",
+     "uk": "Багато родин стикаються з житловою проблемою."
+    },
+    {
+     "en": "We ___ we didn't expect.",
+     "answer": "faced a problem",
+     "uk": "Ми зіткнулися з проблемою, якої не очікували."
+    },
+    {
+     "en": "Every business will ___ sooner or later.",
+     "answer": "face problems",
+     "uk": "Кожен бізнес рано чи пізно стикається з проблемами."
+    }
+   ]
+  },
+  {
+   "english": "meet expectations",
+   "sentences": [
+    {
+     "en": "The film didn't ___.",
+     "answer": "meet my expectations",
+     "uk": "Фільм не виправдав моїх очікувань."
+    },
+    {
+     "en": "The new phone ___ of most customers.",
+     "answer": "met the expectations",
+     "uk": "Новий телефон виправдав очікування більшості покупців."
+    },
+    {
+     "en": "It's hard to ___ of your parents.",
+     "answer": "meet the expectations",
+     "uk": "Важко виправдати очікування батьків."
+    }
+   ]
+  },
+  {
+   "english": "break the rules",
+   "sentences": [
+    {
+     "en": "If you ___, you'll be punished.",
+     "answer": "break the rules",
+     "uk": "Якщо порушиш правила, тебе покарають."
+    },
+    {
+     "en": "He likes to ___.",
+     "answer": "break the rules",
+     "uk": "Він любить порушувати правила."
+    },
+    {
+     "en": "She never ___.",
+     "answer": "breaks the rules",
+     "uk": "Вона ніколи не порушує правил."
+    }
+   ]
+  },
+  {
+   "english": "follow the rules",
+   "sentences": [
+    {
+     "en": "Everyone must ___.",
+     "answer": "follow the rules",
+     "uk": "Усі мають дотримуватися правил."
+    },
+    {
+     "en": "Please ___ in the swimming pool.",
+     "answer": "follow the rules",
+     "uk": "Будь ласка, дотримуйтеся правил у басейні."
+    },
+    {
+     "en": "He always ___.",
+     "answer": "follows the rules",
+     "uk": "Він завжди дотримується правил."
+    }
+   ]
+  },
+  {
+   "english": "set a goal",
+   "sentences": [
+    {
+     "en": "I ___ to read 20 books this year.",
+     "answer": "set a goal",
+     "uk": "Я поставив собі за мету прочитати 20 книжок цього року."
+    },
+    {
+     "en": "It's important to ___ for yourself.",
+     "answer": "set a goal",
+     "uk": "Важливо ставити собі цілі."
+    },
+    {
+     "en": "The team ___ of winning the cup.",
+     "answer": "set a goal",
+     "uk": "Команда поставила мету виграти кубок."
+    }
+   ]
+  },
+  {
+   "english": "achieve a goal",
+   "sentences": [
+    {
+     "en": "Hard work helps you ___.",
+     "answer": "achieve your goals",
+     "uk": "Наполеглива праця допомагає досягати цілей."
+    },
+    {
+     "en": "She ___ of running a marathon.",
+     "answer": "achieved her goal",
+     "uk": "Вона досягла своєї мети пробігти марафон."
+    },
+    {
+     "en": "We ___ ahead of time.",
+     "answer": "achieved our goal",
+     "uk": "Ми досягли мети раніше строку."
+    }
+   ]
+  },
+  {
+   "english": "gain experience",
+   "sentences": [
+    {
+     "en": "I want to ___ abroad.",
+     "answer": "gain experience",
+     "uk": "Я хочу набути досвіду за кордоном."
+    },
+    {
+     "en": "She ___ by working as a volunteer.",
+     "answer": "gained experience",
+     "uk": "Вона набула досвіду, працюючи волонтеркою."
+    },
+    {
+     "en": "Internships help students ___.",
+     "answer": "gain experience",
+     "uk": "Стажування допомагають студентам набути досвіду."
+    }
+   ]
+  },
+  {
+   "english": "make sense",
+   "sentences": [
+    {
+     "en": "This sentence doesn't ___.",
+     "answer": "make sense",
+     "uk": "У цьому реченні немає сенсу."
+    },
+    {
+     "en": "It ___ to leave early.",
+     "answer": "makes sense",
+     "uk": "Є сенс вийти раніше."
+    },
+    {
+     "en": "Now everything ___.",
+     "answer": "makes sense",
+     "uk": "Тепер усе зрозуміло."
+    }
+   ]
+  },
+  {
+   "english": "be fed up with",
+   "sentences": [
+    {
+     "en": "I'm ___ this rainy weather.",
+     "answer": "fed up with",
+     "uk": "Мені набридла ця дощова погода."
+    },
+    {
+     "en": "She was ___ her job and quit.",
+     "answer": "fed up with",
+     "uk": "Їй набридла робота, і вона звільнилася."
+    },
+    {
+     "en": "We're ___ waiting.",
+     "answer": "fed up with",
+     "uk": "Нам набридло чекати."
+    }
+   ]
+  },
+  {
+   "english": "be sick of",
+   "sentences": [
+    {
+     "en": "I'm ___ eating pasta every day.",
+     "answer": "sick of",
+     "uk": "Мені набридло щодня їсти макарони."
+    },
+    {
+     "en": "She's ___ his excuses.",
+     "answer": "sick of",
+     "uk": "Їй набридли його відмовки."
+    },
+    {
+     "en": "Aren't you ___ this song?",
+     "answer": "sick of",
+     "uk": "Тобі ще не набридла ця пісня?"
+    }
+   ]
+  },
+  {
+   "english": "be good at",
+   "sentences": [
+    {
+     "en": "She's ___ maths.",
+     "answer": "good at",
+     "uk": "Вона добре знається на математиці."
+    },
+    {
+     "en": "I'm not very ___ cooking.",
+     "answer": "good at",
+     "uk": "Я не дуже добре готую."
+    },
+    {
+     "en": "He's ___ making people laugh.",
+     "answer": "good at",
+     "uk": "Він уміє розсмішити людей."
+    }
+   ]
+  },
+  {
+   "english": "be bad at",
+   "sentences": [
+    {
+     "en": "I'm ___ remembering names.",
+     "answer": "bad at",
+     "uk": "Я погано запам'ятовую імена."
+    },
+    {
+     "en": "He's ___ sports.",
+     "answer": "bad at",
+     "uk": "Він слабкий у спорті."
+    },
+    {
+     "en": "She's ___ saying no.",
+     "answer": "bad at",
+     "uk": "Їй важко відмовляти."
+    }
+   ]
+  },
+  {
+   "english": "be keen on",
+   "sentences": [
+    {
+     "en": "I'm not very ___ horror films.",
+     "answer": "keen on",
+     "uk": "Я не дуже люблю фільми жахів."
+    },
+    {
+     "en": "She's ___ photography.",
+     "answer": "keen on",
+     "uk": "Вона захоплюється фотографією."
+    },
+    {
+     "en": "He's ___ the idea of moving abroad.",
+     "answer": "keen on",
+     "uk": "Йому дуже подобається ідея переїхати за кордон."
+    }
+   ]
+  },
+  {
+   "english": "be aware of",
+   "sentences": [
+    {
+     "en": "Are you ___ the risks?",
+     "answer": "aware of",
+     "uk": "Ти усвідомлюєш ризики?"
+    },
+    {
+     "en": "I wasn't ___ the problem.",
+     "answer": "aware of",
+     "uk": "Я не знав про цю проблему."
+    },
+    {
+     "en": "Please be ___ pickpockets.",
+     "answer": "aware of",
+     "uk": "Будь ласка, остерігайтеся кишенькових злодіїв."
+    }
+   ]
+  },
+  {
+   "english": "be familiar with",
+   "sentences": [
+    {
+     "en": "Are you ___ this software?",
+     "answer": "familiar with",
+     "uk": "Ти знайомий з цією програмою?"
+    },
+    {
+     "en": "I'm not ___ this area.",
+     "answer": "familiar with",
+     "uk": "Я погано знаю цей район."
+    },
+    {
+     "en": "She is ___ the rules.",
+     "answer": "familiar with",
+     "uk": "Вона знає правила."
+    }
+   ]
+  },
+  {
+   "english": "be responsible for",
+   "sentences": [
+    {
+     "en": "Who is ___ this mess?",
+     "answer": "responsible for",
+     "uk": "Хто винен у цьому безладі?"
+    },
+    {
+     "en": "She's ___ training new staff.",
+     "answer": "responsible for",
+     "uk": "Вона відповідає за навчання нових працівників."
+    },
+    {
+     "en": "Parents are ___ their children.",
+     "answer": "responsible for",
+     "uk": "Батьки відповідають за своїх дітей."
+    }
+   ]
+  },
+  {
+   "english": "be proud of",
+   "sentences": [
+    {
+     "en": "I'm so ___ you!",
+     "answer": "proud of",
+     "uk": "Я так тобою пишаюся!"
+    },
+    {
+     "en": "He's ___ his new car.",
+     "answer": "proud of",
+     "uk": "Він пишається своєю новою машиною."
+    },
+    {
+     "en": "You should be ___ yourself.",
+     "answer": "proud of",
+     "uk": "Ти маєш пишатися собою."
+    }
+   ]
+  },
+  {
+   "english": "be worried about",
+   "sentences": [
+    {
+     "en": "I'm ___ my exam.",
+     "answer": "worried about",
+     "uk": "Я хвилююся через свій іспит."
+    },
+    {
+     "en": "She's ___ her son.",
+     "answer": "worried about",
+     "uk": "Вона хвилюється за сина."
+    },
+    {
+     "en": "Don't be ___ me, I'll be fine.",
+     "answer": "worried about",
+     "uk": "Не хвилюйся за мене, зі мною все буде добре."
+    }
+   ]
+  },
+  {
+   "english": "be afraid of",
+   "sentences": [
+    {
+     "en": "My little sister is ___ the dark.",
+     "answer": "afraid of",
+     "uk": "Моя молодша сестра боїться темряви."
+    },
+    {
+     "en": "Don't be ___ making mistakes.",
+     "answer": "afraid of",
+     "uk": "Не бійся помилятися."
+    },
+    {
+     "en": "He's ___ dogs.",
+     "answer": "afraid of",
+     "uk": "Він боїться собак."
+    }
+   ]
+  },
+  {
+   "english": "be interested in",
+   "sentences": [
+    {
+     "en": "I'm very ___ history.",
+     "answer": "interested in",
+     "uk": "Я дуже цікавлюся історією."
+    },
+    {
+     "en": "Are you ___ buying my old bike?",
+     "answer": "interested in",
+     "uk": "Тебе цікавить купівля мого старого велосипеда?"
+    },
+    {
+     "en": "She isn't ___ politics.",
+     "answer": "interested in",
+     "uk": "Вона не цікавиться політикою."
+    }
+   ]
+  },
+  {
+   "english": "be tired of",
+   "sentences": [
+    {
+     "en": "I'm ___ hearing the same excuses.",
+     "answer": "tired of",
+     "uk": "Я втомився слухати ті самі відмовки."
+    },
+    {
+     "en": "She's ___ living in the city.",
+     "answer": "tired of",
+     "uk": "Вона втомилася від життя в місті."
+    },
+    {
+     "en": "Aren't you ___ arguing?",
+     "answer": "tired of",
+     "uk": "Ти ще не втомився сперечатися?"
+    }
+   ]
+  },
+  {
+   "english": "be in trouble",
+   "sentences": [
+    {
+     "en": "If Mum finds out, we'll ___.",
+     "answer": "be in trouble",
+     "uk": "Якщо мама дізнається, у нас будуть проблеми."
+    },
+    {
+     "en": "The company ___ financially.",
+     "answer": "is in trouble",
+     "uk": "Компанія має фінансові проблеми."
+    },
+    {
+     "en": "Am I ___?",
+     "answer": "in trouble",
+     "uk": "У мене проблеми?"
+    }
+   ]
+  },
+  {
+   "english": "be out of breath",
+   "sentences": [
+    {
+     "en": "I was ___ after climbing the stairs.",
+     "answer": "out of breath",
+     "uk": "Я задихався після підйому сходами."
+    },
+    {
+     "en": "She arrived ___.",
+     "answer": "out of breath",
+     "uk": "Вона прибігла захекана."
+    },
+    {
+     "en": "Running for the bus left me ___.",
+     "answer": "out of breath",
+     "uk": "Я захекався, біжучи на автобус."
+    }
+   ]
+  },
+  {
+   "english": "be short of",
+   "sentences": [
+    {
+     "en": "We're ___ time, let's hurry.",
+     "answer": "short of",
+     "uk": "У нас мало часу, поквапмося."
+    },
+    {
+     "en": "I'm a bit ___ money this month.",
+     "answer": "short of",
+     "uk": "Цього місяця в мене трохи бракує грошей."
+    },
+    {
+     "en": "The hospital is ___ nurses.",
+     "answer": "short of",
+     "uk": "У лікарні бракує медсестер."
+    }
+   ]
+  },
+  {
+   "english": "be in a good mood",
+   "sentences": [
+    {
+     "en": "You're ___ today!",
+     "answer": "in a good mood",
+     "uk": "Ти сьогодні в гарному настрої!"
+    },
+    {
+     "en": "The boss is ___, ask him now.",
+     "answer": "in a good mood",
+     "uk": "Шеф у гарному настрої, питай його зараз."
+    },
+    {
+     "en": "I woke up ___.",
+     "answer": "in a good mood",
+     "uk": "Я прокинувся в гарному настрої."
+    }
+   ]
+  },
+  {
+   "english": "be in the mood for",
+   "sentences": [
+    {
+     "en": "I'm not ___ talking.",
+     "answer": "in the mood for",
+     "uk": "У мене немає настрою розмовляти."
+    },
+    {
+     "en": "Are you ___ pizza?",
+     "answer": "in the mood for",
+     "uk": "Маєш настрій на піцу?"
+    },
+    {
+     "en": "I'm ___ a walk.",
+     "answer": "in the mood for",
+     "uk": "Мені хочеться прогулятися."
+    }
+   ]
+  },
+  {
+   "english": "be on a diet",
+   "sentences": [
+    {
+     "en": "No cake for me, I'm ___.",
+     "answer": "on a diet",
+     "uk": "Мені торта не треба, я на дієті."
+    },
+    {
+     "en": "She's always ___.",
+     "answer": "on a diet",
+     "uk": "Вона постійно на дієті."
+    },
+    {
+     "en": "He's been ___ for a month.",
+     "answer": "on a diet",
+     "uk": "Він на дієті вже місяць."
+    }
+   ]
+  },
+  {
+   "english": "be over the moon",
+   "sentences": [
+    {
+     "en": "She was ___ when she got the job.",
+     "answer": "over the moon",
+     "uk": "Вона була на сьомому небі, коли отримала роботу."
+    },
+    {
+     "en": "We're ___ about the baby.",
+     "answer": "over the moon",
+     "uk": "Ми на сьомому небі від щастя через малюка."
+    },
+    {
+     "en": "He'll be ___ with your present.",
+     "answer": "over the moon",
+     "uk": "Він буде в захваті від твого подарунка."
+    }
+   ]
+  },
+  {
+   "english": "be jealous of",
+   "sentences": [
+    {
+     "en": "He's ___ his brother's success.",
+     "answer": "jealous of",
+     "uk": "Він заздрить успіху свого брата."
+    },
+    {
+     "en": "Don't be ___ her, she's just a friend.",
+     "answer": "jealous of",
+     "uk": "Не ревнуй до неї, вона просто подруга."
+    },
+    {
+     "en": "I'm a bit ___ your holiday.",
+     "answer": "jealous of",
+     "uk": "Я трохи заздрю твоїй відпустці."
+    }
+   ]
+  },
+  {
+   "english": "be capable of",
+   "sentences": [
+    {
+     "en": "She's ___ much more.",
+     "answer": "capable of",
+     "uk": "Вона здатна на значно більше."
+    },
+    {
+     "en": "I don't think he's ___ lying.",
+     "answer": "capable of",
+     "uk": "Не думаю, що він здатен збрехати."
+    },
+    {
+     "en": "This car is ___ reaching 200 km/h.",
+     "answer": "capable of",
+     "uk": "Ця машина може розганятися до 200 км/год."
+    }
+   ]
+  },
+  {
+   "english": "be satisfied with",
+   "sentences": [
+    {
+     "en": "Are you ___ the service?",
+     "answer": "satisfied with",
+     "uk": "Ви задоволені обслуговуванням?"
+    },
+    {
+     "en": "I'm not ___ my results.",
+     "answer": "satisfied with",
+     "uk": "Я не задоволений своїми результатами."
+    },
+    {
+     "en": "The customer was ___ the repair.",
+     "answer": "satisfied with",
+     "uk": "Клієнт був задоволений ремонтом."
+    }
+   ]
+  },
+  {
+   "english": "be similar to",
+   "sentences": [
+    {
+     "en": "Your bag is ___ mine.",
+     "answer": "similar to",
+     "uk": "Твоя сумка схожа на мою."
+    },
+    {
+     "en": "This dish is ___ Ukrainian borscht.",
+     "answer": "similar to",
+     "uk": "Ця страва схожа на український борщ."
+    },
+    {
+     "en": "His ideas are ___ ours.",
+     "answer": "similar to",
+     "uk": "Його ідеї схожі на наші."
+    }
+   ]
+  },
+  {
+   "english": "be different from",
+   "sentences": [
+    {
+     "en": "Life here is ___ life at home.",
+     "answer": "different from",
+     "uk": "Життя тут відрізняється від життя вдома."
+    },
+    {
+     "en": "She's very ___ her sister.",
+     "answer": "different from",
+     "uk": "Вона дуже відрізняється від своєї сестри."
+    },
+    {
+     "en": "This phone is ___ the old model.",
+     "answer": "different from",
+     "uk": "Цей телефон відрізняється від старої моделі."
+    }
+   ]
+  },
+  {
+   "english": "be famous for",
+   "sentences": [
+    {
+     "en": "Italy is ___ its food.",
+     "answer": "famous for",
+     "uk": "Італія славиться своєю кухнею."
+    },
+    {
+     "en": "The town is ___ its castle.",
+     "answer": "famous for",
+     "uk": "Містечко відоме своїм замком."
+    },
+    {
+     "en": "He's ___ his funny videos.",
+     "answer": "famous for",
+     "uk": "Він відомий своїми смішними відео."
+    }
+   ]
+  },
+  {
+   "english": "be busy with",
+   "sentences": [
+    {
+     "en": "I'm ___ work right now.",
+     "answer": "busy with",
+     "uk": "Я зараз зайнятий роботою."
+    },
+    {
+     "en": "She's ___ the kids all day.",
+     "answer": "busy with",
+     "uk": "Вона цілий день зайнята дітьми."
+    },
+    {
+     "en": "He was ___ his homework.",
+     "answer": "busy with",
+     "uk": "Він був зайнятий домашнім завданням."
+    }
+   ]
+  },
+  {
+   "english": "be ashamed of",
+   "sentences": [
+    {
+     "en": "I'm ___ what I said.",
+     "answer": "ashamed of",
+     "uk": "Мені соромно за те, що я сказав."
+    },
+    {
+     "en": "You shouldn't be ___ your accent.",
+     "answer": "ashamed of",
+     "uk": "Тобі не варто соромитися свого акценту."
+    },
+    {
+     "en": "He was ___ himself.",
+     "answer": "ashamed of",
+     "uk": "Йому було соромно за себе."
+    }
+   ]
+  },
+  {
+   "english": "be scared of",
+   "sentences": [
+    {
+     "en": "I'm ___ spiders.",
+     "answer": "scared of",
+     "uk": "Я боюся павуків."
+    },
+    {
+     "en": "She's ___ flying.",
+     "answer": "scared of",
+     "uk": "Вона боїться літати."
+    },
+    {
+     "en": "There's nothing to be ___.",
+     "answer": "scared of",
+     "uk": "Тут нема чого боятися."
+    }
+   ]
+  },
+  {
+   "english": "be sure about",
+   "sentences": [
+    {
+     "en": "Are you ___ this?",
+     "answer": "sure about",
+     "uk": "Ти в цьому впевнений?"
+    },
+    {
+     "en": "I'm not ___ the date.",
+     "answer": "sure about",
+     "uk": "Я не впевнений щодо дати."
+    },
+    {
+     "en": "She wasn't ___ her decision.",
+     "answer": "sure about",
+     "uk": "Вона не була впевнена у своєму рішенні."
+    }
+   ]
+  },
+  {
+   "english": "a piece of cake",
+   "sentences": [
+    {
+     "en": "The test was ___.",
+     "answer": "a piece of cake",
+     "uk": "Тест був простіше простого."
+    },
+    {
+     "en": "Don't worry, it's ___.",
+     "answer": "a piece of cake",
+     "uk": "Не хвилюйся, це простіше простого."
+    },
+    {
+     "en": "For her, cooking for ten people is ___.",
+     "answer": "a piece of cake",
+     "uk": "Для неї приготувати на десятьох — дрібниця."
+    }
+   ]
+  },
+  {
+   "english": "break the ice",
+   "sentences": [
+    {
+     "en": "He told a joke to ___.",
+     "answer": "break the ice",
+     "uk": "Він розповів жарт, щоб розрядити атмосферу."
+    },
+    {
+     "en": "Games are a good way to ___ at parties.",
+     "answer": "break the ice",
+     "uk": "Ігри — хороший спосіб розтопити лід на вечірках."
+    },
+    {
+     "en": "She asked about his dog to ___.",
+     "answer": "break the ice",
+     "uk": "Вона запитала про його собаку, щоб почати розмову."
+    }
+   ]
+  },
+  {
+   "english": "hit the road",
+   "sentences": [
+    {
+     "en": "It's late, we should ___.",
+     "answer": "hit the road",
+     "uk": "Уже пізно, нам пора вирушати."
+    },
+    {
+     "en": "We ___ at six in the morning.",
+     "answer": "hit the road",
+     "uk": "Ми вирушили в дорогу о шостій ранку."
+    },
+    {
+     "en": "Time to ___!",
+     "answer": "hit the road",
+     "uk": "Час вирушати!"
+    }
+   ]
+  },
+  {
+   "english": "call it a day",
+   "sentences": [
+    {
+     "en": "I'm tired, let's ___.",
+     "answer": "call it a day",
+     "uk": "Я втомився, на сьогодні досить."
+    },
+    {
+     "en": "We finished the report and ___.",
+     "answer": "called it a day",
+     "uk": "Ми закінчили звіт і на цьому завершили."
+    },
+    {
+     "en": "After ten hours of work, he ___.",
+     "answer": "called it a day",
+     "uk": "Після десяти годин роботи він сказав «досить на сьогодні»."
+    }
+   ]
+  },
+  {
+   "english": "cut corners",
+   "sentences": [
+    {
+     "en": "Don't ___ when it comes to safety.",
+     "answer": "cut corners",
+     "uk": "Не заощаджуй на безпеці."
+    },
+    {
+     "en": "The builders ___ and the roof leaks.",
+     "answer": "cut corners",
+     "uk": "Будівельники схалтурили, і дах протікає."
+    },
+    {
+     "en": "We can't ___ on this project.",
+     "answer": "cut corners",
+     "uk": "Ми не можемо робити цей проєкт абияк."
+    }
+   ]
+  },
+  {
+   "english": "cost an arm and a leg",
+   "sentences": [
+    {
+     "en": "That new phone ___.",
+     "answer": "costs an arm and a leg",
+     "uk": "Цей новий телефон коштує шалених грошей."
+    },
+    {
+     "en": "The repairs ___.",
+     "answer": "cost an arm and a leg",
+     "uk": "Ремонт коштував цілий статок."
+    },
+    {
+     "en": "I want a car that doesn't ___.",
+     "answer": "cost an arm and a leg",
+     "uk": "Я хочу машину, яка не коштує шалених грошей."
+    }
+   ]
+  },
+  {
+   "english": "hit the sack",
+   "sentences": [
+    {
+     "en": "I'm exhausted, I'm going to ___.",
+     "answer": "hit the sack",
+     "uk": "Я виснажений, піду спати."
+    },
+    {
+     "en": "We ___ early last night.",
+     "answer": "hit the sack",
+     "uk": "Учора ми рано лягли спати."
+    },
+    {
+     "en": "Time to ___, we have an early start.",
+     "answer": "hit the sack",
+     "uk": "Час лягати спати, завтра рано вставати."
+    }
+   ]
+  },
+  {
+   "english": "spill the beans",
+   "sentences": [
+    {
+     "en": "Come on, ___! What happened?",
+     "answer": "spill the beans",
+     "uk": "Ну ж бо, розповідай! Що сталося?"
+    },
+    {
+     "en": "He ___ about the surprise party.",
+     "answer": "spilled the beans",
+     "uk": "Він проговорився про вечірку-сюрприз."
+    },
+    {
+     "en": "Don't ___ to Mum.",
+     "answer": "spill the beans",
+     "uk": "Не проговорися мамі."
+    }
+   ]
+  },
+  {
+   "english": "beat around the bush",
+   "sentences": [
+    {
+     "en": "Stop ___ and tell me the truth.",
+     "answer": "beating around the bush",
+     "uk": "Годі ходити навколо та довкола, скажи мені правду."
+    },
+    {
+     "en": "Don't ___ — what do you want?",
+     "answer": "beat around the bush",
+     "uk": "Не тягни — чого ти хочеш?"
+    },
+    {
+     "en": "If you want something, ask — don't ___.",
+     "answer": "beat around the bush",
+     "uk": "Якщо чогось хочеш, просто попроси — не ходи колами."
+    }
+   ]
+  },
+  {
+   "english": "get cold feet",
+   "sentences": [
+    {
+     "en": "He ___ the day before the wedding.",
+     "answer": "got cold feet",
+     "uk": "Він злякався напередодні весілля."
+    },
+    {
+     "en": "I wanted to jump, but I ___.",
+     "answer": "got cold feet",
+     "uk": "Я хотів стрибнути, але в останню мить злякався."
+    },
+    {
+     "en": "Don't ___ now, we're almost there!",
+     "answer": "get cold feet",
+     "uk": "Тільки не злякайся зараз, ми майже на місці!"
+    }
+   ]
+  },
+  {
+   "english": "pull someone's leg",
+   "sentences": [
+    {
+     "en": "Are you ___?",
+     "answer": "pulling my leg",
+     "uk": "Ти мене розігруєш?"
+    },
+    {
+     "en": "Don't believe him, he's ___.",
+     "answer": "pulling your leg",
+     "uk": "Не вір йому, він тебе розігрує."
+    },
+    {
+     "en": "I was just ___.",
+     "answer": "pulling your leg",
+     "uk": "Я просто тебе розігрував."
+    }
+   ]
+  },
+  {
+   "english": "bite the bullet",
+   "sentences": [
+    {
+     "en": "I hate the dentist, but I have to ___.",
+     "answer": "bite the bullet",
+     "uk": "Я ненавиджу стоматолога, але доведеться стиснути зуби й піти."
+    },
+    {
+     "en": "She ___ and told him the truth.",
+     "answer": "bit the bullet",
+     "uk": "Вона зібралася з духом і сказала йому правду."
+    },
+    {
+     "en": "Just ___ and do it.",
+     "answer": "bite the bullet",
+     "uk": "Просто стисни зуби й зроби це."
+    }
+   ]
+  },
+  {
+   "english": "in hot water",
+   "sentences": [
+    {
+     "en": "He's ___ with his boss.",
+     "answer": "in hot water",
+     "uk": "У нього проблеми з начальником."
+    },
+    {
+     "en": "She got ___ for being late again.",
+     "answer": "into hot water",
+     "uk": "Вона вскочила в халепу через чергове запізнення."
+    },
+    {
+     "en": "If they find out, we'll be ___.",
+     "answer": "in hot water",
+     "uk": "Якщо вони дізнаються, ми будемо в халепі."
+    }
+   ]
+  },
+  {
+   "english": "on the same page",
+   "sentences": [
+    {
+     "en": "Let's make sure we're ___.",
+     "answer": "on the same page",
+     "uk": "Переконаймося, що ми однаково все розуміємо."
+    },
+    {
+     "en": "The team is finally ___.",
+     "answer": "on the same page",
+     "uk": "Команда нарешті дійшла спільного розуміння."
+    },
+    {
+     "en": "We weren't ___ about the budget.",
+     "answer": "on the same page",
+     "uk": "Щодо бюджету ми розуміли все по-різному."
+    }
+   ]
+  },
+  {
+   "english": "up in the air",
+   "sentences": [
+    {
+     "en": "Our holiday plans are still ___.",
+     "answer": "up in the air",
+     "uk": "Наші плани на відпустку ще не визначені."
+    },
+    {
+     "en": "Everything is ___ until we get the results.",
+     "answer": "up in the air",
+     "uk": "Усе під питанням, доки ми не отримаємо результатів."
+    },
+    {
+     "en": "The date of the wedding is ___.",
+     "answer": "up in the air",
+     "uk": "Дата весілля ще не визначена."
+    }
+   ]
+  },
+  {
+   "english": "face the music",
+   "sentences": [
+    {
+     "en": "You made a mistake, now ___.",
+     "answer": "face the music",
+     "uk": "Ти помилився, тепер відповідай за наслідки."
+    },
+    {
+     "en": "He had to ___ after the scandal.",
+     "answer": "face the music",
+     "uk": "Після скандалу йому довелося відповідати за наслідки."
+    },
+    {
+     "en": "Sooner or later, we'll have to ___.",
+     "answer": "face the music",
+     "uk": "Рано чи пізно нам доведеться за все відповісти."
+    }
+   ]
+  }
+ ]
+}

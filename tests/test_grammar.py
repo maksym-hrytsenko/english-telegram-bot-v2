@@ -2,7 +2,7 @@ from datetime import datetime
 
 from core.common.ai.provider import Exercise
 from core.grammar import exercises as grammar_exercises
-from core.grammar.models import MASTERY_STREAK, STATUS_LEARNING, STATUS_MASTERED, STATUS_NOT_STARTED
+from core.grammar.models import STATUS_COMPLETED, STATUS_LEARNING, STATUS_NOT_STARTED
 from core.grammar.repository import GrammarRepository
 from core.grammar.topics import CURATED_TOPICS
 
@@ -24,37 +24,47 @@ def test_get_current_topic_defaults_to_first_not_started(db):
     assert topic.status == STATUS_NOT_STARTED
 
 
-def test_mastery_after_five_correct_in_a_row(db):
+def test_correct_answers_never_complete_a_topic_automatically(db):
     repo = GrammarRepository(db)
-    repo.seed_if_empty(["Topic A"])
+    repo.seed_if_empty(["Topic A", "Topic B"])
     topic = repo.get_current_topic()
-    for _ in range(MASTERY_STREAK - 1):
+    for _ in range(20):
         updated = repo.record_attempt(topic.id, "fill_blank", True, datetime(2026, 1, 1))
-        assert updated.status == STATUS_LEARNING
-    final = repo.record_attempt(topic.id, "fill_blank", True, datetime(2026, 1, 1))
-    assert final.status == STATUS_MASTERED
-    assert final.correct_streak == MASTERY_STREAK
+    assert updated.status == STATUS_LEARNING
+    assert repo.get_current_topic().title == "Topic A"  # still the current one
 
 
-def test_wrong_answer_resets_streak_and_status(db):
+def test_wrong_answers_do_not_change_status_either(db):
     repo = GrammarRepository(db)
     repo.seed_if_empty(["Topic A"])
     topic = repo.get_current_topic()
-    repo.record_attempt(topic.id, "fill_blank", True, datetime(2026, 1, 1))
-    repo.record_attempt(topic.id, "fill_blank", True, datetime(2026, 1, 1))
+    assert topic.status == STATUS_NOT_STARTED
     after_wrong = repo.record_attempt(topic.id, "fill_blank", False, datetime(2026, 1, 1))
-    assert after_wrong.correct_streak == 0
     assert after_wrong.status == STATUS_LEARNING
 
 
-def test_current_topic_advances_once_mastered(db):
+def test_complete_topic_advances_to_the_next_topic(db):
     repo = GrammarRepository(db)
     repo.seed_if_empty(["Topic A", "Topic B"])
     topic_a = repo.get_current_topic()
-    assert topic_a.title == "Topic A"
-    for _ in range(MASTERY_STREAK):
-        repo.record_attempt(topic_a.id, "fill_blank", True, datetime(2026, 1, 1))
+    repo.record_attempt(topic_a.id, "fill_blank", True, datetime(2026, 1, 1))
+
+    done = repo.complete_topic(topic_a.id, datetime(2026, 1, 2))
+    assert done.status == STATUS_COMPLETED
+    assert done.completed_at == datetime(2026, 1, 2)
     assert repo.get_current_topic().title == "Topic B"
+
+    # practising a completed topic again does not un-complete it
+    assert repo.record_attempt(topic_a.id, "fill_blank", False, datetime(2026, 1, 3)).status == STATUS_COMPLETED
+
+
+def test_topic_without_curated_content_can_complete_only_after_an_attempt(db):
+    repo = GrammarRepository(db)
+    repo.seed_if_empty(["Topic A"])
+    topic = repo.get_current_topic()
+    assert not repo.can_complete(topic.id)
+    repo.record_attempt(topic.id, "fill_blank", False, datetime(2026, 1, 1))
+    assert repo.can_complete(topic.id)
 
 
 def test_check_multiple_choice():

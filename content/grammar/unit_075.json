@@ -1,0 +1,357 @@
+{
+  "unit": 75,
+  "title": "the 3 (children / the children)",
+  "version": 2,
+  "theory": [
+    {
+      "title": "Things and people in general: no the",
+      "body": "When we are talking about things or people *in general*, we do not use the:\nI'm afraid of dogs. (not the dogs) (dogs = dogs in general, not a specific group of dogs)\nDoctors are usually paid more than teachers.\nDo you know anybody who collects stamps?\nLife has changed a lot in the last thirty years.\nDo you like classical music / Chinese food / fast cars?\nMy favourite sport is football/skiing/athletics.\nMy favourite subject at school was history/physics/English.\n\nWe say *'most people / most shops / most big cities'* etc. (not the most …):\nMost shops accept credit cards. (not The most shops)",
+      "title_uk": "Речі й люди загалом: без the",
+      "body_uk": "Коли говоримо про речі чи людей *загалом*, the не вживаємо:\nI'm afraid of dogs. (не the dogs) (dogs = собаки загалом, а не конкретні)\nDoctors are usually paid more than teachers.\nDo you know anybody who collects stamps?\nLife has changed a lot in the last thirty years.\nDo you like classical music / Chinese food / fast cars?\nMy favourite sport is football/skiing/athletics.\nMy favourite subject at school was history/physics/English.\n\nКажемо *'most people / most shops / most big cities'* тощо (не the most …):\nMost shops accept credit cards. (не The most shops)"
+    },
+    {
+      "title": "General or specific?",
+      "body": "We use *the* when we mean *specific* things or people. Compare:\nChildren learn from playing. (= children in general) / We took the children to the zoo. (= a specific group, perhaps the speaker's children)\nI couldn't live without music. / The film wasn't very good, but I liked the music. (= the music in the film)\nAll cars have wheels. / All the cars in this car park belong to people who work here.\nSugar isn't very good for you. / Can you pass the sugar, please? (= the sugar on the table)\nEnglish people drink a lot of tea. (= in general) / The English people I know drink a lot of tea. (= only the ones I know)\n\nThe difference between 'something in general' and 'something specific' is not always very clear:\nI like working with people. (= people in general)\nI like working with people who say what they think. (not all people, but still a general idea)\nI like the people I work with. (= a specific group of people)\nDo you like coffee? / Do you like strong black coffee? (still a general idea)\nThe coffee we had after dinner wasn't very good. (= specific coffee)\n\nSee also: the 1–2 — Units 73–74; the + adjective — Unit 76.",
+      "title_uk": "Загальне чи конкретне?",
+      "body_uk": "*the* вживаємо, коли маємо на увазі *конкретні* речі чи людей. Порівняйте:\nChildren learn from playing. (= діти загалом) / We took the children to the zoo. (= конкретні діти, мабуть, наші)\nI couldn't live without music. / The film wasn't very good, but I liked the music. (= музика у фільмі)\nAll cars have wheels. / All the cars in this car park belong to people who work here.\nSugar isn't very good for you. / Can you pass the sugar, please? (= цукор на столі)\nEnglish people drink a lot of tea. (= загалом) / The English people I know drink a lot of tea. (= лише ті, кого я знаю)\n\nМежа між «загальним» і «конкретним» не завжди чітка:\nI like working with people. (= люди загалом)\nI like working with people who say what they think. (не всі люди, але все одно загальне поняття)\nI like the people I work with. (= конкретна група)\nDo you like coffee? / Do you like strong black coffee? (усе ще загальне поняття)\nThe coffee we had after dinner wasn't very good. (= конкретна кава)\n\nДив. також: the 1–2 — юніти 73–74; the + прикметник — 76."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*No the when talking about things or people in general*\nChildren learn quickly. (all children) · I like dogs. · Life is short.\nMoney doesn't make you happy. · Crime is a big problem.\nAlso with subjects, sports, languages: I study history. · She plays tennis. · English is easy.\n\n*the when we mean specific things or people*\nThe children next door are noisy. (particular children)\nWhere's the money I gave you?\nThe history of Ukraine is very interesting. (a specific history)\n\n*Test: can you add \"all\" or \"in general\"? → no the*\n(All) cats like milk. → Cats like milk.",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*Без the, коли говоримо про речі чи людей загалом*\nChildren learn quickly. (усі діти) · I like dogs. · Life is short.\nMoney doesn't make you happy. · Crime is a big problem.\nТак само з предметами, видами спорту, мовами: I study history. · She plays tennis. · English is easy.\n\n*the — коли маємо на увазі конкретних*\nThe children next door are noisy. (конкретні діти)\nWhere's the money I gave you?\nThe history of Ukraine is very interesting. (конкретна історія)\n\n*Перевірка: можна додати «усі» чи «загалом»? → без the*\n(All) cats like milk. → Cats like milk."
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ The life is beautiful. → ✓ Life is beautiful.\n✗ I don't like the cats. (in general) → ✓ I don't like cats.\n✗ The English is a difficult language. → ✓ English is a difficult language.\n✗ I'm interested in the politics. → ✓ I'm interested in politics.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ The life is beautiful. → ✓ Life is beautiful.\n✗ I don't like the cats. (загалом) → ✓ I don't like cats.\n✗ The English is a difficult language. → ✓ English is a difficult language.\n✗ I'm interested in the politics. → ✓ I'm interested in politics."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "75.2.1b",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nLook at ___ on that tree. They're very big.",
+      "prompt_uk": "Який варіант правильний?\n\nПодивись на ___ на тому дереві. Вони дуже великі.",
+      "options": [
+        "apples",
+        "the apples"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific apples.",
+      "explanation_uk": "Конкретні яблука."
+    },
+    {
+      "ref": "75.2.2a",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nWho are ___ in this picture?",
+      "prompt_uk": "Який варіант правильний?\n\nХто ___ на цьому фото?",
+      "options": [
+        "people",
+        "the people"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific people.",
+      "explanation_uk": "Конкретні люди."
+    },
+    {
+      "ref": "75.2.2b",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nIt annoys me when ___ throw rubbish on the ground.",
+      "prompt_uk": "Який варіант правильний?\n\nМене дратує, коли ___ кидають сміття на землю.",
+      "options": [
+        "people",
+        "the people"
+      ],
+      "correct_index": 0,
+      "explanation": "People in general.",
+      "explanation_uk": "Люди загалом."
+    },
+    {
+      "ref": "75.2.3a",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nMy memory isn't good. I'm not good at remembering ___.",
+      "prompt_uk": "Який варіант правильний?\n\nУ мене погана пам'ять. Я погано запам'ятовую ___.",
+      "options": [
+        "names",
+        "the names"
+      ],
+      "correct_index": 0,
+      "explanation": "Names in general.",
+      "explanation_uk": "Імена загалом."
+    },
+    {
+      "ref": "75.2.3b",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nWhat were ___ of those people we met last night?",
+      "prompt_uk": "Який варіант правильний?\n\nЯк ___ тих людей, яких ми зустріли вчора ввечері?",
+      "options": [
+        "names",
+        "the names"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific names.",
+      "explanation_uk": "Конкретні імена."
+    },
+    {
+      "ref": "75.2.4a",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\n___ began in 1914 and ended in 1918.",
+      "prompt_uk": "Який варіант правильний?\n\n___ почалася 1914 року й закінчилася 1918-го.",
+      "options": [
+        "First World War",
+        "The First World War"
+      ],
+      "correct_index": 1,
+      "explanation": "A specific war.",
+      "explanation_uk": "Конкретна війна."
+    },
+    {
+      "ref": "75.2.4b",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nA pacifist is somebody who is against ___.",
+      "prompt_uk": "Який варіант правильний?\n\nПацифіст — людина, яка проти ___.",
+      "options": [
+        "war",
+        "the war"
+      ],
+      "correct_index": 0,
+      "explanation": "War in general.",
+      "explanation_uk": "Війна загалом."
+    },
+    {
+      "ref": "75.2.5a",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nHe's lazy. He doesn't like ___.",
+      "prompt_uk": "Який варіант правильний?\n\nВін лінивий. Він не любить ___.",
+      "options": [
+        "hard work",
+        "the hard work"
+      ],
+      "correct_index": 0,
+      "explanation": "In general.",
+      "explanation_uk": "Загалом."
+    },
+    {
+      "ref": "75.2.5b",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nDid you finish ___ you were doing yesterday?",
+      "prompt_uk": "Який варіант правильний?\n\nТи закінчив ___, яку робив учора?",
+      "options": [
+        "work",
+        "the work"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific work.",
+      "explanation_uk": "Конкретна робота."
+    },
+    {
+      "ref": "75.3.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nSome people are afraid of ___.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nДеякі люди бояться ___.",
+      "answers": [
+        "spiders"
+      ]
+    },
+    {
+      "ref": "75.3.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nA vegetarian is somebody who doesn't eat ___.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nВегетаріанець — той, хто не їсть ___.",
+      "answers": [
+        "meat"
+      ]
+    },
+    {
+      "ref": "75.3.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nThe test wasn't hard. I answered ___ without difficulty.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nТест був нескладний. Я без труднощів відповів на ___.",
+      "answers": [
+        "the questions"
+      ]
+    },
+    {
+      "ref": "75.3.6",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nDo you know ___ who live in the flat next to yours?",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nТи знаєш ___, які живуть у сусідній квартирі?",
+      "answers": [
+        "the people"
+      ]
+    },
+    {
+      "ref": "75.3.7",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\n___ is the study of plants and animals.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\n___ — наука про рослини й тварин.",
+      "answers": [
+        "Biology"
+      ]
+    },
+    {
+      "ref": "75.3.8",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nIt's better to tell the truth. Telling ___ often causes problems.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nКраще казати правду. ___ часто створює проблеми.",
+      "answers": [
+        "lies"
+      ]
+    },
+    {
+      "ref": "75.3.9",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nWe couldn't find anywhere to stay in the town. ___ were all full.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nМи не знайшли, де зупинитися в місті. ___ були всі заповнені.",
+      "answers": [
+        "The hotels"
+      ]
+    },
+    {
+      "ref": "75.3.10",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nDon't swim in this pool. ___ doesn't look very clean.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nНе плавай у цьому басейні. ___ не дуже чиста.",
+      "answers": [
+        "The water"
+      ]
+    },
+    {
+      "ref": "75.3.11",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nDon't sit on ___. It's wet after the rain.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nНе сідай на ___. Вона мокра після дощу.",
+      "answers": [
+        "the grass"
+      ]
+    },
+    {
+      "ref": "75.3.12",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using one of these: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Use the where necessary.\n\nYou need ___ to teach young children.",
+      "prompt_uk": "Доповніть речення одним із варіантів: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Де потрібно, вживайте the.\n\nЩоб навчати малих дітей, потрібне ___.",
+      "answers": [
+        "patience"
+      ]
+    },
+    {
+      "ref": "75.4.1",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nSteve is very good at telling ___.",
+      "prompt_uk": "Який варіант правильний?\n\nСтів дуже добре розповідає ___.",
+      "options": [
+        "stories",
+        "the stories"
+      ],
+      "correct_index": 0,
+      "explanation": "In general.",
+      "explanation_uk": "Загалом."
+    },
+    {
+      "ref": "75.4.2",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI can't sing this song. I don't know ___.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ не можу заспівати цю пісню. Не знаю ___.",
+      "options": [
+        "words",
+        "the words"
+      ],
+      "correct_index": 1,
+      "explanation": "The words of this song.",
+      "explanation_uk": "Слова цієї пісні."
+    },
+    {
+      "ref": "75.4.3",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nDon't stay in that hotel. It's noisy and ___ are very small.",
+      "prompt_uk": "Який варіант правильний?\n\nНе зупиняйся в тому готелі. Там шумно, а ___ дуже маленькі.",
+      "options": [
+        "rooms",
+        "the rooms"
+      ],
+      "correct_index": 1,
+      "explanation": "The rooms of that hotel.",
+      "explanation_uk": "Номери того готелю."
+    },
+    {
+      "ref": "75.4.4",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI don't have a car, so I use ___ most of the time.",
+      "prompt_uk": "Який варіант правильний?\n\nУ мене немає машини, тож я здебільшого користуюся ___.",
+      "options": [
+        "public transport",
+        "the public transport"
+      ],
+      "correct_index": 0,
+      "explanation": "In general.",
+      "explanation_uk": "Загалом."
+    },
+    {
+      "ref": "75.4.5",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\n___ on the top shelf belong to me.",
+      "prompt_uk": "Який варіант правильний?\n\n___ на верхній полиці мої.",
+      "options": [
+        "All books",
+        "All the books"
+      ],
+      "correct_index": 1,
+      "explanation": "Specific books.",
+      "explanation_uk": "Конкретні книжки."
+    },
+    {
+      "ref": "75.4.6",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\n___ is strange sometimes. Some very strange things happen.",
+      "prompt_uk": "Який варіант правильний?\n\n___ іноді дивне. Трапляються дуже дивні речі.",
+      "options": [
+        "Life",
+        "The life"
+      ],
+      "correct_index": 0,
+      "explanation": "In general.",
+      "explanation_uk": "Загалом."
+    },
+    {
+      "ref": "75.4.7",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nWe enjoyed our holiday. ___ was good.",
+      "prompt_uk": "Який варіант правильний?\n\nНам сподобалася відпустка. ___ була гарна.",
+      "options": [
+        "Weather",
+        "The weather"
+      ],
+      "correct_index": 1,
+      "explanation": "The weather during our holiday.",
+      "explanation_uk": "Погода під час відпустки."
+    },
+    {
+      "ref": "75.4.8",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nEverybody needs ___ to live.",
+      "prompt_uk": "Який варіант правильний?\n\nКожному для життя потрібна ___.",
+      "options": [
+        "water",
+        "the water"
+      ],
+      "correct_index": 0,
+      "explanation": "In general.",
+      "explanation_uk": "Загалом."
+    },
+    {
+      "ref": "75.4.9",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI don't like ___ with unhappy endings.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ не люблю ___ з сумним кінцем.",
+      "options": [
+        "films",
+        "the films"
+      ],
+      "correct_index": 0,
+      "explanation": "Films with unhappy endings in general.",
+      "explanation_uk": "Такі фільми загалом."
+    }
+  ]
+}

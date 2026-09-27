@@ -1,0 +1,262 @@
+{
+  "unit": 67,
+  "title": "see somebody do and see somebody doing",
+  "version": 2,
+  "theory": [
+    {
+      "title": "see somebody do",
+      "body": "Tom got into his car and drove off. You saw this. You can say: *I saw Tom get into his car and drive off.*\nWe say 'I saw him do something' (= he did it and I saw this). In the same way: *hear / listen to / watch / feel + somebody do something / something happen*:\nI didn't hear you come in. (you came in – I didn't hear this)\nLisa suddenly felt somebody touch her on the shoulder.",
+      "title_uk": "see somebody do",
+      "body_uk": "Том сів у машину й поїхав. Ви це бачили. Можна сказати: *I saw Tom get into his car and drive off.*\n'I saw him do something' = він це зробив, і я це бачив. Так само: *hear / listen to / watch / feel + somebody do something / something happen*:\nI didn't hear you come in. (ти зайшов — я не чув)\nLisa suddenly felt somebody touch her on the shoulder."
+    },
+    {
+      "title": "see somebody doing",
+      "body": "Yesterday you saw Kate. She was waiting for a bus. You can say: *I saw Kate waiting for a bus.*\nWe say 'I saw her doing something' (= she was doing it and I saw this). In the same way: *hear / listen to / watch / feel / smell / find + somebody doing something / something happening*:\nI could hear it raining. (it was raining – I could hear it)\nListen to the birds singing!\nCan you smell something burning?\nWe looked for Paul and finally we found him sitting under a tree eating an apple.",
+      "title_uk": "see somebody doing",
+      "body_uk": "Учора ви бачили Кейт. Вона чекала на автобус. Можна сказати: *I saw Kate waiting for a bus.*\n'I saw her doing something' = вона це робила (була в процесі), і я це бачив. Так само: *hear / listen to / watch / feel / smell / find + somebody doing something / something happening*:\nI could hear it raining. (ішов дощ — я чув)\nListen to the birds singing!\nCan you smell something burning?\nWe looked for Paul and finally we found him sitting under a tree eating an apple."
+    },
+    {
+      "title": "The difference in meaning",
+      "body": "*I saw him do something* = he did something and I saw this. I saw the *complete action* from start to finish:\nHe jumped over the wall and ran away. I saw this. → I saw him jump over the wall and run away.\nThey went out. I heard this. → I heard them go out.\n\n*I saw him doing something* = he was doing something and I saw this. I saw him *in the middle* of doing something (not from start to finish):\nI saw Tom as I drove past in my car. He was walking along the street. → I saw Tom walking along the street.\nI heard them. They were talking. → I heard them talking.\n\nSometimes the difference is not important and you can use either form:\nI've never seen her dance. / I've never seen her dancing.\n\nSee also: past continuous — Unit 6.",
+      "title_uk": "Різниця в значенні",
+      "body_uk": "*I saw him do something* = він зробив щось, і я це бачив — *усю дію* від початку до кінця:\nHe jumped over the wall and ran away. I saw this. → I saw him jump over the wall and run away.\nThey went out. I heard this. → I heard them go out.\n\n*I saw him doing something* = він щось робив, і я це бачив — *посеред дії* (не від початку до кінця):\nI saw Tom as I drove past in my car. He was walking along the street. → I saw Tom walking along the street.\nI heard them. They were talking. → I heard them talking.\n\nІноді різниця неважлива, і можна вжити будь-яку форму:\nI've never seen her dance. / I've never seen her dancing.\n\nДив. також: past continuous — юніт 6."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*see / hear / watch / notice / feel + object + base verb = the complete action*\nI saw him cross the road. (from start to finish)\nI heard somebody shout. · We watched them play.\n\n*see / hear / watch / notice / feel + object + -ing = in the middle of the action*\nI saw him crossing the road. (he was crossing when I saw him)\nI could smell something burning. · I heard her singing.\n\n*Short actions: both are possible, but the base verb shows it happened once*\nI heard a bomb explode. · I felt something touch my leg.\n\n*Passive with to*\nHe was seen to leave. (active: They saw him leave)",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*see / hear / watch / notice / feel + додаток + базове дієслово = уся дія від початку до кінця*\nI saw him cross the road. (від початку до кінця)\nI heard somebody shout. · We watched them play.\n\n*see / hear / watch / notice / feel + додаток + -ing = у процесі дії*\nI saw him crossing the road. (він саме переходив, коли я побачив)\nI could smell something burning. · I heard her singing.\n\n*Короткі дії: можливі обидві форми, але базова підкреслює одноразовість*\nI heard a bomb explode. · I felt something touch my leg.\n\n*Пасив — з to*\nHe was seen to leave. (активний: They saw him leave)"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ I saw him to leave. → ✓ I saw him leave / leaving.\n✗ I heard that she sang. (perception) → ✓ I heard her sing / singing.\n✗ I saw she was crossing the road. (possible) → ✓ I saw her crossing the road. (more natural)\n✗ Did you see the man takes the bag? → ✓ Did you see the man take the bag?",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ I saw him to leave. → ✓ I saw him leave / leaving.\n✗ I heard that she sang. (сприйняття) → ✓ I heard her sing / singing.\n✗ I saw she was crossing the road. (можливо) → ✓ I saw her crossing the road. (природніше)\n✗ Did you see the man takes the bag? → ✓ Did you see the man take the bag?"
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "67.1.1b",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nTom doesn't have the keys. I saw him ___ them to Lisa. (give)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nУ Тома немає ключів. Я бачив, як він ___ їх Лізі. (give)",
+      "answers": [
+        "give"
+      ]
+    },
+    {
+      "ref": "67.1.2a",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nA car ___ outside our house, and then it drove off again. (stop)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nБіля нашого будинку ___ машина, а потім знову поїхала. (stop)",
+      "answers": [
+        "stopped"
+      ]
+    },
+    {
+      "ref": "67.1.2b",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nWe heard a car ___ outside our house, and then it drove off again. (stop)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nМи чули, як біля нашого будинку ___ машина, а потім знову поїхала. (stop)",
+      "answers": [
+        "stop"
+      ]
+    },
+    {
+      "ref": "67.1.3a",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nBen gave me the envelope and watched me ___ it. (open)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nБен дав мені конверт і дивився, як я ___ його. (open)",
+      "answers": [
+        "open"
+      ]
+    },
+    {
+      "ref": "67.1.3b",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nBen gave me the envelope and I ___ it. (open)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nБен дав мені конверт, і я ___ його. (open)",
+      "answers": [
+        "opened"
+      ]
+    },
+    {
+      "ref": "67.1.4a",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nSarah is Canadian. I heard her ___ she's from Toronto. (say)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nСара — канадка. Я чув, як вона ___, що вона з Торонто. (say)",
+      "answers": [
+        "say"
+      ]
+    },
+    {
+      "ref": "67.1.4b",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nSarah is Canadian. She ___ she's from Toronto. (say)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nСара — канадка. Вона ___, що вона з Торонто. (say)",
+      "answers": [
+        "said",
+        "says"
+      ]
+    },
+    {
+      "ref": "67.1.5a",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nA man ___ over in the street, so we went to help him. (fall)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nЧоловік ___ на вулиці, тож ми пішли йому допомогти. (fall)",
+      "answers": [
+        "fell"
+      ]
+    },
+    {
+      "ref": "67.1.5b",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with the verb in the correct form.\n\nWe saw a man ___ over in the street, so we went to help him. (fall)",
+      "prompt_uk": "Доповніть речення дієсловом у правильній формі.\n\nМи бачили, як чоловік ___ на вулиці, тож пішли йому допомогти. (fall)",
+      "answers": [
+        "fall"
+      ]
+    },
+    {
+      "ref": "67.2.2",
+      "type": "fill_blank",
+      "prompt": "You and a friend saw, heard or smelt something. Complete the sentence.\n\n(Picture: 'Look! There's Clare.' Clare is at a table in a restaurant, eating.)\nWe saw Clare ___ in a restaurant.",
+      "prompt_uk": "Ви з другом щось побачили, почули чи відчули запах. Доповніть речення.\n\n(Малюнок: 'Look! There's Clare.' Клер сидить за столиком у ресторані й їсть.)\nWe saw Clare ___ in a restaurant.",
+      "answers": [
+        "eating",
+        "sitting",
+        "having lunch",
+        "having dinner"
+      ]
+    },
+    {
+      "ref": "67.2.3",
+      "type": "fill_blank",
+      "prompt": "You and a friend saw, heard or smelt something. Complete the sentence.\n\n(Picture: 'Look! There's David and Helen.' They are on a tennis court with rackets.)\nWe saw David and Helen ___.",
+      "prompt_uk": "Ви з другом щось побачили, почули чи відчули запах. Доповніть речення.\n\n(Малюнок: 'Look! There's David and Helen.' Вони на тенісному корті з ракетками.)\nWe saw David and Helen ___.",
+      "answers": [
+        "playing tennis"
+      ]
+    },
+    {
+      "ref": "67.2.4",
+      "type": "fill_blank",
+      "prompt": "You and a friend saw, heard or smelt something. Complete the sentence.\n\n(Picture: 'What's that smell?' Smoke is coming from the kitchen.)\nWe could smell something ___.",
+      "prompt_uk": "Ви з другом щось побачили, почули чи відчули запах. Доповніть речення.\n\n(Малюнок: 'What's that smell?' З кухні йде дим.)\nWe could smell something ___.",
+      "answers": [
+        "burning"
+      ]
+    },
+    {
+      "ref": "67.2.5",
+      "type": "fill_blank",
+      "prompt": "You and a friend saw, heard or smelt something. Complete the sentence.\n\n(Picture: 'Listen. That's Bill.' Bill is playing the guitar in the next room.)\nWe could hear ___.",
+      "prompt_uk": "Ви з другом щось побачили, почули чи відчули запах. Доповніть речення.\n\n(Малюнок: 'Listen. That's Bill.' Білл грає на гітарі в сусідній кімнаті.)\nWe could hear ___.",
+      "answers": [
+        "Bill playing the guitar",
+        "Bill playing his guitar",
+        "Bill playing guitar"
+      ]
+    },
+    {
+      "ref": "67.2.6",
+      "type": "fill_blank",
+      "prompt": "You and a friend saw, heard or smelt something. Complete the sentence.\n\n(Picture: 'Look! There's Linda.' Linda is running in the park in sports clothes.)\nWe saw Linda ___.",
+      "prompt_uk": "Ви з другом щось побачили, почули чи відчули запах. Доповніть речення.\n\n(Малюнок: 'Look! There's Linda.' Лінда бігає в парку в спортивному одязі.)\nWe saw Linda ___.",
+      "answers": [
+        "jogging",
+        "running"
+      ]
+    },
+    {
+      "ref": "67.3.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nI thought I heard somebody ___ 'Hi', so I turned round.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nМені здалося, що хтось ___ 'Hi', тож я обернувся.",
+      "answers": [
+        "say"
+      ]
+    },
+    {
+      "ref": "67.3.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nThere was an accident outside my house, but I didn't see it ___.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nБіля мого будинку сталася аварія, але я не бачив, як це ___.",
+      "answers": [
+        "happen"
+      ]
+    },
+    {
+      "ref": "67.3.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nListen. Can you hear a baby ___?",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nПослухай. Чуєш, як ___ дитина?",
+      "answers": [
+        "crying"
+      ]
+    },
+    {
+      "ref": "67.3.6",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nI know you took the key. I saw you ___ it in your pocket.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ знаю, що ти взяв ключ. Я бачив, як ти ___ його в кишеню.",
+      "answers": [
+        "put"
+      ]
+    },
+    {
+      "ref": "67.3.7",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nWe listened to the old man ___ his story from beginning to end.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nМи слухали, як старий ___ свою історію від початку до кінця.",
+      "answers": [
+        "tell"
+      ]
+    },
+    {
+      "ref": "67.3.8",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nEverybody heard the bomb ___. It was a tremendous noise.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nУсі чули, як ___ бомба. Гуркіт був страшенний.",
+      "answers": [
+        "explode"
+      ]
+    },
+    {
+      "ref": "67.3.9",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nOh! I can feel something ___ up my leg. It must be an insect.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nОй! Я відчуваю, як щось ___ по нозі. Мабуть, комаха.",
+      "answers": [
+        "crawling"
+      ]
+    },
+    {
+      "ref": "67.3.10",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nI looked out of the window and saw Dan ___ his bike along the road.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ визирнув у вікно й побачив, як Ден ___ на велосипеді дорогою.",
+      "answers": [
+        "riding"
+      ]
+    },
+    {
+      "ref": "67.3.11",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nI heard somebody ___ a door in the middle of the night. It woke me up.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ чув, як хтось ___ дверима посеред ночі. Це мене розбудило.",
+      "answers": [
+        "slam"
+      ]
+    },
+    {
+      "ref": "67.3.12",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence. Use one of these verbs in the correct form: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nWhen I got home, I found a cat ___ on the kitchen table.",
+      "prompt_uk": "Доповніть речення одним із дієслів у правильній формі: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nКоли я прийшов додому, то побачив, що на кухонному столі ___ кіт.",
+      "answers": [
+        "lying"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "incentive",
+   "sentences": [
+    {
+     "en": "Money is a strong ___.",
+     "answer": "incentive",
+     "uk": "Гроші — сильний стимул."
+    },
+    {
+     "en": "There's no ___ to work harder.",
+     "answer": "incentive",
+     "uk": "Немає стимулу працювати більше."
+    },
+    {
+     "en": "The company offers tax ___.",
+     "answer": "incentives",
+     "uk": "Компанія пропонує податкові пільги."
+    }
+   ]
+  },
+  {
+   "english": "inch",
+   "sentences": [
+    {
+     "en": "The snail moved an ___.",
+     "answer": "inch",
+     "uk": "Равлик просунувся на дюйм."
+    },
+    {
+     "en": "He didn't move an ___.",
+     "answer": "inch",
+     "uk": "Він не зрушив ані на крок."
+    },
+    {
+     "en": "The screen is 15 ___.",
+     "answer": "inches",
+     "uk": "Екран — 15 дюймів."
+    }
+   ]
+  },
+  {
+   "english": "incidence",
+   "sentences": [
+    {
+     "en": "There is a high ___ of flu this winter.",
+     "answer": "incidence",
+     "uk": "Цієї зими висока захворюваність на грип."
+    },
+    {
+     "en": "The ___ of crime has fallen.",
+     "answer": "incidence",
+     "uk": "Рівень злочинності знизився."
+    },
+    {
+     "en": "We studied the ___ of the disease.",
+     "answer": "incidence",
+     "uk": "Ми вивчали поширеність хвороби."
+    }
+   ]
+  },
+  {
+   "english": "incline",
+   "sentences": [
+    {
+     "en": "He ___ his head.",
+     "answer": "inclined",
+     "uk": "Він схилив голову."
+    },
+    {
+     "en": "I'm ___ to agree with you.",
+     "answer": "inclined",
+     "uk": "Я схильний з тобою погодитися."
+    },
+    {
+     "en": "The road has a steep ___.",
+     "answer": "incline",
+     "uk": "Дорога має крутий підйом."
+    }
+   ]
+  },
+  {
+   "english": "include",
+   "sentences": [
+    {
+     "en": "The price ___ breakfast.",
+     "answer": "includes",
+     "uk": "Ціна включає сніданок."
+    },
+    {
+     "en": "Did you ___ my name on the list?",
+     "answer": "include",
+     "uk": "Ти вніс моє ім'я до списку?"
+    },
+    {
+     "en": "The team ___ three girls.",
+     "answer": "includes",
+     "uk": "До команди входять три дівчини."
+    }
+   ]
+  },
+  {
+   "english": "income",
+   "sentences": [
+    {
+     "en": "What is your monthly ___?",
+     "answer": "income",
+     "uk": "Який твій щомісячний дохід?"
+    },
+    {
+     "en": "They live on a low ___.",
+     "answer": "income",
+     "uk": "Вони живуть на невеликий дохід."
+    },
+    {
+     "en": "She pays tax on her ___.",
+     "answer": "income",
+     "uk": "Вона сплачує податок зі свого доходу."
+    }
+   ]
+  },
+  {
+   "english": "incoming",
+   "sentences": [
+    {
+     "en": "I have an ___ call.",
+     "answer": "incoming",
+     "uk": "У мене вхідний дзвінок."
+    },
+    {
+     "en": "Check your ___ messages.",
+     "answer": "incoming",
+     "uk": "Перевір вхідні повідомлення."
+    },
+    {
+     "en": "The ___ president will speak today.",
+     "answer": "incoming",
+     "uk": "Новообраний президент виступить сьогодні."
+    }
+   ]
+  },
+  {
+   "english": "incorporate",
+   "sentences": [
+    {
+     "en": "We will ___ your ideas into the plan.",
+     "answer": "incorporate",
+     "uk": "Ми включимо твої ідеї в план."
+    },
+    {
+     "en": "The phone ___ a camera.",
+     "answer": "incorporates",
+     "uk": "Телефон має вбудовану камеру."
+    },
+    {
+     "en": "The new building ___ old walls.",
+     "answer": "incorporates",
+     "uk": "Нова будівля поєднує старі стіни."
+    }
+   ]
+  },
+  {
+   "english": "increase",
+   "sentences": [
+    {
+     "en": "Prices ___ every year.",
+     "answer": "increase",
+     "uk": "Ціни зростають щороку."
+    },
+    {
+     "en": "There was an ___ in sales.",
+     "answer": "increase",
+     "uk": "Продажі зросли."
+    },
+    {
+     "en": "They ___ my salary.",
+     "answer": "increased",
+     "uk": "Мені підвищили зарплату."
+    }
+   ]
+  },
+  {
+   "english": "incredible",
+   "sentences": [
+    {
+     "en": "The view is ___.",
+     "answer": "incredible",
+     "uk": "Краєвид неймовірний."
+    },
+    {
+     "en": "It's ___ that you did it.",
+     "answer": "incredible",
+     "uk": "Неймовірно, що тобі це вдалося."
+    },
+    {
+     "en": "She has an ___ voice.",
+     "answer": "incredible",
+     "uk": "У неї дивовижний голос."
+    }
+   ]
+  },
+  {
+   "english": "incumbent",
+   "sentences": [
+    {
+     "en": "It is ___ on us to help.",
+     "answer": "incumbent",
+     "uk": "Наш обов'язок — допомогти."
+    },
+    {
+     "en": "The ___ president lost the election.",
+     "answer": "incumbent",
+     "uk": "Чинний президент програв вибори."
+    },
+    {
+     "en": "It is ___ upon parents to protect children.",
+     "answer": "incumbent",
+     "uk": "Батьки зобов'язані захищати дітей."
+    }
+   ]
+  },
+  {
+   "english": "incur",
+   "sentences": [
+    {
+     "en": "You will ___ extra costs.",
+     "answer": "incur",
+     "uk": "Ти понесеш додаткові витрати."
+    },
+    {
+     "en": "He ___ huge debts.",
+     "answer": "incurred",
+     "uk": "Він наробив величезних боргів."
+    },
+    {
+     "en": "She ___ her boss's anger.",
+     "answer": "incurred",
+     "uk": "Вона накликала на себе гнів начальника."
+    }
+   ]
+  },
+  {
+   "english": "indeed",
+   "sentences": [
+    {
+     "en": "It was ___ a great day.",
+     "answer": "indeed",
+     "uk": "Це справді був чудовий день."
+    },
+    {
+     "en": "A friend in need is a friend ___.",
+     "answer": "indeed",
+     "uk": "Друзі пізнаються в біді."
+    },
+    {
+     "en": "Thank you very much ___.",
+     "answer": "indeed",
+     "uk": "Щиро дякую."
+    }
+   ]
+  },
+  {
+   "english": "indicate",
+   "sentences": [
+    {
+     "en": "The sign ___ the way to the station.",
+     "answer": "indicates",
+     "uk": "Знак показує дорогу до вокзалу."
+    },
+    {
+     "en": "Studies ___ that sleep is important.",
+     "answer": "indicate",
+     "uk": "Дослідження свідчать, що сон важливий."
+    },
+    {
+     "en": "She ___ that she wanted to leave.",
+     "answer": "indicated",
+     "uk": "Вона дала зрозуміти, що хоче піти."
+    }
+   ]
+  },
+  {
+   "english": "indifferent",
+   "sentences": [
+    {
+     "en": "He is ___ to politics.",
+     "answer": "indifferent",
+     "uk": "Він байдужий до політики."
+    },
+    {
+     "en": "She seemed ___ to my feelings.",
+     "answer": "indifferent",
+     "uk": "Здавалося, їй байдужі мої почуття."
+    },
+    {
+     "en": "The food was ___.",
+     "answer": "indifferent",
+     "uk": "Їжа була посередня."
+    }
+   ]
+  },
+  {
+   "english": "indigenous",
+   "sentences": [
+    {
+     "en": "The ___ people lived here for centuries.",
+     "answer": "indigenous",
+     "uk": "Корінні народи жили тут століттями."
+    },
+    {
+     "en": "This plant is ___ to Africa.",
+     "answer": "indigenous",
+     "uk": "Ця рослина походить з Африки."
+    },
+    {
+     "en": "They protect ___ cultures.",
+     "answer": "indigenous",
+     "uk": "Вони захищають культури корінних народів."
+    }
+   ]
+  },
+  {
+   "english": "induce",
+   "sentences": [
+    {
+     "en": "The doctor ___ labour.",
+     "answer": "induced",
+     "uk": "Лікар стимулював пологи."
+    },
+    {
+     "en": "Nothing could ___ me to go back.",
+     "answer": "induce",
+     "uk": "Ніщо не змусило б мене повернутися."
+    },
+    {
+     "en": "This pill may ___ sleep.",
+     "answer": "induce",
+     "uk": "Ця пігулка може викликати сон."
+    }
+   ]
+  },
+  {
+   "english": "indulge",
+   "sentences": [
+    {
+     "en": "She ___ her children.",
+     "answer": "indulges",
+     "uk": "Вона розпещує своїх дітей."
+    },
+    {
+     "en": "Let's ___ in some chocolate.",
+     "answer": "indulge",
+     "uk": "Побалуймо себе шоколадом."
+    },
+    {
+     "en": "He ___ his love of travel.",
+     "answer": "indulged",
+     "uk": "Він потурав своїй любові до подорожей."
+    }
+   ]
+  },
+  {
+   "english": "industry",
+   "sentences": [
+    {
+     "en": "The car ___ is very important here.",
+     "answer": "industry",
+     "uk": "Автомобільна промисловість тут дуже важлива."
+    },
+    {
+     "en": "She works in the film ___.",
+     "answer": "industry",
+     "uk": "Вона працює в кіноіндустрії."
+    },
+    {
+     "en": "Heavy ___ pollutes the air.",
+     "answer": "industry",
+     "uk": "Важка промисловість забруднює повітря."
+    }
+   ]
+  },
+  {
+   "english": "inevitable",
+   "sentences": [
+    {
+     "en": "Change is ___.",
+     "answer": "inevitable",
+     "uk": "Зміни неминучі."
+    },
+    {
+     "en": "It was ___ that they would meet.",
+     "answer": "inevitable",
+     "uk": "Їхня зустріч була неминучою."
+    },
+    {
+     "en": "Some mistakes are ___.",
+     "answer": "inevitable",
+     "uk": "Деяких помилок не уникнути."
+    }
+   ]
+  },
+  {
+   "english": "inexplicable",
+   "sentences": [
+    {
+     "en": "His behaviour is ___.",
+     "answer": "inexplicable",
+     "uk": "Його поведінку неможливо пояснити."
+    },
+    {
+     "en": "For some ___ reason, she left.",
+     "answer": "inexplicable",
+     "uk": "З якоїсь незбагненної причини вона пішла."
+    },
+    {
+     "en": "The ___ noise frightened us.",
+     "answer": "inexplicable",
+     "uk": "Незрозумілий шум нас налякав."
+    }
+   ]
+  },
+  {
+   "english": "infamous",
+   "sentences": [
+    {
+     "en": "He is an ___ criminal.",
+     "answer": "infamous",
+     "uk": "Він горезвісний злочинець."
+    },
+    {
+     "en": "The prison is ___ for its cruelty.",
+     "answer": "infamous",
+     "uk": "В'язниця сумно відома своєю жорстокістю."
+    },
+    {
+     "en": "That was an ___ day in history.",
+     "answer": "infamous",
+     "uk": "Це був ганебний день в історії."
+    }
+   ]
+  },
+  {
+   "english": "infant",
+   "sentences": [
+    {
+     "en": "The ___ is sleeping.",
+     "answer": "infant",
+     "uk": "Немовля спить."
+    },
+    {
+     "en": "She works with ___.",
+     "answer": "infants",
+     "uk": "Вона працює з немовлятами."
+    },
+    {
+     "en": "The ___ school is next door.",
+     "answer": "infant",
+     "uk": "Молодша школа поруч."
+    }
+   ]
+  },
+  {
+   "english": "infantry",
+   "sentences": [
+    {
+     "en": "He served in the ___.",
+     "answer": "infantry",
+     "uk": "Він служив у піхоті."
+    },
+    {
+     "en": "The ___ attacked at dawn.",
+     "answer": "infantry",
+     "uk": "Піхота пішла в атаку на світанку."
+    },
+    {
+     "en": "Tanks supported the ___.",
+     "answer": "infantry",
+     "uk": "Танки підтримували піхоту."
+    }
+   ]
+  },
+  {
+   "english": "infect",
+   "sentences": [
+    {
+     "en": "The virus can ___ your computer.",
+     "answer": "infect",
+     "uk": "Вірус може заразити твій комп'ютер."
+    },
+    {
+     "en": "He ___ his sister with flu.",
+     "answer": "infected",
+     "uk": "Він заразив сестру грипом."
+    },
+    {
+     "en": "The wound became ___.",
+     "answer": "infected",
+     "uk": "Рана інфікувалася."
+    }
+   ]
+  },
+  {
+   "english": "infer",
+   "sentences": [
+    {
+     "en": "From his smile I ___ he was happy.",
+     "answer": "inferred",
+     "uk": "З його усмішки я зрозумів, що він щасливий."
+    },
+    {
+     "en": "What can we ___ from this?",
+     "answer": "infer",
+     "uk": "Який висновок ми можемо з цього зробити?"
+    },
+    {
+     "en": "You can ___ the meaning from the context.",
+     "answer": "infer",
+     "uk": "Значення можна зрозуміти з контексту."
+    }
+   ]
+  },
+  {
+   "english": "inferior",
+   "sentences": [
+    {
+     "en": "This product is ___ to that one.",
+     "answer": "inferior",
+     "uk": "Цей товар гірший за той."
+    },
+    {
+     "en": "She made him feel ___.",
+     "answer": "inferior",
+     "uk": "Вона змушувала його почуватися неповноцінним."
+    },
+    {
+     "en": "They sold ___ goods.",
+     "answer": "inferior",
+     "uk": "Вони продавали неякісний товар."
+    }
+   ]
+  },
+  {
+   "english": "infinite",
+   "sentences": [
+    {
+     "en": "The universe seems ___.",
+     "answer": "infinite",
+     "uk": "Всесвіт здається безмежним."
+    },
+    {
+     "en": "She has ___ patience.",
+     "answer": "infinite",
+     "uk": "У неї безмежне терпіння."
+    },
+    {
+     "en": "There is an ___ number of stars.",
+     "answer": "infinite",
+     "uk": "Зірок безліч."
+    }
+   ]
+  },
+  {
+   "english": "inflame",
+   "sentences": [
+    {
+     "en": "His words only ___ the crowd.",
+     "answer": "inflamed",
+     "uk": "Його слова лише розпалили натовп."
+    },
+    {
+     "en": "The article ___ the argument.",
+     "answer": "inflamed",
+     "uk": "Стаття підлила масла у вогонь суперечки."
+    },
+    {
+     "en": "The joint is ___.",
+     "answer": "inflamed",
+     "uk": "Суглоб запалений."
+    }
+   ]
+  },
+  {
+   "english": "inflate",
+   "sentences": [
+    {
+     "en": "___ the balloons for the party.",
+     "answer": "Inflate",
+     "uk": "Надуй кульки для вечірки."
+    },
+    {
+     "en": "He ___ the tyres.",
+     "answer": "inflated",
+     "uk": "Він накачав шини."
+    },
+    {
+     "en": "The costs were ___.",
+     "answer": "inflated",
+     "uk": "Витрати були завищені."
+    }
+   ]
+  },
+  {
+   "english": "inflict",
+   "sentences": [
+    {
+     "en": "The storm ___ a lot of damage.",
+     "answer": "inflicted",
+     "uk": "Буря завдала великих збитків."
+    },
+    {
+     "en": "Don't ___ pain on animals.",
+     "answer": "inflict",
+     "uk": "Не завдавай тваринам болю."
+    },
+    {
+     "en": "The army ___ heavy losses on the enemy.",
+     "answer": "inflicted",
+     "uk": "Армія завдала ворогові важких втрат."
+    }
+   ]
+  },
+  {
+   "english": "influence",
+   "sentences": [
+    {
+     "en": "Parents ___ their children.",
+     "answer": "influence",
+     "uk": "Батьки впливають на своїх дітей."
+    },
+    {
+     "en": "She has a lot of ___.",
+     "answer": "influence",
+     "uk": "Вона має великий вплив."
+    },
+    {
+     "en": "He was driving under the ___ of alcohol.",
+     "answer": "influence",
+     "uk": "Він кермував під впливом алкоголю."
+    }
+   ]
+  },
+  {
+   "english": "infuse",
+   "sentences": [
+    {
+     "en": "___ the tea for five minutes.",
+     "answer": "Infuse",
+     "uk": "Настоюй чай п'ять хвилин."
+    },
+    {
+     "en": "She ___ the team with energy.",
+     "answer": "infused",
+     "uk": "Вона надихнула команду енергією."
+    },
+    {
+     "en": "The oil is ___ with garlic.",
+     "answer": "infused",
+     "uk": "Олію настояно на часнику."
+    }
+   ]
+  },
+  {
+   "english": "ingenious",
+   "sentences": [
+    {
+     "en": "That's an ___ idea!",
+     "answer": "ingenious",
+     "uk": "Це геніальна ідея!"
+    },
+    {
+     "en": "He is an ___ inventor.",
+     "answer": "ingenious",
+     "uk": "Він винахідливий винахідник."
+    },
+    {
+     "en": "She found an ___ solution.",
+     "answer": "ingenious",
+     "uk": "Вона знайшла дотепне рішення."
+    }
+   ]
+  },
+  {
+   "english": "inhabit",
+   "sentences": [
+    {
+     "en": "Bears ___ these forests.",
+     "answer": "inhabit",
+     "uk": "Ведмеді населяють ці ліси."
+    },
+    {
+     "en": "The island is ___ by fishermen.",
+     "answer": "inhabited",
+     "uk": "Острів населяють рибалки."
+    },
+    {
+     "en": "Few people ___ the desert.",
+     "answer": "inhabit",
+     "uk": "Мало людей живе в пустелі."
+    }
+   ]
+  },
+  {
+   "english": "inhale",
+   "sentences": [
+    {
+     "en": "___ deeply.",
+     "answer": "Inhale",
+     "uk": "Глибоко вдихни."
+    },
+    {
+     "en": "He ___ the smoke.",
+     "answer": "inhaled",
+     "uk": "Він вдихнув дим."
+    },
+    {
+     "en": "Don't ___ the dust.",
+     "answer": "inhale",
+     "uk": "Не вдихай пилу."
+    }
+   ]
+  },
+  {
+   "english": "inherent",
+   "sentences": [
+    {
+     "en": "There is an ___ risk in every sport.",
+     "answer": "inherent",
+     "uk": "У кожному виді спорту є властивий йому ризик."
+    },
+    {
+     "en": "Curiosity is ___ in children.",
+     "answer": "inherent",
+     "uk": "Цікавість властива дітям."
+    },
+    {
+     "en": "The system has ___ problems.",
+     "answer": "inherent",
+     "uk": "Система має внутрішні проблеми."
+    }
+   ]
+  },
+  {
+   "english": "inherit",
+   "sentences": [
+    {
+     "en": "She will ___ the house.",
+     "answer": "inherit",
+     "uk": "Вона успадкує будинок."
+    },
+    {
+     "en": "He ___ his father's business.",
+     "answer": "inherited",
+     "uk": "Він успадкував батьків бізнес."
+    },
+    {
+     "en": "She ___ her mother's eyes.",
+     "answer": "inherited",
+     "uk": "Вона успадкувала мамині очі."
+    }
+   ]
+  },
+  {
+   "english": "inhibit",
+   "sentences": [
+    {
+     "en": "Fear can ___ learning.",
+     "answer": "inhibit",
+     "uk": "Страх може гальмувати навчання."
+    },
+    {
+     "en": "The drug ___ the growth of cells.",
+     "answer": "inhibits",
+     "uk": "Препарат пригнічує ріст клітин."
+    },
+    {
+     "en": "Don't let shyness ___ you.",
+     "answer": "inhibit",
+     "uk": "Не дозволяй сором'язливості тебе сковувати."
+    }
+   ]
+  },
+  {
+   "english": "initial",
+   "sentences": [
+    {
+     "en": "My ___ reaction was surprise.",
+     "answer": "initial",
+     "uk": "Моєю першою реакцією було здивування."
+    },
+    {
+     "en": "The ___ cost is low.",
+     "answer": "initial",
+     "uk": "Початкові витрати невеликі."
+    },
+    {
+     "en": "Write your ___ here.",
+     "answer": "initials",
+     "uk": "Напиши тут свої ініціали."
+    }
+   ]
+  },
+  {
+   "english": "inject",
+   "sentences": [
+    {
+     "en": "The nurse ___ the medicine.",
+     "answer": "injected",
+     "uk": "Медсестра ввела ліки."
+    },
+    {
+     "en": "They ___ money into the economy.",
+     "answer": "injected",
+     "uk": "Вони влили гроші в економіку."
+    },
+    {
+     "en": "She ___ some humour into her speech.",
+     "answer": "injected",
+     "uk": "Вона додала до промови трохи гумору."
+    }
+   ]
+  },
+  {
+   "english": "injure",
+   "sentences": [
+    {
+     "en": "He ___ his knee playing football.",
+     "answer": "injured",
+     "uk": "Граючи у футбол, він пошкодив коліно."
+    },
+    {
+     "en": "Nobody was ___ in the accident.",
+     "answer": "injured",
+     "uk": "В аварії ніхто не постраждав."
+    },
+    {
+     "en": "Be careful not to ___ yourself.",
+     "answer": "injure",
+     "uk": "Обережно, не поранься."
+    }
+   ]
+  },
+  {
+   "english": "ink",
+   "sentences": [
+    {
+     "en": "Sign in black ___.",
+     "answer": "ink",
+     "uk": "Підпишіть чорним чорнилом."
+    },
+    {
+     "en": "The pen has run out of ___.",
+     "answer": "ink",
+     "uk": "У ручці закінчилося чорнило."
+    },
+    {
+     "en": "The printer needs new ___.",
+     "answer": "ink",
+     "uk": "Принтеру потрібне нове чорнило."
+    }
+   ]
+  },
+  {
+   "english": "inland",
+   "sentences": [
+    {
+     "en": "They moved ___.",
+     "answer": "inland",
+     "uk": "Вони переїхали вглиб країни."
+    },
+    {
+     "en": "The town is 50 km ___.",
+     "answer": "inland",
+     "uk": "Місто розташоване за 50 км від узбережжя."
+    },
+    {
+     "en": "It's an ___ lake.",
+     "answer": "inland",
+     "uk": "Це внутрішнє озеро."
+    }
+   ]
+  },
+  {
+   "english": "inmate",
+   "sentences": [
+    {
+     "en": "The ___ escaped from prison.",
+     "answer": "inmate",
+     "uk": "В'язень утік із в'язниці."
+    },
+    {
+     "en": "The prison has 500 ___.",
+     "answer": "inmates",
+     "uk": "У в'язниці 500 ув'язнених."
+    },
+    {
+     "en": "He shared a cell with another ___.",
+     "answer": "inmate",
+     "uk": "Він сидів у камері з іншим ув'язненим."
+    }
+   ]
+  },
+  {
+   "english": "inn",
+   "sentences": [
+    {
+     "en": "We stayed at a small ___.",
+     "answer": "inn",
+     "uk": "Ми зупинилися в невеликому заїзді."
+    },
+    {
+     "en": "The old ___ serves good food.",
+     "answer": "inn",
+     "uk": "У старій корчмі подають смачну їжу."
+    },
+    {
+     "en": "The ___ has ten rooms.",
+     "answer": "inn",
+     "uk": "У заїзді десять кімнат."
+    }
+   ]
+  },
+  {
+   "english": "inner",
+   "sentences": [
+    {
+     "en": "She has great ___ strength.",
+     "answer": "inner",
+     "uk": "Вона має велику внутрішню силу."
+    },
+    {
+     "en": "They live in the ___ city.",
+     "answer": "inner",
+     "uk": "Вони живуть у центрі міста."
+    },
+    {
+     "en": "The ___ door was locked.",
+     "answer": "inner",
+     "uk": "Внутрішні двері були замкнені."
+    }
+   ]
+  },
+  {
+   "english": "innocent",
+   "sentences": [
+    {
+     "en": "He is ___.",
+     "answer": "innocent",
+     "uk": "Він невинний."
+    },
+    {
+     "en": "She has an ___ face.",
+     "answer": "innocent",
+     "uk": "У неї невинне обличчя."
+    },
+    {
+     "en": "Many ___ people died.",
+     "answer": "innocent",
+     "uk": "Загинуло багато безневинних людей."
+    }
+   ]
+  },
+  {
+   "english": "input",
+   "sentences": [
+    {
+     "en": "Thanks for your ___.",
+     "answer": "input",
+     "uk": "Дякую за твій внесок."
+    },
+    {
+     "en": "The computer needs more ___.",
+     "answer": "input",
+     "uk": "Комп'ютеру потрібно більше вхідних даних."
+    },
+    {
+     "en": "___ your name here.",
+     "answer": "Input",
+     "uk": "Введіть тут своє ім'я."
+    }
+   ]
+  },
+  {
+   "english": "inquire",
+   "sentences": [
+    {
+     "en": "I'd like to ___ about the price.",
+     "answer": "inquire",
+     "uk": "Я хотів би дізнатися про ціну."
+    },
+    {
+     "en": "She ___ about his health.",
+     "answer": "inquired",
+     "uk": "Вона поцікавилася його здоров'ям."
+    },
+    {
+     "en": "Please ___ at the desk.",
+     "answer": "inquire",
+     "uk": "Будь ласка, запитайте на стійці."
+    }
+   ]
+  },
+  {
+   "english": "insect",
+   "sentences": [
+    {
+     "en": "An ___ bit me.",
+     "answer": "insect",
+     "uk": "Мене вкусила комаха."
+    },
+    {
+     "en": "Bees are useful ___.",
+     "answer": "insects",
+     "uk": "Бджоли — корисні комахи."
+    },
+    {
+     "en": "The ___ has six legs.",
+     "answer": "insect",
+     "uk": "Комаха має шість ніг."
+    }
+   ]
+  },
+  {
+   "english": "insert",
+   "sentences": [
+    {
+     "en": "___ the card into the machine.",
+     "answer": "Insert",
+     "uk": "Встав картку в автомат."
+    },
+    {
+     "en": "She ___ a coin.",
+     "answer": "inserted",
+     "uk": "Вона вкинула монету."
+    },
+    {
+     "en": "Please ___ your name here.",
+     "answer": "insert",
+     "uk": "Будь ласка, впишіть тут своє ім'я."
+    }
+   ]
+  },
+  {
+   "english": "inside",
+   "sentences": [
+    {
+     "en": "Let's go ___.",
+     "answer": "inside",
+     "uk": "Ходімо всередину."
+    },
+    {
+     "en": "It's warm ___.",
+     "answer": "inside",
+     "uk": "Усередині тепло."
+    },
+    {
+     "en": "What's ___ the box?",
+     "answer": "inside",
+     "uk": "Що в коробці?"
+    }
+   ]
+  },
+  {
+   "english": "inside out",
+   "sentences": [
+    {
+     "en": "Your shirt is ___.",
+     "answer": "inside out",
+     "uk": "Твоя сорочка навиворіт."
+    },
+    {
+     "en": "She knows the city ___.",
+     "answer": "inside out",
+     "uk": "Вона знає місто як свої п'ять пальців."
+    },
+    {
+     "en": "He turned his pockets ___.",
+     "answer": "inside out",
+     "uk": "Він вивернув кишені."
+    }
+   ]
+  },
+  {
+   "english": "insight",
+   "sentences": [
+    {
+     "en": "The book gives ___ into her life.",
+     "answer": "insight",
+     "uk": "Книжка дає уявлення про її життя."
+    },
+    {
+     "en": "She has great ___.",
+     "answer": "insight",
+     "uk": "Вона дуже проникливa."
+    },
+    {
+     "en": "It was a moment of ___.",
+     "answer": "insight",
+     "uk": "Це була мить прозріння."
+    }
+   ]
+  },
+  {
+   "english": "insist",
+   "sentences": [
+    {
+     "en": "She ___ on paying.",
+     "answer": "insisted",
+     "uk": "Вона наполягла, що заплатить сама."
+    },
+    {
+     "en": "I ___ you stay for dinner.",
+     "answer": "insist",
+     "uk": "Я наполягаю, щоб ти залишився на вечерю."
+    },
+    {
+     "en": "If you ___.",
+     "answer": "insist",
+     "uk": "Якщо ти наполягаєш."
+    }
+   ]
+  },
+  {
+   "english": "inspect",
+   "sentences": [
+    {
+     "en": "The police ___ the car.",
+     "answer": "inspected",
+     "uk": "Поліція оглянула машину."
+    },
+    {
+     "en": "They ___ the restaurant every year.",
+     "answer": "inspect",
+     "uk": "Щороку вони перевіряють ресторан."
+    },
+    {
+     "en": "He ___ the work carefully.",
+     "answer": "inspected",
+     "uk": "Він ретельно перевірив роботу."
+    }
+   ]
+  },
+  {
+   "english": "inspire",
+   "sentences": [
+    {
+     "en": "Her story ___ me.",
+     "answer": "inspired",
+     "uk": "Її історія мене надихнула."
+    },
+    {
+     "en": "Good teachers ___ their students.",
+     "answer": "inspire",
+     "uk": "Хороші вчителі надихають учнів."
+    },
+    {
+     "en": "The film was ___ by a true story.",
+     "answer": "inspired",
+     "uk": "Фільм створено за мотивами реальної історії."
+    }
+   ]
+  },
+  {
+   "english": "install",
+   "sentences": [
+    {
+     "en": "We need to ___ new windows.",
+     "answer": "install",
+     "uk": "Нам треба встановити нові вікна."
+    },
+    {
+     "en": "He ___ the software.",
+     "answer": "installed",
+     "uk": "Він установив програму."
+    },
+    {
+     "en": "They ___ a camera at the door.",
+     "answer": "installed",
+     "uk": "Біля дверей встановили камеру."
+    }
+   ]
+  },
+  {
+   "english": "instance",
+   "sentences": [
+    {
+     "en": "For ___, you can take a bus.",
+     "answer": "instance",
+     "uk": "Наприклад, можна поїхати автобусом."
+    },
+    {
+     "en": "In this ___, you are right.",
+     "answer": "instance",
+     "uk": "У цьому випадку ти маєш рацію."
+    },
+    {
+     "en": "There were several ___ of theft.",
+     "answer": "instances",
+     "uk": "Було кілька випадків крадіжки."
+    }
+   ]
+  },
+  {
+   "english": "instant",
+   "sentences": [
+    {
+     "en": "The film was an ___ success.",
+     "answer": "instant",
+     "uk": "Фільм миттєво здобув успіх."
+    },
+    {
+     "en": "I drink ___ coffee.",
+     "answer": "instant",
+     "uk": "Я п'ю розчинну каву."
+    },
+    {
+     "en": "Come here this ___!",
+     "answer": "instant",
+     "uk": "Іди сюди негайно!"
+    }
+   ]
+  },
+  {
+   "english": "instead",
+   "sentences": [
+    {
+     "en": "Let's walk ___ of taking the bus.",
+     "answer": "instead",
+     "uk": "Ходімо пішки замість автобуса."
+    },
+    {
+     "en": "I'll have tea ___.",
+     "answer": "instead",
+     "uk": "Тоді я вип'ю чаю."
+    },
+    {
+     "en": "He came ___ of his brother.",
+     "answer": "instead",
+     "uk": "Він прийшов замість брата."
+    }
+   ]
+  },
+  {
+   "english": "insulate",
+   "sentences": [
+    {
+     "en": "They ___ the house against the cold.",
+     "answer": "insulated",
+     "uk": "Вони утеплили будинок."
+    },
+    {
+     "en": "___ the pipes before winter.",
+     "answer": "Insulate",
+     "uk": "Заізолюй труби до зими."
+    },
+    {
+     "en": "You can't ___ children from the world.",
+     "answer": "insulate",
+     "uk": "Не можна відгородити дітей від світу."
+    }
+   ]
+  },
+  {
+   "english": "insult",
+   "sentences": [
+    {
+     "en": "Don't ___ my mother!",
+     "answer": "insult",
+     "uk": "Не ображай мою маму!"
+    },
+    {
+     "en": "That's an ___!",
+     "answer": "insult",
+     "uk": "Це образа!"
+    },
+    {
+     "en": "He ___ everyone at the party.",
+     "answer": "insulted",
+     "uk": "Він образив усіх на вечірці."
+    }
+   ]
+  },
+  {
+   "english": "insure",
+   "sentences": [
+    {
+     "en": "We ___ our house.",
+     "answer": "insured",
+     "uk": "Ми застрахували будинок."
+    },
+    {
+     "en": "Is your car ___?",
+     "answer": "insured",
+     "uk": "Твоя машина застрахована?"
+    },
+    {
+     "en": "You should ___ your luggage.",
+     "answer": "insure",
+     "uk": "Тобі варто застрахувати багаж."
+    }
+   ]
+  },
+  {
+   "english": "insurgent",
+   "sentences": [
+    {
+     "en": "The ___ attacked the base.",
+     "answer": "insurgents",
+     "uk": "Повстанці атакували базу."
+    },
+    {
+     "en": "He was an ___ leader.",
+     "answer": "insurgent",
+     "uk": "Він був ватажком повстанців."
+    },
+    {
+     "en": "The army fought the ___.",
+     "answer": "insurgents",
+     "uk": "Армія воювала з повстанцями."
+    }
+   ]
+  },
+  {
+   "english": "intact",
+   "sentences": [
+    {
+     "en": "The house survived ___.",
+     "answer": "intact",
+     "uk": "Будинок вцілів."
+    },
+    {
+     "en": "The seal was ___.",
+     "answer": "intact",
+     "uk": "Пломба була неушкоджена."
+    },
+    {
+     "en": "Her reputation is still ___.",
+     "answer": "intact",
+     "uk": "Її репутація досі бездоганна."
+    }
+   ]
+  },
+  {
+   "english": "intake",
+   "sentences": [
+    {
+     "en": "Reduce your ___ of salt.",
+     "answer": "intake",
+     "uk": "Зменш споживання солі."
+    },
+    {
+     "en": "The school has a large ___ this year.",
+     "answer": "intake",
+     "uk": "Цього року школа прийняла багато учнів."
+    },
+    {
+     "en": "Daily water ___ is important.",
+     "answer": "intake",
+     "uk": "Щоденне споживання води важливе."
+    }
+   ]
+  },
+  {
+   "english": "integral",
+   "sentences": [
+    {
+     "en": "Music is an ___ part of her life.",
+     "answer": "integral",
+     "uk": "Музика — невід'ємна частина її життя."
+    },
+    {
+     "en": "He is ___ to the team.",
+     "answer": "integral",
+     "uk": "Він незамінний у команді."
+    },
+    {
+     "en": "The camera is ___ to the phone.",
+     "answer": "integral",
+     "uk": "Камера вбудована в телефон."
+    }
+   ]
+  },
+  {
+   "english": "integrity",
+   "sentences": [
+    {
+     "en": "He is a man of ___.",
+     "answer": "integrity",
+     "uk": "Він принципова людина."
+    },
+    {
+     "en": "She acted with ___.",
+     "answer": "integrity",
+     "uk": "Вона діяла чесно."
+    },
+    {
+     "en": "The ___ of the building was damaged.",
+     "answer": "integrity",
+     "uk": "Цілісність будівлі була порушена."
+    }
+   ]
+  },
+  {
+   "english": "intelligence",
+   "sentences": [
+    {
+     "en": "She has great ___.",
+     "answer": "intelligence",
+     "uk": "Вона дуже розумна."
+    },
+    {
+     "en": "He works for military ___.",
+     "answer": "intelligence",
+     "uk": "Він працює у військовій розвідці."
+    },
+    {
+     "en": "Artificial ___ is changing the world.",
+     "answer": "intelligence",
+     "uk": "Штучний інтелект змінює світ."
+    }
+   ]
+  },
+  {
+   "english": "intelligent",
+   "sentences": [
+    {
+     "en": "Dolphins are ___ animals.",
+     "answer": "intelligent",
+     "uk": "Дельфіни — розумні тварини."
+    },
+    {
+     "en": "She is very ___.",
+     "answer": "intelligent",
+     "uk": "Вона дуже розумна."
+    },
+    {
+     "en": "He asked an ___ question.",
+     "answer": "intelligent",
+     "uk": "Він поставив розумне запитання."
+    }
+   ]
+  },
+  {
+   "english": "intelligible",
+   "sentences": [
+    {
+     "en": "His speech was barely ___.",
+     "answer": "intelligible",
+     "uk": "Його мову ледве можна було зрозуміти."
+    },
+    {
+     "en": "Make the text ___ to children.",
+     "answer": "intelligible",
+     "uk": "Зроби текст зрозумілим для дітей."
+    },
+    {
+     "en": "The message was not ___.",
+     "answer": "intelligible",
+     "uk": "Повідомлення було незрозумілим."
+    }
+   ]
+  },
+  {
+   "english": "intend",
+   "sentences": [
+    {
+     "en": "I ___ to study abroad.",
+     "answer": "intend",
+     "uk": "Я маю намір навчатися за кордоном."
+    },
+    {
+     "en": "What do you ___ to do?",
+     "answer": "intend",
+     "uk": "Що ти збираєшся робити?"
+    },
+    {
+     "en": "I didn't ___ to hurt you.",
+     "answer": "intend",
+     "uk": "Я не хотів тебе образити."
+    }
+   ]
+  },
+  {
+   "english": "intended",
+   "sentences": [
+    {
+     "en": "The book is ___ for children.",
+     "answer": "intended",
+     "uk": "Книжку призначено для дітей."
+    },
+    {
+     "en": "The joke had the ___ effect.",
+     "answer": "intended",
+     "uk": "Жарт мав бажаний ефект."
+    },
+    {
+     "en": "It's not what I ___.",
+     "answer": "intended",
+     "uk": "Я мав на увазі не це."
+    }
+   ]
+  },
+  {
+   "english": "interact",
+   "sentences": [
+    {
+     "en": "Children ___ with each other at school.",
+     "answer": "interact",
+     "uk": "У школі діти взаємодіють одне з одним."
+    },
+    {
+     "en": "These drugs can ___.",
+     "answer": "interact",
+     "uk": "Ці ліки можуть взаємодіяти."
+    },
+    {
+     "en": "He finds it hard to ___ with people.",
+     "answer": "interact",
+     "uk": "Йому важко спілкуватися з людьми."
+    }
+   ]
+  },
+  {
+   "english": "intercept",
+   "sentences": [
+    {
+     "en": "The police ___ the letter.",
+     "answer": "intercepted",
+     "uk": "Поліція перехопила лист."
+    },
+    {
+     "en": "He ___ the ball.",
+     "answer": "intercepted",
+     "uk": "Він перехопив м'яч."
+    },
+    {
+     "en": "They tried to ___ the message.",
+     "answer": "intercept",
+     "uk": "Вони намагалися перехопити повідомлення."
+    }
+   ]
+  },
+  {
+   "english": "intercourse",
+   "sentences": [
+    {
+     "en": "Social ___ is important for children.",
+     "answer": "intercourse",
+     "uk": "Спілкування важливе для дітей."
+    },
+    {
+     "en": "They had sexual ___.",
+     "answer": "intercourse",
+     "uk": "У них був статевий контакт."
+    },
+    {
+     "en": "There was little ___ between the two villages.",
+     "answer": "intercourse",
+     "uk": "Між двома селами було мало зв'язків."
+    }
+   ]
+  },
+  {
+   "english": "interfere",
+   "sentences": [
+    {
+     "en": "Don't ___ in my life!",
+     "answer": "interfere",
+     "uk": "Не втручайся в моє життя!"
+    },
+    {
+     "en": "The noise ___ with my work.",
+     "answer": "interferes",
+     "uk": "Шум заважає моїй роботі."
+    },
+    {
+     "en": "She always ___.",
+     "answer": "interferes",
+     "uk": "Вона завжди втручається."
+    }
+   ]
+  },
+  {
+   "english": "interim",
+   "sentences": [
+    {
+     "en": "He is the ___ manager.",
+     "answer": "interim",
+     "uk": "Він тимчасовий менеджер."
+    },
+    {
+     "en": "In the ___, we'll wait.",
+     "answer": "interim",
+     "uk": "Тим часом ми почекаємо."
+    },
+    {
+     "en": "The ___ report is ready.",
+     "answer": "interim",
+     "uk": "Проміжний звіт готовий."
+    }
+   ]
+  },
+  {
+   "english": "interior",
+   "sentences": [
+    {
+     "en": "The ___ of the car is leather.",
+     "answer": "interior",
+     "uk": "Салон машини шкіряний."
+    },
+    {
+     "en": "She studies ___ design.",
+     "answer": "interior",
+     "uk": "Вона вивчає дизайн інтер'єрів."
+    },
+    {
+     "en": "The ___ walls are white.",
+     "answer": "interior",
+     "uk": "Внутрішні стіни білі."
+    }
+   ]
+  },
+  {
+   "english": "intermediate",
+   "sentences": [
+    {
+     "en": "I'm at an ___ level.",
+     "answer": "intermediate",
+     "uk": "У мене середній рівень."
+    },
+    {
+     "en": "This is an ___ step.",
+     "answer": "intermediate",
+     "uk": "Це проміжний етап."
+    },
+    {
+     "en": "She joined the ___ class.",
+     "answer": "intermediate",
+     "uk": "Вона пішла в групу середнього рівня."
+    }
+   ]
+  },
+  {
+   "english": "intern",
+   "sentences": [
+    {
+     "en": "She is an ___ at the hospital.",
+     "answer": "intern",
+     "uk": "Вона інтерн у лікарні."
+    },
+    {
+     "en": "The ___ made coffee for everyone.",
+     "answer": "intern",
+     "uk": "Стажер зробив усім каву."
+    },
+    {
+     "en": "We hired two new ___.",
+     "answer": "interns",
+     "uk": "Ми взяли двох нових стажерів."
+    }
+   ]
+  },
+  {
+   "english": "internal",
+   "sentences": [
+    {
+     "en": "He has ___ injuries.",
+     "answer": "internal",
+     "uk": "У нього внутрішні травми."
+    },
+    {
+     "en": "It's an ___ matter.",
+     "answer": "internal",
+     "uk": "Це внутрішня справа."
+    },
+    {
+     "en": "Read the ___ report.",
+     "answer": "internal",
+     "uk": "Прочитай внутрішній звіт."
+    }
+   ]
+  },
+  {
+   "english": "interpret",
+   "sentences": [
+    {
+     "en": "How do you ___ this poem?",
+     "answer": "interpret",
+     "uk": "Як ти тлумачиш цей вірш?"
+    },
+    {
+     "en": "She ___ for the president.",
+     "answer": "interpreted",
+     "uk": "Вона перекладала для президента."
+    },
+    {
+     "en": "He ___ my silence as agreement.",
+     "answer": "interpreted",
+     "uk": "Він сприйняв моє мовчання як згоду."
+    }
+   ]
+  },
+  {
+   "english": "interpreter",
+   "sentences": [
+    {
+     "en": "We need an ___.",
+     "answer": "interpreter",
+     "uk": "Нам потрібен перекладач."
+    },
+    {
+     "en": "She works as an ___.",
+     "answer": "interpreter",
+     "uk": "Вона працює усним перекладачем."
+    },
+    {
+     "en": "The ___ translated his speech.",
+     "answer": "interpreter",
+     "uk": "Перекладач переклав його промову."
+    }
+   ]
+  },
+  {
+   "english": "interrogate",
+   "sentences": [
+    {
+     "en": "The police ___ the suspect.",
+     "answer": "interrogated",
+     "uk": "Поліція допитала підозрюваного."
+    },
+    {
+     "en": "They ___ him for hours.",
+     "answer": "interrogated",
+     "uk": "Його допитували годинами."
+    },
+    {
+     "en": "Don't ___ me!",
+     "answer": "interrogate",
+     "uk": "Не влаштовуй мені допит!"
+    }
+   ]
+  },
+  {
+   "english": "interrupt",
+   "sentences": [
+    {
+     "en": "Don't ___ me!",
+     "answer": "interrupt",
+     "uk": "Не перебивай мене!"
+    },
+    {
+     "en": "Sorry to ___.",
+     "answer": "interrupt",
+     "uk": "Вибачте, що перебиваю."
+    },
+    {
+     "en": "The film was ___ by adverts.",
+     "answer": "interrupted",
+     "uk": "Фільм переривали рекламою."
+    }
+   ]
+  },
+  {
+   "english": "intersect",
+   "sentences": [
+    {
+     "en": "The two roads ___ here.",
+     "answer": "intersect",
+     "uk": "Тут дві дороги перетинаються."
+    },
+    {
+     "en": "Where do the lines ___?",
+     "answer": "intersect",
+     "uk": "Де перетинаються лінії?"
+    },
+    {
+     "en": "Our lives ___ at university.",
+     "answer": "intersected",
+     "uk": "Наші життєві шляхи перетнулися в університеті."
+    }
+   ]
+  },
+  {
+   "english": "intervene",
+   "sentences": [
+    {
+     "en": "The police had to ___.",
+     "answer": "intervene",
+     "uk": "Поліції довелося втрутитися."
+    },
+    {
+     "en": "She ___ in the argument.",
+     "answer": "intervened",
+     "uk": "Вона втрутилася в суперечку."
+    },
+    {
+     "en": "The UN may ___.",
+     "answer": "intervene",
+     "uk": "ООН може втрутитися."
+    }
+   ]
+  },
+  {
+   "english": "intestine",
+   "sentences": [
+    {
+     "en": "Food passes through the ___.",
+     "answer": "intestine",
+     "uk": "Їжа проходить через кишківник."
+    },
+    {
+     "en": "He had surgery on his ___.",
+     "answer": "intestine",
+     "uk": "Йому оперували кишківник."
+    },
+    {
+     "en": "The small ___ is very long.",
+     "answer": "intestine",
+     "uk": "Тонкий кишківник дуже довгий."
+    }
+   ]
+  },
+  {
+   "english": "intimate",
+   "sentences": [
+    {
+     "en": "They are ___ friends.",
+     "answer": "intimate",
+     "uk": "Вони близькі друзі."
+    },
+    {
+     "en": "It's an ___ restaurant.",
+     "answer": "intimate",
+     "uk": "Це затишний ресторан."
+    },
+    {
+     "en": "She told me ___ details.",
+     "answer": "intimate",
+     "uk": "Вона розповіла мені інтимні подробиці."
+    }
+   ]
+  },
+  {
+   "english": "intimidate",
+   "sentences": [
+    {
+     "en": "Don't let him ___ you.",
+     "answer": "intimidate",
+     "uk": "Не дозволяй йому тебе залякувати."
+    },
+    {
+     "en": "She was ___ by the crowd.",
+     "answer": "intimidated",
+     "uk": "Натовп її налякав."
+    },
+    {
+     "en": "They tried to ___ the witness.",
+     "answer": "intimidate",
+     "uk": "Вони намагалися залякати свідка."
+    }
+   ]
+  },
+  {
+   "english": "intricate",
+   "sentences": [
+    {
+     "en": "The carpet has an ___ pattern.",
+     "answer": "intricate",
+     "uk": "Килим має складний візерунок."
+    },
+    {
+     "en": "It's an ___ problem.",
+     "answer": "intricate",
+     "uk": "Це заплутана проблема."
+    },
+    {
+     "en": "The watch has ___ parts.",
+     "answer": "intricate",
+     "uk": "Годинник має складні деталі."
+    }
+   ]
+  },
+  {
+   "english": "intrinsic",
+   "sentences": [
+    {
+     "en": "Art has ___ value.",
+     "answer": "intrinsic",
+     "uk": "Мистецтво має самоцінність."
+    },
+    {
+     "en": "It's an ___ part of the plan.",
+     "answer": "intrinsic",
+     "uk": "Це невід'ємна частина плану."
+    },
+    {
+     "en": "The problem is ___ to the system.",
+     "answer": "intrinsic",
+     "uk": "Проблема закладена в самій системі."
+    }
+   ]
+  },
+  {
+   "english": "introduce",
+   "sentences": [
+    {
+     "en": "Let me ___ my wife.",
+     "answer": "introduce",
+     "uk": "Дозвольте представити мою дружину."
+    },
+    {
+     "en": "They ___ a new law.",
+     "answer": "introduced",
+     "uk": "Вони запровадили новий закон."
+    },
+    {
+     "en": "He ___ me to jazz.",
+     "answer": "introduced",
+     "uk": "Він познайомив мене з джазом."
+    }
+   ]
+  },
+  {
+   "english": "intrude on",
+   "sentences": [
+    {
+     "en": "I don't want to ___ your privacy.",
+     "answer": "intrude on",
+     "uk": "Я не хочу втручатися у твоє особисте життя."
+    },
+    {
+     "en": "Sorry to ___ your evening.",
+     "answer": "intrude on",
+     "uk": "Вибач, що порушую твій вечір."
+    },
+    {
+     "en": "Work ___ his free time.",
+     "answer": "intruded on",
+     "uk": "Робота вторгалася в його вільний час."
+    }
+   ]
+  },
+  {
+   "english": "invade",
+   "sentences": [
+    {
+     "en": "The army ___ the country.",
+     "answer": "invaded",
+     "uk": "Армія вторглася в країну."
+    },
+    {
+     "en": "Tourists ___ the town every summer.",
+     "answer": "invade",
+     "uk": "Щоліта туристи заполоняють місто."
+    },
+    {
+     "en": "Don't ___ my privacy.",
+     "answer": "invade",
+     "uk": "Не порушуй мого особистого простору."
+    }
+   ]
+  },
+  {
+   "english": "invent",
+   "sentences": [
+    {
+     "en": "Who ___ the telephone?",
+     "answer": "invented",
+     "uk": "Хто винайшов телефон?"
+    },
+    {
+     "en": "He ___ a story.",
+     "answer": "invented",
+     "uk": "Він вигадав історію."
+    },
+    {
+     "en": "She wants to ___ something useful.",
+     "answer": "invent",
+     "uk": "Вона хоче винайти щось корисне."
+    }
+   ]
+  },
+  {
+   "english": "inventory",
+   "sentences": [
+    {
+     "en": "We did an ___ of the shop.",
+     "answer": "inventory",
+     "uk": "Ми провели інвентаризацію магазину."
+    },
+    {
+     "en": "Check the ___ list.",
+     "answer": "inventory",
+     "uk": "Перевір інвентарний список."
+    },
+    {
+     "en": "The ___ is kept in the warehouse.",
+     "answer": "inventory",
+     "uk": "Запаси зберігаються на складі."
+    }
+   ]
+  }
+ ]
+}

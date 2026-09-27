@@ -1,0 +1,1004 @@
+{
+ "words": [
+  {
+   "english": "adversary",
+   "sentences": [
+    {
+     "en": "He finally defeated his old ___.",
+     "answer": "adversary",
+     "uk": "Він нарешті переміг свого давнього суперника."
+    },
+    {
+     "en": "The two countries were ___ for many years.",
+     "answer": "adversaries",
+     "uk": "Дві країни багато років були супротивниками."
+    },
+    {
+     "en": "She is a tough ___ in chess.",
+     "answer": "adversary",
+     "uk": "Вона сильна суперниця в шахах."
+    }
+   ]
+  },
+  {
+   "english": "adverse",
+   "sentences": [
+    {
+     "en": "The flight was delayed because of ___ weather.",
+     "answer": "adverse",
+     "uk": "Рейс затримали через несприятливу погоду."
+    },
+    {
+     "en": "This medicine has no ___ effects.",
+     "answer": "adverse",
+     "uk": "Ці ліки не мають побічних ефектів."
+    },
+    {
+     "en": "The news had an ___ effect on sales.",
+     "answer": "adverse",
+     "uk": "Новина несприятливо вплинула на продажі."
+    }
+   ]
+  },
+  {
+   "english": "advertise",
+   "sentences": [
+    {
+     "en": "The company ___ its products on TV.",
+     "answer": "advertises",
+     "uk": "Компанія рекламує свої товари на телебаченні."
+    },
+    {
+     "en": "We need to ___ the job online.",
+     "answer": "advertise",
+     "uk": "Нам треба розмістити оголошення про вакансію в інтернеті."
+    },
+    {
+     "en": "They spend a lot of money to ___ new phones.",
+     "answer": "advertise",
+     "uk": "Вони витрачають багато грошей на рекламу нових телефонів."
+    }
+   ]
+  },
+  {
+   "english": "advice",
+   "sentences": [
+    {
+     "en": "Can you give me some ___?",
+     "answer": "advice",
+     "uk": "Можеш дати мені пораду?"
+    },
+    {
+     "en": "I followed my doctor's ___.",
+     "answer": "advice",
+     "uk": "Я послухав пораду лікаря."
+    },
+    {
+     "en": "Thank you for your good ___.",
+     "answer": "advice",
+     "uk": "Дякую за добру пораду."
+    }
+   ]
+  },
+  {
+   "english": "advise",
+   "sentences": [
+    {
+     "en": "I ___ you to see a doctor.",
+     "answer": "advise",
+     "uk": "Раджу тобі звернутися до лікаря."
+    },
+    {
+     "en": "She ___ me not to buy that car.",
+     "answer": "advised",
+     "uk": "Вона порадила мені не купувати ту машину."
+    },
+    {
+     "en": "What would you ___ me to do?",
+     "answer": "advise",
+     "uk": "Що б ти порадив мені зробити?"
+    }
+   ]
+  },
+  {
+   "english": "advocate",
+   "sentences": [
+    {
+     "en": "She has always ___ equal rights for women.",
+     "answer": "advocated",
+     "uk": "Вона завжди відстоювала рівні права для жінок."
+    },
+    {
+     "en": "They ___ a healthy lifestyle.",
+     "answer": "advocate",
+     "uk": "Вони виступають за здоровий спосіб життя."
+    },
+    {
+     "en": "Many experts ___ reducing sugar.",
+     "answer": "advocate",
+     "uk": "Багато експертів радять зменшити споживання цукру."
+    }
+   ]
+  },
+  {
+   "english": "aerial",
+   "sentences": [
+    {
+     "en": "We saw an ___ photo of the city.",
+     "answer": "aerial",
+     "uk": "Ми побачили фото міста з повітря."
+    },
+    {
+     "en": "The army used ___ attacks.",
+     "answer": "aerial",
+     "uk": "Армія застосовувала повітряні атаки."
+    },
+    {
+     "en": "The film has amazing ___ views of the mountains.",
+     "answer": "aerial",
+     "uk": "У фільмі чудові види гір з повітря."
+    }
+   ]
+  },
+  {
+   "english": "affair",
+   "sentences": [
+    {
+     "en": "This is my ___, not yours.",
+     "answer": "affair",
+     "uk": "Це моя справа, а не твоя."
+    },
+    {
+     "en": "The wedding was a big family ___.",
+     "answer": "affair",
+     "uk": "Весілля було великою родинною подією."
+    },
+    {
+     "en": "He is interested in foreign ___.",
+     "answer": "affairs",
+     "uk": "Він цікавиться міжнародними справами."
+    }
+   ]
+  },
+  {
+   "english": "affect",
+   "sentences": [
+    {
+     "en": "The weather can ___ your mood.",
+     "answer": "affect",
+     "uk": "Погода може впливати на твій настрій."
+    },
+    {
+     "en": "Smoking ___ your health.",
+     "answer": "affects",
+     "uk": "Куріння впливає на здоров'я."
+    },
+    {
+     "en": "How did the crisis ___ your business?",
+     "answer": "affect",
+     "uk": "Як криза вплинула на твій бізнес?"
+    }
+   ]
+  },
+  {
+   "english": "affection",
+   "sentences": [
+    {
+     "en": "She showed great ___ for her grandchildren.",
+     "answer": "affection",
+     "uk": "Вона виявляла велику прихильність до онуків."
+    },
+    {
+     "en": "The dog needs love and ___.",
+     "answer": "affection",
+     "uk": "Собаці потрібні любов і ласка."
+    },
+    {
+     "en": "He spoke about his teacher with ___.",
+     "answer": "affection",
+     "uk": "Він говорив про свою вчительку з теплотою."
+    }
+   ]
+  },
+  {
+   "english": "affiliate",
+   "sentences": [
+    {
+     "en": "The bank has an ___ in every city.",
+     "answer": "affiliate",
+     "uk": "Банк має філію в кожному місті."
+    },
+    {
+     "en": "Our company is an ___ of a big corporation.",
+     "answer": "affiliate",
+     "uk": "Наша компанія — дочірня фірма великої корпорації."
+    },
+    {
+     "en": "The TV channel works with a local ___.",
+     "answer": "affiliate",
+     "uk": "Телеканал співпрацює з місцевим партнером."
+    }
+   ]
+  },
+  {
+   "english": "affirm",
+   "sentences": [
+    {
+     "en": "The president ___ his support for the plan.",
+     "answer": "affirmed",
+     "uk": "Президент підтвердив свою підтримку плану."
+    },
+    {
+     "en": "She ___ that she was telling the truth.",
+     "answer": "affirmed",
+     "uk": "Вона стверджувала, що каже правду."
+    },
+    {
+     "en": "The court ___ the earlier decision.",
+     "answer": "affirmed",
+     "uk": "Суд підтвердив попереднє рішення."
+    }
+   ]
+  },
+  {
+   "english": "afflict",
+   "sentences": [
+    {
+     "en": "A terrible disease ___ the village.",
+     "answer": "afflicted",
+     "uk": "Жахлива хвороба вразила село."
+    },
+    {
+     "en": "Many people are ___ by back pain.",
+     "answer": "afflicted",
+     "uk": "Багатьох людей мучить біль у спині."
+    },
+    {
+     "en": "Floods often ___ this region.",
+     "answer": "afflict",
+     "uk": "Повені часто вражають цей регіон."
+    }
+   ]
+  },
+  {
+   "english": "affluent",
+   "sentences": [
+    {
+     "en": "They live in an ___ neighbourhood.",
+     "answer": "affluent",
+     "uk": "Вони живуть у заможному районі."
+    },
+    {
+     "en": "She comes from an ___ family.",
+     "answer": "affluent",
+     "uk": "Вона з забезпеченої родини."
+    },
+    {
+     "en": "___ people often travel abroad.",
+     "answer": "Affluent",
+     "uk": "Заможні люди часто подорожують за кордон."
+    }
+   ]
+  },
+  {
+   "english": "afford",
+   "sentences": [
+    {
+     "en": "We can't ___ a new car this year.",
+     "answer": "afford",
+     "uk": "Цього року ми не можемо дозволити собі нову машину."
+    },
+    {
+     "en": "I can't ___ to lose this job.",
+     "answer": "afford",
+     "uk": "Я не можу собі дозволити втратити цю роботу."
+    },
+    {
+     "en": "Can you ___ such an expensive holiday?",
+     "answer": "afford",
+     "uk": "Ти можеш дозволити собі таку дорогу відпустку?"
+    }
+   ]
+  },
+  {
+   "english": "afraid",
+   "sentences": [
+    {
+     "en": "My little sister is ___ of the dark.",
+     "answer": "afraid",
+     "uk": "Моя молодша сестра боїться темряви."
+    },
+    {
+     "en": "Don't be ___ to ask questions.",
+     "answer": "afraid",
+     "uk": "Не бійся ставити запитання."
+    },
+    {
+     "en": "I'm ___ of spiders.",
+     "answer": "afraid",
+     "uk": "Я боюся павуків."
+    }
+   ]
+  },
+  {
+   "english": "after all",
+   "sentences": [
+    {
+     "en": "I was right ___.",
+     "answer": "after all",
+     "uk": "Я все ж таки мав рацію."
+    },
+    {
+     "en": "Don't be angry with him — he's only a child, ___.",
+     "answer": "after all",
+     "uk": "Не сердься на нього — зрештою, він лише дитина."
+    },
+    {
+     "en": "We decided to go to the party ___.",
+     "answer": "after all",
+     "uk": "Ми все ж вирішили піти на вечірку."
+    }
+   ]
+  },
+  {
+   "english": "aftermath",
+   "sentences": [
+    {
+     "en": "Many people lost their homes in the ___ of the war.",
+     "answer": "aftermath",
+     "uk": "Багато людей втратили домівки внаслідок війни."
+    },
+    {
+     "en": "The city was cleaning up in the ___ of the storm.",
+     "answer": "aftermath",
+     "uk": "Після бурі місто прибирало наслідки."
+    },
+    {
+     "en": "The ___ of the crisis was felt for years.",
+     "answer": "aftermath",
+     "uk": "Наслідки кризи відчувалися роками."
+    }
+   ]
+  },
+  {
+   "english": "age",
+   "sentences": [
+    {
+     "en": "She started school at the ___ of six.",
+     "answer": "age",
+     "uk": "Вона пішла до школи у шість років."
+    },
+    {
+     "en": "We live in the ___ of technology.",
+     "answer": "age",
+     "uk": "Ми живемо в епоху технологій."
+    },
+    {
+     "en": "What is the ___ of this building?",
+     "answer": "age",
+     "uk": "Який вік цієї будівлі?"
+    }
+   ]
+  },
+  {
+   "english": "agenda",
+   "sentences": [
+    {
+     "en": "What's on the ___ for today's meeting?",
+     "answer": "agenda",
+     "uk": "Що в порядку денному сьогоднішньої зустрічі?"
+    },
+    {
+     "en": "The first item on the ___ is the budget.",
+     "answer": "agenda",
+     "uk": "Перше питання в порядку денному — бюджет."
+    },
+    {
+     "en": "Climate change is high on the ___.",
+     "answer": "agenda",
+     "uk": "Зміна клімату — одне з головних питань порядку денного."
+    }
+   ]
+  },
+  {
+   "english": "aggravate",
+   "sentences": [
+    {
+     "en": "Stress can ___ the illness.",
+     "answer": "aggravate",
+     "uk": "Стрес може погіршити хворобу."
+    },
+    {
+     "en": "Don't ___ the situation by shouting.",
+     "answer": "aggravate",
+     "uk": "Не погіршуй ситуацію криком."
+    },
+    {
+     "en": "Running ___ my knee injury.",
+     "answer": "aggravated",
+     "uk": "Біг погіршив травму мого коліна."
+    }
+   ]
+  },
+  {
+   "english": "aggregate",
+   "sentences": [
+    {
+     "en": "The ___ score of the two games was 3–2.",
+     "answer": "aggregate",
+     "uk": "Сукупний рахунок двох матчів — 3:2."
+    },
+    {
+     "en": "We looked at the ___ data for the whole year.",
+     "answer": "aggregate",
+     "uk": "Ми переглянули сукупні дані за весь рік."
+    },
+    {
+     "en": "The ___ income of the family is quite high.",
+     "answer": "aggregate",
+     "uk": "Сукупний дохід родини досить високий."
+    }
+   ]
+  },
+  {
+   "english": "agile",
+   "sentences": [
+    {
+     "en": "Cats are very ___ animals.",
+     "answer": "agile",
+     "uk": "Коти — дуже спритні тварини."
+    },
+    {
+     "en": "She has an ___ mind.",
+     "answer": "agile",
+     "uk": "У неї гнучкий розум."
+    },
+    {
+     "en": "The ___ player ran past the defenders.",
+     "answer": "agile",
+     "uk": "Спритний гравець пробіг повз захисників."
+    }
+   ]
+  },
+  {
+   "english": "agitate",
+   "sentences": [
+    {
+     "en": "The news ___ her deeply.",
+     "answer": "agitated",
+     "uk": "Новина її дуже схвилювала."
+    },
+    {
+     "en": "He became ___ when he heard the noise.",
+     "answer": "agitated",
+     "uk": "Він захвилювався, коли почув шум."
+    },
+    {
+     "en": "Try not to ___ the patient.",
+     "answer": "agitate",
+     "uk": "Намагайся не хвилювати пацієнта."
+    }
+   ]
+  },
+  {
+   "english": "agree",
+   "sentences": [
+    {
+     "en": "I ___ with you completely.",
+     "answer": "agree",
+     "uk": "Я цілком з тобою згоден."
+    },
+    {
+     "en": "They ___ to meet at six.",
+     "answer": "agreed",
+     "uk": "Вони домовилися зустрітися о шостій."
+    },
+    {
+     "en": "We don't always ___ on everything.",
+     "answer": "agree",
+     "uk": "Ми не завжди в усьому згодні."
+    }
+   ]
+  },
+  {
+   "english": "agreement",
+   "sentences": [
+    {
+     "en": "The two companies signed an ___.",
+     "answer": "agreement",
+     "uk": "Дві компанії підписали угоду."
+    },
+    {
+     "en": "We finally reached an ___.",
+     "answer": "agreement",
+     "uk": "Ми нарешті дійшли згоди."
+    },
+    {
+     "en": "Read the ___ carefully before you sign it.",
+     "answer": "agreement",
+     "uk": "Уважно прочитай договір, перш ніж підписувати."
+    }
+   ]
+  },
+  {
+   "english": "agriculture",
+   "sentences": [
+    {
+     "en": "Most people in the village work in ___.",
+     "answer": "agriculture",
+     "uk": "Більшість людей у селі працюють у сільському господарстві."
+    },
+    {
+     "en": "___ is important for the country's economy.",
+     "answer": "Agriculture",
+     "uk": "Сільське господарство важливе для економіки країни."
+    },
+    {
+     "en": "Modern ___ uses a lot of technology.",
+     "answer": "agriculture",
+     "uk": "Сучасне сільське господарство використовує багато технологій."
+    }
+   ]
+  },
+  {
+   "english": "aid",
+   "sentences": [
+    {
+     "en": "The country sent ___ to the flood victims.",
+     "answer": "aid",
+     "uk": "Країна надіслала допомогу постраждалим від повені."
+    },
+    {
+     "en": "She went to the ___ of the injured man.",
+     "answer": "aid",
+     "uk": "Вона прийшла на допомогу пораненому."
+    },
+    {
+     "en": "We keep a first ___ kit in the car.",
+     "answer": "aid",
+     "uk": "Ми тримаємо аптечку першої допомоги в машині."
+    }
+   ]
+  },
+  {
+   "english": "ailment",
+   "sentences": [
+    {
+     "en": "Headaches are a common ___.",
+     "answer": "ailment",
+     "uk": "Головний біль — поширена недуга."
+    },
+    {
+     "en": "This tea helps with many minor ___.",
+     "answer": "ailments",
+     "uk": "Цей чай допомагає при багатьох легких недугах."
+    },
+    {
+     "en": "The doctor treated her ___ quickly.",
+     "answer": "ailment",
+     "uk": "Лікар швидко вилікував її недугу."
+    }
+   ]
+  },
+  {
+   "english": "aim",
+   "sentences": [
+    {
+     "en": "Our ___ is to finish the project by May.",
+     "answer": "aim",
+     "uk": "Наша мета — завершити проєкт до травня."
+    },
+    {
+     "en": "What is the ___ of this exercise?",
+     "answer": "aim",
+     "uk": "Яка мета цієї вправи?"
+    },
+    {
+     "en": "His main ___ in life is to be happy.",
+     "answer": "aim",
+     "uk": "Його головна мета в житті — бути щасливим."
+    }
+   ]
+  },
+  {
+   "english": "air",
+   "sentences": [
+    {
+     "en": "She has an ___ of confidence.",
+     "answer": "air",
+     "uk": "Вона має вигляд упевненої людини."
+    },
+    {
+     "en": "The old house had an ___ of mystery.",
+     "answer": "air",
+     "uk": "Старий будинок справляв таємниче враження."
+    },
+    {
+     "en": "He answered with an ___ of surprise.",
+     "answer": "air",
+     "uk": "Він відповів із здивованим виглядом."
+    }
+   ]
+  },
+  {
+   "english": "airborne",
+   "sentences": [
+    {
+     "en": "The plane was ___ within minutes.",
+     "answer": "airborne",
+     "uk": "За кілька хвилин літак був у повітрі."
+    },
+    {
+     "en": "Some diseases are ___.",
+     "answer": "airborne",
+     "uk": "Деякі хвороби передаються повітряним шляхом."
+    },
+    {
+     "en": "___ dust can cause allergies.",
+     "answer": "Airborne",
+     "uk": "Пил у повітрі може спричиняти алергію."
+    }
+   ]
+  },
+  {
+   "english": "aircraft",
+   "sentences": [
+    {
+     "en": "The ___ landed safely.",
+     "answer": "aircraft",
+     "uk": "Літак безпечно приземлився."
+    },
+    {
+     "en": "This ___ can carry 300 passengers.",
+     "answer": "aircraft",
+     "uk": "Цей літак може перевозити 300 пасажирів."
+    },
+    {
+     "en": "He works as an ___ engineer.",
+     "answer": "aircraft",
+     "uk": "Він працює авіаційним інженером."
+    }
+   ]
+  },
+  {
+   "english": "airline",
+   "sentences": [
+    {
+     "en": "Which ___ are you flying with?",
+     "answer": "airline",
+     "uk": "Якою авіакомпанією ти летиш?"
+    },
+    {
+     "en": "The ___ lost my luggage.",
+     "answer": "airline",
+     "uk": "Авіакомпанія загубила мій багаж."
+    },
+    {
+     "en": "She works for a big international ___.",
+     "answer": "airline",
+     "uk": "Вона працює у великій міжнародній авіакомпанії."
+    }
+   ]
+  },
+  {
+   "english": "aisle",
+   "sentences": [
+    {
+     "en": "I'd like a seat next to the ___.",
+     "answer": "aisle",
+     "uk": "Я хотів би місце біля проходу."
+    },
+    {
+     "en": "Milk is in the third ___.",
+     "answer": "aisle",
+     "uk": "Молоко в третьому ряду."
+    },
+    {
+     "en": "The bride walked down the ___.",
+     "answer": "aisle",
+     "uk": "Наречена пройшла проходом до вівтаря."
+    }
+   ]
+  },
+  {
+   "english": "akin",
+   "sentences": [
+    {
+     "en": "His feeling was ___ to fear.",
+     "answer": "akin",
+     "uk": "Його почуття було схоже на страх."
+    },
+    {
+     "en": "This language is ___ to Polish.",
+     "answer": "akin",
+     "uk": "Ця мова споріднена з польською."
+    },
+    {
+     "en": "Her style is ___ to her mother's.",
+     "answer": "akin",
+     "uk": "Її стиль схожий на стиль її матері."
+    }
+   ]
+  },
+  {
+   "english": "alarm",
+   "sentences": [
+    {
+     "en": "My ___ didn't go off this morning.",
+     "answer": "alarm",
+     "uk": "Мій будильник сьогодні вранці не задзвонив."
+    },
+    {
+     "en": "The fire ___ rang in the building.",
+     "answer": "alarm",
+     "uk": "У будівлі задзвонила пожежна сигналізація."
+    },
+    {
+     "en": "There is no cause for ___.",
+     "answer": "alarm",
+     "uk": "Немає причин для тривоги."
+    }
+   ]
+  },
+  {
+   "english": "alas",
+   "sentences": [
+    {
+     "en": "___, the summer is over.",
+     "answer": "Alas",
+     "uk": "На жаль, літо скінчилося."
+    },
+    {
+     "en": "He wanted to win, but, ___, he came second.",
+     "answer": "alas",
+     "uk": "Він хотів перемогти, але, на жаль, посів друге місце."
+    },
+    {
+     "en": "___, we have no more tickets.",
+     "answer": "Alas",
+     "uk": "На жаль, квитків у нас більше немає."
+    }
+   ]
+  },
+  {
+   "english": "albeit",
+   "sentences": [
+    {
+     "en": "He agreed, ___ unwillingly.",
+     "answer": "albeit",
+     "uk": "Він погодився, хоча й неохоче."
+    },
+    {
+     "en": "The plan worked, ___ slowly.",
+     "answer": "albeit",
+     "uk": "План спрацював, хоч і повільно."
+    },
+    {
+     "en": "She finished the race, ___ in last place.",
+     "answer": "albeit",
+     "uk": "Вона добігла до фінішу, хоча й останньою."
+    }
+   ]
+  },
+  {
+   "english": "alert",
+   "sentences": [
+    {
+     "en": "The police are on ___ after the attack.",
+     "answer": "alert",
+     "uk": "Після нападу поліція в стані тривоги."
+    },
+    {
+     "en": "You need to stay ___ while driving.",
+     "answer": "alert",
+     "uk": "Під час водіння треба бути уважним."
+    },
+    {
+     "en": "The dog was ___ to every sound.",
+     "answer": "alert",
+     "uk": "Собака чутливо реагував на кожен звук."
+    }
+   ]
+  },
+  {
+   "english": "alien",
+   "sentences": [
+    {
+     "en": "The film is about an ___ from Mars.",
+     "answer": "alien",
+     "uk": "Фільм про прибульця з Марса."
+    },
+    {
+     "en": "Life in the city was ___ to him.",
+     "answer": "alien",
+     "uk": "Життя в місті було йому чужим."
+    },
+    {
+     "en": "Illegal ___ were sent back home.",
+     "answer": "aliens",
+     "uk": "Нелегальних іммігрантів вислали додому."
+    }
+   ]
+  },
+  {
+   "english": "alienate",
+   "sentences": [
+    {
+     "en": "His rude behaviour ___ his friends.",
+     "answer": "alienated",
+     "uk": "Його груба поведінка відштовхнула друзів."
+    },
+    {
+     "en": "The new rules may ___ customers.",
+     "answer": "alienate",
+     "uk": "Нові правила можуть відштовхнути клієнтів."
+    },
+    {
+     "en": "She felt ___ from her family.",
+     "answer": "alienated",
+     "uk": "Вона почувалася відчуженою від родини."
+    }
+   ]
+  },
+  {
+   "english": "align",
+   "sentences": [
+    {
+     "en": "Please ___ the chairs in a row.",
+     "answer": "align",
+     "uk": "Будь ласка, вишикуй стільці в ряд."
+    },
+    {
+     "en": "You need to ___ the text to the left.",
+     "answer": "align",
+     "uk": "Треба вирівняти текст за лівим краєм."
+    },
+    {
+     "en": "The two parties ___ themselves against the government.",
+     "answer": "aligned",
+     "uk": "Дві партії об'єдналися проти уряду."
+    }
+   ]
+  },
+  {
+   "english": "alike",
+   "sentences": [
+    {
+     "en": "The twins look ___.",
+     "answer": "alike",
+     "uk": "Близнюки схожі один на одного."
+    },
+    {
+     "en": "She treats all her students ___.",
+     "answer": "alike",
+     "uk": "Вона однаково ставиться до всіх своїх учнів."
+    },
+    {
+     "en": "My brother and I think ___.",
+     "answer": "alike",
+     "uk": "Ми з братом думаємо однаково."
+    }
+   ]
+  },
+  {
+   "english": "alive",
+   "sentences": [
+    {
+     "en": "Is the fish still ___?",
+     "answer": "alive",
+     "uk": "Риба ще жива?"
+    },
+    {
+     "en": "He was lucky to be ___ after the crash.",
+     "answer": "alive",
+     "uk": "Йому пощастило залишитися живим після аварії."
+    },
+    {
+     "en": "The city comes ___ at night.",
+     "answer": "alive",
+     "uk": "Місто оживає вночі."
+    }
+   ]
+  },
+  {
+   "english": "all along",
+   "sentences": [
+    {
+     "en": "I knew the truth ___.",
+     "answer": "all along",
+     "uk": "Я весь час знав правду."
+    },
+    {
+     "en": "She was right ___.",
+     "answer": "all along",
+     "uk": "Вона весь час мала рацію."
+    },
+    {
+     "en": "The keys were in my pocket ___.",
+     "answer": "all along",
+     "uk": "Ключі весь час були в мене в кишені."
+    }
+   ]
+  },
+  {
+   "english": "allege",
+   "sentences": [
+    {
+     "en": "They ___ that he stole the money.",
+     "answer": "allege",
+     "uk": "Вони стверджують, що він украв гроші."
+    },
+    {
+     "en": "She is ___ to have lied to the police.",
+     "answer": "alleged",
+     "uk": "Кажуть, що вона збрехала поліції."
+    },
+    {
+     "en": "The newspaper ___ that the minister took bribes.",
+     "answer": "alleged",
+     "uk": "Газета стверджувала, що міністр брав хабарі."
+    }
+   ]
+  },
+  {
+   "english": "allegiance",
+   "sentences": [
+    {
+     "en": "Soldiers swear ___ to their country.",
+     "answer": "allegiance",
+     "uk": "Солдати присягають на вірність своїй країні."
+    },
+    {
+     "en": "His ___ to the team never changed.",
+     "answer": "allegiance",
+     "uk": "Його вірність команді ніколи не змінювалася."
+    },
+    {
+     "en": "Where does your ___ lie?",
+     "answer": "allegiance",
+     "uk": "Кому ти вірний?"
+    }
+   ]
+  },
+  {
+   "english": "allocate",
+   "sentences": [
+    {
+     "en": "The government will ___ more money to schools.",
+     "answer": "allocate",
+     "uk": "Уряд виділить більше грошей на школи."
+    },
+    {
+     "en": "We need to ___ tasks to each member.",
+     "answer": "allocate",
+     "uk": "Нам треба розподілити завдання між учасниками."
+    },
+    {
+     "en": "Each team was ___ one room.",
+     "answer": "allocated",
+     "uk": "Кожній команді виділили одну кімнату."
+    }
+   ]
+  },
+  {
+   "english": "allot",
+   "sentences": [
+    {
+     "en": "Each speaker is ___ ten minutes.",
+     "answer": "allotted",
+     "uk": "Кожному промовцю відводять десять хвилин."
+    },
+    {
+     "en": "We ___ two hours for the test.",
+     "answer": "allot",
+     "uk": "На тест ми відводимо дві години."
+    },
+    {
+     "en": "They ___ each family a small piece of land.",
+     "answer": "allotted",
+     "uk": "Кожній родині виділили невеликий шматок землі."
+    }
+   ]
+  }
+ ]
+}

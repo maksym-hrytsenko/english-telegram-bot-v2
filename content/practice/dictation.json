@@ -1,0 +1,2753 @@
+{
+ "mode": "dictation",
+ "tasks": [
+  {
+   "id": "d001",
+   "en": "Their house is quite close to the station.",
+   "uk": "Їхній будинок зовсім недалеко від вокзалу."
+  },
+  {
+   "id": "d002",
+   "en": "I'm not sure whether the weather will change.",
+   "uk": "Я не впевнений, чи зміниться погода."
+  },
+  {
+   "id": "d003",
+   "en": "She bought a new pair of shoes yesterday.",
+   "uk": "Учора вона купила нову пару взуття."
+  },
+  {
+   "id": "d004",
+   "en": "Although it was raining, we decided to go for a walk.",
+   "uk": "Хоча йшов дощ, ми вирішили піти на прогулянку."
+  },
+  {
+   "id": "d005",
+   "en": "Could you tell me where the nearest pharmacy is?",
+   "uk": "Не підкажете, де найближча аптека?"
+  },
+  {
+   "id": "d006",
+   "en": "It's too late to change our plans now.",
+   "uk": "Тепер уже надто пізно змінювати наші плани."
+  },
+  {
+   "id": "d007",
+   "en": "We've been waiting for you for ages.",
+   "uk": "Ми чекаємо на тебе цілу вічність."
+  },
+  {
+   "id": "d008",
+   "en": "The meeting was cancelled because of the storm.",
+   "uk": "Зустріч скасували через шторм.",
+   "alternatives": [
+    "The meeting was canceled because of the storm."
+   ]
+  },
+  {
+   "id": "d009",
+   "en": "He doesn't know what he's going to do next.",
+   "uk": "Він не знає, що робитиме далі."
+  },
+  {
+   "id": "d010",
+   "en": "You should have brought an umbrella with you.",
+   "uk": "Тобі варто було взяти з собою парасольку."
+  },
+  {
+   "id": "d011",
+   "en": "There are fewer people here than I expected.",
+   "uk": "Тут менше людей, ніж я очікував."
+  },
+  {
+   "id": "d012",
+   "en": "I'd rather stay at home tonight.",
+   "uk": "Я б краще залишився вдома сьогодні ввечері.",
+   "alternatives": [
+    "I would rather stay at home tonight."
+   ]
+  },
+  {
+   "id": "d013",
+   "en": "The children next door are quieter than ours.",
+   "uk": "Діти сусідів тихіші за наших."
+  },
+  {
+   "id": "d014",
+   "en": "She's been working here since last autumn.",
+   "uk": "Вона працює тут з минулої осені.",
+   "alternatives": [
+    "She has been working here since last autumn."
+   ]
+  },
+  {
+   "id": "d015",
+   "en": "Please write your address on the envelope.",
+   "uk": "Будь ласка, напишіть свою адресу на конверті."
+  },
+  {
+   "id": "d016",
+   "en": "The whole village was destroyed by the earthquake.",
+   "uk": "Усе село було зруйноване землетрусом."
+  },
+  {
+   "id": "d017",
+   "en": "I haven't seen him since we left school.",
+   "uk": "Я не бачив його відтоді, як ми закінчили школу."
+  },
+  {
+   "id": "d018",
+   "en": "It depends on how much money we have.",
+   "uk": "Це залежить від того, скільки в нас грошей."
+  },
+  {
+   "id": "d019",
+   "en": "Let's meet outside the library at noon.",
+   "uk": "Зустріньмося біля бібліотеки опівдні."
+  },
+  {
+   "id": "d020",
+   "en": "Which of these two jackets do you prefer?",
+   "uk": "Яка з цих двох курток тобі більше подобається?"
+  },
+  {
+   "id": "d021",
+   "en": "My neighbour's dog barks all night long.",
+   "uk": "Собака мого сусіда гавкає всю ніч.",
+   "alternatives": [
+    "My neighbor's dog barks all night long."
+   ]
+  },
+  {
+   "id": "d022",
+   "en": "I can't afford to buy a new car.",
+   "uk": "Я не можу собі дозволити купити нову машину."
+  },
+  {
+   "id": "d023",
+   "en": "They were supposed to arrive an hour ago.",
+   "uk": "Вони мали приїхати годину тому."
+  },
+  {
+   "id": "d024",
+   "en": "The knife is in the drawer next to the sink.",
+   "uk": "Ніж у шухляді біля раковини."
+  },
+  {
+   "id": "d025",
+   "en": "Would you mind closing the window, please?",
+   "uk": "Ви не могли б зачинити вікно, будь ласка?"
+  },
+  {
+   "id": "d026",
+   "en": "Everyone was surprised by the unexpected result.",
+   "uk": "Усі були здивовані несподіваним результатом."
+  },
+  {
+   "id": "d027",
+   "en": "He apologised for being late again.",
+   "uk": "Він вибачився за те, що знову запізнився.",
+   "alternatives": [
+    "He apologized for being late again."
+   ]
+  },
+  {
+   "id": "d028",
+   "en": "Honestly, I thought it would be much easier.",
+   "uk": "Чесно кажучи, я думав, що буде набагато легше."
+  },
+  {
+   "id": "d029",
+   "en": "We need to buy some bread, cheese and fruit.",
+   "uk": "Нам треба купити хліба, сиру й фруктів."
+  },
+  {
+   "id": "d030",
+   "en": "What would you do if you lost your keys?",
+   "uk": "Що б ти зробив, якби загубив ключі?"
+  },
+  {
+   "id": "d031",
+   "en": "Is it really necessary to book the tickets in advance?",
+   "uk": "Чи справді треба бронювати квитки заздалегідь?"
+  },
+  {
+   "id": "d032",
+   "en": "The accommodation was cheap but very comfortable.",
+   "uk": "Житло було дешевим, але дуже зручним."
+  },
+  {
+   "id": "d033",
+   "en": "I'll definitely call you when I get home.",
+   "uk": "Я неодмінно подзвоню тобі, коли прийду додому.",
+   "alternatives": [
+    "I will definitely call you when I get home."
+   ]
+  },
+  {
+   "id": "d034",
+   "en": "Please keep your receipt in a separate envelope.",
+   "uk": "Будь ласка, тримайте чек в окремому конверті."
+  },
+  {
+   "id": "d035",
+   "en": "I was so embarrassed that I couldn't say a word.",
+   "uk": "Мені було так ніяково, що я не міг сказати й слова."
+  },
+  {
+   "id": "d036",
+   "en": "Did you receive my message this morning?",
+   "uk": "Ти отримав моє повідомлення сьогодні вранці?"
+  },
+  {
+   "id": "d037",
+   "en": "I can't believe how quickly the children grow.",
+   "uk": "Не можу повірити, як швидко ростуть діти."
+  },
+  {
+   "id": "d038",
+   "en": "The government is planning to build a new hospital.",
+   "uk": "Уряд планує збудувати нову лікарню."
+  },
+  {
+   "id": "d039",
+   "en": "We should do more to protect the environment.",
+   "uk": "Ми маємо робити більше, щоб захистити довкілля."
+  },
+  {
+   "id": "d040",
+   "en": "The beginning of the film was a bit boring.",
+   "uk": "Початок фільму був трохи нудним."
+  },
+  {
+   "id": "d041",
+   "en": "We occasionally go to the theatre on Fridays.",
+   "uk": "Ми час від часу ходимо в театр по п'ятницях.",
+   "alternatives": [
+    "We occasionally go to the theater on Fridays."
+   ]
+  },
+  {
+   "id": "d042",
+   "en": "Can you recommend a good restaurant nearby?",
+   "uk": "Можете порадити гарний ресторан поблизу?"
+  },
+  {
+   "id": "d043",
+   "en": "The library is closed until tomorrow afternoon.",
+   "uk": "Бібліотека зачинена до завтра по обіді."
+  },
+  {
+   "id": "d044",
+   "en": "We have an important meeting on Wednesday morning.",
+   "uk": "У нас важлива зустріч у середу вранці."
+  },
+  {
+   "id": "d045",
+   "en": "Running a small business is harder than it looks.",
+   "uk": "Вести малий бізнес важче, ніж здається."
+  },
+  {
+   "id": "d046",
+   "en": "She was one of the most successful students in her year.",
+   "uk": "Вона була однією з найуспішніших студенток свого курсу."
+  },
+  {
+   "id": "d047",
+   "en": "Could you write down your address for me?",
+   "uk": "Можеш записати мені свою адресу?"
+  },
+  {
+   "id": "d048",
+   "en": "The sun disappeared behind the clouds.",
+   "uk": "Сонце зникло за хмарами."
+  },
+  {
+   "id": "d049",
+   "en": "It was a complete surprise to everyone.",
+   "uk": "Це стало повною несподіванкою для всіх."
+  },
+  {
+   "id": "d050",
+   "en": "Knowledge is more important than money.",
+   "uk": "Знання важливіші за гроші."
+  },
+  {
+   "id": "d051",
+   "en": "Be careful, that knife is very sharp.",
+   "uk": "Обережно, цей ніж дуже гострий."
+  },
+  {
+   "id": "d052",
+   "en": "Nobody knew the answer to the last question.",
+   "uk": "Ніхто не знав відповіді на останнє питання."
+  },
+  {
+   "id": "d053",
+   "en": "We spent a week on a small Greek island.",
+   "uk": "Ми провели тиждень на маленькому грецькому острові."
+  },
+  {
+   "id": "d054",
+   "en": "There's no doubt that she's the best candidate.",
+   "uk": "Немає сумніву, що вона найкраща кандидатка."
+  },
+  {
+   "id": "d055",
+   "en": "Whose umbrella is this, and who's going to take it?",
+   "uk": "Чия це парасолька і хто її забере?",
+   "alternatives": [
+    "Whose umbrella is this, and who is going to take it?"
+   ]
+  },
+  {
+   "id": "d056",
+   "en": "The company changed its name last year.",
+   "uk": "Минулого року компанія змінила свою назву."
+  },
+  {
+   "id": "d057",
+   "en": "You're going to love your new flat.",
+   "uk": "Тобі сподобається твоя нова квартира.",
+   "alternatives": [
+    "You are going to love your new flat."
+   ]
+  },
+  {
+   "id": "d058",
+   "en": "They're waiting for us over there.",
+   "uk": "Вони чекають на нас он там.",
+   "alternatives": [
+    "They are waiting for us over there."
+   ]
+  },
+  {
+   "id": "d059",
+   "en": "I don't know whether it will rain tomorrow.",
+   "uk": "Не знаю, чи піде завтра дощ."
+  },
+  {
+   "id": "d060",
+   "en": "The library is usually quiet in the evening.",
+   "uk": "Увечері в бібліотеці зазвичай тихо."
+  },
+  {
+   "id": "d061",
+   "en": "The exam was quite difficult, but I passed.",
+   "uk": "Іспит був доволі складним, але я склав."
+  },
+  {
+   "id": "d062",
+   "en": "Don't lose your passport while you're travelling.",
+   "uk": "Не загуби паспорт під час подорожі.",
+   "alternatives": [
+    "Don't lose your passport while you're traveling."
+   ]
+  },
+  {
+   "id": "d063",
+   "en": "These trousers are too loose for me.",
+   "uk": "Ці штани мені завеликі."
+  },
+  {
+   "id": "d064",
+   "en": "Everyone was invited except my brother.",
+   "uk": "Запросили всіх, крім мого брата."
+  },
+  {
+   "id": "d065",
+   "en": "I can't accept such an expensive present.",
+   "uk": "Я не можу прийняти такий дорогий подарунок."
+  },
+  {
+   "id": "d066",
+   "en": "Let me give you some good advice.",
+   "uk": "Дай я тобі дам добру пораду."
+  },
+  {
+   "id": "d067",
+   "en": "I'd advise you to see a doctor.",
+   "uk": "Я б радив тобі звернутися до лікаря.",
+   "alternatives": [
+    "I would advise you to see a doctor."
+   ]
+  },
+  {
+   "id": "d068",
+   "en": "Stress can affect your sleep.",
+   "uk": "Стрес може впливати на твій сон."
+  },
+  {
+   "id": "d069",
+   "en": "The new rules had no effect at all.",
+   "uk": "Нові правила зовсім не мали ефекту."
+  },
+  {
+   "id": "d070",
+   "en": "Would you like another piece of cake?",
+   "uk": "Хочеш ще шматочок торта?"
+  },
+  {
+   "id": "d071",
+   "en": "All we want is peace and quiet.",
+   "uk": "Усе, чого ми хочемо, — це тиша й спокій."
+  },
+  {
+   "id": "d072",
+   "en": "We walked through the park to the river.",
+   "uk": "Ми пройшли через парк до річки."
+  },
+  {
+   "id": "d073",
+   "en": "I thought you had already left.",
+   "uk": "Я думав, що ти вже пішов."
+  },
+  {
+   "id": "d074",
+   "en": "He bought a new laptop last week.",
+   "uk": "Минулого тижня він купив новий ноутбук."
+  },
+  {
+   "id": "d075",
+   "en": "She brought some cakes to the party.",
+   "uk": "Вона принесла на вечірку тістечка."
+  },
+  {
+   "id": "d076",
+   "en": "Is this the right way to the station?",
+   "uk": "Це правильна дорога до вокзалу?"
+  },
+  {
+   "id": "d077",
+   "en": "Please write your name at the top of the page.",
+   "uk": "Будь ласка, напишіть своє ім'я вгорі сторінки."
+  },
+  {
+   "id": "d078",
+   "en": "I can't hear you — the music is too loud.",
+   "uk": "Я тебе не чую — музика надто гучна."
+  },
+  {
+   "id": "d079",
+   "en": "Come here and look at this.",
+   "uk": "Йди сюди й подивись на це."
+  },
+  {
+   "id": "d080",
+   "en": "My favourite colour has always been green.",
+   "uk": "Мій улюблений колір завжди був зелений.",
+   "alternatives": [
+    "My favorite color has always been green."
+   ]
+  },
+  {
+   "id": "d081",
+   "en": "Let's meet in the city centre at six.",
+   "uk": "Зустріньмося в центрі міста о шостій.",
+   "alternatives": [
+    "Let's meet in the city center at six."
+   ]
+  },
+  {
+   "id": "d082",
+   "en": "We need to organise a party for her birthday.",
+   "uk": "Треба організувати вечірку на її день народження.",
+   "alternatives": [
+    "We need to organize a party for her birthday."
+   ]
+  },
+  {
+   "id": "d083",
+   "en": "I didn't realise it was so late.",
+   "uk": "Я не усвідомлював, що вже так пізно.",
+   "alternatives": [
+    "I didn't realize it was so late."
+   ]
+  },
+  {
+   "id": "d084",
+   "en": "She's wearing a grey coat and a red scarf.",
+   "uk": "На ній сіре пальто й червоний шарф.",
+   "alternatives": [
+    "She's wearing a gray coat and a red scarf."
+   ]
+  },
+  {
+   "id": "d085",
+   "en": "My grandmother keeps her jewellery in a small box.",
+   "uk": "Моя бабуся зберігає прикраси в маленькій скриньці.",
+   "alternatives": [
+    "My grandmother keeps her jewelry in a small box."
+   ]
+  },
+  {
+   "id": "d086",
+   "en": "Their neighbours are very friendly.",
+   "uk": "Їхні сусіди дуже привітні.",
+   "alternatives": [
+    "Their neighbors are very friendly."
+   ]
+  },
+  {
+   "id": "d087",
+   "en": "The weather forecast says it will be sunny.",
+   "uk": "Прогноз погоди обіцяє сонце."
+  },
+  {
+   "id": "d088",
+   "en": "I'm looking forward to seeing you again.",
+   "uk": "Я з нетерпінням чекаю, щоб знову тебе побачити."
+  },
+  {
+   "id": "d089",
+   "en": "He has been living abroad for many years.",
+   "uk": "Він багато років живе за кордоном."
+  },
+  {
+   "id": "d090",
+   "en": "Would you mind waiting a few minutes?",
+   "uk": "Ви не проти почекати кілька хвилин?"
+  },
+  {
+   "id": "d091",
+   "en": "The castle was built in the fourteenth century.",
+   "uk": "Замок збудували в чотирнадцятому столітті."
+  },
+  {
+   "id": "d092",
+   "en": "It's the most beautiful place I've ever seen.",
+   "uk": "Це найгарніше місце, яке я коли-небудь бачив."
+  },
+  {
+   "id": "d093",
+   "en": "I've never been so tired in my life.",
+   "uk": "Я ніколи в житті так не втомлювався."
+  },
+  {
+   "id": "d094",
+   "en": "If I had known, I would have helped you.",
+   "uk": "Якби я знав, я б тобі допоміг."
+  },
+  {
+   "id": "d095",
+   "en": "She asked me if I could speak German.",
+   "uk": "Вона запитала мене, чи вмію я говорити німецькою."
+  },
+  {
+   "id": "d096",
+   "en": "The meeting has been postponed until next week.",
+   "uk": "Зустріч перенесли на наступний тиждень."
+  },
+  {
+   "id": "d097",
+   "en": "I wish I had more free time.",
+   "uk": "Шкода, що в мене немає більше вільного часу."
+  },
+  {
+   "id": "d098",
+   "en": "Neither of my parents can swim.",
+   "uk": "Ніхто з моїх батьків не вміє плавати."
+  },
+  {
+   "id": "d099",
+   "en": "Both of them agreed to help us.",
+   "uk": "Обидва погодилися нам допомогти."
+  },
+  {
+   "id": "d100",
+   "en": "Each student must bring their own dictionary.",
+   "uk": "Кожен студент має принести власний словник."
+  },
+  {
+   "id": "d101",
+   "en": "I'm afraid we've run out of milk.",
+   "uk": "Боюся, у нас закінчилося молоко."
+  },
+  {
+   "id": "d102",
+   "en": "Could you turn the heating on, please?",
+   "uk": "Можеш увімкнути опалення, будь ласка?"
+  },
+  {
+   "id": "d103",
+   "en": "The traffic was terrible this morning.",
+   "uk": "Сьогодні вранці був жахливий рух на дорогах."
+  },
+  {
+   "id": "d104",
+   "en": "It took us three hours to get there.",
+   "uk": "Ми діставалися туди три години."
+  },
+  {
+   "id": "d105",
+   "en": "How long does it take to walk to school?",
+   "uk": "Скільки часу йти пішки до школи?"
+  },
+  {
+   "id": "d106",
+   "en": "He apologised for breaking the window.",
+   "uk": "Він вибачився за те, що розбив вікно.",
+   "alternatives": [
+    "He apologized for breaking the window."
+   ]
+  },
+  {
+   "id": "d107",
+   "en": "She is responsible for the whole department.",
+   "uk": "Вона відповідає за весь відділ."
+  },
+  {
+   "id": "d108",
+   "en": "I'm not interested in politics at all.",
+   "uk": "Мене зовсім не цікавить політика."
+  },
+  {
+   "id": "d109",
+   "en": "The children were excited about the trip.",
+   "uk": "Діти були в захваті від поїздки."
+  },
+  {
+   "id": "d110",
+   "en": "We were disappointed with the service.",
+   "uk": "Ми були розчаровані обслуговуванням."
+  },
+  {
+   "id": "d111",
+   "en": "He's always complaining about something.",
+   "uk": "Він завжди на щось скаржиться.",
+   "alternatives": [
+    "He is always complaining about something."
+   ]
+  },
+  {
+   "id": "d112",
+   "en": "I completely forgot about her birthday.",
+   "uk": "Я зовсім забув про її день народження."
+  },
+  {
+   "id": "d113",
+   "en": "The rent includes electricity and water.",
+   "uk": "Оренда включає електрику й воду."
+  },
+  {
+   "id": "d114",
+   "en": "Please switch off your mobile phones.",
+   "uk": "Будь ласка, вимкніть мобільні телефони."
+  },
+  {
+   "id": "d115",
+   "en": "I usually go to bed before midnight.",
+   "uk": "Зазвичай я лягаю спати до півночі."
+  },
+  {
+   "id": "d116",
+   "en": "She speaks three languages fluently.",
+   "uk": "Вона вільно розмовляє трьома мовами."
+  },
+  {
+   "id": "d117",
+   "en": "Unfortunately, the museum is closed on Mondays.",
+   "uk": "На жаль, музей не працює по понеділках."
+  },
+  {
+   "id": "d118",
+   "en": "Honestly, I don't remember what happened.",
+   "uk": "Чесно, я не пам'ятаю, що сталося."
+  },
+  {
+   "id": "d119",
+   "en": "Actually, I prefer tea to coffee.",
+   "uk": "Насправді я надаю перевагу чаю, а не каві."
+  },
+  {
+   "id": "d120",
+   "en": "Eventually, we found the right address.",
+   "uk": "Зрештою ми знайшли правильну адресу."
+  },
+  {
+   "id": "d121",
+   "en": "Apparently, the shop is closing down.",
+   "uk": "Схоже, магазин закривається."
+  },
+  {
+   "id": "d122",
+   "en": "Suddenly, all the lights went out.",
+   "uk": "Раптом згасло все світло."
+  },
+  {
+   "id": "d123",
+   "en": "Luckily, nobody was hurt in the accident.",
+   "uk": "На щастя, в аварії ніхто не постраждав."
+  },
+  {
+   "id": "d124",
+   "en": "Obviously, we can't finish this today.",
+   "uk": "Очевидно, ми не встигнемо закінчити це сьогодні."
+  },
+  {
+   "id": "d125",
+   "en": "The guests arrived earlier than expected.",
+   "uk": "Гості прибули раніше, ніж очікувалося."
+  },
+  {
+   "id": "d126",
+   "en": "I'd rather walk than take the bus.",
+   "uk": "Я краще пройдуся пішки, ніж поїду автобусом.",
+   "alternatives": [
+    "I would rather walk than take the bus."
+   ]
+  },
+  {
+   "id": "d127",
+   "en": "You'd better leave now or you'll be late.",
+   "uk": "Краще вирушай зараз, бо запізнишся.",
+   "alternatives": [
+    "You had better leave now or you will be late."
+   ]
+  },
+  {
+   "id": "d128",
+   "en": "There were too many people on the beach.",
+   "uk": "На пляжі було забагато людей."
+  },
+  {
+   "id": "d129",
+   "en": "There isn't enough sugar in my coffee.",
+   "uk": "У моїй каві недостатньо цукру."
+  },
+  {
+   "id": "d130",
+   "en": "We haven't got much time left.",
+   "uk": "У нас лишилося не так багато часу."
+  },
+  {
+   "id": "d131",
+   "en": "A few friends came to visit me in hospital.",
+   "uk": "Кілька друзів навідали мене в лікарні."
+  },
+  {
+   "id": "d132",
+   "en": "I've got a little money left for the weekend.",
+   "uk": "У мене лишилося трохи грошей на вихідні."
+  },
+  {
+   "id": "d133",
+   "en": "The film was so funny that we couldn't stop laughing.",
+   "uk": "Фільм був такий смішний, що ми не могли перестати сміятися."
+  },
+  {
+   "id": "d134",
+   "en": "It was such a lovely day that we went to the beach.",
+   "uk": "Був такий чудовий день, що ми пішли на пляж."
+  },
+  {
+   "id": "d135",
+   "en": "He's too young to drive a car.",
+   "uk": "Він занадто молодий, щоб водити машину.",
+   "alternatives": [
+    "He is too young to drive a car."
+   ]
+  },
+  {
+   "id": "d136",
+   "en": "She isn't old enough to vote.",
+   "uk": "Вона ще недостатньо доросла, щоб голосувати."
+  },
+  {
+   "id": "d137",
+   "en": "The more I practise, the better I get.",
+   "uk": "Що більше я практикуюсь, то краще в мене виходить.",
+   "alternatives": [
+    "The more I practice, the better I get."
+   ]
+  },
+  {
+   "id": "d138",
+   "en": "My brother is two years older than me.",
+   "uk": "Мій брат на два роки старший за мене."
+  },
+  {
+   "id": "d139",
+   "en": "This is the worst hotel I've ever stayed in.",
+   "uk": "Це найгірший готель, у якому я коли-небудь зупинявся."
+  },
+  {
+   "id": "d140",
+   "en": "I'll text you as soon as I arrive.",
+   "uk": "Я напишу тобі, щойно приїду.",
+   "alternatives": [
+    "I will text you as soon as I arrive."
+   ]
+  },
+  {
+   "id": "d141",
+   "en": "We'll stay at home unless the weather improves.",
+   "uk": "Ми залишимося вдома, якщо погода не покращиться.",
+   "alternatives": [
+    "We will stay at home unless the weather improves."
+   ]
+  },
+  {
+   "id": "d142",
+   "en": "Take an umbrella in case it rains.",
+   "uk": "Візьми парасольку на випадок дощу."
+  },
+  {
+   "id": "d143",
+   "en": "I haven't finished my homework yet.",
+   "uk": "Я ще не закінчив домашнє завдання."
+  },
+  {
+   "id": "d144",
+   "en": "Have you ever tried Japanese food?",
+   "uk": "Ти коли-небудь куштував японську їжу?"
+  },
+  {
+   "id": "d145",
+   "en": "She's just gone out, but she'll be back soon.",
+   "uk": "Вона щойно вийшла, але скоро повернеться.",
+   "alternatives": [
+    "She has just gone out, but she will be back soon."
+   ]
+  },
+  {
+   "id": "d146",
+   "en": "We were having dinner when the phone rang.",
+   "uk": "Ми вечеряли, коли задзвонив телефон."
+  },
+  {
+   "id": "d147",
+   "en": "By the time we arrived, the shop had closed.",
+   "uk": "Коли ми приїхали, магазин уже зачинився."
+  },
+  {
+   "id": "d148",
+   "en": "This time next week I'll be lying on a beach.",
+   "uk": "Наступного тижня в цей час я лежатиму на пляжі.",
+   "alternatives": [
+    "This time next week I will be lying on a beach."
+   ]
+  },
+  {
+   "id": "d149",
+   "en": "The bridge is being repaired at the moment.",
+   "uk": "Міст зараз ремонтують."
+  },
+  {
+   "id": "d150",
+   "en": "The thief was caught by a security guard.",
+   "uk": "Злодія спіймав охоронець."
+  },
+  {
+   "id": "d151",
+   "en": "English is spoken all over the world.",
+   "uk": "Англійською розмовляють у всьому світі."
+  },
+  {
+   "id": "d152",
+   "en": "I usually have breakfast at half past seven.",
+   "uk": "Зазвичай я снідаю о пів на восьму."
+  },
+  {
+   "id": "d153",
+   "en": "My sister works as a nurse in a children's hospital.",
+   "uk": "Моя сестра працює медсестрою в дитячій лікарні."
+  },
+  {
+   "id": "d154",
+   "en": "We're thinking of moving to a bigger flat.",
+   "uk": "Ми думаємо переїхати в більшу квартиру.",
+   "alternatives": [
+    "We are thinking of moving to a bigger flat."
+   ]
+  },
+  {
+   "id": "d155",
+   "en": "Could you pick me up from the airport?",
+   "uk": "Можеш забрати мене з аеропорту?"
+  },
+  {
+   "id": "d156",
+   "en": "I need to get up early tomorrow.",
+   "uk": "Завтра мені треба рано встати."
+  },
+  {
+   "id": "d157",
+   "en": "She gave up sugar a month ago.",
+   "uk": "Вона відмовилася від цукру місяць тому."
+  },
+  {
+   "id": "d158",
+   "en": "Can you look after my plants while I'm away?",
+   "uk": "Можеш доглянути за моїми рослинами, поки мене не буде?"
+  },
+  {
+   "id": "d159",
+   "en": "I'm trying to find out what happened.",
+   "uk": "Я намагаюся з'ясувати, що сталося."
+  },
+  {
+   "id": "d160",
+   "en": "The plane took off an hour late.",
+   "uk": "Літак злетів на годину пізніше."
+  },
+  {
+   "id": "d161",
+   "en": "We ran out of petrol on the motorway.",
+   "uk": "У нас закінчився бензин на автостраді."
+  },
+  {
+   "id": "d162",
+   "en": "I came across an old photo of my parents.",
+   "uk": "Я натрапив на стару фотографію своїх батьків."
+  },
+  {
+   "id": "d163",
+   "en": "They broke up after five years together.",
+   "uk": "Вони розійшлися після п'яти років разом."
+  },
+  {
+   "id": "d164",
+   "en": "Please fill in this form and sign it.",
+   "uk": "Будь ласка, заповніть цю форму й підпишіть її."
+  },
+  {
+   "id": "d165",
+   "en": "Don't put off until tomorrow what you can do today.",
+   "uk": "Не відкладай на завтра те, що можна зробити сьогодні."
+  },
+  {
+   "id": "d166",
+   "en": "He takes after his father in many ways.",
+   "uk": "Він багато в чому схожий на свого батька."
+  },
+  {
+   "id": "d167",
+   "en": "I get on really well with my colleagues.",
+   "uk": "Я дуже добре ладнаю з колегами."
+  },
+  {
+   "id": "d168",
+   "en": "She turned down the job offer.",
+   "uk": "Вона відхилила пропозицію роботи."
+  },
+  {
+   "id": "d169",
+   "en": "The meeting was called off at the last minute.",
+   "uk": "Зустріч скасували в останню хвилину."
+  },
+  {
+   "id": "d170",
+   "en": "Look out! There's a car coming.",
+   "uk": "Обережно! Їде машина."
+  },
+  {
+   "id": "d171",
+   "en": "Could you turn the music down a bit?",
+   "uk": "Можеш трохи зробити музику тихіше?"
+  },
+  {
+   "id": "d172",
+   "en": "I'll be back in a couple of minutes.",
+   "uk": "Я повернуся за кілька хвилин.",
+   "alternatives": [
+    "I will be back in a couple of minutes."
+   ]
+  },
+  {
+   "id": "d173",
+   "en": "What time does the next train leave?",
+   "uk": "О котрій вирушає наступний потяг?"
+  },
+  {
+   "id": "d174",
+   "en": "How much does it cost to send a parcel abroad?",
+   "uk": "Скільки коштує надіслати посилку за кордон?"
+  },
+  {
+   "id": "d175",
+   "en": "Where did you spend your summer holidays?",
+   "uk": "Де ти провів літні канікули?"
+  },
+  {
+   "id": "d176",
+   "en": "Why didn't you tell me earlier?",
+   "uk": "Чому ти не сказав мені раніше?"
+  },
+  {
+   "id": "d177",
+   "en": "Which bus goes to the city centre?",
+   "uk": "Який автобус їде до центру міста?",
+   "alternatives": [
+    "Which bus goes to the city center?"
+   ]
+  },
+  {
+   "id": "d178",
+   "en": "How often do you go to the gym?",
+   "uk": "Як часто ти ходиш у спортзал?"
+  },
+  {
+   "id": "d179",
+   "en": "Who's responsible for this mess?",
+   "uk": "Хто відповідальний за цей безлад?",
+   "alternatives": [
+    "Who is responsible for this mess?"
+   ]
+  },
+  {
+   "id": "d180",
+   "en": "What does your brother do for a living?",
+   "uk": "Чим твій брат заробляє на життя?"
+  },
+  {
+   "id": "d181",
+   "en": "Do you mind if I open the window?",
+   "uk": "Ти не проти, якщо я відчиню вікно?"
+  },
+  {
+   "id": "d182",
+   "en": "Is there a cash machine near here?",
+   "uk": "Тут є поблизу банкомат?"
+  },
+  {
+   "id": "d183",
+   "en": "Could you speak a little more slowly, please?",
+   "uk": "Можете говорити трохи повільніше, будь ласка?"
+  },
+  {
+   "id": "d184",
+   "en": "Sorry, I didn't catch your name.",
+   "uk": "Вибачте, я не розчув ваше ім'я."
+  },
+  {
+   "id": "d185",
+   "en": "I'm afraid I can't come to your party.",
+   "uk": "Боюся, я не зможу прийти на твою вечірку."
+  },
+  {
+   "id": "d186",
+   "en": "Thank you so much for your help yesterday.",
+   "uk": "Щиро дякую за вчорашню допомогу."
+  },
+  {
+   "id": "d187",
+   "en": "It was really nice to meet you.",
+   "uk": "Було дуже приємно познайомитися."
+  },
+  {
+   "id": "d188",
+   "en": "Help yourself to some more salad.",
+   "uk": "Пригощайся ще салатом."
+  },
+  {
+   "id": "d189",
+   "en": "Make yourself at home.",
+   "uk": "Почувайся як удома."
+  },
+  {
+   "id": "d190",
+   "en": "I'm sorry to hear about your grandmother.",
+   "uk": "Мені шкода чути про твою бабусю."
+  },
+  {
+   "id": "d191",
+   "en": "Congratulations on your new job!",
+   "uk": "Вітаю з новою роботою!"
+  },
+  {
+   "id": "d192",
+   "en": "Have a safe journey home.",
+   "uk": "Щасливої дороги додому."
+  },
+  {
+   "id": "d193",
+   "en": "The doctor told me to stay in bed for a few days.",
+   "uk": "Лікар сказав мені кілька днів полежати в ліжку."
+  },
+  {
+   "id": "d194",
+   "en": "I've had a terrible headache since this morning.",
+   "uk": "У мене жахливо болить голова з самого ранку."
+  },
+  {
+   "id": "d195",
+   "en": "You should drink plenty of water.",
+   "uk": "Тобі варто пити багато води."
+  },
+  {
+   "id": "d196",
+   "en": "My back hurts when I sit for too long.",
+   "uk": "У мене болить спина, коли я довго сиджу."
+  },
+  {
+   "id": "d197",
+   "en": "She's allergic to cats and dogs.",
+   "uk": "У неї алергія на котів і собак.",
+   "alternatives": [
+    "She is allergic to cats and dogs."
+   ]
+  },
+  {
+   "id": "d198",
+   "en": "He broke his arm while playing football.",
+   "uk": "Він зламав руку, коли грав у футбол."
+  },
+  {
+   "id": "d199",
+   "en": "I'm going to the dentist this afternoon.",
+   "uk": "Сьогодні по обіді я йду до стоматолога."
+  },
+  {
+   "id": "d200",
+   "en": "The pharmacy on the corner is open all night.",
+   "uk": "Аптека на розі працює всю ніч."
+  },
+  {
+   "id": "d201",
+   "en": "Our flight was cancelled because of the snow.",
+   "uk": "Наш рейс скасували через сніг.",
+   "alternatives": [
+    "Our flight was canceled because of the snow."
+   ]
+  },
+  {
+   "id": "d202",
+   "en": "Please fasten your seatbelts and switch off your phones.",
+   "uk": "Будь ласка, пристебніть паски й вимкніть телефони."
+  },
+  {
+   "id": "d203",
+   "en": "We stayed in a small hotel near the beach.",
+   "uk": "Ми зупинилися в маленькому готелі біля пляжу."
+  },
+  {
+   "id": "d204",
+   "en": "How far is it from here to the museum?",
+   "uk": "Як далеко звідси до музею?"
+  },
+  {
+   "id": "d205",
+   "en": "I left my suitcase at the reception desk.",
+   "uk": "Я залишив валізу на рецепції."
+  },
+  {
+   "id": "d206",
+   "en": "The view from our balcony was amazing.",
+   "uk": "Вид з нашого балкона був приголомшливий."
+  },
+  {
+   "id": "d207",
+   "en": "We missed the last train and had to take a taxi.",
+   "uk": "Ми пропустили останній потяг і мусили взяти таксі."
+  },
+  {
+   "id": "d208",
+   "en": "Don't forget to bring your passport.",
+   "uk": "Не забудь узяти паспорт."
+  },
+  {
+   "id": "d209",
+   "en": "The queue at passport control was very long.",
+   "uk": "Черга на паспортному контролі була дуже довга."
+  },
+  {
+   "id": "d210",
+   "en": "It's cheaper to travel by train than by plane.",
+   "uk": "Подорожувати потягом дешевше, ніж літаком."
+  },
+  {
+   "id": "d211",
+   "en": "I've always wanted to visit Japan.",
+   "uk": "Я завжди хотів побувати в Японії."
+  },
+  {
+   "id": "d212",
+   "en": "My boss asked me to work late tonight.",
+   "uk": "Мій начальник попросив мене сьогодні попрацювати допізна."
+  },
+  {
+   "id": "d213",
+   "en": "I'm applying for a job at a bank.",
+   "uk": "Я подаю заявку на роботу в банку."
+  },
+  {
+   "id": "d214",
+   "en": "She was promoted to manager last month.",
+   "uk": "Минулого місяця її підвищили до менеджерки."
+  },
+  {
+   "id": "d215",
+   "en": "The interview went better than I expected.",
+   "uk": "Співбесіда пройшла краще, ніж я очікував."
+  },
+  {
+   "id": "d216",
+   "en": "We have to finish the report by Friday.",
+   "uk": "Ми маємо закінчити звіт до п'ятниці."
+  },
+  {
+   "id": "d217",
+   "en": "I work from home two days a week.",
+   "uk": "Я працюю з дому два дні на тиждень."
+  },
+  {
+   "id": "d218",
+   "en": "He's been unemployed since the factory closed.",
+   "uk": "Він безробітний відтоді, як закрився завод.",
+   "alternatives": [
+    "He has been unemployed since the factory closed."
+   ]
+  },
+  {
+   "id": "d219",
+   "en": "The salary is good, but the hours are long.",
+   "uk": "Зарплата хороша, але робочий день довгий."
+  },
+  {
+   "id": "d220",
+   "en": "Our company has offices in several countries.",
+   "uk": "У нашої компанії є офіси в кількох країнах."
+  },
+  {
+   "id": "d221",
+   "en": "I'm going to ask for a pay rise.",
+   "uk": "Я збираюся попросити підвищення зарплати."
+  },
+  {
+   "id": "d222",
+   "en": "It's raining again, so let's stay inside.",
+   "uk": "Знову йде дощ, тож залишімося всередині."
+  },
+  {
+   "id": "d223",
+   "en": "The temperature dropped below zero last night.",
+   "uk": "Минулої ночі температура опустилася нижче нуля."
+  },
+  {
+   "id": "d224",
+   "en": "There was a terrible storm on Saturday.",
+   "uk": "У суботу був жахливий шторм."
+  },
+  {
+   "id": "d225",
+   "en": "It's been sunny all week.",
+   "uk": "Увесь тиждень було сонячно.",
+   "alternatives": [
+    "It has been sunny all week."
+   ]
+  },
+  {
+   "id": "d226",
+   "en": "I hate cold, windy weather.",
+   "uk": "Я ненавиджу холодну вітряну погоду."
+  },
+  {
+   "id": "d227",
+   "en": "The fog was so thick we couldn't see anything.",
+   "uk": "Туман був такий густий, що ми нічого не бачили."
+  },
+  {
+   "id": "d228",
+   "en": "My parents have been married for thirty years.",
+   "uk": "Мої батьки одружені вже тридцять років."
+  },
+  {
+   "id": "d229",
+   "en": "My cousin is getting married in June.",
+   "uk": "Мій двоюрідний брат одружується в червні."
+  },
+  {
+   "id": "d230",
+   "en": "We grew up in the same neighbourhood.",
+   "uk": "Ми виросли в одному районі.",
+   "alternatives": [
+    "We grew up in the same neighborhood."
+   ]
+  },
+  {
+   "id": "d231",
+   "en": "She looks exactly like her mother.",
+   "uk": "Вона точнісінько схожа на свою маму."
+  },
+  {
+   "id": "d232",
+   "en": "My grandparents live in a small village.",
+   "uk": "Мої бабуся й дідусь живуть у маленькому селі."
+  },
+  {
+   "id": "d233",
+   "en": "I haven't spoken to my uncle for years.",
+   "uk": "Я роками не розмовляв зі своїм дядьком."
+  },
+  {
+   "id": "d234",
+   "en": "Our children are very different from each other.",
+   "uk": "Наші діти дуже різні."
+  },
+  {
+   "id": "d235",
+   "en": "I'm really proud of what you've achieved.",
+   "uk": "Я дуже пишаюся тим, чого ти досяг."
+  },
+  {
+   "id": "d236",
+   "en": "She was nervous before her first performance.",
+   "uk": "Вона нервувала перед своїм першим виступом."
+  },
+  {
+   "id": "d237",
+   "en": "He felt lonely after his friends moved away.",
+   "uk": "Він почувався самотнім, після того як друзі переїхали."
+  },
+  {
+   "id": "d238",
+   "en": "I was surprised to see him at the party.",
+   "uk": "Я здивувався, побачивши його на вечірці."
+  },
+  {
+   "id": "d239",
+   "en": "Don't worry, everything will be fine.",
+   "uk": "Не хвилюйся, все буде добре."
+  },
+  {
+   "id": "d240",
+   "en": "I'm tired of hearing the same excuses.",
+   "uk": "Я втомився чути ті самі відмовки."
+  },
+  {
+   "id": "d241",
+   "en": "She's scared of flying.",
+   "uk": "Вона боїться літати.",
+   "alternatives": [
+    "She is scared of flying."
+   ]
+  },
+  {
+   "id": "d242",
+   "en": "He got angry when nobody listened to him.",
+   "uk": "Він розсердився, коли ніхто його не слухав."
+  },
+  {
+   "id": "d243",
+   "en": "In my opinion, the book is better than the film.",
+   "uk": "На мою думку, книжка краща за фільм."
+  },
+  {
+   "id": "d244",
+   "en": "I completely agree with you.",
+   "uk": "Я повністю з тобою згоден."
+  },
+  {
+   "id": "d245",
+   "en": "I'm not sure that's a good idea.",
+   "uk": "Я не впевнений, що це гарна ідея."
+  },
+  {
+   "id": "d246",
+   "en": "To be honest, I didn't enjoy the concert.",
+   "uk": "Чесно кажучи, мені не сподобався концерт."
+  },
+  {
+   "id": "d247",
+   "en": "It depends on how much it costs.",
+   "uk": "Це залежить від того, скільки це коштує."
+  },
+  {
+   "id": "d248",
+   "en": "As far as I know, the shop opens at nine.",
+   "uk": "Наскільки я знаю, магазин відкривається о дев'ятій."
+  },
+  {
+   "id": "d249",
+   "en": "On the other hand, it's much cheaper.",
+   "uk": "З іншого боку, це набагато дешевше."
+  },
+  {
+   "id": "d250",
+   "en": "I'd prefer to stay in tonight.",
+   "uk": "Я б волів сьогодні залишитися вдома.",
+   "alternatives": [
+    "I would prefer to stay in tonight."
+   ]
+  },
+  {
+   "id": "d251",
+   "en": "What would you do in my situation?",
+   "uk": "Що б ти зробив на моєму місці?"
+  },
+  {
+   "id": "d252",
+   "en": "You should have told me the truth.",
+   "uk": "Тобі слід було сказати мені правду."
+  },
+  {
+   "id": "d253",
+   "en": "I must have left my keys in the car.",
+   "uk": "Мабуть, я залишив ключі в машині."
+  },
+  {
+   "id": "d254",
+   "en": "He can't have finished the book already.",
+   "uk": "Не може бути, щоб він уже дочитав книжку."
+  },
+  {
+   "id": "d255",
+   "en": "You don't have to wear a tie.",
+   "uk": "Тобі не обов'язково вдягати краватку."
+  },
+  {
+   "id": "d256",
+   "en": "You mustn't use your phone during the exam.",
+   "uk": "Під час іспиту не можна користуватися телефоном."
+  },
+  {
+   "id": "d257",
+   "en": "We might go to the cinema later.",
+   "uk": "Можливо, пізніше ми підемо в кіно."
+  },
+  {
+   "id": "d258",
+   "en": "She could play the piano when she was five.",
+   "uk": "Вона вміла грати на піаніно в п'ять років."
+  },
+  {
+   "id": "d259",
+   "en": "I used to live in a small town by the sea.",
+   "uk": "Раніше я жив у маленькому містечку біля моря."
+  },
+  {
+   "id": "d260",
+   "en": "He isn't used to working at night.",
+   "uk": "Він не звик працювати вночі."
+  },
+  {
+   "id": "d261",
+   "en": "I'm going to learn to drive this year.",
+   "uk": "Цього року я збираюся навчитися водити."
+  },
+  {
+   "id": "d262",
+   "en": "The film starts at eight, so we need to hurry.",
+   "uk": "Фільм починається о восьмій, тож треба поспішати."
+  },
+  {
+   "id": "d263",
+   "en": "I've been waiting here for twenty minutes.",
+   "uk": "Я чекаю тут уже двадцять хвилин."
+  },
+  {
+   "id": "d264",
+   "en": "She had never seen snow before she came here.",
+   "uk": "Вона ніколи не бачила снігу, поки не приїхала сюди."
+  },
+  {
+   "id": "d265",
+   "en": "The letter was sent to the wrong address.",
+   "uk": "Лист надіслали не на ту адресу."
+  },
+  {
+   "id": "d266",
+   "en": "My bike was stolen outside the supermarket.",
+   "uk": "Мій велосипед украли біля супермаркету."
+  },
+  {
+   "id": "d267",
+   "en": "The results will be announced tomorrow.",
+   "uk": "Результати оголосять завтра."
+  },
+  {
+   "id": "d268",
+   "en": "He said that he would call me later.",
+   "uk": "Він сказав, що подзвонить мені пізніше."
+  },
+  {
+   "id": "d269",
+   "en": "She asked me where I had bought my shoes.",
+   "uk": "Вона спитала мене, де я купив своє взуття."
+  },
+  {
+   "id": "d270",
+   "en": "They told us not to touch anything.",
+   "uk": "Вони сказали нам нічого не чіпати."
+  },
+  {
+   "id": "d271",
+   "en": "My phone battery dies very quickly.",
+   "uk": "Батарея мого телефона дуже швидко сідає."
+  },
+  {
+   "id": "d272",
+   "en": "Have you downloaded the new version of the app?",
+   "uk": "Ти завантажив нову версію застосунку?"
+  },
+  {
+   "id": "d273",
+   "en": "I forgot my password again.",
+   "uk": "Я знову забув свій пароль."
+  },
+  {
+   "id": "d274",
+   "en": "The internet connection is really slow today.",
+   "uk": "Сьогодні інтернет дуже повільний."
+  },
+  {
+   "id": "d275",
+   "en": "Could you send me the file by email?",
+   "uk": "Можеш надіслати мені файл електронною поштою?"
+  },
+  {
+   "id": "d276",
+   "en": "She spends too much time on social media.",
+   "uk": "Вона проводить забагато часу в соцмережах."
+  },
+  {
+   "id": "d277",
+   "en": "My laptop crashed and I lost all my work.",
+   "uk": "Мій ноутбук завис, і я втратив усю роботу."
+  },
+  {
+   "id": "d278",
+   "en": "Don't click on links from people you don't know.",
+   "uk": "Не натискай на посилання від незнайомих людей."
+  },
+  {
+   "id": "d279",
+   "en": "I usually read the news on my phone.",
+   "uk": "Зазвичай я читаю новини в телефоні."
+  },
+  {
+   "id": "d280",
+   "en": "You can book tickets online in advance.",
+   "uk": "Квитки можна забронювати онлайн заздалегідь."
+  },
+  {
+   "id": "d281",
+   "en": "Would you like some more soup?",
+   "uk": "Хочеш ще супу?"
+  },
+  {
+   "id": "d282",
+   "en": "This sauce is a bit too spicy for me.",
+   "uk": "Цей соус для мене трохи загострий."
+  },
+  {
+   "id": "d283",
+   "en": "I'm trying to eat less meat and more vegetables.",
+   "uk": "Я намагаюся їсти менше м'яса й більше овочів."
+  },
+  {
+   "id": "d284",
+   "en": "Could we have the bill, please?",
+   "uk": "Можна нам рахунок, будь ласка?"
+  },
+  {
+   "id": "d285",
+   "en": "I'd like a table for two by the window.",
+   "uk": "Я б хотів столик на двох біля вікна.",
+   "alternatives": [
+    "I would like a table for two by the window."
+   ]
+  },
+  {
+   "id": "d286",
+   "en": "The soup was cold and the bread was stale.",
+   "uk": "Суп був холодний, а хліб черствий."
+  },
+  {
+   "id": "d287",
+   "en": "She's a vegetarian, so she doesn't eat fish.",
+   "uk": "Вона вегетаріанка, тож не їсть рибу.",
+   "alternatives": [
+    "She is a vegetarian, so she doesn't eat fish."
+   ]
+  },
+  {
+   "id": "d288",
+   "en": "We ordered a pizza and watched a film.",
+   "uk": "Ми замовили піцу й подивилися фільм."
+  },
+  {
+   "id": "d289",
+   "en": "My grandmother makes the best apple pie.",
+   "uk": "Моя бабуся пече найкращий яблучний пиріг."
+  },
+  {
+   "id": "d290",
+   "en": "Don't forget to buy eggs, butter and flour.",
+   "uk": "Не забудь купити яйця, масло й борошно."
+  },
+  {
+   "id": "d291",
+   "en": "Excuse me, where can I find the fitting rooms?",
+   "uk": "Перепрошую, де тут примірочні?"
+  },
+  {
+   "id": "d292",
+   "en": "Do you have this jacket in a smaller size?",
+   "uk": "У вас є ця куртка меншого розміру?"
+  },
+  {
+   "id": "d293",
+   "en": "I'm just looking, thank you.",
+   "uk": "Я просто дивлюся, дякую."
+  },
+  {
+   "id": "d294",
+   "en": "Can I pay by credit card?",
+   "uk": "Можна розрахуватися кредитною карткою?"
+  },
+  {
+   "id": "d295",
+   "en": "These shoes were on sale for half price.",
+   "uk": "Це взуття продавали за півціни."
+  },
+  {
+   "id": "d296",
+   "en": "I'd like to return these trousers, please.",
+   "uk": "Я б хотів повернути ці штани, будь ласка.",
+   "alternatives": [
+    "I would like to return these trousers, please."
+   ]
+  },
+  {
+   "id": "d297",
+   "en": "The shop assistant was very helpful.",
+   "uk": "Продавчиня була дуже привітною й корисною."
+  },
+  {
+   "id": "d298",
+   "en": "Everything in this shop is too expensive.",
+   "uk": "Усе в цьому магазині надто дороге."
+  },
+  {
+   "id": "d299",
+   "en": "I bought a present for my niece's birthday.",
+   "uk": "Я купив подарунок на день народження племінниці."
+  },
+  {
+   "id": "d300",
+   "en": "The supermarket is open until ten at night.",
+   "uk": "Супермаркет працює до десятої вечора."
+  },
+  {
+   "id": "d301",
+   "en": "I failed my driving test twice.",
+   "uk": "Я двічі провалив іспит з водіння."
+  },
+  {
+   "id": "d302",
+   "en": "She's studying medicine at university.",
+   "uk": "Вона вивчає медицину в університеті.",
+   "alternatives": [
+    "She is studying medicine at university."
+   ]
+  },
+  {
+   "id": "d303",
+   "en": "The teacher gave us a lot of homework.",
+   "uk": "Учитель задав нам багато домашнього завдання."
+  },
+  {
+   "id": "d304",
+   "en": "I have to revise for my exams this weekend.",
+   "uk": "Цими вихідними мені треба повторювати матеріал до іспитів."
+  },
+  {
+   "id": "d305",
+   "en": "He's the cleverest student in our class.",
+   "uk": "Він найрозумніший учень у нашому класі.",
+   "alternatives": [
+    "He is the cleverest student in our class."
+   ]
+  },
+  {
+   "id": "d306",
+   "en": "Learning a language takes a lot of patience.",
+   "uk": "Вивчення мови потребує багато терпіння."
+  },
+  {
+   "id": "d307",
+   "en": "I always make mistakes with prepositions.",
+   "uk": "Я завжди помиляюся в прийменниках."
+  },
+  {
+   "id": "d308",
+   "en": "Could you explain the rule once more?",
+   "uk": "Можете пояснити правило ще раз?"
+  },
+  {
+   "id": "d309",
+   "en": "My English has improved a lot this year.",
+   "uk": "Цього року моя англійська значно покращилася."
+  },
+  {
+   "id": "d310",
+   "en": "I read at least one book a month.",
+   "uk": "Я читаю щонайменше одну книжку на місяць."
+  },
+  {
+   "id": "d311",
+   "en": "We should use less plastic.",
+   "uk": "Нам треба використовувати менше пластику."
+  },
+  {
+   "id": "d312",
+   "en": "Air pollution is a serious problem in big cities.",
+   "uk": "Забруднення повітря — серйозна проблема великих міст."
+  },
+  {
+   "id": "d313",
+   "en": "They're planting trees along the river.",
+   "uk": "Вздовж річки саджають дерева.",
+   "alternatives": [
+    "They are planting trees along the river."
+   ]
+  },
+  {
+   "id": "d314",
+   "en": "Please turn off the lights when you leave.",
+   "uk": "Будь ласка, вимикай світло, коли виходиш."
+  },
+  {
+   "id": "d315",
+   "en": "Many animals are in danger of disappearing.",
+   "uk": "Багатьом тваринам загрожує зникнення."
+  },
+  {
+   "id": "d316",
+   "en": "We separate our rubbish for recycling.",
+   "uk": "Ми сортуємо сміття для переробки."
+  },
+  {
+   "id": "d317",
+   "en": "The summers are getting hotter every year.",
+   "uk": "Літо щороку стає спекотнішим."
+  },
+  {
+   "id": "d318",
+   "en": "I prefer cycling to work instead of driving.",
+   "uk": "Я волію їздити на роботу велосипедом, а не машиною."
+  },
+  {
+   "id": "d319",
+   "en": "The river was polluted by a nearby factory.",
+   "uk": "Річку забруднив сусідній завод."
+  },
+  {
+   "id": "d320",
+   "en": "Solar energy is becoming cheaper and cheaper.",
+   "uk": "Сонячна енергія стає дедалі дешевшою."
+  },
+  {
+   "id": "d321",
+   "en": "There's a lot of traffic in the city centre.",
+   "uk": "У центрі міста дуже жвавий рух.",
+   "alternatives": [
+    "There's a lot of traffic in the city center."
+   ]
+  },
+  {
+   "id": "d322",
+   "en": "The new shopping centre has a cinema on the top floor.",
+   "uk": "У новому торговому центрі на верхньому поверсі є кінотеатр.",
+   "alternatives": [
+    "The new shopping center has a cinema on the top floor."
+   ]
+  },
+  {
+   "id": "d323",
+   "en": "We live on the outskirts of the city.",
+   "uk": "Ми живемо на околиці міста."
+  },
+  {
+   "id": "d324",
+   "en": "The streets are very crowded at the weekend.",
+   "uk": "На вихідних вулиці дуже людні."
+  },
+  {
+   "id": "d325",
+   "en": "Turn left at the traffic lights.",
+   "uk": "Поверніть ліворуч на світлофорі."
+  },
+  {
+   "id": "d326",
+   "en": "The bank is opposite the post office.",
+   "uk": "Банк навпроти пошти."
+  },
+  {
+   "id": "d327",
+   "en": "It's about ten minutes' walk from here.",
+   "uk": "Це приблизно десять хвилин пішки звідси.",
+   "alternatives": [
+    "It's about ten minutes walk from here."
+   ]
+  },
+  {
+   "id": "d328",
+   "en": "You can't park your car here.",
+   "uk": "Тут не можна паркувати машину."
+  },
+  {
+   "id": "d329",
+   "en": "I got lost in the old part of the town.",
+   "uk": "Я заблукав у старій частині міста."
+  },
+  {
+   "id": "d330",
+   "en": "There's a lovely park behind our house.",
+   "uk": "За нашим будинком є чудовий парк."
+  },
+  {
+   "id": "d331",
+   "en": "In my free time I like painting and drawing.",
+   "uk": "У вільний час я люблю малювати."
+  },
+  {
+   "id": "d332",
+   "en": "She's been playing the violin since she was six.",
+   "uk": "Вона грає на скрипці з шести років.",
+   "alternatives": [
+    "She has been playing the violin since she was six."
+   ]
+  },
+  {
+   "id": "d333",
+   "en": "We go hiking in the mountains every summer.",
+   "uk": "Щоліта ми ходимо в походи в гори."
+  },
+  {
+   "id": "d334",
+   "en": "My brother collects old coins.",
+   "uk": "Мій брат колекціонує старі монети."
+  },
+  {
+   "id": "d335",
+   "en": "I've taken up yoga recently.",
+   "uk": "Нещодавно я почав займатися йогою."
+  },
+  {
+   "id": "d336",
+   "en": "He spends hours playing computer games.",
+   "uk": "Він годинами грає в комп'ютерні ігри."
+  },
+  {
+   "id": "d337",
+   "en": "Would you like to join our book club?",
+   "uk": "Хочеш приєднатися до нашого книжкового клубу?"
+  },
+  {
+   "id": "d338",
+   "en": "We watched a documentary about whales.",
+   "uk": "Ми дивилися документальний фільм про китів."
+  },
+  {
+   "id": "d339",
+   "en": "The concert was cancelled because the singer was ill.",
+   "uk": "Концерт скасували, бо співачка захворіла.",
+   "alternatives": [
+    "The concert was canceled because the singer was ill."
+   ]
+  },
+  {
+   "id": "d340",
+   "en": "Have you seen the latest episode yet?",
+   "uk": "Ти вже бачив найновішу серію?"
+  },
+  {
+   "id": "d341",
+   "en": "Our team won the match in the last minute.",
+   "uk": "Наша команда виграла матч на останній хвилині."
+  },
+  {
+   "id": "d342",
+   "en": "He's training for a marathon.",
+   "uk": "Він тренується до марафону.",
+   "alternatives": [
+    "He is training for a marathon."
+   ]
+  },
+  {
+   "id": "d343",
+   "en": "I go swimming twice a week.",
+   "uk": "Я ходжу плавати двічі на тиждень."
+  },
+  {
+   "id": "d344",
+   "en": "The referee didn't see the foul.",
+   "uk": "Суддя не побачив порушення."
+  },
+  {
+   "id": "d345",
+   "en": "She broke the world record last year.",
+   "uk": "Минулого року вона побила світовий рекорд."
+  },
+  {
+   "id": "d346",
+   "en": "Thousands of fans were waiting outside the stadium.",
+   "uk": "Тисячі вболівальників чекали біля стадіону."
+  },
+  {
+   "id": "d347",
+   "en": "I'm not very good at team sports.",
+   "uk": "Я не дуже добре граю в командні ігри."
+  },
+  {
+   "id": "d348",
+   "en": "We lost the game, but we played well.",
+   "uk": "Ми програли гру, але зіграли добре."
+  },
+  {
+   "id": "d349",
+   "en": "Skiing is expensive, but it's great fun.",
+   "uk": "Лижі — дороге задоволення, але дуже веселе."
+  },
+  {
+   "id": "d350",
+   "en": "He hurt his knee during the match.",
+   "uk": "Він пошкодив коліно під час матчу."
+  },
+  {
+   "id": "d351",
+   "en": "When I was a child, we lived in the countryside.",
+   "uk": "Коли я був дитиною, ми жили в селі."
+  },
+  {
+   "id": "d352",
+   "en": "It was getting dark when we finally reached the hotel.",
+   "uk": "Уже смеркало, коли ми нарешті дісталися готелю."
+  },
+  {
+   "id": "d353",
+   "en": "While I was cooking, somebody knocked on the door.",
+   "uk": "Поки я готував, хтось постукав у двері."
+  },
+  {
+   "id": "d354",
+   "en": "She opened the letter and started to cry.",
+   "uk": "Вона відкрила листа й заплакала."
+  },
+  {
+   "id": "d355",
+   "en": "We had just sat down when the phone rang.",
+   "uk": "Ми щойно сіли, як задзвонив телефон."
+  },
+  {
+   "id": "d356",
+   "en": "He had been working there for ten years before he left.",
+   "uk": "Він пропрацював там десять років, перш ніж пішов."
+  },
+  {
+   "id": "d357",
+   "en": "Nobody noticed that the door was open.",
+   "uk": "Ніхто не помітив, що двері відчинені."
+  },
+  {
+   "id": "d358",
+   "en": "The next morning, everything was covered in snow.",
+   "uk": "Наступного ранку все було вкрите снігом."
+  },
+  {
+   "id": "d359",
+   "en": "At first I didn't recognise her.",
+   "uk": "Спочатку я її не впізнав.",
+   "alternatives": [
+    "At first I didn't recognize her."
+   ]
+  },
+  {
+   "id": "d360",
+   "en": "In the end, we decided to stay at home.",
+   "uk": "Зрештою ми вирішили залишитися вдома."
+  },
+  {
+   "id": "d361",
+   "en": "If you heat ice, it melts.",
+   "uk": "Якщо нагріти лід, він тане."
+  },
+  {
+   "id": "d362",
+   "en": "If I see him, I'll give him your message.",
+   "uk": "Якщо я його побачу, передам йому твоє повідомлення.",
+   "alternatives": [
+    "If I see him, I will give him your message."
+   ]
+  },
+  {
+   "id": "d363",
+   "en": "If I were you, I'd apologise.",
+   "uk": "На твоєму місці я б вибачився.",
+   "alternatives": [
+    "If I were you, I would apologise.",
+    "If I were you, I would apologize.",
+    "If I were you, I'd apologize."
+   ]
+  },
+  {
+   "id": "d364",
+   "en": "If we had left earlier, we wouldn't have missed the train.",
+   "uk": "Якби ми вийшли раніше, ми б не пропустили потяг."
+  },
+  {
+   "id": "d365",
+   "en": "What would you do if you won the lottery?",
+   "uk": "Що б ти зробив, якби виграв у лотерею?"
+  },
+  {
+   "id": "d366",
+   "en": "Unless you hurry, you'll miss the bus.",
+   "uk": "Якщо не поквапишся, пропустиш автобус.",
+   "alternatives": [
+    "Unless you hurry, you will miss the bus."
+   ]
+  },
+  {
+   "id": "d367",
+   "en": "I wish I could speak French.",
+   "uk": "Шкода, що я не вмію говорити французькою."
+  },
+  {
+   "id": "d368",
+   "en": "I wish I hadn't said that.",
+   "uk": "Шкода, що я це сказав."
+  },
+  {
+   "id": "d369",
+   "en": "You can borrow my car as long as you're careful.",
+   "uk": "Можеш позичити мою машину, якщо будеш обережний."
+  },
+  {
+   "id": "d370",
+   "en": "Even if it rains, we'll go for a walk.",
+   "uk": "Навіть якщо піде дощ, ми підемо гуляти.",
+   "alternatives": [
+    "Even if it rains, we will go for a walk."
+   ]
+  },
+  {
+   "id": "d371",
+   "en": "The woman who lives next door is a doctor.",
+   "uk": "Жінка, яка живе по сусідству, — лікарка."
+  },
+  {
+   "id": "d372",
+   "en": "That's the restaurant where we first met.",
+   "uk": "Це той ресторан, де ми вперше зустрілися."
+  },
+  {
+   "id": "d373",
+   "en": "The book that you lent me was fantastic.",
+   "uk": "Книжка, яку ти мені позичив, була чудова."
+  },
+  {
+   "id": "d374",
+   "en": "He's the man whose car was stolen.",
+   "uk": "Це той чоловік, у якого вкрали машину.",
+   "alternatives": [
+    "He is the man whose car was stolen."
+   ]
+  },
+  {
+   "id": "d375",
+   "en": "I remember the day when we moved here.",
+   "uk": "Я пам'ятаю день, коли ми сюди переїхали."
+  },
+  {
+   "id": "d376",
+   "en": "She's the only person who understands me.",
+   "uk": "Вона єдина людина, яка мене розуміє.",
+   "alternatives": [
+    "She is the only person who understands me."
+   ]
+  },
+  {
+   "id": "d377",
+   "en": "Everything that he said was true.",
+   "uk": "Усе, що він сказав, було правдою."
+  },
+  {
+   "id": "d378",
+   "en": "The reason why I called was to invite you.",
+   "uk": "Я дзвонив для того, щоб тебе запросити."
+  },
+  {
+   "id": "d379",
+   "en": "It's the first time I've tried sushi.",
+   "uk": "Я вперше куштую суші."
+  },
+  {
+   "id": "d380",
+   "en": "This is the best coffee I've ever had.",
+   "uk": "Це найкраща кава, яку я коли-небудь пив."
+  },
+  {
+   "id": "d381",
+   "en": "I can't find my glasses anywhere.",
+   "uk": "Ніде не можу знайти свої окуляри."
+  },
+  {
+   "id": "d382",
+   "en": "Someone has left the tap running.",
+   "uk": "Хтось залишив кран відкритим."
+  },
+  {
+   "id": "d383",
+   "en": "The washing machine has broken down again.",
+   "uk": "Пральна машина знову зламалася."
+  },
+  {
+   "id": "d384",
+   "en": "Could you take the rubbish out, please?",
+   "uk": "Можеш винести сміття, будь ласка?"
+  },
+  {
+   "id": "d385",
+   "en": "We painted the kitchen walls yellow.",
+   "uk": "Ми пофарбували стіни на кухні в жовтий."
+  },
+  {
+   "id": "d386",
+   "en": "The key is under the mat by the front door.",
+   "uk": "Ключ під килимком біля вхідних дверей."
+  },
+  {
+   "id": "d387",
+   "en": "I need to iron my shirt before the interview.",
+   "uk": "Мені треба попрасувати сорочку перед співбесідою."
+  },
+  {
+   "id": "d388",
+   "en": "There's a strange smell coming from the fridge.",
+   "uk": "З холодильника йде дивний запах."
+  },
+  {
+   "id": "d389",
+   "en": "Our neighbours' dog barked all night.",
+   "uk": "Собака наших сусідів гавкав усю ніч.",
+   "alternatives": [
+    "Our neighbors' dog barked all night.",
+    "Our neighbours dog barked all night."
+   ]
+  },
+  {
+   "id": "d390",
+   "en": "The heating doesn't work in the bedroom.",
+   "uk": "У спальні не працює опалення."
+  },
+  {
+   "id": "d391",
+   "en": "She was wearing a long blue dress.",
+   "uk": "Вона була в довгій синій сукні."
+  },
+  {
+   "id": "d392",
+   "en": "These jeans don't fit me any more.",
+   "uk": "Ці джинси мені вже не підходять.",
+   "alternatives": [
+    "These jeans don't fit me anymore."
+   ]
+  },
+  {
+   "id": "d393",
+   "en": "You look great in that jacket.",
+   "uk": "Ти чудово виглядаєш у цій куртці."
+  },
+  {
+   "id": "d394",
+   "en": "He always wears a suit and tie to work.",
+   "uk": "Він завжди ходить на роботу в костюмі й краватці."
+  },
+  {
+   "id": "d395",
+   "en": "I need a new pair of trainers.",
+   "uk": "Мені потрібна нова пара кросівок."
+  },
+  {
+   "id": "d396",
+   "en": "Take your coat — it's freezing outside.",
+   "uk": "Візьми пальто — надворі мороз."
+  },
+  {
+   "id": "d397",
+   "en": "She has long curly hair and brown eyes.",
+   "uk": "У неї довге кучеряве волосся й карі очі."
+  },
+  {
+   "id": "d398",
+   "en": "He's tall and slim, with a short beard.",
+   "uk": "Він високий і стрункий, з короткою бородою.",
+   "alternatives": [
+    "He is tall and slim, with a short beard."
+   ]
+  },
+  {
+   "id": "d399",
+   "en": "My father is very patient and kind.",
+   "uk": "Мій батько дуже терплячий і добрий."
+  },
+  {
+   "id": "d400",
+   "en": "She's clever, but a bit lazy.",
+   "uk": "Вона розумна, але трохи лінива.",
+   "alternatives": [
+    "She is clever, but a bit lazy."
+   ]
+  },
+  {
+   "id": "d401",
+   "en": "He's the most generous person I know.",
+   "uk": "Він найщедріша людина, яку я знаю.",
+   "alternatives": [
+    "He is the most generous person I know."
+   ]
+  },
+  {
+   "id": "d402",
+   "en": "I find it hard to trust people.",
+   "uk": "Мені важко довіряти людям."
+  },
+  {
+   "id": "d403",
+   "en": "She's very shy with people she doesn't know.",
+   "uk": "Вона дуже сором'язлива з незнайомими людьми.",
+   "alternatives": [
+    "She is very shy with people she doesn't know."
+   ]
+  },
+  {
+   "id": "d404",
+   "en": "My boss is strict but fair.",
+   "uk": "Мій начальник суворий, але справедливий."
+  },
+  {
+   "id": "d405",
+   "en": "He never keeps his promises.",
+   "uk": "Він ніколи не дотримує обіцянок."
+  },
+  {
+   "id": "d406",
+   "en": "It's rude to interrupt people.",
+   "uk": "Перебивати людей неввічливо."
+  },
+  {
+   "id": "d407",
+   "en": "I'm sorry, I didn't mean to upset you.",
+   "uk": "Вибач, я не хотів тебе засмутити."
+  },
+  {
+   "id": "d408",
+   "en": "Let's keep in touch after the course.",
+   "uk": "Давай підтримувати зв'язок після курсу."
+  },
+  {
+   "id": "d409",
+   "en": "We haven't seen each other for ages.",
+   "uk": "Ми не бачилися цілу вічність."
+  },
+  {
+   "id": "d410",
+   "en": "I'll give you a ring tomorrow.",
+   "uk": "Я подзвоню тобі завтра.",
+   "alternatives": [
+    "I will give you a ring tomorrow."
+   ]
+  },
+  {
+   "id": "d411",
+   "en": "Can I ask you a personal question?",
+   "uk": "Можна поставити тобі особисте запитання?"
+  },
+  {
+   "id": "d412",
+   "en": "I've got something important to tell you.",
+   "uk": "Мені треба сказати тобі щось важливе."
+  },
+  {
+   "id": "d413",
+   "en": "Could you do me a favour?",
+   "uk": "Можеш зробити мені послугу?",
+   "alternatives": [
+    "Could you do me a favor?"
+   ]
+  },
+  {
+   "id": "d414",
+   "en": "Don't tell anyone, it's a secret.",
+   "uk": "Нікому не кажи, це секрет."
+  },
+  {
+   "id": "d415",
+   "en": "I'm not in the mood for going out.",
+   "uk": "Я не в настрої кудись іти."
+  },
+  {
+   "id": "d416",
+   "en": "It's up to you where we go for dinner.",
+   "uk": "Тобі вирішувати, куди ми підемо на вечерю."
+  },
+  {
+   "id": "d417",
+   "en": "There's no point in waiting any longer.",
+   "uk": "Немає сенсу чекати довше."
+  },
+  {
+   "id": "d418",
+   "en": "It's not worth arguing about.",
+   "uk": "Через це не варто сперечатися."
+  },
+  {
+   "id": "d419",
+   "en": "I can't afford to eat out every day.",
+   "uk": "Я не можу собі дозволити щодня їсти в ресторані."
+  },
+  {
+   "id": "d420",
+   "en": "We're saving up for a holiday.",
+   "uk": "Ми відкладаємо гроші на відпустку.",
+   "alternatives": [
+    "We are saving up for a holiday."
+   ]
+  },
+  {
+   "id": "d421",
+   "en": "He owes me quite a lot of money.",
+   "uk": "Він винен мені чималенько грошей."
+  },
+  {
+   "id": "d422",
+   "en": "Could you lend me your umbrella?",
+   "uk": "Можеш позичити мені свою парасольку?"
+  },
+  {
+   "id": "d423",
+   "en": "I borrowed this book from the library.",
+   "uk": "Я взяв цю книжку в бібліотеці."
+  },
+  {
+   "id": "d424",
+   "en": "Prices have gone up again this month.",
+   "uk": "Цього місяця ціни знову зросли."
+  },
+  {
+   "id": "d425",
+   "en": "The tickets were more expensive than I thought.",
+   "uk": "Квитки були дорожчими, ніж я думав."
+  },
+  {
+   "id": "d426",
+   "en": "I paid for the meal, so you can get the drinks.",
+   "uk": "Я заплатив за їжу, тож ти можеш купити напої."
+  },
+  {
+   "id": "d427",
+   "en": "She earns twice as much as I do.",
+   "uk": "Вона заробляє вдвічі більше за мене."
+  },
+  {
+   "id": "d428",
+   "en": "The police are looking for two young men.",
+   "uk": "Поліція шукає двох молодих чоловіків."
+  },
+  {
+   "id": "d429",
+   "en": "Somebody broke into our car last night.",
+   "uk": "Минулої ночі хтось заліз у нашу машину."
+  },
+  {
+   "id": "d430",
+   "en": "He was fined for driving too fast.",
+   "uk": "Його оштрафували за перевищення швидкості."
+  },
+  {
+   "id": "d431",
+   "en": "The accident happened just outside our school.",
+   "uk": "Аварія сталася прямо біля нашої школи."
+  },
+  {
+   "id": "d432",
+   "en": "Nobody knows exactly what happened.",
+   "uk": "Ніхто точно не знає, що сталося."
+  },
+  {
+   "id": "d433",
+   "en": "The witness described the thief to the police.",
+   "uk": "Свідок описав злодія поліції."
+  },
+  {
+   "id": "d434",
+   "en": "It's against the law to smoke in restaurants.",
+   "uk": "Палити в ресторанах заборонено законом."
+  },
+  {
+   "id": "d435",
+   "en": "The prisoner escaped through a window.",
+   "uk": "В'язень утік через вікно."
+  },
+  {
+   "id": "d436",
+   "en": "According to the news, the road is closed.",
+   "uk": "За новинами, дорогу перекрито."
+  },
+  {
+   "id": "d437",
+   "en": "The president will give a speech tonight.",
+   "uk": "Сьогодні ввечері президент виступить з промовою."
+  },
+  {
+   "id": "d438",
+   "en": "Thousands of people took part in the protest.",
+   "uk": "Тисячі людей взяли участь у протесті."
+  },
+  {
+   "id": "d439",
+   "en": "The number of tourists has doubled.",
+   "uk": "Кількість туристів подвоїлася."
+  },
+  {
+   "id": "d440",
+   "en": "Scientists have discovered a new species of frog.",
+   "uk": "Науковці відкрили новий вид жаб."
+  },
+  {
+   "id": "d441",
+   "en": "The film is based on a true story.",
+   "uk": "Фільм заснований на реальних подіях."
+  },
+  {
+   "id": "d442",
+   "en": "The museum attracts visitors from all over the world.",
+   "uk": "Музей приваблює відвідувачів з усього світу."
+  },
+  {
+   "id": "d443",
+   "en": "Most people agree that the plan is too expensive.",
+   "uk": "Більшість людей погоджуються, що план надто дорогий."
+  },
+  {
+   "id": "d444",
+   "en": "The festival takes place every August.",
+   "uk": "Фестиваль відбувається щосерпня."
+  },
+  {
+   "id": "d445",
+   "en": "I don't usually drink coffee after lunch.",
+   "uk": "Зазвичай я не п'ю каву після обіду."
+  },
+  {
+   "id": "d446",
+   "en": "She hardly ever watches television.",
+   "uk": "Вона майже ніколи не дивиться телевізор."
+  },
+  {
+   "id": "d447",
+   "en": "We rarely go out during the week.",
+   "uk": "Ми рідко кудись ходимо в будні."
+  },
+  {
+   "id": "d448",
+   "en": "He's always the first to arrive.",
+   "uk": "Він завжди приходить першим.",
+   "alternatives": [
+    "He is always the first to arrive."
+   ]
+  },
+  {
+   "id": "d449",
+   "en": "I sometimes forget to lock the door.",
+   "uk": "Я іноді забуваю замкнути двері."
+  },
+  {
+   "id": "d450",
+   "en": "They're getting married next spring.",
+   "uk": "Вони одружуються наступної весни.",
+   "alternatives": [
+    "They are getting married next spring."
+   ]
+  },
+  {
+   "id": "d451",
+   "en": "I'm meeting my friends at the café later.",
+   "uk": "Пізніше я зустрічаюся з друзями в кафе."
+  },
+  {
+   "id": "d452",
+   "en": "The train leaves in ten minutes.",
+   "uk": "Потяг відходить за десять хвилин."
+  },
+  {
+   "id": "d453",
+   "en": "I think it's going to rain.",
+   "uk": "Думаю, зараз піде дощ."
+  },
+  {
+   "id": "d454",
+   "en": "Don't worry, I'll help you with your bags.",
+   "uk": "Не хвилюйся, я допоможу тобі з сумками.",
+   "alternatives": [
+    "Don't worry, I will help you with your bags."
+   ]
+  },
+  {
+   "id": "d455",
+   "en": "By next year, I'll have finished my degree.",
+   "uk": "До наступного року я закінчу навчання.",
+   "alternatives": [
+    "By next year, I will have finished my degree."
+   ]
+  },
+  {
+   "id": "d456",
+   "en": "She's lived in this town all her life.",
+   "uk": "Вона все життя прожила в цьому місті.",
+   "alternatives": [
+    "She has lived in this town all her life."
+   ]
+  },
+  {
+   "id": "d457",
+   "en": "I've just finished reading a great novel.",
+   "uk": "Я щойно дочитав чудовий роман."
+  },
+  {
+   "id": "d458",
+   "en": "Have you heard the news about Tom?",
+   "uk": "Ти чув новину про Тома?"
+  },
+  {
+   "id": "d459",
+   "en": "We've already seen this film twice.",
+   "uk": "Ми вже двічі бачили цей фільм."
+  },
+  {
+   "id": "d460",
+   "en": "I haven't had time to call her yet.",
+   "uk": "Я ще не встиг їй подзвонити."
+  },
+  {
+   "id": "d461",
+   "en": "How long have you known each other?",
+   "uk": "Скільки ви вже знайомі?"
+  },
+  {
+   "id": "d462",
+   "en": "It's the third time he's been late this week.",
+   "uk": "Це вже втретє цього тижня він запізнюється.",
+   "alternatives": [
+    "It's the third time he has been late this week."
+   ]
+  },
+  {
+   "id": "d463",
+   "en": "I was born in a small town in the west.",
+   "uk": "Я народився в маленькому містечку на заході."
+  },
+  {
+   "id": "d464",
+   "en": "They were walking along the beach when it started to rain.",
+   "uk": "Вони йшли вздовж пляжу, коли почався дощ."
+  },
+  {
+   "id": "d465",
+   "en": "He didn't say a word all evening.",
+   "uk": "Він не сказав ні слова за весь вечір."
+  },
+  {
+   "id": "d466",
+   "en": "Did you enjoy the party last night?",
+   "uk": "Тобі сподобалася вчорашня вечірка?"
+  },
+  {
+   "id": "d467",
+   "en": "What were you doing at eight o'clock?",
+   "uk": "Що ти робив о восьмій годині?"
+  },
+  {
+   "id": "d468",
+   "en": "I had already eaten when they invited me.",
+   "uk": "Я вже поїв, коли вони мене запросили."
+  },
+  {
+   "id": "d469",
+   "en": "The house was built by my great-grandfather.",
+   "uk": "Будинок збудував мій прадід."
+  },
+  {
+   "id": "d470",
+   "en": "Dinner will be served at seven.",
+   "uk": "Вечерю подадуть о сьомій."
+  },
+  {
+   "id": "d471",
+   "en": "The windows are cleaned once a month.",
+   "uk": "Вікна миють раз на місяць."
+  },
+  {
+   "id": "d472",
+   "en": "My car is being repaired this week.",
+   "uk": "Мою машину цього тижня ремонтують."
+  },
+  {
+   "id": "d473",
+   "en": "I had my hair cut yesterday.",
+   "uk": "Учора я підстригся."
+  },
+  {
+   "id": "d474",
+   "en": "We're having our kitchen redecorated.",
+   "uk": "Нам переробляють кухню.",
+   "alternatives": [
+    "We are having our kitchen redecorated."
+   ]
+  },
+  {
+   "id": "d475",
+   "en": "He's said to be the richest man in town.",
+   "uk": "Кажуть, він найбагатша людина в місті.",
+   "alternatives": [
+    "He is said to be the richest man in town."
+   ]
+  },
+  {
+   "id": "d476",
+   "en": "She told me she was feeling ill.",
+   "uk": "Вона сказала мені, що погано почувається."
+  },
+  {
+   "id": "d477",
+   "en": "He asked whether I had finished the report.",
+   "uk": "Він запитав, чи закінчив я звіт."
+  },
+  {
+   "id": "d478",
+   "en": "They promised they would be on time.",
+   "uk": "Вони пообіцяли, що прийдуть вчасно."
+  },
+  {
+   "id": "d479",
+   "en": "She suggested going to the beach.",
+   "uk": "Вона запропонувала піти на пляж."
+  },
+  {
+   "id": "d480",
+   "en": "I managed to finish everything on time.",
+   "uk": "Мені вдалося все закінчити вчасно."
+  },
+  {
+   "id": "d481",
+   "en": "He refused to answer my question.",
+   "uk": "Він відмовився відповідати на моє запитання."
+  },
+  {
+   "id": "d482",
+   "en": "I'm thinking about changing my job.",
+   "uk": "Я думаю про зміну роботи."
+  },
+  {
+   "id": "d483",
+   "en": "She's good at solving problems.",
+   "uk": "Вона вміє розв'язувати проблеми.",
+   "alternatives": [
+    "She is good at solving problems."
+   ]
+  },
+  {
+   "id": "d484",
+   "en": "I remember locking the door.",
+   "uk": "Я пам'ятаю, що замикав двері."
+  },
+  {
+   "id": "d485",
+   "en": "Remember to lock the door when you leave.",
+   "uk": "Не забудь замкнути двері, коли йтимеш."
+  },
+  {
+   "id": "d486",
+   "en": "I stopped to buy some water.",
+   "uk": "Я зупинився, щоб купити води."
+  },
+  {
+   "id": "d487",
+   "en": "He's given up smoking at last.",
+   "uk": "Він нарешті кинув палити.",
+   "alternatives": [
+    "He has given up smoking at last."
+   ]
+  },
+  {
+   "id": "d488",
+   "en": "Would you like me to help you?",
+   "uk": "Хочеш, я тобі допоможу?"
+  },
+  {
+   "id": "d489",
+   "en": "Let me carry that bag for you.",
+   "uk": "Дай я понесу цю сумку."
+  },
+  {
+   "id": "d490",
+   "en": "My parents made me clean my room.",
+   "uk": "Батьки змусили мене прибрати в кімнаті."
+  },
+  {
+   "id": "d491",
+   "en": "It's too cold to go swimming today.",
+   "uk": "Сьогодні надто холодно, щоб купатися."
+  },
+  {
+   "id": "d492",
+   "en": "The coffee isn't hot enough.",
+   "uk": "Кава недостатньо гаряча."
+  },
+  {
+   "id": "d493",
+   "en": "It's getting more and more difficult to find a flat.",
+   "uk": "Знайти квартиру стає дедалі важче."
+  },
+  {
+   "id": "d494",
+   "en": "The sooner we leave, the sooner we'll arrive.",
+   "uk": "Що раніше ми виїдемо, то раніше приїдемо.",
+   "alternatives": [
+    "The sooner we leave, the sooner we will arrive."
+   ]
+  },
+  {
+   "id": "d495",
+   "en": "She sings as beautifully as her mother.",
+   "uk": "Вона співає так само гарно, як її мама."
+  },
+  {
+   "id": "d496",
+   "en": "This exercise is much easier than the last one.",
+   "uk": "Ця вправа набагато легша за попередню."
+  },
+  {
+   "id": "d497",
+   "en": "He drives more carefully than his brother.",
+   "uk": "Він водить обережніше за свого брата."
+  },
+  {
+   "id": "d498",
+   "en": "Nobody in my family is as tall as me.",
+   "uk": "Ніхто в моїй сім'ї не такий високий, як я."
+  },
+  {
+   "id": "d499",
+   "en": "It was the happiest day of my life.",
+   "uk": "Це був найщасливіший день мого життя."
+  },
+  {
+   "id": "d500",
+   "en": "Although he was exhausted, he kept on working.",
+   "uk": "Хоча він був виснажений, він продовжував працювати."
+  },
+  {
+   "id": "d501",
+   "en": "Whatever happens, I'll always support you.",
+   "uk": "Що б не сталося, я завжди тебе підтримаю.",
+   "alternatives": [
+    "Whatever happens, I will always support you."
+   ]
+  }
+ ]
+}

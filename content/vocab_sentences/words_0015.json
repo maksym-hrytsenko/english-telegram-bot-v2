@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "designate",
+   "sentences": [
+    {
+     "en": "This area is ___ for parking.",
+     "answer": "designated",
+     "uk": "Цю зону відведено під паркування."
+    },
+    {
+     "en": "He was ___ as the new leader.",
+     "answer": "designated",
+     "uk": "Його призначили новим лідером."
+    },
+    {
+     "en": "Please ___ a person to speak for the group.",
+     "answer": "designate",
+     "uk": "Будь ласка, призначте людину, яка говоритиме від групи."
+    }
+   ]
+  },
+  {
+   "english": "desire",
+   "sentences": [
+    {
+     "en": "She has a strong ___ to travel.",
+     "answer": "desire",
+     "uk": "Вона дуже прагне подорожувати."
+    },
+    {
+     "en": "I have no ___ to go there.",
+     "answer": "desire",
+     "uk": "Я не маю жодного бажання туди йти."
+    },
+    {
+     "en": "He got everything he ___.",
+     "answer": "desired",
+     "uk": "Він отримав усе, чого бажав."
+    }
+   ]
+  },
+  {
+   "english": "desk",
+   "sentences": [
+    {
+     "en": "My books are on the ___.",
+     "answer": "desk",
+     "uk": "Мої книжки на письмовому столі."
+    },
+    {
+     "en": "She works at her ___ all day.",
+     "answer": "desk",
+     "uk": "Вона весь день працює за своїм столом."
+    },
+    {
+     "en": "Ask at the front ___.",
+     "answer": "desk",
+     "uk": "Запитай на рецепції."
+    }
+   ]
+  },
+  {
+   "english": "desktop",
+   "sentences": [
+    {
+     "en": "I have a ___ at home and a laptop at work.",
+     "answer": "desktop",
+     "uk": "Удома в мене настільний комп'ютер, а на роботі — ноутбук."
+    },
+    {
+     "en": "Save the file on the ___.",
+     "answer": "desktop",
+     "uk": "Збережи файл на робочому столі."
+    },
+    {
+     "en": "There are too many icons on my ___.",
+     "answer": "desktop",
+     "uk": "На моєму робочому столі забагато значків."
+    }
+   ]
+  },
+  {
+   "english": "desolate",
+   "sentences": [
+    {
+     "en": "The village looked ___ in winter.",
+     "answer": "desolate",
+     "uk": "Узимку село виглядало безлюдним."
+    },
+    {
+     "en": "They crossed a ___ desert.",
+     "answer": "desolate",
+     "uk": "Вони перетнули безлюдну пустелю."
+    },
+    {
+     "en": "She felt ___ after he left.",
+     "answer": "desolate",
+     "uk": "Після його від'їзду вона почувалася спустошеною."
+    }
+   ]
+  },
+  {
+   "english": "despair",
+   "sentences": [
+    {
+     "en": "He was in ___ after losing his job.",
+     "answer": "despair",
+     "uk": "Утративши роботу, він був у розпачі."
+    },
+    {
+     "en": "Don't ___, we'll find a way.",
+     "answer": "despair",
+     "uk": "Не впадай у відчай, ми знайдемо вихід."
+    },
+    {
+     "en": "She cried out in ___.",
+     "answer": "despair",
+     "uk": "Вона скрикнула з розпачу."
+    }
+   ]
+  },
+  {
+   "english": "desperate",
+   "sentences": [
+    {
+     "en": "He was ___ for money.",
+     "answer": "desperate",
+     "uk": "Йому відчайдушно потрібні були гроші."
+    },
+    {
+     "en": "They made a ___ attempt to escape.",
+     "answer": "desperate",
+     "uk": "Вони зробили відчайдушну спробу втекти."
+    },
+    {
+     "en": "The situation is ___.",
+     "answer": "desperate",
+     "uk": "Становище безнадійне."
+    }
+   ]
+  },
+  {
+   "english": "despise",
+   "sentences": [
+    {
+     "en": "I ___ liars.",
+     "answer": "despise",
+     "uk": "Я зневажаю брехунів."
+    },
+    {
+     "en": "She ___ him for his cruelty.",
+     "answer": "despised",
+     "uk": "Вона зневажала його за жорстокість."
+    },
+    {
+     "en": "They ___ each other.",
+     "answer": "despise",
+     "uk": "Вони зневажають одне одного."
+    }
+   ]
+  },
+  {
+   "english": "despite",
+   "sentences": [
+    {
+     "en": "We went out ___ the rain.",
+     "answer": "despite",
+     "uk": "Ми вийшли попри дощ."
+    },
+    {
+     "en": "___ being tired, she kept working.",
+     "answer": "Despite",
+     "uk": "Незважаючи на втому, вона працювала далі."
+    },
+    {
+     "en": "He failed ___ all his efforts.",
+     "answer": "despite",
+     "uk": "Він зазнав невдачі попри всі зусилля."
+    }
+   ]
+  },
+  {
+   "english": "destination",
+   "sentences": [
+    {
+     "en": "We reached our ___ at midnight.",
+     "answer": "destination",
+     "uk": "Ми дісталися пункту призначення опівночі."
+    },
+    {
+     "en": "Paris is a popular tourist ___.",
+     "answer": "destination",
+     "uk": "Париж — популярне туристичне місце."
+    },
+    {
+     "en": "What is your final ___?",
+     "answer": "destination",
+     "uk": "Який ваш кінцевий пункт призначення?"
+    }
+   ]
+  },
+  {
+   "english": "destiny",
+   "sentences": [
+    {
+     "en": "She believes in ___.",
+     "answer": "destiny",
+     "uk": "Вона вірить у долю."
+    },
+    {
+     "en": "It was his ___ to become a doctor.",
+     "answer": "destiny",
+     "uk": "Йому судилося стати лікарем."
+    },
+    {
+     "en": "We control our own ___.",
+     "answer": "destiny",
+     "uk": "Ми самі керуємо своєю долею."
+    }
+   ]
+  },
+  {
+   "english": "destroy",
+   "sentences": [
+    {
+     "en": "The fire ___ the house.",
+     "answer": "destroyed",
+     "uk": "Вогонь знищив будинок."
+    },
+    {
+     "en": "Don't ___ the environment.",
+     "answer": "destroy",
+     "uk": "Не руйнуйте довкілля."
+    },
+    {
+     "en": "The storm ___ everything in its path.",
+     "answer": "destroyed",
+     "uk": "Буря зруйнувала все на своєму шляху."
+    }
+   ]
+  },
+  {
+   "english": "detach",
+   "sentences": [
+    {
+     "en": "___ the form and send it to us.",
+     "answer": "Detach",
+     "uk": "Відірвіть бланк і надішліть нам."
+    },
+    {
+     "en": "The wagon ___ from the train.",
+     "answer": "detached",
+     "uk": "Вагон відчепився від потяга."
+    },
+    {
+     "en": "You can ___ the hood of the jacket.",
+     "answer": "detach",
+     "uk": "Каптур куртки можна відстебнути."
+    }
+   ]
+  },
+  {
+   "english": "detain",
+   "sentences": [
+    {
+     "en": "The police ___ him for questioning.",
+     "answer": "detained",
+     "uk": "Поліція затримала його для допиту."
+    },
+    {
+     "en": "I won't ___ you any longer.",
+     "answer": "detain",
+     "uk": "Не затримуватиму тебе довше."
+    },
+    {
+     "en": "Two men were ___ at the airport.",
+     "answer": "detained",
+     "uk": "В аеропорту затримали двох чоловіків."
+    }
+   ]
+  },
+  {
+   "english": "detect",
+   "sentences": [
+    {
+     "en": "The test can ___ the disease early.",
+     "answer": "detect",
+     "uk": "Аналіз може виявити хворобу на ранній стадії."
+    },
+    {
+     "en": "I ___ a smell of gas.",
+     "answer": "detected",
+     "uk": "Я відчув запах газу."
+    },
+    {
+     "en": "The machine ___ metal.",
+     "answer": "detects",
+     "uk": "Прилад виявляє метал."
+    }
+   ]
+  },
+  {
+   "english": "detention",
+   "sentences": [
+    {
+     "en": "He was held in ___ for two days.",
+     "answer": "detention",
+     "uk": "Його два дні тримали під вартою."
+    },
+    {
+     "en": "The boy got ___ after school.",
+     "answer": "detention",
+     "uk": "Хлопця залишили після уроків."
+    },
+    {
+     "en": "Conditions in the ___ centre are poor.",
+     "answer": "detention",
+     "uk": "Умови в центрі тримання погані."
+    }
+   ]
+  },
+  {
+   "english": "deter",
+   "sentences": [
+    {
+     "en": "High prices ___ many buyers.",
+     "answer": "deter",
+     "uk": "Високі ціни відлякують багатьох покупців."
+    },
+    {
+     "en": "Nothing will ___ her from trying.",
+     "answer": "deter",
+     "uk": "Ніщо не завадить їй спробувати."
+    },
+    {
+     "en": "The cameras ___ thieves.",
+     "answer": "deter",
+     "uk": "Камери відлякують злодіїв."
+    }
+   ]
+  },
+  {
+   "english": "deteriorate",
+   "sentences": [
+    {
+     "en": "His health began to ___.",
+     "answer": "deteriorate",
+     "uk": "Його здоров'я почало погіршуватися."
+    },
+    {
+     "en": "The weather ___ in the afternoon.",
+     "answer": "deteriorated",
+     "uk": "Після обіду погода погіршилася."
+    },
+    {
+     "en": "Relations between the countries ___.",
+     "answer": "deteriorated",
+     "uk": "Відносини між країнами погіршилися."
+    }
+   ]
+  },
+  {
+   "english": "determine",
+   "sentences": [
+    {
+     "en": "Tests will ___ the cause of death.",
+     "answer": "determine",
+     "uk": "Аналізи визначать причину смерті."
+    },
+    {
+     "en": "Your choices ___ your future.",
+     "answer": "determine",
+     "uk": "Твій вибір визначає твоє майбутнє."
+    },
+    {
+     "en": "We need to ___ the price.",
+     "answer": "determine",
+     "uk": "Нам треба визначити ціну."
+    }
+   ]
+  },
+  {
+   "english": "determined",
+   "sentences": [
+    {
+     "en": "She is ___ to win.",
+     "answer": "determined",
+     "uk": "Вона рішуче налаштована перемогти."
+    },
+    {
+     "en": "He is a very ___ person.",
+     "answer": "determined",
+     "uk": "Він дуже рішуча людина."
+    },
+    {
+     "en": "They were ___ to finish on time.",
+     "answer": "determined",
+     "uk": "Вони твердо вирішили закінчити вчасно."
+    }
+   ]
+  },
+  {
+   "english": "detriment",
+   "sentences": [
+    {
+     "en": "He works hard, to the ___ of his health.",
+     "answer": "detriment",
+     "uk": "Він багато працює на шкоду своєму здоров'ю."
+    },
+    {
+     "en": "It was done without ___ to anyone.",
+     "answer": "detriment",
+     "uk": "Це зробили, нікому не зашкодивши."
+    },
+    {
+     "en": "The change was to the ___ of the workers.",
+     "answer": "detriment",
+     "uk": "Зміна пішла на шкоду працівникам."
+    }
+   ]
+  },
+  {
+   "english": "devastate",
+   "sentences": [
+    {
+     "en": "The earthquake ___ the city.",
+     "answer": "devastated",
+     "uk": "Землетрус спустошив місто."
+    },
+    {
+     "en": "The news ___ her.",
+     "answer": "devastated",
+     "uk": "Новина її приголомшила."
+    },
+    {
+     "en": "Floods can ___ whole regions.",
+     "answer": "devastate",
+     "uk": "Повені можуть спустошити цілі регіони."
+    }
+   ]
+  },
+  {
+   "english": "develop",
+   "sentences": [
+    {
+     "en": "The company ___ a new product.",
+     "answer": "developed",
+     "uk": "Компанія розробила новий продукт."
+    },
+    {
+     "en": "Children ___ quickly.",
+     "answer": "develop",
+     "uk": "Діти швидко розвиваються."
+    },
+    {
+     "en": "I want to ___ my skills.",
+     "answer": "develop",
+     "uk": "Я хочу розвивати свої навички."
+    }
+   ]
+  },
+  {
+   "english": "deviate",
+   "sentences": [
+    {
+     "en": "Don't ___ from the plan.",
+     "answer": "deviate",
+     "uk": "Не відхиляйся від плану."
+    },
+    {
+     "en": "The plane ___ from its course.",
+     "answer": "deviated",
+     "uk": "Літак відхилився від курсу."
+    },
+    {
+     "en": "He never ___ from the rules.",
+     "answer": "deviates",
+     "uk": "Він ніколи не відступає від правил."
+    }
+   ]
+  },
+  {
+   "english": "devise",
+   "sentences": [
+    {
+     "en": "They ___ a clever plan.",
+     "answer": "devised",
+     "uk": "Вони вигадали хитрий план."
+    },
+    {
+     "en": "We need to ___ a new system.",
+     "answer": "devise",
+     "uk": "Нам треба розробити нову систему."
+    },
+    {
+     "en": "She ___ a game for the children.",
+     "answer": "devised",
+     "uk": "Вона придумала гру для дітей."
+    }
+   ]
+  },
+  {
+   "english": "devoid",
+   "sentences": [
+    {
+     "en": "The room was ___ of furniture.",
+     "answer": "devoid",
+     "uk": "Кімната була без меблів."
+    },
+    {
+     "en": "His voice was ___ of emotion.",
+     "answer": "devoid",
+     "uk": "Його голос був позбавлений емоцій."
+    },
+    {
+     "en": "The film is ___ of humour.",
+     "answer": "devoid",
+     "uk": "Фільм позбавлений гумору."
+    }
+   ]
+  },
+  {
+   "english": "devote",
+   "sentences": [
+    {
+     "en": "She ___ her life to science.",
+     "answer": "devoted",
+     "uk": "Вона присвятила життя науці."
+    },
+    {
+     "en": "I ___ an hour a day to English.",
+     "answer": "devote",
+     "uk": "Я приділяю англійській годину на день."
+    },
+    {
+     "en": "He is a ___ father.",
+     "answer": "devoted",
+     "uk": "Він відданий батько."
+    }
+   ]
+  },
+  {
+   "english": "devour",
+   "sentences": [
+    {
+     "en": "The lion ___ its prey.",
+     "answer": "devoured",
+     "uk": "Лев пожер свою здобич."
+    },
+    {
+     "en": "She ___ the book in one night.",
+     "answer": "devoured",
+     "uk": "Вона проковтнула книжку за одну ніч."
+    },
+    {
+     "en": "The kids ___ the pizza.",
+     "answer": "devoured",
+     "uk": "Діти вмить з'їли піцу."
+    }
+   ]
+  },
+  {
+   "english": "dial",
+   "sentences": [
+    {
+     "en": "___ 112 in an emergency.",
+     "answer": "Dial",
+     "uk": "У надзвичайній ситуації набирай 112."
+    },
+    {
+     "en": "She ___ his number.",
+     "answer": "dialled",
+     "uk": "Вона набрала його номер."
+    },
+    {
+     "en": "I ___ the wrong number.",
+     "answer": "dialled",
+     "uk": "Я набрав не той номер."
+    }
+   ]
+  },
+  {
+   "english": "diamond",
+   "sentences": [
+    {
+     "en": "She has a ___ ring.",
+     "answer": "diamond",
+     "uk": "У неї каблучка з діамантом."
+    },
+    {
+     "en": "___ are very hard.",
+     "answer": "Diamonds",
+     "uk": "Алмази дуже тверді."
+    },
+    {
+     "en": "He bought her a ___ necklace.",
+     "answer": "diamond",
+     "uk": "Він купив їй намисто з діамантами."
+    }
+   ]
+  },
+  {
+   "english": "diary",
+   "sentences": [
+    {
+     "en": "She writes in her ___ every night.",
+     "answer": "diary",
+     "uk": "Вона щовечора пише в щоденник."
+    },
+    {
+     "en": "I'll check my ___ for a free day.",
+     "answer": "diary",
+     "uk": "Я перевірю в щоденнику, чи є вільний день."
+    },
+    {
+     "en": "He kept a ___ during the war.",
+     "answer": "diary",
+     "uk": "Під час війни він вів щоденник."
+    }
+   ]
+  },
+  {
+   "english": "dice (pl: dice)",
+   "sentences": [
+    {
+     "en": "Roll the ___.",
+     "answer": "dice",
+     "uk": "Кинь кубик."
+    },
+    {
+     "en": "He threw two ___.",
+     "answer": "dice",
+     "uk": "Він кинув дві гральні кістки."
+    },
+    {
+     "en": "The ___ showed a six.",
+     "answer": "dice",
+     "uk": "На кубику випала шістка."
+    }
+   ]
+  },
+  {
+   "english": "dictionary",
+   "sentences": [
+    {
+     "en": "Look the word up in a ___.",
+     "answer": "dictionary",
+     "uk": "Знайди це слово в словнику."
+    },
+    {
+     "en": "I use an online ___.",
+     "answer": "dictionary",
+     "uk": "Я користуюся онлайн-словником."
+    },
+    {
+     "en": "Can I borrow your ___?",
+     "answer": "dictionary",
+     "uk": "Можна позичити твій словник?"
+    }
+   ]
+  },
+  {
+   "english": "die down",
+   "sentences": [
+    {
+     "en": "Wait for the wind to ___.",
+     "answer": "die down",
+     "uk": "Зачекай, поки вітер ущухне."
+    },
+    {
+     "en": "The noise slowly ___.",
+     "answer": "died down",
+     "uk": "Шум поволі стих."
+    },
+    {
+     "en": "The excitement will soon ___.",
+     "answer": "die down",
+     "uk": "Хвилювання скоро вщухне."
+    }
+   ]
+  },
+  {
+   "english": "die out",
+   "sentences": [
+    {
+     "en": "Many animals may ___.",
+     "answer": "die out",
+     "uk": "Багато тварин можуть вимерти."
+    },
+    {
+     "en": "Dinosaurs ___ millions of years ago.",
+     "answer": "died out",
+     "uk": "Динозаври вимерли мільйони років тому."
+    },
+    {
+     "en": "This tradition is starting to ___.",
+     "answer": "die out",
+     "uk": "Ця традиція починає зникати."
+    }
+   ]
+  },
+  {
+   "english": "differ",
+   "sentences": [
+    {
+     "en": "Our opinions ___.",
+     "answer": "differ",
+     "uk": "Наші думки різняться."
+    },
+    {
+     "en": "Prices ___ from shop to shop.",
+     "answer": "differ",
+     "uk": "Ціни в різних магазинах відрізняються."
+    },
+    {
+     "en": "How does this model ___ from the old one?",
+     "answer": "differ",
+     "uk": "Чим ця модель відрізняється від старої?"
+    }
+   ]
+  },
+  {
+   "english": "different",
+   "sentences": [
+    {
+     "en": "We have very ___ tastes.",
+     "answer": "different",
+     "uk": "У нас дуже різні смаки."
+    },
+    {
+     "en": "This town is ___ from mine.",
+     "answer": "different",
+     "uk": "Це місто відрізняється від мого."
+    },
+    {
+     "en": "Try a ___ way.",
+     "answer": "different",
+     "uk": "Спробуй інший спосіб."
+    }
+   ]
+  },
+  {
+   "english": "difficulty",
+   "sentences": [
+    {
+     "en": "She had ___ finding a job.",
+     "answer": "difficulty",
+     "uk": "Їй було важко знайти роботу."
+    },
+    {
+     "en": "He speaks with ___.",
+     "answer": "difficulty",
+     "uk": "Він говорить насилу."
+    },
+    {
+     "en": "We are in financial ___.",
+     "answer": "difficulty",
+     "uk": "У нас фінансові труднощі."
+    }
+   ]
+  },
+  {
+   "english": "diffuse",
+   "sentences": [
+    {
+     "en": "The lamp ___ a soft light.",
+     "answer": "diffuses",
+     "uk": "Лампа розсіює м'яке світло."
+    },
+    {
+     "en": "The smell ___ through the room.",
+     "answer": "diffused",
+     "uk": "Запах розійшовся кімнатою."
+    },
+    {
+     "en": "Humour can ___ tension.",
+     "answer": "diffuse",
+     "uk": "Гумор може розрядити напругу."
+    }
+   ]
+  },
+  {
+   "english": "dig (dug, dug)",
+   "sentences": [
+    {
+     "en": "The dog ___ a hole in the garden.",
+     "answer": "dug",
+     "uk": "Собака викопав яму в саду."
+    },
+    {
+     "en": "We need to ___ deeper.",
+     "answer": "dig",
+     "uk": "Нам треба копати глибше."
+    },
+    {
+     "en": "They ___ for gold.",
+     "answer": "dig",
+     "uk": "Вони шукають золото."
+    }
+   ]
+  },
+  {
+   "english": "dig up",
+   "sentences": [
+    {
+     "en": "The dog ___ a bone.",
+     "answer": "dug up",
+     "uk": "Собака викопав кістку."
+    },
+    {
+     "en": "Workers ___ the road.",
+     "answer": "dug up",
+     "uk": "Робітники розрили дорогу."
+    },
+    {
+     "en": "Journalists tried to ___ his past.",
+     "answer": "dig up",
+     "uk": "Журналісти намагалися розкопати його минуле."
+    }
+   ]
+  },
+  {
+   "english": "digest",
+   "sentences": [
+    {
+     "en": "It takes time to ___ a big meal.",
+     "answer": "digest",
+     "uk": "Щоб перетравити великий обід, потрібен час."
+    },
+    {
+     "en": "Some people can't ___ milk.",
+     "answer": "digest",
+     "uk": "Деякі люди не засвоюють молока."
+    },
+    {
+     "en": "I need time to ___ the news.",
+     "answer": "digest",
+     "uk": "Мені потрібен час, щоб осмислити новину."
+    }
+   ]
+  },
+  {
+   "english": "digit",
+   "sentences": [
+    {
+     "en": "Enter the last four ___ of your card.",
+     "answer": "digits",
+     "uk": "Введіть останні чотири цифри вашої картки."
+    },
+    {
+     "en": "The number has seven ___.",
+     "answer": "digits",
+     "uk": "Номер має сім цифр."
+    },
+    {
+     "en": "Zero is a ___.",
+     "answer": "digit",
+     "uk": "Нуль — це цифра."
+    }
+   ]
+  },
+  {
+   "english": "dignity",
+   "sentences": [
+    {
+     "en": "She faced death with ___.",
+     "answer": "dignity",
+     "uk": "Вона гідно зустріла смерть."
+    },
+    {
+     "en": "Every person deserves ___.",
+     "answer": "dignity",
+     "uk": "Кожна людина заслуговує на гідність."
+    },
+    {
+     "en": "He lost his ___.",
+     "answer": "dignity",
+     "uk": "Він утратив гідність."
+    }
+   ]
+  },
+  {
+   "english": "diligent",
+   "sentences": [
+    {
+     "en": "She is a ___ student.",
+     "answer": "diligent",
+     "uk": "Вона старанна студентка."
+    },
+    {
+     "en": "He is ___ in his work.",
+     "answer": "diligent",
+     "uk": "Він сумлінно ставиться до роботи."
+    },
+    {
+     "en": "After ___ research, they found the answer.",
+     "answer": "diligent",
+     "uk": "Після ретельних досліджень вони знайшли відповідь."
+    }
+   ]
+  },
+  {
+   "english": "dilute",
+   "sentences": [
+    {
+     "en": "___ the juice with water.",
+     "answer": "Dilute",
+     "uk": "Розведи сік водою."
+    },
+    {
+     "en": "The paint was ___.",
+     "answer": "diluted",
+     "uk": "Фарбу розбавили."
+    },
+    {
+     "en": "Don't ___ the medicine.",
+     "answer": "dilute",
+     "uk": "Не розводь ліки."
+    }
+   ]
+  },
+  {
+   "english": "dim",
+   "sentences": [
+    {
+     "en": "The light was too ___ to read.",
+     "answer": "dim",
+     "uk": "Світло було надто тьмяним, щоб читати."
+    },
+    {
+     "en": "She ___ the lights.",
+     "answer": "dimmed",
+     "uk": "Вона пригасила світло."
+    },
+    {
+     "en": "I have a ___ memory of that day.",
+     "answer": "dim",
+     "uk": "Я смутно пам'ятаю той день."
+    }
+   ]
+  },
+  {
+   "english": "dimension",
+   "sentences": [
+    {
+     "en": "The ___ of the room are 4 by 5 metres.",
+     "answer": "dimensions",
+     "uk": "Розміри кімнати — 4 на 5 метрів."
+    },
+    {
+     "en": "The film is in three ___.",
+     "answer": "dimensions",
+     "uk": "Фільм тривимірний."
+    },
+    {
+     "en": "This adds a new ___ to the problem.",
+     "answer": "dimension",
+     "uk": "Це додає проблемі нового виміру."
+    }
+   ]
+  },
+  {
+   "english": "diminish",
+   "sentences": [
+    {
+     "en": "The pain will ___ over time.",
+     "answer": "diminish",
+     "uk": "З часом біль зменшиться."
+    },
+    {
+     "en": "Our supplies ___ quickly.",
+     "answer": "diminished",
+     "uk": "Наші запаси швидко зменшилися."
+    },
+    {
+     "en": "His power ___ with age.",
+     "answer": "diminished",
+     "uk": "З віком його влада ослабла."
+    }
+   ]
+  },
+  {
+   "english": "dine",
+   "sentences": [
+    {
+     "en": "We ___ at a nice restaurant.",
+     "answer": "dined",
+     "uk": "Ми повечеряли в гарному ресторані."
+    },
+    {
+     "en": "They like to ___ out on Fridays.",
+     "answer": "dine",
+     "uk": "Вони люблять вечеряти поза домом у п'ятницю."
+    },
+    {
+     "en": "We ___ with friends last night.",
+     "answer": "dined",
+     "uk": "Учора ввечері ми вечеряли з друзями."
+    }
+   ]
+  },
+  {
+   "english": "dip",
+   "sentences": [
+    {
+     "en": "___ the bread in the soup.",
+     "answer": "Dip",
+     "uk": "Вмочи хліб у суп."
+    },
+    {
+     "en": "Let's go for a ___ in the lake.",
+     "answer": "dip",
+     "uk": "Ходімо скупаймося в озері."
+    },
+    {
+     "en": "Prices ___ in winter.",
+     "answer": "dip",
+     "uk": "Узимку ціни трохи знижуються."
+    }
+   ]
+  },
+  {
+   "english": "dire",
+   "sentences": [
+    {
+     "en": "The situation is ___.",
+     "answer": "dire",
+     "uk": "Становище жахливе."
+    },
+    {
+     "en": "They are in ___ need of help.",
+     "answer": "dire",
+     "uk": "Їм конче потрібна допомога."
+    },
+    {
+     "en": "He warned of ___ consequences.",
+     "answer": "dire",
+     "uk": "Він попередив про жахливі наслідки."
+    }
+   ]
+  },
+  {
+   "english": "direct",
+   "sentences": [
+    {
+     "en": "Is there a ___ flight to London?",
+     "answer": "direct",
+     "uk": "Чи є прямий рейс до Лондона?"
+    },
+    {
+     "en": "She ___ the film.",
+     "answer": "directed",
+     "uk": "Вона зняла цей фільм як режисерка."
+    },
+    {
+     "en": "Can you ___ me to the station?",
+     "answer": "direct",
+     "uk": "Можете підказати дорогу до вокзалу?"
+    }
+   ]
+  },
+  {
+   "english": "directory",
+   "sentences": [
+    {
+     "en": "Look up the number in the telephone ___.",
+     "answer": "directory",
+     "uk": "Знайди номер у телефонному довіднику."
+    },
+    {
+     "en": "Save the file in this ___.",
+     "answer": "directory",
+     "uk": "Збережи файл у цьому каталозі."
+    },
+    {
+     "en": "The hotel has a ___ of local shops.",
+     "answer": "directory",
+     "uk": "У готелі є довідник місцевих магазинів."
+    }
+   ]
+  },
+  {
+   "english": "disable",
+   "sentences": [
+    {
+     "en": "___ the alarm before you enter.",
+     "answer": "Disable",
+     "uk": "Вимкни сигналізацію, перш ніж увійти."
+    },
+    {
+     "en": "The virus can ___ your computer.",
+     "answer": "disable",
+     "uk": "Вірус може вивести з ладу твій комп'ютер."
+    },
+    {
+     "en": "She ___ the notifications on her phone.",
+     "answer": "disabled",
+     "uk": "Вона вимкнула сповіщення на телефоні."
+    }
+   ]
+  },
+  {
+   "english": "disabled",
+   "sentences": [
+    {
+     "en": "The building has access for ___ people.",
+     "answer": "disabled",
+     "uk": "Будівля пристосована для людей з інвалідністю."
+    },
+    {
+     "en": "He has been ___ since the accident.",
+     "answer": "disabled",
+     "uk": "Після аварії він має інвалідність."
+    },
+    {
+     "en": "There's a ___ parking space here.",
+     "answer": "disabled",
+     "uk": "Тут є паркомісце для людей з інвалідністю."
+    }
+   ]
+  },
+  {
+   "english": "disappoint",
+   "sentences": [
+    {
+     "en": "I don't want to ___ you.",
+     "answer": "disappoint",
+     "uk": "Я не хочу тебе розчаровувати."
+    },
+    {
+     "en": "The film ___ me.",
+     "answer": "disappointed",
+     "uk": "Фільм мене розчарував."
+    },
+    {
+     "en": "She was ___ with the result.",
+     "answer": "disappointed",
+     "uk": "Вона була розчарована результатом."
+    }
+   ]
+  },
+  {
+   "english": "disaster",
+   "sentences": [
+    {
+     "en": "The trip was a ___.",
+     "answer": "disaster",
+     "uk": "Поїздка була катастрофою."
+    },
+    {
+     "en": "The flood was a natural ___.",
+     "answer": "disaster",
+     "uk": "Повінь була стихійним лихом."
+    },
+    {
+     "en": "We narrowly avoided ___.",
+     "answer": "disaster",
+     "uk": "Ми ледве уникли лиха."
+    }
+   ]
+  },
+  {
+   "english": "discard",
+   "sentences": [
+    {
+     "en": "___ the old batteries safely.",
+     "answer": "Discard",
+     "uk": "Безпечно утилізуй старі батарейки."
+    },
+    {
+     "en": "She ___ the empty bottle.",
+     "answer": "discarded",
+     "uk": "Вона викинула порожню пляшку."
+    },
+    {
+     "en": "We ___ that idea.",
+     "answer": "discarded",
+     "uk": "Ми відкинули ту ідею."
+    }
+   ]
+  },
+  {
+   "english": "discern",
+   "sentences": [
+    {
+     "en": "I could ___ a figure in the dark.",
+     "answer": "discern",
+     "uk": "У темряві я розгледів постать."
+    },
+    {
+     "en": "It's hard to ___ the truth.",
+     "answer": "discern",
+     "uk": "Важко розпізнати правду."
+    },
+    {
+     "en": "She could not ___ any difference.",
+     "answer": "discern",
+     "uk": "Вона не бачила жодної різниці."
+    }
+   ]
+  },
+  {
+   "english": "disciple",
+   "sentences": [
+    {
+     "en": "Jesus had twelve ___.",
+     "answer": "disciples",
+     "uk": "У Ісуса було дванадцять учнів."
+    },
+    {
+     "en": "He was a ___ of the great philosopher.",
+     "answer": "disciple",
+     "uk": "Він був послідовником великого філософа."
+    },
+    {
+     "en": "She is a true ___ of yoga.",
+     "answer": "disciple",
+     "uk": "Вона справжня прихильниця йоги."
+    }
+   ]
+  },
+  {
+   "english": "disclose",
+   "sentences": [
+    {
+     "en": "He refused to ___ his name.",
+     "answer": "disclose",
+     "uk": "Він відмовився назвати своє ім'я."
+    },
+    {
+     "en": "The company ___ its profits.",
+     "answer": "disclosed",
+     "uk": "Компанія оприлюднила свої прибутки."
+    },
+    {
+     "en": "Don't ___ your password to anyone.",
+     "answer": "disclose",
+     "uk": "Нікому не повідомляй свого пароля."
+    }
+   ]
+  },
+  {
+   "english": "discount",
+   "sentences": [
+    {
+     "en": "Students get a ten percent ___.",
+     "answer": "discount",
+     "uk": "Студенти отримують знижку десять відсотків."
+    },
+    {
+     "en": "Can you give me a ___?",
+     "answer": "discount",
+     "uk": "Можете дати мені знижку?"
+    },
+    {
+     "en": "I bought it at a ___.",
+     "answer": "discount",
+     "uk": "Я купив це зі знижкою."
+    }
+   ]
+  },
+  {
+   "english": "discourage",
+   "sentences": [
+    {
+     "en": "Don't let failure ___ you.",
+     "answer": "discourage",
+     "uk": "Не дозволяй невдачам тебе знеохотити."
+    },
+    {
+     "en": "His parents ___ him from becoming an actor.",
+     "answer": "discouraged",
+     "uk": "Батьки відмовляли його ставати актором."
+    },
+    {
+     "en": "High prices ___ tourists.",
+     "answer": "discourage",
+     "uk": "Високі ціни відлякують туристів."
+    }
+   ]
+  },
+  {
+   "english": "discourse",
+   "sentences": [
+    {
+     "en": "The book is a ___ on politics.",
+     "answer": "discourse",
+     "uk": "Книжка — трактат про політику."
+    },
+    {
+     "en": "Public ___ has become very angry.",
+     "answer": "discourse",
+     "uk": "Суспільний дискурс став дуже агресивним."
+    },
+    {
+     "en": "They had a long ___ about art.",
+     "answer": "discourse",
+     "uk": "Вони довго розмірковували про мистецтво."
+    }
+   ]
+  },
+  {
+   "english": "discover",
+   "sentences": [
+    {
+     "en": "Columbus ___ America in 1492.",
+     "answer": "discovered",
+     "uk": "Колумб відкрив Америку 1492 року."
+    },
+    {
+     "en": "I ___ a nice café near my house.",
+     "answer": "discovered",
+     "uk": "Я знайшов гарне кафе біля свого будинку."
+    },
+    {
+     "en": "Scientists ___ a new species.",
+     "answer": "discovered",
+     "uk": "Науковці відкрили новий вид."
+    }
+   ]
+  },
+  {
+   "english": "discreet",
+   "sentences": [
+    {
+     "en": "Please be ___ about this.",
+     "answer": "discreet",
+     "uk": "Будь ласка, будь стриманим щодо цього."
+    },
+    {
+     "en": "He made ___ enquiries.",
+     "answer": "discreet",
+     "uk": "Він обережно навів довідки."
+    },
+    {
+     "en": "She is a very ___ person.",
+     "answer": "discreet",
+     "uk": "Вона дуже тактовна людина."
+    }
+   ]
+  },
+  {
+   "english": "discrepancy",
+   "sentences": [
+    {
+     "en": "There is a ___ between the two reports.",
+     "answer": "discrepancy",
+     "uk": "Між двома звітами є розбіжність."
+    },
+    {
+     "en": "We found a ___ in the accounts.",
+     "answer": "discrepancy",
+     "uk": "Ми знайшли невідповідність у рахунках."
+    },
+    {
+     "en": "Can you explain this ___?",
+     "answer": "discrepancy",
+     "uk": "Можеш пояснити цю розбіжність?"
+    }
+   ]
+  },
+  {
+   "english": "discrete",
+   "sentences": [
+    {
+     "en": "The course is divided into ___ units.",
+     "answer": "discrete",
+     "uk": "Курс поділено на окремі модулі."
+    },
+    {
+     "en": "These are two ___ problems.",
+     "answer": "discrete",
+     "uk": "Це дві окремі проблеми."
+    },
+    {
+     "en": "The data comes in ___ values.",
+     "answer": "discrete",
+     "uk": "Дані надходять дискретними значеннями."
+    }
+   ]
+  },
+  {
+   "english": "discretion",
+   "sentences": [
+    {
+     "en": "You can use your own ___.",
+     "answer": "discretion",
+     "uk": "Можеш діяти на власний розсуд."
+    },
+    {
+     "en": "Please treat this with ___.",
+     "answer": "discretion",
+     "uk": "Будь ласка, постався до цього делікатно."
+    },
+    {
+     "en": "The decision is at the manager's ___.",
+     "answer": "discretion",
+     "uk": "Рішення на розсуд менеджера."
+    }
+   ]
+  },
+  {
+   "english": "discriminate",
+   "sentences": [
+    {
+     "en": "It is illegal to ___ against women.",
+     "answer": "discriminate",
+     "uk": "Дискримінувати жінок незаконно."
+    },
+    {
+     "en": "Babies can ___ between voices.",
+     "answer": "discriminate",
+     "uk": "Немовлята розрізняють голоси."
+    },
+    {
+     "en": "The law must not ___.",
+     "answer": "discriminate",
+     "uk": "Закон не має дискримінувати."
+    }
+   ]
+  },
+  {
+   "english": "discuss",
+   "sentences": [
+    {
+     "en": "We need to ___ the plan.",
+     "answer": "discuss",
+     "uk": "Нам треба обговорити план."
+    },
+    {
+     "en": "They ___ politics all evening.",
+     "answer": "discussed",
+     "uk": "Увесь вечір вони обговорювали політику."
+    },
+    {
+     "en": "Let's ___ it tomorrow.",
+     "answer": "discuss",
+     "uk": "Обговорімо це завтра."
+    }
+   ]
+  },
+  {
+   "english": "disdain",
+   "sentences": [
+    {
+     "en": "She looked at him with ___.",
+     "answer": "disdain",
+     "uk": "Вона подивилася на нього зі зневагою."
+    },
+    {
+     "en": "He ___ cheap food.",
+     "answer": "disdains",
+     "uk": "Він гидує дешевою їжею."
+    },
+    {
+     "en": "They treated us with ___.",
+     "answer": "disdain",
+     "uk": "Вони поставилися до нас зверхньо."
+    }
+   ]
+  },
+  {
+   "english": "disease",
+   "sentences": [
+    {
+     "en": "Heart ___ is very common.",
+     "answer": "disease",
+     "uk": "Серцеві хвороби дуже поширені."
+    },
+    {
+     "en": "The ___ spread quickly.",
+     "answer": "disease",
+     "uk": "Хвороба швидко поширилася."
+    },
+    {
+     "en": "Wash your hands to prevent ___.",
+     "answer": "disease",
+     "uk": "Мий руки, щоб запобігти хворобам."
+    }
+   ]
+  },
+  {
+   "english": "disgrace",
+   "sentences": [
+    {
+     "en": "He left the army in ___.",
+     "answer": "disgrace",
+     "uk": "Він із ганьбою пішов з армії."
+    },
+    {
+     "en": "Your room is a ___!",
+     "answer": "disgrace",
+     "uk": "Твоя кімната — це ганьба!"
+    },
+    {
+     "en": "She ___ her family.",
+     "answer": "disgraced",
+     "uk": "Вона зганьбила свою родину."
+    }
+   ]
+  },
+  {
+   "english": "disguise",
+   "sentences": [
+    {
+     "en": "He wore a ___ so nobody knew him.",
+     "answer": "disguise",
+     "uk": "Він був перевдягнений, тож ніхто його не впізнав."
+    },
+    {
+     "en": "She ___ herself as a man.",
+     "answer": "disguised",
+     "uk": "Вона перевдяглася чоловіком."
+    },
+    {
+     "en": "He couldn't ___ his anger.",
+     "answer": "disguise",
+     "uk": "Він не міг приховати свого гніву."
+    }
+   ]
+  },
+  {
+   "english": "disgust",
+   "sentences": [
+    {
+     "en": "She looked at the food with ___.",
+     "answer": "disgust",
+     "uk": "Вона з огидою подивилася на їжу."
+    },
+    {
+     "en": "His behaviour ___ me.",
+     "answer": "disgusts",
+     "uk": "Його поведінка викликає в мене огиду."
+    },
+    {
+     "en": "He left the room in ___.",
+     "answer": "disgust",
+     "uk": "Він з огидою вийшов з кімнати."
+    }
+   ]
+  },
+  {
+   "english": "dish",
+   "sentences": [
+    {
+     "en": "Put the ___ on the table.",
+     "answer": "dish",
+     "uk": "Постав тарілку на стіл."
+    },
+    {
+     "en": "This is my favourite ___.",
+     "answer": "dish",
+     "uk": "Це моя улюблена страва."
+    },
+    {
+     "en": "Can you wash the ___?",
+     "answer": "dishes",
+     "uk": "Можеш помити посуд?"
+    }
+   ]
+  },
+  {
+   "english": "disillusion",
+   "sentences": [
+    {
+     "en": "Many voters felt ___.",
+     "answer": "disillusioned",
+     "uk": "Багато виборців відчули розчарування."
+    },
+    {
+     "en": "Her ___ with politics grew.",
+     "answer": "disillusion",
+     "uk": "Її розчарування в політиці зростало."
+    },
+    {
+     "en": "I hate to ___ you, but it's not true.",
+     "answer": "disillusion",
+     "uk": "Не хочу тебе розчаровувати, але це неправда."
+    }
+   ]
+  },
+  {
+   "english": "dislocate",
+   "sentences": [
+    {
+     "en": "He ___ his shoulder playing rugby.",
+     "answer": "dislocated",
+     "uk": "Граючи в регбі, він вивихнув плече."
+    },
+    {
+     "en": "Be careful or you'll ___ your knee.",
+     "answer": "dislocate",
+     "uk": "Обережно, бо вивихнеш коліно."
+    },
+    {
+     "en": "She has a ___ finger.",
+     "answer": "dislocated",
+     "uk": "У неї вивихнутий палець."
+    }
+   ]
+  },
+  {
+   "english": "dismantle",
+   "sentences": [
+    {
+     "en": "They ___ the old machine.",
+     "answer": "dismantled",
+     "uk": "Вони розібрали стару машину."
+    },
+    {
+     "en": "We need to ___ the tent.",
+     "answer": "dismantle",
+     "uk": "Нам треба розібрати намет."
+    },
+    {
+     "en": "The government wants to ___ the system.",
+     "answer": "dismantle",
+     "uk": "Уряд хоче демонтувати цю систему."
+    }
+   ]
+  },
+  {
+   "english": "dismay",
+   "sentences": [
+    {
+     "en": "To my ___, the shop was closed.",
+     "answer": "dismay",
+     "uk": "На мій жаль, магазин був зачинений."
+    },
+    {
+     "en": "She looked at the bill in ___.",
+     "answer": "dismay",
+     "uk": "Вона з жахом подивилася на рахунок."
+    },
+    {
+     "en": "The news filled us with ___.",
+     "answer": "dismay",
+     "uk": "Новина нас стривожила."
+    }
+   ]
+  },
+  {
+   "english": "dismiss",
+   "sentences": [
+    {
+     "en": "The boss ___ him for being late.",
+     "answer": "dismissed",
+     "uk": "Начальник звільнив його за запізнення."
+    },
+    {
+     "en": "The teacher ___ the class early.",
+     "answer": "dismissed",
+     "uk": "Учитель відпустив клас раніше."
+    },
+    {
+     "en": "Don't ___ my idea so quickly.",
+     "answer": "dismiss",
+     "uk": "Не відкидай мою ідею так швидко."
+    }
+   ]
+  },
+  {
+   "english": "disorder",
+   "sentences": [
+    {
+     "en": "The room was in ___.",
+     "answer": "disorder",
+     "uk": "У кімнаті був безлад."
+    },
+    {
+     "en": "She suffers from an eating ___.",
+     "answer": "disorder",
+     "uk": "Вона страждає від розладу харчової поведінки."
+    },
+    {
+     "en": "There was public ___ after the match.",
+     "answer": "disorder",
+     "uk": "Після матчу були заворушення."
+    }
+   ]
+  },
+  {
+   "english": "disparity",
+   "sentences": [
+    {
+     "en": "There is a huge ___ between rich and poor.",
+     "answer": "disparity",
+     "uk": "Між багатими й бідними величезна нерівність."
+    },
+    {
+     "en": "The ___ in pay is unfair.",
+     "answer": "disparity",
+     "uk": "Нерівність в оплаті праці несправедлива."
+    },
+    {
+     "en": "We noticed a ___ in the figures.",
+     "answer": "disparity",
+     "uk": "Ми помітили розбіжність у цифрах."
+    }
+   ]
+  },
+  {
+   "english": "dispatch",
+   "sentences": [
+    {
+     "en": "We will ___ your order today.",
+     "answer": "dispatch",
+     "uk": "Ми відправимо ваше замовлення сьогодні."
+    },
+    {
+     "en": "The police ___ a car to the scene.",
+     "answer": "dispatched",
+     "uk": "Поліція відправила на місце машину."
+    },
+    {
+     "en": "The goods are ready for ___.",
+     "answer": "dispatch",
+     "uk": "Товари готові до відправки."
+    }
+   ]
+  },
+  {
+   "english": "dispel",
+   "sentences": [
+    {
+     "en": "The report ___ our fears.",
+     "answer": "dispelled",
+     "uk": "Звіт розвіяв наші побоювання."
+    },
+    {
+     "en": "The sun ___ the fog.",
+     "answer": "dispelled",
+     "uk": "Сонце розвіяло туман."
+    },
+    {
+     "en": "I want to ___ this myth.",
+     "answer": "dispel",
+     "uk": "Я хочу розвіяти цей міф."
+    }
+   ]
+  },
+  {
+   "english": "dispense",
+   "sentences": [
+    {
+     "en": "The machine ___ drinks.",
+     "answer": "dispenses",
+     "uk": "Автомат видає напої."
+    },
+    {
+     "en": "The doctor ___ advice.",
+     "answer": "dispensed",
+     "uk": "Лікар роздавав поради."
+    },
+    {
+     "en": "The pharmacy ___ medicine.",
+     "answer": "dispenses",
+     "uk": "Аптека відпускає ліки."
+    }
+   ]
+  },
+  {
+   "english": "dispense with",
+   "sentences": [
+    {
+     "en": "Let's ___ the formalities.",
+     "answer": "dispense with",
+     "uk": "Обійдімося без формальностей."
+    },
+    {
+     "en": "We can ___ the car in the city.",
+     "answer": "dispense with",
+     "uk": "У місті ми можемо обійтися без машини."
+    },
+    {
+     "en": "They ___ the old rules.",
+     "answer": "dispensed with",
+     "uk": "Вони позбулися старих правил."
+    }
+   ]
+  },
+  {
+   "english": "disperse",
+   "sentences": [
+    {
+     "en": "The crowd began to ___.",
+     "answer": "disperse",
+     "uk": "Натовп почав розходитися."
+    },
+    {
+     "en": "The police ___ the protesters.",
+     "answer": "dispersed",
+     "uk": "Поліція розігнала протестувальників."
+    },
+    {
+     "en": "The fog ___ by noon.",
+     "answer": "dispersed",
+     "uk": "До полудня туман розсіявся."
+    }
+   ]
+  },
+  {
+   "english": "displace",
+   "sentences": [
+    {
+     "en": "The war ___ millions of people.",
+     "answer": "displaced",
+     "uk": "Війна змусила мільйони людей покинути домівки."
+    },
+    {
+     "en": "Robots may ___ many workers.",
+     "answer": "displace",
+     "uk": "Роботи можуть витіснити багатьох працівників."
+    },
+    {
+     "en": "The flood ___ whole families.",
+     "answer": "displaced",
+     "uk": "Повінь позбавила домівок цілі родини."
+    }
+   ]
+  },
+  {
+   "english": "display",
+   "sentences": [
+    {
+     "en": "The shop ___ new dresses in the window.",
+     "answer": "displays",
+     "uk": "Магазин виставляє нові сукні у вітрині."
+    },
+    {
+     "en": "The paintings are on ___.",
+     "answer": "display",
+     "uk": "Картини виставлено."
+    },
+    {
+     "en": "She didn't ___ any emotion.",
+     "answer": "display",
+     "uk": "Вона не виявила жодних емоцій."
+    }
+   ]
+  },
+  {
+   "english": "dispose of",
+   "sentences": [
+    {
+     "en": "How do I ___ old batteries?",
+     "answer": "dispose of",
+     "uk": "Як утилізувати старі батарейки?"
+    },
+    {
+     "en": "They ___ the rubbish.",
+     "answer": "disposed of",
+     "uk": "Вони позбулися сміття."
+    },
+    {
+     "en": "Please ___ your cup in the bin.",
+     "answer": "dispose of",
+     "uk": "Будь ласка, викиньте стаканчик у смітник."
+    }
+   ]
+  },
+  {
+   "english": "dispute",
+   "sentences": [
+    {
+     "en": "There is a ___ about the land.",
+     "answer": "dispute",
+     "uk": "Точиться суперечка щодо землі."
+    },
+    {
+     "en": "Nobody can ___ the facts.",
+     "answer": "dispute",
+     "uk": "Ніхто не може заперечити фактів."
+    },
+    {
+     "en": "The workers are in ___ with the company.",
+     "answer": "dispute",
+     "uk": "Працівники мають конфлікт із компанією."
+    }
+   ]
+  },
+  {
+   "english": "disrupt",
+   "sentences": [
+    {
+     "en": "The strike ___ train services.",
+     "answer": "disrupted",
+     "uk": "Страйк порушив рух потягів."
+    },
+    {
+     "en": "Please don't ___ the class.",
+     "answer": "disrupt",
+     "uk": "Будь ласка, не зривай уроку."
+    },
+    {
+     "en": "The storm ___ our plans.",
+     "answer": "disrupted",
+     "uk": "Буря зірвала наші плани."
+    }
+   ]
+  },
+  {
+   "english": "dissent",
+   "sentences": [
+    {
+     "en": "There was no ___ in the group.",
+     "answer": "dissent",
+     "uk": "У групі не було незгоди."
+    },
+    {
+     "en": "Two judges ___.",
+     "answer": "dissented",
+     "uk": "Двоє суддів не погодилися."
+    },
+    {
+     "en": "The regime does not allow ___.",
+     "answer": "dissent",
+     "uk": "Режим не терпить інакомислення."
+    }
+   ]
+  },
+  {
+   "english": "dissipate",
+   "sentences": [
+    {
+     "en": "The smoke slowly ___.",
+     "answer": "dissipated",
+     "uk": "Дим поволі розсіявся."
+    },
+    {
+     "en": "His anger began to ___.",
+     "answer": "dissipate",
+     "uk": "Його гнів почав ущухати."
+    },
+    {
+     "en": "The heat ___ quickly.",
+     "answer": "dissipates",
+     "uk": "Тепло швидко розсіюється."
+    }
+   ]
+  },
+  {
+   "english": "dissolve",
+   "sentences": [
+    {
+     "en": "Sugar ___ in water.",
+     "answer": "dissolves",
+     "uk": "Цукор розчиняється у воді."
+    },
+    {
+     "en": "___ the tablet in a glass of water.",
+     "answer": "Dissolve",
+     "uk": "Розчини таблетку в склянці води."
+    },
+    {
+     "en": "Parliament was ___.",
+     "answer": "dissolved",
+     "uk": "Парламент розпустили."
+    }
+   ]
+  },
+  {
+   "english": "distant",
+   "sentences": [
+    {
+     "en": "We saw ___ mountains.",
+     "answer": "distant",
+     "uk": "Ми бачили далекі гори."
+    },
+    {
+     "en": "He is a ___ relative.",
+     "answer": "distant",
+     "uk": "Він далекий родич."
+    },
+    {
+     "en": "She seemed ___ and cold.",
+     "answer": "distant",
+     "uk": "Вона здавалася відстороненою й холодною."
+    }
+   ]
+  },
+  {
+   "english": "distinct",
+   "sentences": [
+    {
+     "en": "There is a ___ smell of gas.",
+     "answer": "distinct",
+     "uk": "Чітко відчувається запах газу."
+    },
+    {
+     "en": "The two languages are quite ___.",
+     "answer": "distinct",
+     "uk": "Ці дві мови досить відмінні."
+    },
+    {
+     "en": "She has a ___ accent.",
+     "answer": "distinct",
+     "uk": "У неї виразний акцент."
+    }
+   ]
+  }
+ ]
+}

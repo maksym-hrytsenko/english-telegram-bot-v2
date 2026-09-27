@@ -1,12 +1,10 @@
-from datetime import date
-
 from core.common import clock
 from core.vocab import srs
-from core.vocab.models import STAGE_FLASHCARDS, Session, Word
+from core.vocab.models import STAGE_FLASHCARDS, Session, Word, WordPack
 from core.vocab.repository import VocabRepository
 
 NEW_WORDS_PER_DAY = 10
-REVIEW_WORDS_PER_DAY = 10
+LEARNED_WORDS_PER_DAY = 10
 
 # Per-user transient state for the exercise flow currently in progress
 # (generated MC options, sentence groups, collected results, ...). Coarse:
@@ -22,28 +20,16 @@ def clear_runtime(user_id: int) -> None:
     _runtime.pop(user_id, None)
 
 
-def build_session_word_pools(repo: VocabRepository, user_id: int, today: date) -> tuple[list[Word], list[Word]]:
-    """(new_words, review_words) per SPEC.md section 6's 3-tier rule:
-    1) due words (lowest ease_factor first), 2) nearest upcoming due_date if
-    short, 3) new words as a last-resort filler on days without history yet.
-    """
-    review_pool = repo.get_due_words(user_id, today, limit=REVIEW_WORDS_PER_DAY)
-
-    if len(review_pool) < REVIEW_WORDS_PER_DAY:
-        exclude_ids = {w.id for w in review_pool}
-        review_pool += repo.get_upcoming_words(
-            user_id, exclude_ids, limit=REVIEW_WORDS_PER_DAY - len(review_pool)
-        )
-
-    borrowed_new_ids: set[int] = set()
-    if len(review_pool) < REVIEW_WORDS_PER_DAY:
-        exclude_ids = {w.id for w in review_pool}
-        filler = repo.get_new_words(user_id, exclude_ids, limit=REVIEW_WORDS_PER_DAY - len(review_pool))
-        review_pool += filler
-        borrowed_new_ids = {w.id for w in filler}
-
-    new_pool = repo.get_new_words(user_id, borrowed_new_ids, limit=NEW_WORDS_PER_DAY)
-    return new_pool, review_pool
+def build_daily_pack(repo: VocabRepository, user_id: int) -> tuple[list[Word], list[Word]]:
+    """(new_words, learned_words) for "words of the day": the first
+    NEW_WORDS_PER_DAY words the user hasn't marked learned (lowest id first,
+    so unmarked ones are not swapped out for fresh ones) plus up to
+    LEARNED_WORDS_PER_DAY random words from those already marked learned.
+    Right after a fresh import the learned pool is empty, so the pack is
+    just the new words until the user starts marking some."""
+    new_pool = repo.get_unlearned_words(user_id, limit=NEW_WORDS_PER_DAY)
+    learned_pool = repo.get_random_learned_words(user_id, limit=LEARNED_WORDS_PER_DAY)
+    return new_pool, learned_pool
 
 
 def get_or_create_today_session(repo: VocabRepository, user_id: int) -> Session:
@@ -51,14 +37,29 @@ def get_or_create_today_session(repo: VocabRepository, user_id: int) -> Session:
     existing = repo.get_session_by_date(user_id, today)
     if existing:
         return existing
-    new_words, review_words = build_session_word_pools(repo, user_id, today)
+    new_words, learned_words = build_daily_pack(repo, user_id)
     return repo.create_session(
         user_id=user_id,
         d=today,
         new_word_ids=[w.id for w in new_words],
-        review_word_ids=[w.id for w in review_words],
+        review_word_ids=[w.id for w in learned_words],  # column name predates the pack redesign
         stage=STAGE_FLASHCARDS,
     )
+
+
+def get_or_create_active_pack(repo: VocabRepository, user_id: int) -> WordPack:
+    """The user's current pack for the 4 study modes (SPEC.md 6.1) - not
+    date-keyed like get_or_create_today_session above (that one stays as-is,
+    used only by the deprecated "full cycle" mode). Returns the existing
+    active pack if there is one, regardless of when it was created; only
+    creates a new one when none is active (first ever use, or right after
+    the previous pack was explicitly completed via "✅ Пакет вивчено")."""
+    existing = repo.get_active_pack(user_id)
+    if existing:
+        return existing
+    new_words, learned_words = build_daily_pack(repo, user_id)
+    word_ids = [w.id for w in new_words] + [w.id for w in learned_words]
+    return repo.create_pack(user_id, word_ids)
 
 
 def finalize_session(repo: VocabRepository, session: Session, word_results: dict[int, dict]) -> None:

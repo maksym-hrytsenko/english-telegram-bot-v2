@@ -1,0 +1,6531 @@
+{
+ "mode": "definition",
+ "tasks": [
+  {
+   "id": "f001",
+   "definition": "someone who visits a place on holiday for pleasure and interest",
+   "options": [
+    "tourist",
+    "passenger",
+    "commuter",
+    "guest"
+   ],
+   "answer": "tourist",
+   "uk": "турист",
+   "example": "The old town is always full of tourists in summer."
+  },
+  {
+   "id": "f002",
+   "definition": "to keep delaying something you should do, because you don't want to do it",
+   "options": [
+    "procrastinate",
+    "hesitate",
+    "postpone",
+    "refuse"
+   ],
+   "answer": "procrastinate",
+   "uk": "зволікати, відкладати на потім",
+   "example": "Stop procrastinating and start writing your essay."
+  },
+  {
+   "id": "f003",
+   "definition": "feeling nervous or worried about something that might happen",
+   "options": [
+    "anxious",
+    "jealous",
+    "ashamed",
+    "curious"
+   ],
+   "answer": "anxious",
+   "uk": "стривожений, неспокійний",
+   "example": "She was anxious about her exam results."
+  },
+  {
+   "id": "f004",
+   "definition": "able to be trusted to do what you expect or have promised",
+   "options": [
+    "reliable",
+    "flexible",
+    "generous",
+    "polite"
+   ],
+   "answer": "reliable",
+   "uk": "надійний",
+   "example": "He's a reliable friend — he always keeps his word."
+  },
+  {
+   "id": "f005",
+   "definition": "a period of a thousand years",
+   "options": [
+    "millennium",
+    "century",
+    "decade",
+    "generation"
+   ],
+   "answer": "millennium",
+   "uk": "тисячоліття",
+   "example": "The city was founded more than a millennium ago."
+  },
+  {
+   "id": "f006",
+   "definition": "to make something smaller in size, amount or degree",
+   "options": [
+    "reduce",
+    "remove",
+    "replace",
+    "refuse"
+   ],
+   "answer": "reduce",
+   "uk": "зменшувати, скорочувати",
+   "example": "We need to reduce our spending."
+  },
+  {
+   "id": "f007",
+   "definition": "the money you pay regularly to live in a flat or house that belongs to someone else",
+   "options": [
+    "rent",
+    "fee",
+    "fare",
+    "tax"
+   ],
+   "answer": "rent",
+   "uk": "орендна плата",
+   "example": "The rent here is very high."
+  },
+  {
+   "id": "f008",
+   "definition": "the money you pay for a journey by bus, train or taxi",
+   "options": [
+    "fare",
+    "fee",
+    "fine",
+    "tip"
+   ],
+   "answer": "fare",
+   "uk": "плата за проїзд",
+   "example": "Bus fares went up again this year."
+  },
+  {
+   "id": "f009",
+   "definition": "money you must pay as a punishment for breaking a rule or law",
+   "options": [
+    "fine",
+    "fee",
+    "bill",
+    "debt"
+   ],
+   "answer": "fine",
+   "uk": "штраф",
+   "example": "He got a fine for parking in the wrong place."
+  },
+  {
+   "id": "f010",
+   "definition": "to tell someone that you are sorry for something you have done",
+   "options": [
+    "apologise",
+    "complain",
+    "admit",
+    "regret"
+   ],
+   "answer": "apologise",
+   "uk": "вибачатися",
+   "example": "You should apologise to her."
+  },
+  {
+   "id": "f011",
+   "definition": "extremely tired",
+   "options": [
+    "exhausted",
+    "bored",
+    "confused",
+    "relaxed"
+   ],
+   "answer": "exhausted",
+   "uk": "виснажений",
+   "example": "I was exhausted after the long journey."
+  },
+  {
+   "id": "f012",
+   "definition": "to find the answer to a problem or a puzzle",
+   "options": [
+    "solve",
+    "prove",
+    "explain",
+    "discover"
+   ],
+   "answer": "solve",
+   "uk": "розв'язувати, вирішувати",
+   "example": "The police are still trying to solve the crime."
+  },
+  {
+   "id": "f013",
+   "definition": "a person who buys things from a shop",
+   "options": [
+    "customer",
+    "supplier",
+    "owner",
+    "manager"
+   ],
+   "answer": "customer",
+   "uk": "покупець, клієнт",
+   "example": "The shop was full of customers."
+  },
+  {
+   "id": "f014",
+   "definition": "happening very often",
+   "options": [
+    "frequent",
+    "occasional",
+    "recent",
+    "rare"
+   ],
+   "answer": "frequent",
+   "uk": "частий",
+   "example": "He is a frequent visitor to our house."
+  },
+  {
+   "id": "f015",
+   "definition": "to decide that something that was planned will not happen",
+   "options": [
+    "cancel",
+    "delay",
+    "refuse",
+    "reject"
+   ],
+   "answer": "cancel",
+   "uk": "скасовувати",
+   "example": "They had to cancel the concert because of the rain."
+  },
+  {
+   "id": "f016",
+   "definition": "an unhappy feeling of wanting to have what someone else has",
+   "options": [
+    "envy",
+    "anger",
+    "pride",
+    "guilt"
+   ],
+   "answer": "envy",
+   "uk": "заздрість",
+   "example": "She looked at his new car with envy."
+  },
+  {
+   "id": "f017",
+   "definition": "to take care of someone or something",
+   "options": [
+    "look after",
+    "look for",
+    "look up",
+    "look into"
+   ],
+   "answer": "look after",
+   "uk": "доглядати, піклуватися",
+   "example": "Can you look after my cat while I'm away?"
+  },
+  {
+   "id": "f018",
+   "definition": "to continue doing something, especially after a pause",
+   "options": [
+    "carry on",
+    "give up",
+    "put off",
+    "take off"
+   ],
+   "answer": "carry on",
+   "uk": "продовжувати",
+   "example": "Sorry for interrupting — please carry on."
+  },
+  {
+   "id": "f019",
+   "definition": "to stop trying to do something because it is too difficult",
+   "options": [
+    "give up",
+    "take up",
+    "put up",
+    "set up"
+   ],
+   "answer": "give up",
+   "uk": "здаватися, кидати",
+   "example": "Don't give up — you're almost there!"
+  },
+  {
+   "id": "f020",
+   "definition": "very surprising and difficult to believe",
+   "options": [
+    "incredible",
+    "obvious",
+    "reasonable",
+    "ordinary"
+   ],
+   "answer": "incredible",
+   "uk": "неймовірний",
+   "example": "The view from the top was incredible."
+  },
+  {
+   "id": "f021",
+   "definition": "the feeling of being sure that you can do things well",
+   "options": [
+    "confidence",
+    "patience",
+    "courage",
+    "ambition"
+   ],
+   "answer": "confidence",
+   "uk": "впевненість (у собі)",
+   "example": "Speaking English every day gave her more confidence."
+  },
+  {
+   "id": "f022",
+   "definition": "the ability to wait for a long time or accept problems without getting angry",
+   "options": [
+    "patience",
+    "confidence",
+    "kindness",
+    "silence"
+   ],
+   "answer": "patience",
+   "uk": "терпіння",
+   "example": "Teaching small children requires a lot of patience."
+  },
+  {
+   "id": "f023",
+   "definition": "to arrange to have a seat, room or ticket at a particular time in the future",
+   "options": [
+    "book",
+    "order",
+    "rent",
+    "buy"
+   ],
+   "answer": "book",
+   "uk": "бронювати",
+   "example": "I've booked a table for two at eight o'clock."
+  },
+  {
+   "id": "f024",
+   "definition": "not interested in something and not caring about it",
+   "options": [
+    "indifferent",
+    "different",
+    "independent",
+    "impatient"
+   ],
+   "answer": "indifferent",
+   "uk": "байдужий",
+   "example": "He seemed completely indifferent to the news."
+  },
+  {
+   "id": "f025",
+   "definition": "a place where two roads meet and cross each other",
+   "options": [
+    "crossroads",
+    "roundabout",
+    "pavement",
+    "highway"
+   ],
+   "answer": "crossroads",
+   "uk": "перехрестя",
+   "example": "Turn left at the next crossroads."
+  },
+  {
+   "id": "f026",
+   "definition": "a formal meeting where someone is asked questions to see if they are suitable for a job",
+   "options": [
+    "interview",
+    "survey",
+    "exam",
+    "conference"
+   ],
+   "answer": "interview",
+   "uk": "співбесіда",
+   "example": "I have a job interview on Monday."
+  },
+  {
+   "id": "f027",
+   "definition": "to say that something will happen in the future",
+   "options": [
+    "predict",
+    "promise",
+    "pretend",
+    "prevent"
+   ],
+   "answer": "predict",
+   "uk": "передбачати, прогнозувати",
+   "example": "Nobody can predict what will happen next year."
+  },
+  {
+   "id": "f028",
+   "definition": "an area on the edge of a city where people live",
+   "options": [
+    "suburb",
+    "village",
+    "downtown",
+    "square"
+   ],
+   "answer": "suburb",
+   "uk": "передмістя",
+   "example": "They live in a quiet suburb of Kyiv."
+  },
+  {
+   "id": "f029",
+   "definition": "to understand or become aware of something that you did not notice before",
+   "options": [
+    "realise",
+    "recognise",
+    "remember",
+    "notice"
+   ],
+   "answer": "realise",
+   "uk": "усвідомлювати, розуміти",
+   "example": "I suddenly realised I had left my keys at home."
+  },
+  {
+   "id": "f030",
+   "definition": "someone who does work without being paid because they want to help",
+   "options": [
+    "volunteer",
+    "employee",
+    "colleague",
+    "assistant"
+   ],
+   "answer": "volunteer",
+   "uk": "волонтер",
+   "example": "Many volunteers helped to clean the park."
+  },
+  {
+   "id": "f031",
+   "definition": "a person whose job is to manage a company or a department",
+   "options": [
+    "manager",
+    "employee",
+    "customer",
+    "colleague"
+   ],
+   "answer": "manager",
+   "uk": "керівник, менеджер",
+   "example": "I asked my manager for a day off."
+  },
+  {
+   "id": "f032",
+   "definition": "a person who works with you in the same company",
+   "options": [
+    "colleague",
+    "competitor",
+    "client",
+    "stranger"
+   ],
+   "answer": "colleague",
+   "uk": "колега",
+   "example": "My colleagues threw me a birthday party."
+  },
+  {
+   "id": "f033",
+   "definition": "a person or company that pays someone to work for them",
+   "options": [
+    "employer",
+    "employee",
+    "applicant",
+    "trainee"
+   ],
+   "answer": "employer",
+   "uk": "роботодавець",
+   "example": "Her employer offered her a better contract."
+  },
+  {
+   "id": "f034",
+   "definition": "a person who has formally asked for a job or a place at a university",
+   "options": [
+    "applicant",
+    "graduate",
+    "retiree",
+    "trainee"
+   ],
+   "answer": "applicant",
+   "uk": "заявник, кандидат",
+   "example": "There were over a hundred applicants for the job."
+  },
+  {
+   "id": "f035",
+   "definition": "the money you receive every month for your job",
+   "options": [
+    "salary",
+    "pension",
+    "loan",
+    "budget"
+   ],
+   "answer": "salary",
+   "uk": "зарплата",
+   "example": "Nurses deserve a higher salary."
+  },
+  {
+   "id": "f036",
+   "definition": "money that old people receive regularly after they stop working",
+   "options": [
+    "pension",
+    "salary",
+    "refund",
+    "profit"
+   ],
+   "answer": "pension",
+   "uk": "пенсія",
+   "example": "My grandparents live on a small pension."
+  },
+  {
+   "id": "f037",
+   "definition": "the money a business makes after all its costs are paid",
+   "options": [
+    "profit",
+    "income",
+    "budget",
+    "price"
+   ],
+   "answer": "profit",
+   "uk": "прибуток",
+   "example": "The company made a huge profit last year."
+  },
+  {
+   "id": "f038",
+   "definition": "the amount of money you have available to spend on something",
+   "options": [
+    "budget",
+    "profit",
+    "debt",
+    "wage"
+   ],
+   "answer": "budget",
+   "uk": "бюджет",
+   "example": "We're travelling on a tight budget."
+  },
+  {
+   "id": "f039",
+   "definition": "to leave your job because you want to, usually by telling your employer formally",
+   "options": [
+    "resign",
+    "retire",
+    "dismiss",
+    "hire"
+   ],
+   "answer": "resign",
+   "uk": "звільнитися (за власним бажанням)",
+   "example": "She resigned after ten years at the bank."
+  },
+  {
+   "id": "f040",
+   "definition": "to stop working because you have reached a certain age",
+   "options": [
+    "retire",
+    "resign",
+    "quit",
+    "relax"
+   ],
+   "answer": "retire",
+   "uk": "вийти на пенсію",
+   "example": "My father plans to retire next year."
+  },
+  {
+   "id": "f041",
+   "definition": "to employ someone to work for you",
+   "options": [
+    "hire",
+    "fire",
+    "lend",
+    "train"
+   ],
+   "answer": "hire",
+   "uk": "наймати",
+   "example": "We need to hire two more designers."
+  },
+  {
+   "id": "f042",
+   "definition": "the last date or time by which something must be finished",
+   "options": [
+    "deadline",
+    "timetable",
+    "schedule",
+    "delay"
+   ],
+   "answer": "deadline",
+   "uk": "дедлайн, крайній термін",
+   "example": "The deadline for the report is Friday."
+  },
+  {
+   "id": "f043",
+   "definition": "a list of planned activities and the times they will happen",
+   "options": [
+    "schedule",
+    "deadline",
+    "agenda",
+    "register"
+   ],
+   "answer": "schedule",
+   "uk": "розклад, графік",
+   "example": "I have a very busy schedule this week."
+  },
+  {
+   "id": "f044",
+   "definition": "a list of things to be discussed at a meeting",
+   "options": [
+    "agenda",
+    "minutes",
+    "schedule",
+    "summary"
+   ],
+   "answer": "agenda",
+   "uk": "порядок денний",
+   "example": "What's the first item on the agenda?"
+  },
+  {
+   "id": "f045",
+   "definition": "the time when someone becomes a higher-level employee with more responsibility",
+   "options": [
+    "promotion",
+    "position",
+    "reduction",
+    "permission"
+   ],
+   "answer": "promotion",
+   "uk": "підвищення (на посаді)",
+   "example": "She got a promotion after only a year."
+  },
+  {
+   "id": "f046",
+   "definition": "a period of time when a student or young person works in a company to gain experience",
+   "options": [
+    "internship",
+    "scholarship",
+    "membership",
+    "citizenship"
+   ],
+   "answer": "internship",
+   "uk": "стажування",
+   "example": "He did an internship at a law firm."
+  },
+  {
+   "id": "f047",
+   "definition": "money given to a student to help pay for their studies",
+   "options": [
+    "scholarship",
+    "internship",
+    "salary",
+    "mortgage"
+   ],
+   "answer": "scholarship",
+   "uk": "стипендія",
+   "example": "She won a scholarship to study in Canada."
+  },
+  {
+   "id": "f048",
+   "definition": "to deal with a difficult situation successfully",
+   "options": [
+    "cope",
+    "hope",
+    "copy",
+    "cover"
+   ],
+   "answer": "cope",
+   "uk": "впоратися",
+   "example": "How do you cope with so much stress?"
+  },
+  {
+   "id": "f049",
+   "definition": "feeling pleased and satisfied because you or someone close to you has done something good",
+   "options": [
+    "proud",
+    "jealous",
+    "guilty",
+    "ashamed"
+   ],
+   "answer": "proud",
+   "uk": "гордий",
+   "example": "Your parents must be very proud of you."
+  },
+  {
+   "id": "f050",
+   "definition": "feeling bad because you have done something wrong",
+   "options": [
+    "guilty",
+    "proud",
+    "grateful",
+    "confident"
+   ],
+   "answer": "guilty",
+   "uk": "винний (почуття провини)",
+   "example": "I feel guilty about not calling her."
+  },
+  {
+   "id": "f051",
+   "definition": "feeling embarrassed and sorry because of something you did",
+   "options": [
+    "ashamed",
+    "amazed",
+    "annoyed",
+    "amused"
+   ],
+   "answer": "ashamed",
+   "uk": "присоромлений",
+   "example": "He was ashamed of his behaviour at the party."
+  },
+  {
+   "id": "f052",
+   "definition": "feeling slightly angry",
+   "options": [
+    "annoyed",
+    "amused",
+    "anxious",
+    "ashamed"
+   ],
+   "answer": "annoyed",
+   "uk": "роздратований",
+   "example": "I was annoyed that nobody had told me."
+  },
+  {
+   "id": "f053",
+   "definition": "thinking that something is funny",
+   "options": [
+    "amused",
+    "amazed",
+    "annoyed",
+    "confused"
+   ],
+   "answer": "amused",
+   "uk": "який потішився, розвеселений",
+   "example": "The children were amused by the clown."
+  },
+  {
+   "id": "f054",
+   "definition": "unable to think clearly or understand something",
+   "options": [
+    "confused",
+    "confident",
+    "curious",
+    "content"
+   ],
+   "answer": "confused",
+   "uk": "збентежений, розгублений",
+   "example": "I'm confused — which bus should I take?"
+  },
+  {
+   "id": "f055",
+   "definition": "feeling uncomfortable or shy in front of other people because of something silly you did",
+   "options": [
+    "embarrassed",
+    "excited",
+    "exhausted",
+    "encouraged"
+   ],
+   "answer": "embarrassed",
+   "uk": "присоромлений, ніяковий",
+   "example": "I was so embarrassed when I fell on stage."
+  },
+  {
+   "id": "f056",
+   "definition": "happy and satisfied with what you have",
+   "options": [
+    "content",
+    "concerned",
+    "confused",
+    "curious"
+   ],
+   "answer": "content",
+   "uk": "задоволений (життям)",
+   "example": "She seems content with her quiet life."
+  },
+  {
+   "id": "f057",
+   "definition": "worried about something important",
+   "options": [
+    "concerned",
+    "concentrated",
+    "convinced",
+    "conscious"
+   ],
+   "answer": "concerned",
+   "uk": "стурбований",
+   "example": "Doctors are concerned about the rise in cases."
+  },
+  {
+   "id": "f058",
+   "definition": "completely certain that something is true",
+   "options": [
+    "convinced",
+    "confused",
+    "concerned",
+    "conscious"
+   ],
+   "answer": "convinced",
+   "uk": "переконаний",
+   "example": "I'm convinced that he's lying."
+  },
+  {
+   "id": "f059",
+   "definition": "unhappy because something was not as good as you hoped",
+   "options": [
+    "disappointed",
+    "disapproved",
+    "disgusting",
+    "disturbed"
+   ],
+   "answer": "disappointed",
+   "uk": "розчарований",
+   "example": "We were disappointed with the hotel."
+  },
+  {
+   "id": "f060",
+   "definition": "very unpleasant, making you feel sick",
+   "options": [
+    "disgusting",
+    "disappointing",
+    "distracting",
+    "disturbing"
+   ],
+   "answer": "disgusting",
+   "uk": "огидний",
+   "example": "The food at that café was disgusting."
+  },
+  {
+   "id": "f061",
+   "definition": "feeling sad and alone because you have no friends or people to talk to",
+   "options": [
+    "lonely",
+    "lovely",
+    "lively",
+    "lowly"
+   ],
+   "answer": "lonely",
+   "uk": "самотній",
+   "example": "He felt lonely after moving to a new city."
+  },
+  {
+   "id": "f062",
+   "definition": "full of energy and interest",
+   "options": [
+    "lively",
+    "lonely",
+    "lovely",
+    "likely"
+   ],
+   "answer": "lively",
+   "uk": "жвавий",
+   "example": "It was a lively discussion."
+  },
+  {
+   "id": "f063",
+   "definition": "feeling calm and not worried",
+   "options": [
+    "relaxed",
+    "relieved",
+    "related",
+    "reluctant"
+   ],
+   "answer": "relaxed",
+   "uk": "розслаблений",
+   "example": "You look very relaxed after your holiday."
+  },
+  {
+   "id": "f064",
+   "definition": "happy because something unpleasant has stopped or did not happen",
+   "options": [
+    "relieved",
+    "relaxed",
+    "released",
+    "reliable"
+   ],
+   "answer": "relieved",
+   "uk": "той, кому полегшало",
+   "example": "I was relieved to hear that everyone was safe."
+  },
+  {
+   "id": "f065",
+   "definition": "sad because you wish you had not done something",
+   "options": [
+    "regretful",
+    "resentful",
+    "respectful",
+    "restful"
+   ],
+   "answer": "regretful",
+   "uk": "сповнений жалю",
+   "example": "He was regretful about the way he had treated her."
+  },
+  {
+   "id": "f066",
+   "definition": "to feel sorry about something you did or did not do",
+   "options": [
+    "regret",
+    "remind",
+    "refuse",
+    "resent"
+   ],
+   "answer": "regret",
+   "uk": "шкодувати",
+   "example": "I regret not travelling more when I was young."
+  },
+  {
+   "id": "f067",
+   "definition": "to make someone remember something",
+   "options": [
+    "remind",
+    "remember",
+    "remain",
+    "remark"
+   ],
+   "answer": "remind",
+   "uk": "нагадувати",
+   "example": "Remind me to buy some milk."
+  },
+  {
+   "id": "f068",
+   "definition": "to stay in the same place or condition",
+   "options": [
+    "remain",
+    "remind",
+    "remove",
+    "retain"
+   ],
+   "answer": "remain",
+   "uk": "залишатися",
+   "example": "Please remain seated until the plane stops."
+  },
+  {
+   "id": "f069",
+   "definition": "a strong feeling of being angry about something unfair",
+   "options": [
+    "outrage",
+    "outcome",
+    "outline",
+    "outlook"
+   ],
+   "answer": "outrage",
+   "uk": "обурення",
+   "example": "The new tax caused public outrage."
+  },
+  {
+   "id": "f070",
+   "definition": "the place you are travelling to",
+   "options": [
+    "destination",
+    "departure",
+    "direction",
+    "distance"
+   ],
+   "answer": "destination",
+   "uk": "пункт призначення",
+   "example": "We reached our destination after six hours."
+  },
+  {
+   "id": "f071",
+   "definition": "the act of leaving a place, especially at the start of a journey",
+   "options": [
+    "departure",
+    "arrival",
+    "destination",
+    "delay"
+   ],
+   "answer": "departure",
+   "uk": "відправлення, виліт",
+   "example": "Please arrive two hours before departure."
+  },
+  {
+   "id": "f072",
+   "definition": "a short journey, usually for pleasure",
+   "options": [
+    "trip",
+    "travel",
+    "voyage",
+    "commute"
+   ],
+   "answer": "trip",
+   "uk": "поїздка",
+   "example": "We went on a day trip to the mountains."
+  },
+  {
+   "id": "f073",
+   "definition": "a long journey by ship",
+   "options": [
+    "voyage",
+    "trip",
+    "tour",
+    "commute"
+   ],
+   "answer": "voyage",
+   "uk": "морська подорож",
+   "example": "The voyage across the Atlantic took weeks."
+  },
+  {
+   "id": "f074",
+   "definition": "the journey you make regularly between your home and your work",
+   "options": [
+    "commute",
+    "voyage",
+    "excursion",
+    "route"
+   ],
+   "answer": "commute",
+   "uk": "дорога на роботу й назад",
+   "example": "My daily commute takes an hour."
+  },
+  {
+   "id": "f075",
+   "definition": "the bags and cases you take with you when you travel",
+   "options": [
+    "luggage",
+    "package",
+    "parcel",
+    "equipment"
+   ],
+   "answer": "luggage",
+   "uk": "багаж",
+   "example": "How much luggage are you taking?"
+  },
+  {
+   "id": "f076",
+   "definition": "a small piece of paper or card that you must show to get on a plane",
+   "options": [
+    "boarding pass",
+    "passport",
+    "visa",
+    "receipt"
+   ],
+   "answer": "boarding pass",
+   "uk": "посадковий талон",
+   "example": "Have your boarding pass ready at the gate."
+  },
+  {
+   "id": "f077",
+   "definition": "an official stamp or document in your passport that allows you to enter a particular country",
+   "options": [
+    "visa",
+    "receipt",
+    "licence",
+    "ticket"
+   ],
+   "answer": "visa",
+   "uk": "віза",
+   "example": "Do Ukrainians need a visa to visit Japan?"
+  },
+  {
+   "id": "f078",
+   "definition": "a place where you can stay for the night, like a hotel or hostel",
+   "options": [
+    "accommodation",
+    "destination",
+    "facility",
+    "occupation"
+   ],
+   "answer": "accommodation",
+   "uk": "житло, проживання",
+   "example": "The price includes flights and accommodation."
+  },
+  {
+   "id": "f079",
+   "definition": "a person who helps tourists and shows them interesting places",
+   "options": [
+    "guide",
+    "guard",
+    "guest",
+    "host"
+   ],
+   "answer": "guide",
+   "uk": "гід, екскурсовод",
+   "example": "Our guide told us about the history of the castle."
+  },
+  {
+   "id": "f080",
+   "definition": "a person who invites guests and takes care of them",
+   "options": [
+    "host",
+    "guest",
+    "guide",
+    "hostage"
+   ],
+   "answer": "host",
+   "uk": "господар (для гостей)",
+   "example": "Our hosts cooked a wonderful dinner."
+  },
+  {
+   "id": "f081",
+   "definition": "the people who work on a ship or plane",
+   "options": [
+    "crew",
+    "crowd",
+    "clue",
+    "cast"
+   ],
+   "answer": "crew",
+   "uk": "екіпаж",
+   "example": "The crew welcomed us on board."
+  },
+  {
+   "id": "f082",
+   "definition": "a large number of people together in one place",
+   "options": [
+    "crowd",
+    "crew",
+    "queue",
+    "cloud"
+   ],
+   "answer": "crowd",
+   "uk": "натовп",
+   "example": "A huge crowd gathered in the square."
+  },
+  {
+   "id": "f083",
+   "definition": "a line of people waiting for something",
+   "options": [
+    "queue",
+    "crowd",
+    "range",
+    "query"
+   ],
+   "answer": "queue",
+   "uk": "черга",
+   "example": "There was a long queue at the ticket office."
+  },
+  {
+   "id": "f084",
+   "definition": "the money you get back when you return something you bought",
+   "options": [
+    "refund",
+    "reward",
+    "receipt",
+    "discount"
+   ],
+   "answer": "refund",
+   "uk": "повернення грошей",
+   "example": "Can I get a refund for this ticket?"
+  },
+  {
+   "id": "f085",
+   "definition": "a piece of paper that proves you have paid for something",
+   "options": [
+    "receipt",
+    "recipe",
+    "refund",
+    "record"
+   ],
+   "answer": "receipt",
+   "uk": "чек, квитанція",
+   "example": "Keep the receipt in case you need to return it."
+  },
+  {
+   "id": "f086",
+   "definition": "a set of instructions for cooking a dish",
+   "options": [
+    "recipe",
+    "receipt",
+    "menu",
+    "ingredient"
+   ],
+   "answer": "recipe",
+   "uk": "рецепт (страви)",
+   "example": "Can you give me the recipe for this cake?"
+  },
+  {
+   "id": "f087",
+   "definition": "one of the foods used to make a dish",
+   "options": [
+    "ingredient",
+    "recipe",
+    "portion",
+    "flavour"
+   ],
+   "answer": "ingredient",
+   "uk": "інгредієнт",
+   "example": "Mix all the ingredients in a large bowl."
+  },
+  {
+   "id": "f088",
+   "definition": "the particular taste of food or drink",
+   "options": [
+    "flavour",
+    "smell",
+    "texture",
+    "ingredient"
+   ],
+   "answer": "flavour",
+   "uk": "смак",
+   "example": "Which ice cream flavour do you like best?"
+  },
+  {
+   "id": "f089",
+   "definition": "the amount of food served to one person",
+   "options": [
+    "portion",
+    "proportion",
+    "piece",
+    "potion"
+   ],
+   "answer": "portion",
+   "uk": "порція",
+   "example": "The portions in this restaurant are huge."
+  },
+  {
+   "id": "f090",
+   "definition": "a sign of an illness, such as a high temperature or a cough",
+   "options": [
+    "symptom",
+    "syndrome",
+    "treatment",
+    "diagnosis"
+   ],
+   "answer": "symptom",
+   "uk": "симптом",
+   "example": "Fever is a common symptom of flu."
+  },
+  {
+   "id": "f091",
+   "definition": "medical care given to a patient for an illness or injury",
+   "options": [
+    "treatment",
+    "symptom",
+    "surgery",
+    "prescription"
+   ],
+   "answer": "treatment",
+   "uk": "лікування",
+   "example": "The treatment lasted three months."
+  },
+  {
+   "id": "f092",
+   "definition": "a written order from a doctor for medicine",
+   "options": [
+    "prescription",
+    "description",
+    "subscription",
+    "receipt"
+   ],
+   "answer": "prescription",
+   "uk": "рецепт (на ліки)",
+   "example": "You can't buy this medicine without a prescription."
+  },
+  {
+   "id": "f093",
+   "definition": "a medical operation in which doctors cut the body",
+   "options": [
+    "surgery",
+    "treatment",
+    "therapy",
+    "injection"
+   ],
+   "answer": "surgery",
+   "uk": "хірургічна операція",
+   "example": "He needed surgery on his knee."
+  },
+  {
+   "id": "f094",
+   "definition": "physical harm or damage to someone's body",
+   "options": [
+    "injury",
+    "illness",
+    "insult",
+    "infection"
+   ],
+   "answer": "injury",
+   "uk": "травма",
+   "example": "She missed the match because of a knee injury."
+  },
+  {
+   "id": "f095",
+   "definition": "a disease caused by bacteria or a virus entering the body",
+   "options": [
+    "infection",
+    "injection",
+    "inflection",
+    "injury"
+   ],
+   "answer": "infection",
+   "uk": "інфекція",
+   "example": "The cut became red because of an infection."
+  },
+  {
+   "id": "f096",
+   "definition": "the act of putting medicine into the body with a needle",
+   "options": [
+    "injection",
+    "infection",
+    "inspection",
+    "instruction"
+   ],
+   "answer": "injection",
+   "uk": "укол, ін'єкція",
+   "example": "The nurse gave me an injection."
+  },
+  {
+   "id": "f097",
+   "definition": "a condition in which you cannot sleep",
+   "options": [
+    "insomnia",
+    "amnesia",
+    "allergy",
+    "anxiety"
+   ],
+   "answer": "insomnia",
+   "uk": "безсоння",
+   "example": "Stress can cause insomnia."
+  },
+  {
+   "id": "f098",
+   "definition": "a medical condition that makes you ill when you eat, touch or breathe something",
+   "options": [
+    "allergy",
+    "anxiety",
+    "energy",
+    "strategy"
+   ],
+   "answer": "allergy",
+   "uk": "алергія",
+   "example": "I have an allergy to cats."
+  },
+  {
+   "id": "f099",
+   "definition": "to get better after an illness",
+   "options": [
+    "recover",
+    "discover",
+    "cover",
+    "uncover"
+   ],
+   "answer": "recover",
+   "uk": "одужувати",
+   "example": "It took her weeks to recover from the flu."
+  },
+  {
+   "id": "f100",
+   "definition": "to have pain or illness",
+   "options": [
+    "suffer",
+    "survive",
+    "suggest",
+    "supply"
+   ],
+   "answer": "suffer",
+   "uk": "страждати",
+   "example": "He suffers from back pain."
+  },
+  {
+   "id": "f101",
+   "definition": "to stay alive after a dangerous event",
+   "options": [
+    "survive",
+    "suffer",
+    "revive",
+    "arrive"
+   ],
+   "answer": "survive",
+   "uk": "вижити",
+   "example": "Only two people survived the crash."
+  },
+  {
+   "id": "f102",
+   "definition": "healthy and physically strong, especially because of exercise",
+   "options": [
+    "fit",
+    "fat",
+    "fine",
+    "firm"
+   ],
+   "answer": "fit",
+   "uk": "у хорошій формі",
+   "example": "She keeps fit by swimming every day."
+  },
+  {
+   "id": "f103",
+   "definition": "the food that you usually eat",
+   "options": [
+    "diet",
+    "dessert",
+    "dish",
+    "dose"
+   ],
+   "answer": "diet",
+   "uk": "раціон, дієта",
+   "example": "A healthy diet includes lots of vegetables."
+  },
+  {
+   "id": "f104",
+   "definition": "the amount of a medicine you should take at one time",
+   "options": [
+    "dose",
+    "diet",
+    "dash",
+    "drop"
+   ],
+   "answer": "dose",
+   "uk": "доза",
+   "example": "Don't take more than the recommended dose."
+  },
+  {
+   "id": "f105",
+   "definition": "money that you borrow from a bank and must pay back",
+   "options": [
+    "loan",
+    "loss",
+    "debt",
+    "lease"
+   ],
+   "answer": "loan",
+   "uk": "позика, кредит",
+   "example": "They took out a loan to buy a house."
+  },
+  {
+   "id": "f106",
+   "definition": "money that you owe to someone",
+   "options": [
+    "debt",
+    "loan",
+    "credit",
+    "deposit"
+   ],
+   "answer": "debt",
+   "uk": "борг",
+   "example": "He is trying to pay off his debts."
+  },
+  {
+   "id": "f107",
+   "definition": "money that you pay first when you buy or rent something, with the rest paid later",
+   "options": [
+    "deposit",
+    "discount",
+    "debt",
+    "refund"
+   ],
+   "answer": "deposit",
+   "uk": "завдаток, депозит",
+   "example": "We paid a deposit to book the apartment."
+  },
+  {
+   "id": "f108",
+   "definition": "to put money in a bank or keep it so you can use it later",
+   "options": [
+    "save",
+    "spend",
+    "waste",
+    "earn"
+   ],
+   "answer": "save",
+   "uk": "заощаджувати",
+   "example": "I'm saving for a new laptop."
+  },
+  {
+   "id": "f109",
+   "definition": "to use something badly or use more than necessary",
+   "options": [
+    "waste",
+    "save",
+    "spend",
+    "taste"
+   ],
+   "answer": "waste",
+   "uk": "марнувати",
+   "example": "Don't waste your money on that."
+  },
+  {
+   "id": "f110",
+   "definition": "costing a lot of money",
+   "options": [
+    "expensive",
+    "extensive",
+    "expressive",
+    "excessive"
+   ],
+   "answer": "expensive",
+   "uk": "дорогий",
+   "example": "London is an expensive city."
+  },
+  {
+   "id": "f111",
+   "definition": "worth a lot of money or very useful",
+   "options": [
+    "valuable",
+    "variable",
+    "available",
+    "reliable"
+   ],
+   "answer": "valuable",
+   "uk": "цінний",
+   "example": "She gave me some valuable advice."
+  },
+  {
+   "id": "f112",
+   "definition": "to buy something, especially something expensive",
+   "options": [
+    "purchase",
+    "pursue",
+    "persuade",
+    "perform"
+   ],
+   "answer": "purchase",
+   "uk": "придбати",
+   "example": "You can purchase tickets online."
+  },
+  {
+   "id": "f113",
+   "definition": "a person who buys things or uses services",
+   "options": [
+    "consumer",
+    "producer",
+    "supplier",
+    "provider"
+   ],
+   "answer": "consumer",
+   "uk": "споживач",
+   "example": "Consumers want cheaper products."
+  },
+  {
+   "id": "f114",
+   "definition": "to have enough money to pay for something",
+   "options": [
+    "afford",
+    "offer",
+    "affect",
+    "effort"
+   ],
+   "answer": "afford",
+   "uk": "дозволити собі",
+   "example": "We can't afford a new car this year."
+  },
+  {
+   "id": "f115",
+   "definition": "a small amount of extra money you give to a waiter for good service",
+   "options": [
+    "tip",
+    "tax",
+    "fee",
+    "fine"
+   ],
+   "answer": "tip",
+   "uk": "чайові",
+   "example": "We left a 10% tip."
+  },
+  {
+   "id": "f116",
+   "definition": "a payment for a professional service, such as a lawyer's",
+   "options": [
+    "fee",
+    "fare",
+    "fine",
+    "fund"
+   ],
+   "answer": "fee",
+   "uk": "гонорар, плата",
+   "example": "The lawyer's fees were very high."
+  },
+  {
+   "id": "f117",
+   "definition": "an amount of money collected for a particular purpose",
+   "options": [
+    "fund",
+    "fine",
+    "fee",
+    "fence"
+   ],
+   "answer": "fund",
+   "uk": "фонд",
+   "example": "They set up a fund to help the victims."
+  },
+  {
+   "id": "f118",
+   "definition": "always thinking about yourself and not about other people",
+   "options": [
+    "selfish",
+    "shy",
+    "sensitive",
+    "sensible"
+   ],
+   "answer": "selfish",
+   "uk": "егоїстичний",
+   "example": "It was selfish of him to eat all the cake."
+  },
+  {
+   "id": "f119",
+   "definition": "easily upset by what people say or do",
+   "options": [
+    "sensitive",
+    "sensible",
+    "selfish",
+    "sentimental"
+   ],
+   "answer": "sensitive",
+   "uk": "чутливий, вразливий",
+   "example": "Don't criticise him too much — he's very sensitive."
+  },
+  {
+   "id": "f120",
+   "definition": "able to make good decisions based on reason",
+   "options": [
+    "sensible",
+    "sensitive",
+    "senseless",
+    "sentimental"
+   ],
+   "answer": "sensible",
+   "uk": "розсудливий",
+   "example": "That's a sensible idea."
+  },
+  {
+   "id": "f121",
+   "definition": "not wanting to spend money",
+   "options": [
+    "mean",
+    "kind",
+    "generous",
+    "wealthy"
+   ],
+   "answer": "mean",
+   "uk": "скупий",
+   "example": "He's too mean to buy anyone a drink."
+  },
+  {
+   "id": "f122",
+   "definition": "not willing to change your opinion, even when you are wrong",
+   "options": [
+    "stubborn",
+    "flexible",
+    "humble",
+    "modest"
+   ],
+   "answer": "stubborn",
+   "uk": "упертий",
+   "example": "My brother is as stubborn as a mule."
+  },
+  {
+   "id": "f123",
+   "definition": "not talking about your own abilities or achievements",
+   "options": [
+    "modest",
+    "moody",
+    "mild",
+    "noisy"
+   ],
+   "answer": "modest",
+   "uk": "скромний",
+   "example": "She's very modest about her success."
+  },
+  {
+   "id": "f124",
+   "definition": "changing moods often and quickly, often becoming unhappy or angry",
+   "options": [
+    "moody",
+    "modest",
+    "merry",
+    "muddy"
+   ],
+   "answer": "moody",
+   "uk": "з перепадами настрою",
+   "example": "Teenagers can be moody."
+  },
+  {
+   "id": "f125",
+   "definition": "willing to do dangerous things",
+   "options": [
+    "adventurous",
+    "advantageous",
+    "ambitious",
+    "anxious"
+   ],
+   "answer": "adventurous",
+   "uk": "схильний до пригод",
+   "example": "She's very adventurous — she's been everywhere."
+  },
+  {
+   "id": "f126",
+   "definition": "having a strong wish to be successful",
+   "options": [
+    "ambitious",
+    "anxious",
+    "ambiguous",
+    "adventurous"
+   ],
+   "answer": "ambitious",
+   "uk": "амбітний",
+   "example": "He's an ambitious young lawyer."
+  },
+  {
+   "id": "f127",
+   "definition": "careful to do things correctly and completely",
+   "options": [
+    "thorough",
+    "thoughtless",
+    "through",
+    "tough"
+   ],
+   "answer": "thorough",
+   "uk": "ретельний",
+   "example": "The police made a thorough search of the house."
+  },
+  {
+   "id": "f128",
+   "definition": "able to wait without becoming annoyed",
+   "options": [
+    "patient",
+    "patent",
+    "passive",
+    "pleasant"
+   ],
+   "answer": "patient",
+   "uk": "терплячий",
+   "example": "Be patient — the bus will come soon."
+  },
+  {
+   "id": "f129",
+   "definition": "telling the truth and not stealing or cheating",
+   "options": [
+    "honest",
+    "honoured",
+    "humble",
+    "hostile"
+   ],
+   "answer": "honest",
+   "uk": "чесний",
+   "example": "To be honest, I didn't like the film."
+  },
+  {
+   "id": "f130",
+   "definition": "making you feel happy and friendly; nice",
+   "options": [
+    "pleasant",
+    "peasant",
+    "patient",
+    "present"
+   ],
+   "answer": "pleasant",
+   "uk": "приємний",
+   "example": "We had a pleasant evening by the lake."
+  },
+  {
+   "id": "f131",
+   "definition": "behaving in a way that is not polite",
+   "options": [
+    "rude",
+    "rough",
+    "rare",
+    "ripe"
+   ],
+   "answer": "rude",
+   "uk": "грубий, неввічливий",
+   "example": "It's rude to interrupt people."
+  },
+  {
+   "id": "f132",
+   "definition": "interested in learning about people or things around you",
+   "options": [
+    "curious",
+    "furious",
+    "serious",
+    "cautious"
+   ],
+   "answer": "curious",
+   "uk": "допитливий",
+   "example": "Children are naturally curious."
+  },
+  {
+   "id": "f133",
+   "definition": "feeling or showing no fear",
+   "options": [
+    "fearless",
+    "careless",
+    "helpless",
+    "harmless"
+   ],
+   "answer": "fearless",
+   "uk": "безстрашний",
+   "example": "The fearless firefighter ran into the building."
+  },
+  {
+   "id": "f134",
+   "definition": "not able to do anything to help yourself",
+   "options": [
+    "helpless",
+    "hopeless",
+    "homeless",
+    "harmless"
+   ],
+   "answer": "helpless",
+   "uk": "безпорадний",
+   "example": "I felt helpless watching the storm."
+  },
+  {
+   "id": "f135",
+   "definition": "not likely to cause any harm",
+   "options": [
+    "harmless",
+    "helpless",
+    "careless",
+    "useless"
+   ],
+   "answer": "harmless",
+   "uk": "нешкідливий",
+   "example": "Don't worry, the dog is harmless."
+  },
+  {
+   "id": "f136",
+   "definition": "not paying enough attention to what you are doing",
+   "options": [
+    "careless",
+    "carefree",
+    "careful",
+    "caring"
+   ],
+   "answer": "careless",
+   "uk": "неуважний, недбалий",
+   "example": "It was a careless mistake."
+  },
+  {
+   "id": "f137",
+   "definition": "having no worries or problems",
+   "options": [
+    "carefree",
+    "careless",
+    "careful",
+    "caring"
+   ],
+   "answer": "carefree",
+   "uk": "безтурботний",
+   "example": "We spent a carefree summer at the seaside."
+  },
+  {
+   "id": "f138",
+   "definition": "kind and helpful to others",
+   "options": [
+    "caring",
+    "careless",
+    "carefree",
+    "scary"
+   ],
+   "answer": "caring",
+   "uk": "турботливий",
+   "example": "She's a very caring nurse."
+  },
+  {
+   "id": "f139",
+   "definition": "pretending to be what you are not, or to believe what you do not",
+   "options": [
+    "hypocritical",
+    "hysterical",
+    "historical",
+    "hypothetical"
+   ],
+   "answer": "hypocritical",
+   "uk": "лицемірний",
+   "example": "It's hypocritical to tell others to recycle when you don't."
+  },
+  {
+   "id": "f140",
+   "definition": "the belief that someone is honest and will not hurt you",
+   "options": [
+    "trust",
+    "truth",
+    "thrust",
+    "treat"
+   ],
+   "answer": "trust",
+   "uk": "довіра",
+   "example": "Trust is the basis of any relationship."
+  },
+  {
+   "id": "f141",
+   "definition": "a person who has finished their studies at a university",
+   "options": [
+    "graduate",
+    "undergraduate",
+    "freshman",
+    "professor"
+   ],
+   "answer": "graduate",
+   "uk": "випускник",
+   "example": "She's a graduate of Kyiv University."
+  },
+  {
+   "id": "f142",
+   "definition": "a subject that you study at university as your main subject",
+   "options": [
+    "major",
+    "minor",
+    "course",
+    "degree"
+   ],
+   "answer": "major",
+   "uk": "спеціальність (основний предмет)",
+   "example": "My major is economics."
+  },
+  {
+   "id": "f143",
+   "definition": "the qualification you get after completing a university course",
+   "options": [
+    "degree",
+    "grade",
+    "mark",
+    "course"
+   ],
+   "answer": "degree",
+   "uk": "науковий ступінь (бакалавр тощо)",
+   "example": "She has a degree in chemistry."
+  },
+  {
+   "id": "f144",
+   "definition": "a university teacher of the highest rank",
+   "options": [
+    "professor",
+    "tutor",
+    "lecturer",
+    "student"
+   ],
+   "answer": "professor",
+   "uk": "професор",
+   "example": "Professor Smith teaches physics."
+  },
+  {
+   "id": "f145",
+   "definition": "a formal talk given to students on a particular subject",
+   "options": [
+    "lecture",
+    "seminar",
+    "reading",
+    "homework"
+   ],
+   "answer": "lecture",
+   "uk": "лекція",
+   "example": "The lecture starts at nine."
+  },
+  {
+   "id": "f146",
+   "definition": "a long piece of writing on a subject, done as part of a degree",
+   "options": [
+    "dissertation",
+    "dictation",
+    "dedication",
+    "declaration"
+   ],
+   "answer": "dissertation",
+   "uk": "дисертація, дипломна робота",
+   "example": "He's writing his dissertation on climate change."
+  },
+  {
+   "id": "f147",
+   "definition": "to succeed in an exam",
+   "options": [
+    "pass",
+    "fail",
+    "take",
+    "miss"
+   ],
+   "answer": "pass",
+   "uk": "скласти (іспит)",
+   "example": "Did you pass your driving test?"
+  },
+  {
+   "id": "f148",
+   "definition": "to not succeed in an exam",
+   "options": [
+    "fail",
+    "pass",
+    "sit",
+    "miss"
+   ],
+   "answer": "fail",
+   "uk": "провалити (іспит)",
+   "example": "He failed his maths exam."
+  },
+  {
+   "id": "f149",
+   "definition": "to study information again before an exam",
+   "options": [
+    "revise",
+    "repeat",
+    "rewrite",
+    "recite"
+   ],
+   "answer": "revise",
+   "uk": "повторювати (матеріал)",
+   "example": "I need to revise for my history exam."
+  },
+  {
+   "id": "f150",
+   "definition": "to copy someone's work or ideas and pretend they are your own",
+   "options": [
+    "plagiarise",
+    "paraphrase",
+    "summarise",
+    "publish"
+   ],
+   "answer": "plagiarise",
+   "uk": "займатися плагіатом",
+   "example": "Students who plagiarise are punished."
+  },
+  {
+   "id": "f151",
+   "definition": "to express what someone has said or written using different words",
+   "options": [
+    "paraphrase",
+    "plagiarise",
+    "translate",
+    "quote"
+   ],
+   "answer": "paraphrase",
+   "uk": "перефразувати",
+   "example": "Try to paraphrase the text in your own words."
+  },
+  {
+   "id": "f152",
+   "definition": "to repeat the exact words that someone else has said or written",
+   "options": [
+    "quote",
+    "note",
+    "vote",
+    "paraphrase"
+   ],
+   "answer": "quote",
+   "uk": "цитувати",
+   "example": "He quoted Shakespeare in his speech."
+  },
+  {
+   "id": "f153",
+   "definition": "the knowledge and skill you get from doing something",
+   "options": [
+    "experience",
+    "experiment",
+    "expense",
+    "excellence"
+   ],
+   "answer": "experience",
+   "uk": "досвід",
+   "example": "Do you have any experience of teaching?"
+  },
+  {
+   "id": "f154",
+   "definition": "a scientific test done to learn something",
+   "options": [
+    "experiment",
+    "experience",
+    "exercise",
+    "expedition"
+   ],
+   "answer": "experiment",
+   "uk": "експеримент",
+   "example": "We did an experiment with magnets."
+  },
+  {
+   "id": "f155",
+   "definition": "to learn a new skill or knowledge",
+   "options": [
+    "acquire",
+    "require",
+    "inquire",
+    "admire"
+   ],
+   "answer": "acquire",
+   "uk": "набувати",
+   "example": "Children acquire languages easily."
+  },
+  {
+   "id": "f156",
+   "definition": "a program that you download onto your phone to do a particular job",
+   "options": [
+    "app",
+    "site",
+    "file",
+    "link"
+   ],
+   "answer": "app",
+   "uk": "застосунок",
+   "example": "There's an app for learning languages."
+  },
+  {
+   "id": "f157",
+   "definition": "to copy files from the internet onto your computer",
+   "options": [
+    "download",
+    "upload",
+    "update",
+    "unload"
+   ],
+   "answer": "download",
+   "uk": "завантажувати (з інтернету)",
+   "example": "I downloaded the file last night."
+  },
+  {
+   "id": "f158",
+   "definition": "to send files from your computer to the internet",
+   "options": [
+    "upload",
+    "download",
+    "update",
+    "offload"
+   ],
+   "answer": "upload",
+   "uk": "завантажувати (в інтернет)",
+   "example": "She uploaded the photos to her blog."
+  },
+  {
+   "id": "f159",
+   "definition": "to add the newest information or software to something",
+   "options": [
+    "update",
+    "upset",
+    "upload",
+    "uphold"
+   ],
+   "answer": "update",
+   "uk": "оновлювати",
+   "example": "Update your phone to get the new features."
+  },
+  {
+   "id": "f160",
+   "definition": "a secret word that allows you to use a computer or an account",
+   "options": [
+    "password",
+    "passport",
+    "keyword",
+    "username"
+   ],
+   "answer": "password",
+   "uk": "пароль",
+   "example": "Never share your password with anyone."
+  },
+  {
+   "id": "f161",
+   "definition": "a device used to move the arrow on a computer screen",
+   "options": [
+    "mouse",
+    "keyboard",
+    "screen",
+    "cursor"
+   ],
+   "answer": "mouse",
+   "uk": "мишка (комп'ютерна)",
+   "example": "Click the left button of the mouse."
+  },
+  {
+   "id": "f162",
+   "definition": "a set of keys that you press to type on a computer",
+   "options": [
+    "keyboard",
+    "mouse",
+    "monitor",
+    "touchpad"
+   ],
+   "answer": "keyboard",
+   "uk": "клавіатура",
+   "example": "My keyboard is missing the letter E."
+  },
+  {
+   "id": "f163",
+   "definition": "a copy of computer files kept in case the originals are lost",
+   "options": [
+    "backup",
+    "setup",
+    "pop-up",
+    "makeup"
+   ],
+   "answer": "backup",
+   "uk": "резервна копія",
+   "example": "Always make a backup of your work."
+  },
+  {
+   "id": "f164",
+   "definition": "a harmful program that damages a computer",
+   "options": [
+    "virus",
+    "bug",
+    "spam",
+    "cookie"
+   ],
+   "answer": "virus",
+   "uk": "вірус",
+   "example": "My computer got a virus from an email."
+  },
+  {
+   "id": "f165",
+   "definition": "unwanted emails, usually advertising something",
+   "options": [
+    "spam",
+    "scam",
+    "spin",
+    "span"
+   ],
+   "answer": "spam",
+   "uk": "спам",
+   "example": "My inbox is full of spam."
+  },
+  {
+   "id": "f166",
+   "definition": "a dishonest plan to get money from people",
+   "options": [
+    "scam",
+    "spam",
+    "scan",
+    "scar"
+   ],
+   "answer": "scam",
+   "uk": "шахрайство",
+   "example": "Don't reply — it's a scam."
+  },
+  {
+   "id": "f167",
+   "definition": "connected to the internet",
+   "options": [
+    "online",
+    "offline",
+    "inline",
+    "onboard"
+   ],
+   "answer": "online",
+   "uk": "онлайн",
+   "example": "I buy most of my books online."
+  },
+  {
+   "id": "f168",
+   "definition": "a machine that can do work automatically, often in a factory",
+   "options": [
+    "robot",
+    "rocket",
+    "router",
+    "rotor"
+   ],
+   "answer": "robot",
+   "uk": "робот",
+   "example": "Robots build cars in this factory."
+  },
+  {
+   "id": "f169",
+   "definition": "a new idea, method or invention",
+   "options": [
+    "innovation",
+    "imitation",
+    "invitation",
+    "inspection"
+   ],
+   "answer": "innovation",
+   "uk": "інновація",
+   "example": "The company is famous for innovation."
+  },
+  {
+   "id": "f170",
+   "definition": "to create something that has never existed before",
+   "options": [
+    "invent",
+    "discover",
+    "explore",
+    "imitate"
+   ],
+   "answer": "invent",
+   "uk": "винаходити",
+   "example": "Who invented the telephone?"
+  },
+  {
+   "id": "f171",
+   "definition": "to find something that existed but was not known before",
+   "options": [
+    "discover",
+    "invent",
+    "create",
+    "cover"
+   ],
+   "answer": "discover",
+   "uk": "відкривати (щось нове)",
+   "example": "Scientists discovered a new planet."
+  },
+  {
+   "id": "f172",
+   "definition": "dirty and harmful substances in the air, water or soil",
+   "options": [
+    "pollution",
+    "population",
+    "solution",
+    "pollen"
+   ],
+   "answer": "pollution",
+   "uk": "забруднення",
+   "example": "Air pollution is a big problem in cities."
+  },
+  {
+   "id": "f173",
+   "definition": "the natural world, including land, water, air and animals",
+   "options": [
+    "environment",
+    "equipment",
+    "entertainment",
+    "employment"
+   ],
+   "answer": "environment",
+   "uk": "довкілля",
+   "example": "We must protect the environment."
+  },
+  {
+   "id": "f174",
+   "definition": "to process used materials like glass or paper so that they can be made into new things",
+   "options": [
+    "recycle",
+    "refuse",
+    "reduce",
+    "repair"
+   ],
+   "answer": "recycle",
+   "uk": "переробляти (відходи)",
+   "example": "We recycle glass and paper."
+  },
+  {
+   "id": "f175",
+   "definition": "a long period without rain",
+   "options": [
+    "drought",
+    "flood",
+    "storm",
+    "draught"
+   ],
+   "answer": "drought",
+   "uk": "посуха",
+   "example": "The drought destroyed the crops."
+  },
+  {
+   "id": "f176",
+   "definition": "a large amount of water covering land that is usually dry",
+   "options": [
+    "flood",
+    "drought",
+    "wave",
+    "tide"
+   ],
+   "answer": "flood",
+   "uk": "повінь",
+   "example": "The flood damaged hundreds of homes."
+  },
+  {
+   "id": "f177",
+   "definition": "the gradual increase in the Earth's temperature",
+   "options": [
+    "global warming",
+    "global trade",
+    "greenhouse",
+    "ozone layer"
+   ],
+   "answer": "global warming",
+   "uk": "глобальне потепління",
+   "example": "Global warming is melting the ice caps."
+  },
+  {
+   "id": "f178",
+   "definition": "an animal or plant that may soon disappear from the world",
+   "options": [
+    "endangered species",
+    "extinct species",
+    "wild species",
+    "rare breed"
+   ],
+   "answer": "endangered species",
+   "uk": "вид під загрозою зникнення",
+   "example": "Tigers are an endangered species."
+  },
+  {
+   "id": "f179",
+   "definition": "no longer existing",
+   "options": [
+    "extinct",
+    "endangered",
+    "instinct",
+    "distinct"
+   ],
+   "answer": "extinct",
+   "uk": "вимерлий",
+   "example": "Dinosaurs have been extinct for millions of years."
+  },
+  {
+   "id": "f180",
+   "definition": "a large area of land covered with trees",
+   "options": [
+    "forest",
+    "desert",
+    "field",
+    "meadow"
+   ],
+   "answer": "forest",
+   "uk": "ліс",
+   "example": "We got lost in the forest."
+  },
+  {
+   "id": "f181",
+   "definition": "a large area of land with very little water and few plants",
+   "options": [
+    "desert",
+    "dessert",
+    "forest",
+    "swamp"
+   ],
+   "answer": "desert",
+   "uk": "пустеля",
+   "example": "The Sahara is the largest hot desert."
+  },
+  {
+   "id": "f182",
+   "definition": "a sweet dish eaten at the end of a meal",
+   "options": [
+    "dessert",
+    "desert",
+    "starter",
+    "snack"
+   ],
+   "answer": "dessert",
+   "uk": "десерт",
+   "example": "What's for dessert?"
+  },
+  {
+   "id": "f183",
+   "definition": "a small amount of food eaten between meals",
+   "options": [
+    "snack",
+    "dessert",
+    "feast",
+    "course"
+   ],
+   "answer": "snack",
+   "uk": "перекус",
+   "example": "I had a snack at eleven."
+  },
+  {
+   "id": "f184",
+   "definition": "energy from sources that do not run out, like the sun or wind",
+   "options": [
+    "renewable energy",
+    "nuclear energy",
+    "fossil fuel",
+    "kinetic energy"
+   ],
+   "answer": "renewable energy",
+   "uk": "відновлювана енергія",
+   "example": "The country gets half its power from renewable energy."
+  },
+  {
+   "id": "f185",
+   "definition": "a person who steals from shops while pretending to be a customer",
+   "options": [
+    "shoplifter",
+    "burglar",
+    "robber",
+    "pickpocket"
+   ],
+   "answer": "shoplifter",
+   "uk": "магазинний злодій",
+   "example": "The shoplifter was caught by a security guard."
+  },
+  {
+   "id": "f186",
+   "definition": "a person who breaks into houses to steal things",
+   "options": [
+    "burglar",
+    "shoplifter",
+    "pickpocket",
+    "kidnapper"
+   ],
+   "answer": "burglar",
+   "uk": "квартирний злодій",
+   "example": "A burglar broke into our flat."
+  },
+  {
+   "id": "f187",
+   "definition": "a person who steals from people's pockets in crowded places",
+   "options": [
+    "pickpocket",
+    "burglar",
+    "robber",
+    "hijacker"
+   ],
+   "answer": "pickpocket",
+   "uk": "кишеньковий злодій",
+   "example": "Watch out for pickpockets on the metro."
+  },
+  {
+   "id": "f188",
+   "definition": "a person who takes control of a plane or vehicle by force",
+   "options": [
+    "hijacker",
+    "kidnapper",
+    "burglar",
+    "smuggler"
+   ],
+   "answer": "hijacker",
+   "uk": "викрадач (літака)",
+   "example": "The hijackers demanded money."
+  },
+  {
+   "id": "f189",
+   "definition": "a person who takes someone away illegally and asks for money to free them",
+   "options": [
+    "kidnapper",
+    "hijacker",
+    "smuggler",
+    "robber"
+   ],
+   "answer": "kidnapper",
+   "uk": "викрадач (людей)",
+   "example": "The kidnappers asked for a million dollars."
+  },
+  {
+   "id": "f190",
+   "definition": "a person who has seen a crime or accident happen",
+   "options": [
+    "witness",
+    "victim",
+    "suspect",
+    "judge"
+   ],
+   "answer": "witness",
+   "uk": "свідок",
+   "example": "The police are looking for witnesses."
+  },
+  {
+   "id": "f191",
+   "definition": "a person who has been hurt or killed by a crime or accident",
+   "options": [
+    "victim",
+    "witness",
+    "suspect",
+    "lawyer"
+   ],
+   "answer": "victim",
+   "uk": "жертва, потерпілий",
+   "example": "The victim was taken to hospital."
+  },
+  {
+   "id": "f192",
+   "definition": "a person who the police think may have committed a crime",
+   "options": [
+    "suspect",
+    "victim",
+    "witness",
+    "prisoner"
+   ],
+   "answer": "suspect",
+   "uk": "підозрюваний",
+   "example": "The suspect was arrested last night."
+  },
+  {
+   "id": "f193",
+   "definition": "the person in a court who decides how a criminal will be punished",
+   "options": [
+    "judge",
+    "jury",
+    "lawyer",
+    "witness"
+   ],
+   "answer": "judge",
+   "uk": "суддя",
+   "example": "The judge sentenced him to five years."
+  },
+  {
+   "id": "f194",
+   "definition": "a group of ordinary people who decide if someone in court is guilty",
+   "options": [
+    "jury",
+    "judge",
+    "committee",
+    "audience"
+   ],
+   "answer": "jury",
+   "uk": "присяжні",
+   "example": "The jury found him not guilty."
+  },
+  {
+   "id": "f195",
+   "definition": "a person whose job is to give legal advice and represent people in court",
+   "options": [
+    "lawyer",
+    "judge",
+    "witness",
+    "officer"
+   ],
+   "answer": "lawyer",
+   "uk": "юрист, адвокат",
+   "example": "You should talk to a lawyer."
+  },
+  {
+   "id": "f196",
+   "definition": "to take someone to a police station because they may have committed a crime",
+   "options": [
+    "arrest",
+    "accuse",
+    "arrange",
+    "attack"
+   ],
+   "answer": "arrest",
+   "uk": "заарештувати",
+   "example": "The police arrested two men."
+  },
+  {
+   "id": "f197",
+   "definition": "to say that someone has done something wrong",
+   "options": [
+    "accuse",
+    "excuse",
+    "arrest",
+    "refuse"
+   ],
+   "answer": "accuse",
+   "uk": "звинувачувати",
+   "example": "She accused him of lying."
+  },
+  {
+   "id": "f198",
+   "definition": "a reason you give to explain why you did something wrong",
+   "options": [
+    "excuse",
+    "accuse",
+    "refusal",
+    "apology"
+   ],
+   "answer": "excuse",
+   "uk": "виправдання, відмовка",
+   "example": "That's no excuse for being late!"
+  },
+  {
+   "id": "f199",
+   "definition": "the punishment a judge gives to someone who is guilty",
+   "options": [
+    "sentence",
+    "sequence",
+    "statement",
+    "sentiment"
+   ],
+   "answer": "sentence",
+   "uk": "вирок",
+   "example": "He received a sentence of ten years."
+  },
+  {
+   "id": "f200",
+   "definition": "allowed by law",
+   "options": [
+    "legal",
+    "illegal",
+    "loyal",
+    "lethal"
+   ],
+   "answer": "legal",
+   "uk": "законний",
+   "example": "Is it legal to park here?"
+  },
+  {
+   "id": "f201",
+   "definition": "the act of taking something from a shop without paying",
+   "options": [
+    "shoplifting",
+    "shopping",
+    "smuggling",
+    "kidnapping"
+   ],
+   "answer": "shoplifting",
+   "uk": "магазинна крадіжка",
+   "example": "He was arrested for shoplifting."
+  },
+  {
+   "id": "f202",
+   "definition": "the room or space under the roof of a house",
+   "options": [
+    "attic",
+    "basement",
+    "cellar",
+    "garage"
+   ],
+   "answer": "attic",
+   "uk": "горище",
+   "example": "We keep old toys in the attic."
+  },
+  {
+   "id": "f203",
+   "definition": "the room or rooms below the ground floor of a house",
+   "options": [
+    "basement",
+    "attic",
+    "balcony",
+    "hall"
+   ],
+   "answer": "basement",
+   "uk": "підвал",
+   "example": "The washing machine is in the basement."
+  },
+  {
+   "id": "f204",
+   "definition": "the person who owns a house or flat and rents it to others",
+   "options": [
+    "landlord",
+    "tenant",
+    "neighbour",
+    "flatmate"
+   ],
+   "answer": "landlord",
+   "uk": "орендодавець",
+   "example": "Our landlord raised the rent."
+  },
+  {
+   "id": "f205",
+   "definition": "a person who pays rent to live in a house or flat",
+   "options": [
+    "tenant",
+    "landlord",
+    "owner",
+    "resident"
+   ],
+   "answer": "tenant",
+   "uk": "орендар, квартирант",
+   "example": "The tenants complained about the heating."
+  },
+  {
+   "id": "f206",
+   "definition": "a person who lives very near you",
+   "options": [
+    "neighbour",
+    "flatmate",
+    "tenant",
+    "relative"
+   ],
+   "answer": "neighbour",
+   "uk": "сусід",
+   "example": "Our neighbours are very friendly."
+  },
+  {
+   "id": "f207",
+   "definition": "a person you share a flat with",
+   "options": [
+    "flatmate",
+    "neighbour",
+    "landlord",
+    "tenant"
+   ],
+   "answer": "flatmate",
+   "uk": "сусід по квартирі",
+   "example": "My flatmate never washes the dishes."
+  },
+  {
+   "id": "f208",
+   "definition": "to change a house by moving to a new one",
+   "options": [
+    "move",
+    "remove",
+    "improve",
+    "prove"
+   ],
+   "answer": "move",
+   "uk": "переїжджати",
+   "example": "We're moving to Lviv next month."
+  },
+  {
+   "id": "f209",
+   "definition": "to repair and improve an old building",
+   "options": [
+    "renovate",
+    "decorate",
+    "demolish",
+    "construct"
+   ],
+   "answer": "renovate",
+   "uk": "ремонтувати, оновлювати",
+   "example": "They renovated the old farmhouse."
+  },
+  {
+   "id": "f210",
+   "definition": "to destroy a building completely",
+   "options": [
+    "demolish",
+    "renovate",
+    "abolish",
+    "construct"
+   ],
+   "answer": "demolish",
+   "uk": "зносити (будівлю)",
+   "example": "The old factory was demolished."
+  },
+  {
+   "id": "f211",
+   "definition": "the machines you use in the kitchen, like a fridge or cooker",
+   "options": [
+    "appliances",
+    "furniture",
+    "utensils",
+    "tools"
+   ],
+   "answer": "appliances",
+   "uk": "побутова техніка",
+   "example": "All the kitchen appliances are new."
+  },
+  {
+   "id": "f212",
+   "definition": "chairs, tables, beds and other things in a room",
+   "options": [
+    "furniture",
+    "appliances",
+    "decoration",
+    "equipment"
+   ],
+   "answer": "furniture",
+   "uk": "меблі",
+   "example": "We need to buy some new furniture."
+  },
+  {
+   "id": "f213",
+   "definition": "a piece of furniture with shelves for keeping books",
+   "options": [
+    "bookcase",
+    "bookshop",
+    "notebook",
+    "bookmark"
+   ],
+   "answer": "bookcase",
+   "uk": "книжкова шафа",
+   "example": "The bookcase is full."
+  },
+  {
+   "id": "f214",
+   "definition": "a small piece of paper you put in a book to show where you stopped reading",
+   "options": [
+    "bookmark",
+    "bookcase",
+    "landmark",
+    "postcard"
+   ],
+   "answer": "bookmark",
+   "uk": "закладка",
+   "example": "I lost my bookmark."
+  },
+  {
+   "id": "f215",
+   "definition": "a famous building or place that is easy to recognise",
+   "options": [
+    "landmark",
+    "bookmark",
+    "landscape",
+    "landlord"
+   ],
+   "answer": "landmark",
+   "uk": "пам'ятка, орієнтир",
+   "example": "The Eiffel Tower is a famous landmark."
+  },
+  {
+   "id": "f216",
+   "definition": "everything you can see when you look across a large area of land",
+   "options": [
+    "landscape",
+    "landmark",
+    "portrait",
+    "layout"
+   ],
+   "answer": "landscape",
+   "uk": "краєвид, пейзаж",
+   "example": "The landscape here is beautiful."
+  },
+  {
+   "id": "f217",
+   "definition": "a formal agreement to marry someone",
+   "options": [
+    "engagement",
+    "marriage",
+    "wedding",
+    "divorce"
+   ],
+   "answer": "engagement",
+   "uk": "заручини",
+   "example": "They announced their engagement."
+  },
+  {
+   "id": "f218",
+   "definition": "the ceremony at which two people get married",
+   "options": [
+    "wedding",
+    "engagement",
+    "funeral",
+    "anniversary"
+   ],
+   "answer": "wedding",
+   "uk": "весілля",
+   "example": "We're going to a wedding on Saturday."
+  },
+  {
+   "id": "f219",
+   "definition": "the day on which an important event happened in a previous year",
+   "options": [
+    "anniversary",
+    "holiday",
+    "ceremony",
+    "festival"
+   ],
+   "answer": "anniversary",
+   "uk": "річниця",
+   "example": "It's our tenth wedding anniversary."
+  },
+  {
+   "id": "f220",
+   "definition": "the legal ending of a marriage",
+   "options": [
+    "divorce",
+    "separation",
+    "wedding",
+    "engagement"
+   ],
+   "answer": "divorce",
+   "uk": "розлучення",
+   "example": "Their divorce was very painful."
+  },
+  {
+   "id": "f221",
+   "definition": "a ceremony held after someone dies",
+   "options": [
+    "funeral",
+    "wedding",
+    "festival",
+    "reunion"
+   ],
+   "answer": "funeral",
+   "uk": "похорон",
+   "example": "Many people came to his funeral."
+  },
+  {
+   "id": "f222",
+   "definition": "a person you know, but who is not a close friend",
+   "options": [
+    "acquaintance",
+    "stranger",
+    "relative",
+    "colleague"
+   ],
+   "answer": "acquaintance",
+   "uk": "знайомий",
+   "example": "He's just an acquaintance from work."
+  },
+  {
+   "id": "f223",
+   "definition": "a person you do not know",
+   "options": [
+    "stranger",
+    "acquaintance",
+    "foreigner",
+    "neighbour"
+   ],
+   "answer": "stranger",
+   "uk": "незнайомець",
+   "example": "Don't talk to strangers."
+  },
+  {
+   "id": "f224",
+   "definition": "a person from another country",
+   "options": [
+    "foreigner",
+    "stranger",
+    "native",
+    "citizen"
+   ],
+   "answer": "foreigner",
+   "uk": "іноземець",
+   "example": "Many foreigners visit Kyiv every year."
+  },
+  {
+   "id": "f225",
+   "definition": "a disagreement, often an angry one",
+   "options": [
+    "argument",
+    "agreement",
+    "arrangement",
+    "announcement"
+   ],
+   "answer": "argument",
+   "uk": "сварка, суперечка",
+   "example": "They had an argument about money."
+  },
+  {
+   "id": "f226",
+   "definition": "to stop being angry with someone for something they did",
+   "options": [
+    "forgive",
+    "forget",
+    "forbid",
+    "foresee"
+   ],
+   "answer": "forgive",
+   "uk": "пробачати",
+   "example": "Please forgive me."
+  },
+  {
+   "id": "f227",
+   "definition": "to tell someone that they must not do something",
+   "options": [
+    "forbid",
+    "forgive",
+    "forget",
+    "permit"
+   ],
+   "answer": "forbid",
+   "uk": "забороняти",
+   "example": "My parents forbid me to stay out late."
+  },
+  {
+   "id": "f228",
+   "definition": "to be loyal to someone and help them in difficult times",
+   "options": [
+    "support",
+    "suppose",
+    "supply",
+    "suppress"
+   ],
+   "answer": "support",
+   "uk": "підтримувати",
+   "example": "My family always supports me."
+  },
+  {
+   "id": "f229",
+   "definition": "to marry or live with someone and start a family",
+   "options": [
+    "settle down",
+    "set off",
+    "settle up",
+    "sit down"
+   ],
+   "answer": "settle down",
+   "uk": "осісти, завести сім'ю",
+   "example": "He wants to settle down and have kids."
+  },
+  {
+   "id": "f230",
+   "definition": "to end a romantic relationship",
+   "options": [
+    "break up",
+    "make up",
+    "break down",
+    "break in"
+   ],
+   "answer": "break up",
+   "uk": "розійтися",
+   "example": "They broke up after three years."
+  },
+  {
+   "id": "f231",
+   "definition": "to become friends again after an argument",
+   "options": [
+    "make up",
+    "break up",
+    "give up",
+    "take up"
+   ],
+   "answer": "make up",
+   "uk": "помиритися",
+   "example": "They argued, but they soon made up."
+  },
+  {
+   "id": "f232",
+   "definition": "to have a good relationship with someone",
+   "options": [
+    "get on",
+    "get off",
+    "get over",
+    "get by"
+   ],
+   "answer": "get on",
+   "uk": "ладнати",
+   "example": "I get on well with my sister."
+  },
+  {
+   "id": "f233",
+   "definition": "to make something better",
+   "options": [
+    "improve",
+    "approve",
+    "prove",
+    "remove"
+   ],
+   "answer": "improve",
+   "uk": "покращувати",
+   "example": "Your English has improved a lot."
+  },
+  {
+   "id": "f234",
+   "definition": "to officially agree to something",
+   "options": [
+    "approve",
+    "improve",
+    "prove",
+    "provide"
+   ],
+   "answer": "approve",
+   "uk": "схвалювати",
+   "example": "The plan was approved by the council."
+  },
+  {
+   "id": "f235",
+   "definition": "to show that something is true",
+   "options": [
+    "prove",
+    "approve",
+    "improve",
+    "probe"
+   ],
+   "answer": "prove",
+   "uk": "доводити",
+   "example": "Can you prove that you were at home?"
+  },
+  {
+   "id": "f236",
+   "definition": "to give something that someone needs",
+   "options": [
+    "provide",
+    "prevent",
+    "pretend",
+    "predict"
+   ],
+   "answer": "provide",
+   "uk": "надавати, забезпечувати",
+   "example": "The hotel provides free towels."
+  },
+  {
+   "id": "f237",
+   "definition": "to stop something from happening",
+   "options": [
+    "prevent",
+    "provide",
+    "protect",
+    "present"
+   ],
+   "answer": "prevent",
+   "uk": "запобігати",
+   "example": "We must prevent accidents."
+  },
+  {
+   "id": "f238",
+   "definition": "to keep someone or something safe from harm",
+   "options": [
+    "protect",
+    "prevent",
+    "project",
+    "promote"
+   ],
+   "answer": "protect",
+   "uk": "захищати",
+   "example": "Sunscreen protects your skin."
+  },
+  {
+   "id": "f239",
+   "definition": "to help something grow or become more popular",
+   "options": [
+    "promote",
+    "protect",
+    "provoke",
+    "promise"
+   ],
+   "answer": "promote",
+   "uk": "просувати, сприяти",
+   "example": "They're promoting their new album."
+  },
+  {
+   "id": "f240",
+   "definition": "to make someone angry on purpose",
+   "options": [
+    "provoke",
+    "promote",
+    "protect",
+    "propose"
+   ],
+   "answer": "provoke",
+   "uk": "провокувати",
+   "example": "Don't provoke the dog."
+  },
+  {
+   "id": "f241",
+   "definition": "to ask someone to marry you",
+   "options": [
+    "propose",
+    "provoke",
+    "suppose",
+    "oppose"
+   ],
+   "answer": "propose",
+   "uk": "освідчитися",
+   "example": "He proposed to her on the beach."
+  },
+  {
+   "id": "f242",
+   "definition": "to disagree with a plan and try to stop it",
+   "options": [
+    "oppose",
+    "propose",
+    "suppose",
+    "expose"
+   ],
+   "answer": "oppose",
+   "uk": "виступати проти",
+   "example": "Many people oppose the new law."
+  },
+  {
+   "id": "f243",
+   "definition": "to think that something is probably true",
+   "options": [
+    "suppose",
+    "oppose",
+    "propose",
+    "expose"
+   ],
+   "answer": "suppose",
+   "uk": "припускати",
+   "example": "I suppose you're right."
+  },
+  {
+   "id": "f244",
+   "definition": "to show something that was hidden",
+   "options": [
+    "reveal",
+    "revise",
+    "review",
+    "revive"
+   ],
+   "answer": "reveal",
+   "uk": "розкривати",
+   "example": "He revealed the secret to the press."
+  },
+  {
+   "id": "f245",
+   "definition": "to make something smaller or less in quantity",
+   "options": [
+    "decrease",
+    "increase",
+    "decorate",
+    "declare"
+   ],
+   "answer": "decrease",
+   "uk": "зменшувати",
+   "example": "The number of accidents has decreased."
+  },
+  {
+   "id": "f246",
+   "definition": "to go or come back to a place",
+   "options": [
+    "return",
+    "remain",
+    "retire",
+    "refund"
+   ],
+   "answer": "return",
+   "uk": "повертатися",
+   "example": "She returned home late."
+  },
+  {
+   "id": "f247",
+   "definition": "to choose not to do or accept something",
+   "options": [
+    "refuse",
+    "reuse",
+    "refund",
+    "reduce"
+   ],
+   "answer": "refuse",
+   "uk": "відмовлятися",
+   "example": "He refused to answer."
+  },
+  {
+   "id": "f248",
+   "definition": "to give an opinion or idea for someone to consider",
+   "options": [
+    "suggest",
+    "suppose",
+    "support",
+    "succeed"
+   ],
+   "answer": "suggest",
+   "uk": "пропонувати (ідею)",
+   "example": "I suggest we take a taxi."
+  },
+  {
+   "id": "f249",
+   "definition": "to try to make someone do something by giving reasons",
+   "options": [
+    "persuade",
+    "pursue",
+    "pretend",
+    "perform"
+   ],
+   "answer": "persuade",
+   "uk": "переконувати",
+   "example": "I persuaded him to come."
+  },
+  {
+   "id": "f250",
+   "definition": "to behave as if something is true when it is not",
+   "options": [
+    "pretend",
+    "prevent",
+    "pretext",
+    "present"
+   ],
+   "answer": "pretend",
+   "uk": "вдавати",
+   "example": "He pretended to be asleep."
+  },
+  {
+   "id": "f251",
+   "definition": "to decide that something is true after considering all the facts",
+   "options": [
+    "conclude",
+    "include",
+    "exclude",
+    "conduct"
+   ],
+   "answer": "conclude",
+   "uk": "дійти висновку",
+   "example": "The report concluded that the plan was too expensive."
+  },
+  {
+   "id": "f252",
+   "definition": "to have something as a part",
+   "options": [
+    "include",
+    "exclude",
+    "conclude",
+    "intrude"
+   ],
+   "answer": "include",
+   "uk": "включати",
+   "example": "The price includes breakfast."
+  },
+  {
+   "id": "f253",
+   "definition": "to pay attention to one thing only",
+   "options": [
+    "concentrate",
+    "contaminate",
+    "consider",
+    "contract"
+   ],
+   "answer": "concentrate",
+   "uk": "зосереджуватися",
+   "example": "I can't concentrate with this noise."
+  },
+  {
+   "id": "f254",
+   "definition": "the people watching or listening to a concert, film or speech",
+   "options": [
+    "audience",
+    "crew",
+    "cast",
+    "staff"
+   ],
+   "answer": "audience",
+   "uk": "аудиторія, глядачі",
+   "example": "The audience clapped for five minutes."
+  },
+  {
+   "id": "f255",
+   "definition": "all the actors in a film or play",
+   "options": [
+    "cast",
+    "crew",
+    "audience",
+    "staff"
+   ],
+   "answer": "cast",
+   "uk": "акторський склад",
+   "example": "The film has an excellent cast."
+  },
+  {
+   "id": "f256",
+   "definition": "a written opinion about a new book, film or product",
+   "options": [
+    "review",
+    "preview",
+    "interview",
+    "overview"
+   ],
+   "answer": "review",
+   "uk": "рецензія, відгук",
+   "example": "The film got great reviews."
+  },
+  {
+   "id": "f257",
+   "definition": "a short piece of a film shown in advance to advertise it",
+   "options": [
+    "trailer",
+    "review",
+    "episode",
+    "sequel"
+   ],
+   "answer": "trailer",
+   "uk": "трейлер",
+   "example": "Have you seen the trailer for the new Bond film?"
+  },
+  {
+   "id": "f258",
+   "definition": "one part of a TV series",
+   "options": [
+    "episode",
+    "trailer",
+    "chapter",
+    "series"
+   ],
+   "answer": "episode",
+   "uk": "серія (епізод)",
+   "example": "I watched three episodes last night."
+  },
+  {
+   "id": "f259",
+   "definition": "a film or book that continues the story of an earlier one",
+   "options": [
+    "sequel",
+    "prequel",
+    "remake",
+    "series"
+   ],
+   "answer": "sequel",
+   "uk": "сиквел, продовження",
+   "example": "The sequel was better than the first film."
+  },
+  {
+   "id": "f260",
+   "definition": "the words shown at the bottom of a film to translate what is said",
+   "options": [
+    "subtitles",
+    "headlines",
+    "footnotes",
+    "credits"
+   ],
+   "answer": "subtitles",
+   "uk": "субтитри",
+   "example": "I watch English films with subtitles."
+  },
+  {
+   "id": "f261",
+   "definition": "the title of a newspaper story, printed in large letters",
+   "options": [
+    "headline",
+    "deadline",
+    "guideline",
+    "outline"
+   ],
+   "answer": "headline",
+   "uk": "заголовок",
+   "example": "The headline said 'Peace at last!'."
+  },
+  {
+   "id": "f262",
+   "definition": "a person who writes news stories for a newspaper or TV",
+   "options": [
+    "journalist",
+    "editor",
+    "publisher",
+    "reader"
+   ],
+   "answer": "journalist",
+   "uk": "журналіст",
+   "example": "She works as a journalist for the BBC."
+  },
+  {
+   "id": "f263",
+   "definition": "a person who decides what goes into a newspaper, magazine or book",
+   "options": [
+    "editor",
+    "author",
+    "reporter",
+    "printer"
+   ],
+   "answer": "editor",
+   "uk": "редактор",
+   "example": "The editor rejected my article."
+  },
+  {
+   "id": "f264",
+   "definition": "information about recent events",
+   "options": [
+    "news",
+    "novel",
+    "notice",
+    "note"
+   ],
+   "answer": "news",
+   "uk": "новини",
+   "example": "Have you heard the news?"
+  },
+  {
+   "id": "f265",
+   "definition": "a long written story about imaginary people and events",
+   "options": [
+    "novel",
+    "news",
+    "poem",
+    "article"
+   ],
+   "answer": "novel",
+   "uk": "роман",
+   "example": "She's writing her first novel."
+  },
+  {
+   "id": "f266",
+   "definition": "a company or person that prints and sells books",
+   "options": [
+    "publisher",
+    "editor",
+    "author",
+    "librarian"
+   ],
+   "answer": "publisher",
+   "uk": "видавець",
+   "example": "The publisher paid him a large advance."
+  },
+  {
+   "id": "f267",
+   "definition": "a large public event with music, films or art, often lasting several days",
+   "options": [
+    "festival",
+    "exhibition",
+    "gallery",
+    "lecture"
+   ],
+   "answer": "festival",
+   "uk": "фестиваль",
+   "example": "We went to a jazz festival in Odesa."
+  },
+  {
+   "id": "f268",
+   "definition": "a public show of art or other interesting things",
+   "options": [
+    "exhibition",
+    "festival",
+    "performance",
+    "excursion"
+   ],
+   "answer": "exhibition",
+   "uk": "виставка",
+   "example": "There's a Van Gogh exhibition at the museum."
+  },
+  {
+   "id": "f269",
+   "definition": "to show that you like a performance by hitting your hands together",
+   "options": [
+    "applaud",
+    "appeal",
+    "approach",
+    "appoint"
+   ],
+   "answer": "applaud",
+   "uk": "аплодувати",
+   "example": "The audience applauded loudly."
+  },
+  {
+   "id": "f270",
+   "definition": "a period when shops sell things at lower prices",
+   "options": [
+    "sale",
+    "sail",
+    "deal",
+    "bargain"
+   ],
+   "answer": "sale",
+   "uk": "розпродаж",
+   "example": "I bought this coat in the sale."
+  },
+  {
+   "id": "f271",
+   "definition": "something bought for less than its usual price",
+   "options": [
+    "bargain",
+    "budget",
+    "bonus",
+    "discount"
+   ],
+   "answer": "bargain",
+   "uk": "вигідна покупка",
+   "example": "This jacket was a real bargain."
+  },
+  {
+   "id": "f272",
+   "definition": "a small room in a shop where you can try on clothes",
+   "options": [
+    "fitting room",
+    "waiting room",
+    "dining room",
+    "store room"
+   ],
+   "answer": "fitting room",
+   "uk": "примірочна",
+   "example": "The fitting rooms are on the left."
+  },
+  {
+   "id": "f273",
+   "definition": "a place where you pay in a shop or supermarket",
+   "options": [
+    "checkout",
+    "check-in",
+    "checkpoint",
+    "check-up"
+   ],
+   "answer": "checkout",
+   "uk": "каса",
+   "example": "There was a long queue at the checkout."
+  },
+  {
+   "id": "f274",
+   "definition": "a medical examination to check that you are healthy",
+   "options": [
+    "check-up",
+    "checkout",
+    "check-in",
+    "checkmate"
+   ],
+   "answer": "check-up",
+   "uk": "медогляд",
+   "example": "I go for a check-up once a year."
+  },
+  {
+   "id": "f275",
+   "definition": "a large building or group of shops, often with restaurants",
+   "options": [
+    "shopping centre",
+    "shop assistant",
+    "market stall",
+    "shopping list"
+   ],
+   "answer": "shopping centre",
+   "uk": "торговий центр",
+   "example": "Let's meet at the shopping centre."
+  },
+  {
+   "id": "f276",
+   "definition": "to look at goods in shops without planning to buy anything",
+   "options": [
+    "browse",
+    "brush",
+    "bribe",
+    "borrow"
+   ],
+   "answer": "browse",
+   "uk": "роздивлятися (товари)",
+   "example": "I was just browsing."
+  },
+  {
+   "id": "f277",
+   "definition": "to change something you bought for something else",
+   "options": [
+    "exchange",
+    "expand",
+    "explain",
+    "exclude"
+   ],
+   "answer": "exchange",
+   "uk": "обміняти",
+   "example": "Can I exchange this shirt for a larger size?"
+  },
+  {
+   "id": "f278",
+   "definition": "the name of a product made by a particular company",
+   "options": [
+    "brand",
+    "band",
+    "bond",
+    "bread"
+   ],
+   "answer": "brand",
+   "uk": "бренд, марка",
+   "example": "What brand of coffee do you buy?"
+  },
+  {
+   "id": "f279",
+   "definition": "a guarantee that a company will repair a product if it breaks",
+   "options": [
+    "warranty",
+    "warning",
+    "warrant",
+    "wardrobe"
+   ],
+   "answer": "warranty",
+   "uk": "гарантія (на товар)",
+   "example": "The laptop has a two-year warranty."
+  },
+  {
+   "id": "f280",
+   "definition": "a light, gentle wind",
+   "options": [
+    "breeze",
+    "storm",
+    "gale",
+    "freeze"
+   ],
+   "answer": "breeze",
+   "uk": "легкий вітерець",
+   "example": "A cool breeze came from the sea."
+  },
+  {
+   "id": "f281",
+   "definition": "a violent storm with very strong winds, especially in the western Atlantic",
+   "options": [
+    "hurricane",
+    "breeze",
+    "drizzle",
+    "fog"
+   ],
+   "answer": "hurricane",
+   "uk": "ураган",
+   "example": "The hurricane destroyed many homes."
+  },
+  {
+   "id": "f282",
+   "definition": "light rain with very small drops",
+   "options": [
+    "drizzle",
+    "downpour",
+    "hail",
+    "flood"
+   ],
+   "answer": "drizzle",
+   "uk": "мряка",
+   "example": "It was just a drizzle, so we didn't need umbrellas."
+  },
+  {
+   "id": "f283",
+   "definition": "a sudden heavy fall of rain",
+   "options": [
+    "downpour",
+    "drizzle",
+    "breeze",
+    "frost"
+   ],
+   "answer": "downpour",
+   "uk": "злива",
+   "example": "We got caught in a downpour."
+  },
+  {
+   "id": "f284",
+   "definition": "small balls of ice that fall from the sky like rain",
+   "options": [
+    "hail",
+    "snowflake",
+    "frost",
+    "fog"
+   ],
+   "answer": "hail",
+   "uk": "град",
+   "example": "The hail damaged the cars."
+  },
+  {
+   "id": "f285",
+   "definition": "thick cloud close to the ground that makes it hard to see",
+   "options": [
+    "fog",
+    "frost",
+    "hail",
+    "smoke"
+   ],
+   "answer": "fog",
+   "uk": "туман",
+   "example": "The flight was delayed because of fog."
+  },
+  {
+   "id": "f286",
+   "definition": "a thin white layer of ice on surfaces when it is very cold",
+   "options": [
+    "frost",
+    "fog",
+    "hail",
+    "dew"
+   ],
+   "answer": "frost",
+   "uk": "іній, мороз",
+   "example": "The car was covered in frost this morning."
+  },
+  {
+   "id": "f287",
+   "definition": "a description of what the weather will probably be like",
+   "options": [
+    "forecast",
+    "broadcast",
+    "overcast",
+    "outcast"
+   ],
+   "answer": "forecast",
+   "uk": "прогноз",
+   "example": "The forecast says it will rain tomorrow."
+  },
+  {
+   "id": "f288",
+   "definition": "(of the sky) covered with grey clouds",
+   "options": [
+    "overcast",
+    "forecast",
+    "outcast",
+    "broadcast"
+   ],
+   "answer": "overcast",
+   "uk": "похмурий, захмарений",
+   "example": "It was a cold, overcast day."
+  },
+  {
+   "id": "f289",
+   "definition": "very hot and wet (about weather)",
+   "options": [
+    "humid",
+    "humble",
+    "human",
+    "hungry"
+   ],
+   "answer": "humid",
+   "uk": "вологий, задушливий",
+   "example": "The summers in Hong Kong are very humid."
+  },
+  {
+   "id": "f290",
+   "definition": "extremely cold",
+   "options": [
+    "freezing",
+    "boiling",
+    "mild",
+    "chilly"
+   ],
+   "answer": "freezing",
+   "uk": "дуже холодний",
+   "example": "It's freezing outside — wear a hat!"
+  },
+  {
+   "id": "f291",
+   "definition": "not too hot and not too cold",
+   "options": [
+    "mild",
+    "wild",
+    "freezing",
+    "boiling"
+   ],
+   "answer": "mild",
+   "uk": "м'який, помірний (про погоду)",
+   "example": "We had a mild winter this year."
+  },
+  {
+   "id": "f292",
+   "definition": "a person who watches a sports event",
+   "options": [
+    "spectator",
+    "speculator",
+    "commentator",
+    "competitor"
+   ],
+   "answer": "spectator",
+   "uk": "глядач (на спортивній події)",
+   "example": "Thousands of spectators came to the final."
+  },
+  {
+   "id": "f293",
+   "definition": "a person who takes part in a competition",
+   "options": [
+    "competitor",
+    "spectator",
+    "referee",
+    "coach"
+   ],
+   "answer": "competitor",
+   "uk": "учасник змагань",
+   "example": "There were fifty competitors in the race."
+  },
+  {
+   "id": "f294",
+   "definition": "the person who controls a football match and makes sure the rules are followed",
+   "options": [
+    "referee",
+    "coach",
+    "captain",
+    "goalkeeper"
+   ],
+   "answer": "referee",
+   "uk": "арбітр, суддя",
+   "example": "The referee showed him a red card."
+  },
+  {
+   "id": "f295",
+   "definition": "a person who trains a sports team or a player",
+   "options": [
+    "coach",
+    "referee",
+    "captain",
+    "fan"
+   ],
+   "answer": "coach",
+   "uk": "тренер",
+   "example": "Our coach makes us run every morning."
+  },
+  {
+   "id": "f296",
+   "definition": "a game in which neither team wins",
+   "options": [
+    "draw",
+    "defeat",
+    "victory",
+    "penalty"
+   ],
+   "answer": "draw",
+   "uk": "нічия",
+   "example": "The match ended in a draw."
+  },
+  {
+   "id": "f297",
+   "definition": "the number of points each team has in a game",
+   "options": [
+    "score",
+    "scale",
+    "scene",
+    "scheme"
+   ],
+   "answer": "score",
+   "uk": "рахунок",
+   "example": "What's the score?"
+  },
+  {
+   "id": "f298",
+   "definition": "an area where people play football or other sports, with seats around it",
+   "options": [
+    "stadium",
+    "studio",
+    "gym",
+    "stage"
+   ],
+   "answer": "stadium",
+   "uk": "стадіон",
+   "example": "The stadium holds 60,000 people."
+  },
+  {
+   "id": "f299",
+   "definition": "a room or building with equipment for doing physical exercise",
+   "options": [
+    "gym",
+    "studio",
+    "stadium",
+    "lounge"
+   ],
+   "answer": "gym",
+   "uk": "спортзал",
+   "example": "I go to the gym three times a week."
+  },
+  {
+   "id": "f300",
+   "definition": "to prepare for a sports event by practising",
+   "options": [
+    "train",
+    "trail",
+    "trade",
+    "treat"
+   ],
+   "answer": "train",
+   "uk": "тренуватися",
+   "example": "She's training for the marathon."
+  },
+  {
+   "id": "f301",
+   "definition": "a race in which people run about 42 kilometres",
+   "options": [
+    "marathon",
+    "sprint",
+    "relay",
+    "triathlon"
+   ],
+   "answer": "marathon",
+   "uk": "марафон",
+   "example": "He ran his first marathon at fifty."
+  },
+  {
+   "id": "f302",
+   "definition": "a formal written agreement between two people or companies",
+   "options": [
+    "contract",
+    "contact",
+    "context",
+    "contrast"
+   ],
+   "answer": "contract",
+   "uk": "контракт, договір",
+   "example": "Read the contract before you sign it."
+  },
+  {
+   "id": "f303",
+   "definition": "a person you know who can help you, especially in business",
+   "options": [
+    "contact",
+    "contract",
+    "colleague",
+    "client"
+   ],
+   "answer": "contact",
+   "uk": "контакт (знайома людина)",
+   "example": "I have a contact at the bank."
+  },
+  {
+   "id": "f304",
+   "definition": "a person or company that pays a professional for a service",
+   "options": [
+    "client",
+    "patient",
+    "guest",
+    "clerk"
+   ],
+   "answer": "client",
+   "uk": "клієнт",
+   "example": "The lawyer has many important clients."
+  },
+  {
+   "id": "f305",
+   "definition": "a company that provides goods to another company",
+   "options": [
+    "supplier",
+    "customer",
+    "consumer",
+    "competitor"
+   ],
+   "answer": "supplier",
+   "uk": "постачальник",
+   "example": "We changed our supplier of paper."
+  },
+  {
+   "id": "f306",
+   "definition": "a person who starts a business, often taking financial risks",
+   "options": [
+    "entrepreneur",
+    "employee",
+    "investor",
+    "economist"
+   ],
+   "answer": "entrepreneur",
+   "uk": "підприємець",
+   "example": "Young entrepreneurs often start with very little money."
+  },
+  {
+   "id": "f307",
+   "definition": "to put money into a business in order to make a profit",
+   "options": [
+    "invest",
+    "invent",
+    "insist",
+    "invite"
+   ],
+   "answer": "invest",
+   "uk": "інвестувати",
+   "example": "He invested all his savings in the company."
+  },
+  {
+   "id": "f308",
+   "definition": "to meet people who may be useful for your work",
+   "options": [
+    "network",
+    "net",
+    "web",
+    "link"
+   ],
+   "answer": "network",
+   "uk": "налагоджувати зв'язки",
+   "example": "Conferences are a good place to network."
+  },
+  {
+   "id": "f309",
+   "definition": "a planned meeting with someone at a particular time",
+   "options": [
+    "appointment",
+    "apartment",
+    "agreement",
+    "announcement"
+   ],
+   "answer": "appointment",
+   "uk": "зустріч (за записом)",
+   "example": "I have a dentist's appointment at three."
+  },
+  {
+   "id": "f310",
+   "definition": "a public statement giving information about something",
+   "options": [
+    "announcement",
+    "appointment",
+    "argument",
+    "amendment"
+   ],
+   "answer": "announcement",
+   "uk": "оголошення",
+   "example": "The pilot made an announcement."
+  },
+  {
+   "id": "f311",
+   "definition": "to talk with someone in order to reach an agreement",
+   "options": [
+    "negotiate",
+    "navigate",
+    "nominate",
+    "neglect"
+   ],
+   "answer": "negotiate",
+   "uk": "вести переговори",
+   "example": "They're negotiating a new contract."
+  },
+  {
+   "id": "f312",
+   "definition": "to not give enough care or attention to something",
+   "options": [
+    "neglect",
+    "negotiate",
+    "reject",
+    "select"
+   ],
+   "answer": "neglect",
+   "uk": "нехтувати",
+   "example": "He neglected his garden while he was away."
+  },
+  {
+   "id": "f313",
+   "definition": "an increase in the amount of money you earn",
+   "options": [
+    "pay rise",
+    "pay cut",
+    "payment",
+    "payslip"
+   ],
+   "answer": "pay rise",
+   "uk": "підвищення зарплати",
+   "example": "I asked my boss for a pay rise."
+  },
+  {
+   "id": "f314",
+   "definition": "a period of time when you do not go to work because you are ill",
+   "options": [
+    "sick leave",
+    "day off",
+    "maternity leave",
+    "holiday pay"
+   ],
+   "answer": "sick leave",
+   "uk": "лікарняний",
+   "example": "She's on sick leave this week."
+  },
+  {
+   "id": "f315",
+   "definition": "happening or done without being planned",
+   "options": [
+    "spontaneous",
+    "simultaneous",
+    "continuous",
+    "conscious"
+   ],
+   "answer": "spontaneous",
+   "uk": "спонтанний",
+   "example": "It was a spontaneous decision to go to Paris."
+  },
+  {
+   "id": "f316",
+   "definition": "happening at the same time",
+   "options": [
+    "simultaneous",
+    "spontaneous",
+    "previous",
+    "various"
+   ],
+   "answer": "simultaneous",
+   "uk": "одночасний",
+   "example": "There were two simultaneous explosions."
+  },
+  {
+   "id": "f317",
+   "definition": "happening or existing before the event or thing you are talking about",
+   "options": [
+    "previous",
+    "precious",
+    "obvious",
+    "various"
+   ],
+   "answer": "previous",
+   "uk": "попередній",
+   "example": "I had met her on a previous visit."
+  },
+  {
+   "id": "f318",
+   "definition": "very valuable or important and not to be wasted",
+   "options": [
+    "precious",
+    "previous",
+    "precise",
+    "pretentious"
+   ],
+   "answer": "precious",
+   "uk": "дорогоцінний",
+   "example": "Time is precious."
+  },
+  {
+   "id": "f319",
+   "definition": "exact and accurate",
+   "options": [
+    "precise",
+    "precious",
+    "concise",
+    "previous"
+   ],
+   "answer": "precise",
+   "uk": "точний",
+   "example": "Can you give me the precise time?"
+  },
+  {
+   "id": "f320",
+   "definition": "using only a few words to say something",
+   "options": [
+    "concise",
+    "precise",
+    "conscious",
+    "consistent"
+   ],
+   "answer": "concise",
+   "uk": "стислий",
+   "example": "Your answers should be clear and concise."
+  },
+  {
+   "id": "f321",
+   "definition": "easy to see or understand",
+   "options": [
+    "obvious",
+    "ominous",
+    "oblivious",
+    "previous"
+   ],
+   "answer": "obvious",
+   "uk": "очевидний",
+   "example": "The answer is obvious."
+  },
+  {
+   "id": "f322",
+   "definition": "not aware of something happening around you",
+   "options": [
+    "oblivious",
+    "obvious",
+    "obnoxious",
+    "oblique"
+   ],
+   "answer": "oblivious",
+   "uk": "не помічаючи, неуважний до",
+   "example": "He was oblivious to the danger."
+  },
+  {
+   "id": "f323",
+   "definition": "happening often and at fixed times",
+   "options": [
+    "regular",
+    "rare",
+    "random",
+    "rapid"
+   ],
+   "answer": "regular",
+   "uk": "регулярний",
+   "example": "Take regular breaks when you work at a computer."
+  },
+  {
+   "id": "f324",
+   "definition": "happening or chosen without any plan or pattern",
+   "options": [
+    "random",
+    "regular",
+    "rapid",
+    "remote"
+   ],
+   "answer": "random",
+   "uk": "випадковий",
+   "example": "The winners were chosen at random."
+  },
+  {
+   "id": "f325",
+   "definition": "far away from other places",
+   "options": [
+    "remote",
+    "random",
+    "rustic",
+    "recent"
+   ],
+   "answer": "remote",
+   "uk": "віддалений",
+   "example": "They live in a remote village in the mountains."
+  },
+  {
+   "id": "f326",
+   "definition": "relating to the countryside",
+   "options": [
+    "rural",
+    "urban",
+    "remote",
+    "royal"
+   ],
+   "answer": "rural",
+   "uk": "сільський",
+   "example": "Rural areas have fewer doctors."
+  },
+  {
+   "id": "f327",
+   "definition": "relating to towns and cities",
+   "options": [
+    "urban",
+    "rural",
+    "suburban",
+    "civil"
+   ],
+   "answer": "urban",
+   "uk": "міський",
+   "example": "Urban populations are growing fast."
+  },
+  {
+   "id": "f328",
+   "definition": "happening or starting a short time ago",
+   "options": [
+    "recent",
+    "decent",
+    "remote",
+    "rapid"
+   ],
+   "answer": "recent",
+   "uk": "недавній",
+   "example": "Have you seen her recent photos?"
+  },
+  {
+   "id": "f329",
+   "definition": "good enough, of an acceptable standard",
+   "options": [
+    "decent",
+    "recent",
+    "descent",
+    "distant"
+   ],
+   "answer": "decent",
+   "uk": "пристойний",
+   "example": "It's a decent hotel for the price."
+  },
+  {
+   "id": "f330",
+   "definition": "happening or moving very quickly",
+   "options": [
+    "rapid",
+    "vapid",
+    "rigid",
+    "random"
+   ],
+   "answer": "rapid",
+   "uk": "стрімкий, швидкий",
+   "example": "The city has seen rapid growth."
+  },
+  {
+   "id": "f331",
+   "definition": "difficult to bend or change",
+   "options": [
+    "rigid",
+    "rapid",
+    "fragile",
+    "flexible"
+   ],
+   "answer": "rigid",
+   "uk": "жорсткий, негнучкий",
+   "example": "The rules are too rigid."
+  },
+  {
+   "id": "f332",
+   "definition": "easily broken or damaged",
+   "options": [
+    "fragile",
+    "flexible",
+    "rigid",
+    "agile"
+   ],
+   "answer": "fragile",
+   "uk": "крихкий",
+   "example": "Be careful — the vase is fragile."
+  },
+  {
+   "id": "f333",
+   "definition": "able to change easily to suit new situations",
+   "options": [
+    "flexible",
+    "fragile",
+    "rigid",
+    "feasible"
+   ],
+   "answer": "flexible",
+   "uk": "гнучкий",
+   "example": "My working hours are flexible."
+  },
+  {
+   "id": "f334",
+   "definition": "possible and likely to succeed",
+   "options": [
+    "feasible",
+    "flexible",
+    "fearful",
+    "forcible"
+   ],
+   "answer": "feasible",
+   "uk": "здійсненний",
+   "example": "Is the plan feasible?"
+  },
+  {
+   "id": "f335",
+   "definition": "very important and needed",
+   "options": [
+    "essential",
+    "eventual",
+    "external",
+    "excessive"
+   ],
+   "answer": "essential",
+   "uk": "необхідний, суттєвий",
+   "example": "Water is essential for life."
+  },
+  {
+   "id": "f336",
+   "definition": "more than is necessary or reasonable",
+   "options": [
+    "excessive",
+    "essential",
+    "expensive",
+    "extensive"
+   ],
+   "answer": "excessive",
+   "uk": "надмірний",
+   "example": "Excessive exercise can be harmful."
+  },
+  {
+   "id": "f337",
+   "definition": "covering a large area or including many things",
+   "options": [
+    "extensive",
+    "expensive",
+    "excessive",
+    "exclusive"
+   ],
+   "answer": "extensive",
+   "uk": "великий, широкий (за обсягом)",
+   "example": "The house has extensive gardens."
+  },
+  {
+   "id": "f338",
+   "definition": "only for a small number of rich people",
+   "options": [
+    "exclusive",
+    "inclusive",
+    "extensive",
+    "expansive"
+   ],
+   "answer": "exclusive",
+   "uk": "ексклюзивний, елітний",
+   "example": "They stayed at an exclusive hotel."
+  },
+  {
+   "id": "f339",
+   "definition": "not able to be seen",
+   "options": [
+    "invisible",
+    "invincible",
+    "inevitable",
+    "incredible"
+   ],
+   "answer": "invisible",
+   "uk": "невидимий",
+   "example": "The virus is invisible to the eye."
+  },
+  {
+   "id": "f340",
+   "definition": "certain to happen and impossible to avoid",
+   "options": [
+    "inevitable",
+    "invisible",
+    "incredible",
+    "inedible"
+   ],
+   "answer": "inevitable",
+   "uk": "неминучий",
+   "example": "Change is inevitable."
+  },
+  {
+   "id": "f341",
+   "definition": "not suitable to be eaten",
+   "options": [
+    "inedible",
+    "incredible",
+    "inevitable",
+    "illegible"
+   ],
+   "answer": "inedible",
+   "uk": "неїстівний",
+   "example": "The meat was burnt and inedible."
+  },
+  {
+   "id": "f342",
+   "definition": "impossible to read because it is badly written",
+   "options": [
+    "illegible",
+    "eligible",
+    "inedible",
+    "legible"
+   ],
+   "answer": "illegible",
+   "uk": "нерозбірливий (почерк)",
+   "example": "His handwriting is illegible."
+  },
+  {
+   "id": "f343",
+   "definition": "having the right to do or get something",
+   "options": [
+    "eligible",
+    "illegible",
+    "edible",
+    "legible"
+   ],
+   "answer": "eligible",
+   "uk": "який має право",
+   "example": "You're eligible for a discount."
+  },
+  {
+   "id": "f344",
+   "definition": "impossible to defeat",
+   "options": [
+    "invincible",
+    "invisible",
+    "incredible",
+    "inevitable"
+   ],
+   "answer": "invincible",
+   "uk": "непереможний",
+   "example": "The team seemed invincible this season."
+  },
+  {
+   "id": "f345",
+   "definition": "done or happening without stopping",
+   "options": [
+    "continuous",
+    "contagious",
+    "conscious",
+    "courageous"
+   ],
+   "answer": "continuous",
+   "uk": "безперервний",
+   "example": "There was continuous rain for three days."
+  },
+  {
+   "id": "f346",
+   "definition": "(of a disease) able to be passed from one person to another",
+   "options": [
+    "contagious",
+    "continuous",
+    "courageous",
+    "conscious"
+   ],
+   "answer": "contagious",
+   "uk": "заразний",
+   "example": "Flu is highly contagious."
+  },
+  {
+   "id": "f347",
+   "definition": "very brave",
+   "options": [
+    "courageous",
+    "contagious",
+    "cautious",
+    "conscious"
+   ],
+   "answer": "courageous",
+   "uk": "мужній",
+   "example": "It was a courageous decision."
+  },
+  {
+   "id": "f348",
+   "definition": "done or chosen by yourself, without being forced or paid",
+   "options": [
+    "voluntary",
+    "compulsory",
+    "temporary",
+    "necessary"
+   ],
+   "answer": "voluntary",
+   "uk": "добровільний",
+   "example": "Attendance is voluntary."
+  },
+  {
+   "id": "f349",
+   "definition": "able to use your right and left hand equally well",
+   "options": [
+    "ambidextrous",
+    "ambitious",
+    "amphibious",
+    "ambiguous"
+   ],
+   "answer": "ambidextrous",
+   "uk": "який однаково володіє обома руками",
+   "example": "Few people are ambidextrous."
+  },
+  {
+   "id": "f350",
+   "definition": "having more than one possible meaning",
+   "options": [
+    "ambiguous",
+    "ambitious",
+    "anonymous",
+    "ambidextrous"
+   ],
+   "answer": "ambiguous",
+   "uk": "двозначний",
+   "example": "The question was ambiguous."
+  },
+  {
+   "id": "f351",
+   "definition": "with a name that is not known",
+   "options": [
+    "anonymous",
+    "ambiguous",
+    "autonomous",
+    "unanimous"
+   ],
+   "answer": "anonymous",
+   "uk": "анонімний",
+   "example": "She received an anonymous letter."
+  },
+  {
+   "id": "f352",
+   "definition": "agreed by everyone",
+   "options": [
+    "unanimous",
+    "anonymous",
+    "universal",
+    "unique"
+   ],
+   "answer": "unanimous",
+   "uk": "одностайний",
+   "example": "The decision was unanimous."
+  },
+  {
+   "id": "f353",
+   "definition": "being the only one of its kind",
+   "options": [
+    "unique",
+    "unanimous",
+    "united",
+    "usual"
+   ],
+   "answer": "unique",
+   "uk": "унікальний",
+   "example": "Every fingerprint is unique."
+  },
+  {
+   "id": "f354",
+   "definition": "the ability to do something well because you have practised it",
+   "options": [
+    "skill",
+    "scale",
+    "skull",
+    "spell"
+   ],
+   "answer": "skill",
+   "uk": "навичка",
+   "example": "Communication skills are important in any job."
+  },
+  {
+   "id": "f355",
+   "definition": "a strong wish to achieve something",
+   "options": [
+    "ambition",
+    "ammunition",
+    "admission",
+    "addition"
+   ],
+   "answer": "ambition",
+   "uk": "амбіція, прагнення",
+   "example": "Her ambition is to become a pilot."
+  },
+  {
+   "id": "f356",
+   "definition": "permission to enter a place, or the price you pay for it",
+   "options": [
+    "admission",
+    "ambition",
+    "admiration",
+    "addition"
+   ],
+   "answer": "admission",
+   "uk": "вхід (плата за вхід)",
+   "example": "Admission to the museum is free on Sundays."
+  },
+  {
+   "id": "f357",
+   "definition": "a feeling of respect and approval for someone",
+   "options": [
+    "admiration",
+    "admission",
+    "ambition",
+    "adoption"
+   ],
+   "answer": "admiration",
+   "uk": "захоплення (кимось)",
+   "example": "I have great admiration for doctors."
+  },
+  {
+   "id": "f358",
+   "definition": "the quality of being brave",
+   "options": [
+    "courage",
+    "courtesy",
+    "coverage",
+    "curiosity"
+   ],
+   "answer": "courage",
+   "uk": "мужність",
+   "example": "It takes courage to say no."
+  },
+  {
+   "id": "f359",
+   "definition": "polite behaviour that shows respect for other people",
+   "options": [
+    "courtesy",
+    "courage",
+    "curiosity",
+    "currency"
+   ],
+   "answer": "courtesy",
+   "uk": "ввічливість",
+   "example": "He didn't even have the courtesy to reply."
+  },
+  {
+   "id": "f360",
+   "definition": "the money used in a particular country",
+   "options": [
+    "currency",
+    "courtesy",
+    "current",
+    "curriculum"
+   ],
+   "answer": "currency",
+   "uk": "валюта",
+   "example": "The euro is the currency of many European countries."
+  },
+  {
+   "id": "f361",
+   "definition": "all the subjects taught in a school or college",
+   "options": [
+    "curriculum",
+    "currency",
+    "career",
+    "calendar"
+   ],
+   "answer": "curriculum",
+   "uk": "навчальна програма",
+   "example": "Music is part of the school curriculum."
+  },
+  {
+   "id": "f362",
+   "definition": "a job or series of jobs that you do during your working life",
+   "options": [
+    "career",
+    "carrier",
+    "carer",
+    "curriculum"
+   ],
+   "answer": "career",
+   "uk": "кар'єра",
+   "example": "She had a long career in medicine."
+  },
+  {
+   "id": "f363",
+   "definition": "a person who looks after someone who is ill, old or disabled",
+   "options": [
+    "carer",
+    "career",
+    "carrier",
+    "caterer"
+   ],
+   "answer": "carer",
+   "uk": "доглядальник",
+   "example": "He works as a carer for elderly people."
+  },
+  {
+   "id": "f364",
+   "definition": "a chance to do something",
+   "options": [
+    "opportunity",
+    "opposition",
+    "operation",
+    "obligation"
+   ],
+   "answer": "opportunity",
+   "uk": "можливість",
+   "example": "This job is a great opportunity."
+  },
+  {
+   "id": "f365",
+   "definition": "something you must do because of a rule or a promise",
+   "options": [
+    "obligation",
+    "opportunity",
+    "observation",
+    "occupation"
+   ],
+   "answer": "obligation",
+   "uk": "обов'язок, зобов'язання",
+   "example": "You have no obligation to buy anything."
+  },
+  {
+   "id": "f366",
+   "definition": "a person's job",
+   "options": [
+    "occupation",
+    "obligation",
+    "observation",
+    "organisation"
+   ],
+   "answer": "occupation",
+   "uk": "рід занять, професія",
+   "example": "Please write your name and occupation."
+  },
+  {
+   "id": "f367",
+   "definition": "the act of watching something carefully",
+   "options": [
+    "observation",
+    "obligation",
+    "operation",
+    "obsession"
+   ],
+   "answer": "observation",
+   "uk": "спостереження",
+   "example": "The patient is under observation."
+  },
+  {
+   "id": "f368",
+   "definition": "a state in which you think about someone or something all the time",
+   "options": [
+    "obsession",
+    "observation",
+    "possession",
+    "profession"
+   ],
+   "answer": "obsession",
+   "uk": "одержимість",
+   "example": "Football is his obsession."
+  },
+  {
+   "id": "f369",
+   "definition": "something that you own",
+   "options": [
+    "possession",
+    "profession",
+    "obsession",
+    "position"
+   ],
+   "answer": "possession",
+   "uk": "власність, річ",
+   "example": "The fire destroyed all their possessions."
+  },
+  {
+   "id": "f370",
+   "definition": "the result or effect of an action or situation",
+   "options": [
+    "consequence",
+    "conscience",
+    "confidence",
+    "conference"
+   ],
+   "answer": "consequence",
+   "uk": "наслідок",
+   "example": "You must accept the consequences of your actions."
+  },
+  {
+   "id": "f371",
+   "definition": "a large formal meeting where people discuss their work",
+   "options": [
+    "conference",
+    "consequence",
+    "confidence",
+    "convenience"
+   ],
+   "answer": "conference",
+   "uk": "конференція",
+   "example": "She's speaking at a conference in Berlin."
+  },
+  {
+   "id": "f372",
+   "definition": "the quality of being easy to use or suitable for your plans",
+   "options": [
+    "convenience",
+    "conference",
+    "conscience",
+    "consequence"
+   ],
+   "answer": "convenience",
+   "uk": "зручність",
+   "example": "I like the convenience of online shopping."
+  },
+  {
+   "id": "f373",
+   "definition": "an idea or opinion about how something could be done",
+   "options": [
+    "suggestion",
+    "suspicion",
+    "situation",
+    "supervision"
+   ],
+   "answer": "suggestion",
+   "uk": "пропозиція (ідея)",
+   "example": "Can I make a suggestion?"
+  },
+  {
+   "id": "f374",
+   "definition": "a feeling that someone has done something wrong",
+   "options": [
+    "suspicion",
+    "suggestion",
+    "supervision",
+    "superstition"
+   ],
+   "answer": "suspicion",
+   "uk": "підозра",
+   "example": "He was arrested on suspicion of theft."
+  },
+  {
+   "id": "f375",
+   "definition": "a belief that some objects or actions bring good or bad luck",
+   "options": [
+    "superstition",
+    "suspicion",
+    "supervision",
+    "supposition"
+   ],
+   "answer": "superstition",
+   "uk": "забобон",
+   "example": "It's a superstition that black cats are unlucky."
+  },
+  {
+   "id": "f376",
+   "definition": "the act of watching a person or activity to make sure it is done correctly",
+   "options": [
+    "supervision",
+    "superstition",
+    "suspicion",
+    "television"
+   ],
+   "answer": "supervision",
+   "uk": "нагляд",
+   "example": "Children must swim under adult supervision."
+  },
+  {
+   "id": "f377",
+   "definition": "the act of choosing someone or something",
+   "options": [
+    "selection",
+    "section",
+    "election",
+    "collection"
+   ],
+   "answer": "selection",
+   "uk": "вибір, відбір",
+   "example": "The shop has a wide selection of cheeses."
+  },
+  {
+   "id": "f378",
+   "definition": "an organised event when people vote to choose a leader",
+   "options": [
+    "election",
+    "selection",
+    "erection",
+    "reflection"
+   ],
+   "answer": "election",
+   "uk": "вибори",
+   "example": "The next election is in two years."
+  },
+  {
+   "id": "f379",
+   "definition": "an image you can see in a mirror or water",
+   "options": [
+    "reflection",
+    "election",
+    "refraction",
+    "rejection"
+   ],
+   "answer": "reflection",
+   "uk": "відображення",
+   "example": "She looked at her reflection in the window."
+  },
+  {
+   "id": "f380",
+   "definition": "the act of saying no to a request or offer",
+   "options": [
+    "rejection",
+    "reflection",
+    "reception",
+    "direction"
+   ],
+   "answer": "rejection",
+   "uk": "відмова",
+   "example": "He received three rejections from publishers."
+  },
+  {
+   "id": "f381",
+   "definition": "the desk at the entrance of a hotel or office where visitors are welcomed",
+   "options": [
+    "reception",
+    "recession",
+    "rejection",
+    "recipe"
+   ],
+   "answer": "reception",
+   "uk": "рецепція",
+   "example": "Please leave your key at reception."
+  },
+  {
+   "id": "f382",
+   "definition": "a period when a country's economy is doing badly",
+   "options": [
+    "recession",
+    "reception",
+    "recreation",
+    "reduction"
+   ],
+   "answer": "recession",
+   "uk": "рецесія, економічний спад",
+   "example": "Many people lost their jobs during the recession."
+  },
+  {
+   "id": "f383",
+   "definition": "the amount by which something becomes smaller",
+   "options": [
+    "reduction",
+    "production",
+    "introduction",
+    "induction"
+   ],
+   "answer": "reduction",
+   "uk": "скорочення, зниження",
+   "example": "There has been a reduction in crime."
+  },
+  {
+   "id": "f384",
+   "definition": "the first part of a book or speech",
+   "options": [
+    "introduction",
+    "reduction",
+    "conclusion",
+    "instruction"
+   ],
+   "answer": "introduction",
+   "uk": "вступ",
+   "example": "Read the introduction first."
+  },
+  {
+   "id": "f385",
+   "definition": "the final part of something",
+   "options": [
+    "conclusion",
+    "introduction",
+    "confusion",
+    "collision"
+   ],
+   "answer": "conclusion",
+   "uk": "висновок, завершення",
+   "example": "In conclusion, I'd like to thank everyone."
+  },
+  {
+   "id": "f386",
+   "definition": "an accident in which vehicles hit each other",
+   "options": [
+    "collision",
+    "collection",
+    "conclusion",
+    "confusion"
+   ],
+   "answer": "collision",
+   "uk": "зіткнення",
+   "example": "There was a collision between a bus and a car."
+  },
+  {
+   "id": "f387",
+   "definition": "a group of similar objects that someone has gathered",
+   "options": [
+    "collection",
+    "collision",
+    "selection",
+    "correction"
+   ],
+   "answer": "collection",
+   "uk": "колекція",
+   "example": "He has a huge collection of stamps."
+  },
+  {
+   "id": "f388",
+   "definition": "a period of time when you rest and do not work",
+   "options": [
+    "break",
+    "brake",
+    "bread",
+    "brick"
+   ],
+   "answer": "break",
+   "uk": "перерва",
+   "example": "Let's have a ten-minute break."
+  },
+  {
+   "id": "f389",
+   "definition": "the part of a vehicle that makes it stop",
+   "options": [
+    "brake",
+    "break",
+    "bike",
+    "brace"
+   ],
+   "answer": "brake",
+   "uk": "гальмо",
+   "example": "The brakes didn't work."
+  },
+  {
+   "id": "f390",
+   "definition": "the ability to remember things",
+   "options": [
+    "memory",
+    "memorial",
+    "mention",
+    "merit"
+   ],
+   "answer": "memory",
+   "uk": "пам'ять",
+   "example": "I have a terrible memory for names."
+  },
+  {
+   "id": "f391",
+   "definition": "a statue or building built to remember a person or event",
+   "options": [
+    "memorial",
+    "memory",
+    "museum",
+    "mention"
+   ],
+   "answer": "memorial",
+   "uk": "меморіал",
+   "example": "There's a war memorial in the square."
+  },
+  {
+   "id": "f392",
+   "definition": "a person who belongs to a group or club",
+   "options": [
+    "member",
+    "number",
+    "mentor",
+    "remember"
+   ],
+   "answer": "member",
+   "uk": "член (групи)",
+   "example": "She's a member of the tennis club."
+  },
+  {
+   "id": "f393",
+   "definition": "an experienced person who advises someone with less experience",
+   "options": [
+    "mentor",
+    "member",
+    "monitor",
+    "mediator"
+   ],
+   "answer": "mentor",
+   "uk": "наставник",
+   "example": "My first boss was a great mentor."
+  },
+  {
+   "id": "f394",
+   "definition": "a feeling of being unhappy and without hope",
+   "options": [
+    "despair",
+    "repair",
+    "despise",
+    "dessert"
+   ],
+   "answer": "despair",
+   "uk": "відчай",
+   "example": "He was in despair after losing his job."
+  },
+  {
+   "id": "f395",
+   "definition": "a sudden feeling of great fear",
+   "options": [
+    "panic",
+    "picnic",
+    "pain",
+    "patience"
+   ],
+   "answer": "panic",
+   "uk": "паніка",
+   "example": "The fire alarm caused panic."
+  },
+  {
+   "id": "f396",
+   "definition": "a situation that is dangerous or difficult and needs quick action",
+   "options": [
+    "emergency",
+    "emergence",
+    "energy",
+    "agency"
+   ],
+   "answer": "emergency",
+   "uk": "надзвичайна ситуація",
+   "example": "Call 112 in an emergency."
+  },
+  {
+   "id": "f397",
+   "definition": "to make something bigger or wider",
+   "options": [
+    "expand",
+    "expend",
+    "expect",
+    "explode"
+   ],
+   "answer": "expand",
+   "uk": "розширювати",
+   "example": "The company plans to expand into Asia."
+  },
+  {
+   "id": "f398",
+   "definition": "to think that something will probably happen",
+   "options": [
+    "expect",
+    "expand",
+    "except",
+    "inspect"
+   ],
+   "answer": "expect",
+   "uk": "очікувати",
+   "example": "I expect he'll be late again."
+  },
+  {
+   "id": "f399",
+   "definition": "to leave out someone or something",
+   "options": [
+    "exclude",
+    "include",
+    "exhale",
+    "excuse"
+   ],
+   "answer": "exclude",
+   "uk": "виключати",
+   "example": "The price excludes tax."
+  },
+  {
+   "id": "f400",
+   "definition": "to burst with a loud noise",
+   "options": [
+    "explode",
+    "explore",
+    "exploit",
+    "expose"
+   ],
+   "answer": "explode",
+   "uk": "вибухати",
+   "example": "The bomb exploded at midnight."
+  },
+  {
+   "id": "f401",
+   "definition": "to travel around a place to learn about it",
+   "options": [
+    "explore",
+    "explode",
+    "expose",
+    "export"
+   ],
+   "answer": "explore",
+   "uk": "досліджувати",
+   "example": "We spent the day exploring the old town."
+  },
+  {
+   "id": "f402",
+   "definition": "to sell goods to another country",
+   "options": [
+    "export",
+    "import",
+    "report",
+    "transport"
+   ],
+   "answer": "export",
+   "uk": "експортувати",
+   "example": "Ukraine exports a lot of grain."
+  },
+  {
+   "id": "f403",
+   "definition": "to buy goods from another country and bring them into your own",
+   "options": [
+    "import",
+    "export",
+    "support",
+    "report"
+   ],
+   "answer": "import",
+   "uk": "імпортувати",
+   "example": "We import coffee from Brazil."
+  },
+  {
+   "id": "f404",
+   "definition": "to take someone or something from one place to another in a vehicle",
+   "options": [
+    "transport",
+    "translate",
+    "transform",
+    "transmit"
+   ],
+   "answer": "transport",
+   "uk": "перевозити",
+   "example": "The goods are transported by train."
+  },
+  {
+   "id": "f405",
+   "definition": "to change something completely",
+   "options": [
+    "transform",
+    "transport",
+    "transfer",
+    "translate"
+   ],
+   "answer": "transform",
+   "uk": "перетворювати",
+   "example": "The new mayor transformed the city."
+  },
+  {
+   "id": "f406",
+   "definition": "to take money out of a bank account",
+   "options": [
+    "withdraw",
+    "deposit",
+    "invest",
+    "save"
+   ],
+   "answer": "withdraw",
+   "uk": "знімати (гроші з рахунку)",
+   "example": "I need to withdraw some cash."
+  },
+  {
+   "id": "f407",
+   "definition": "to have a particular opinion about something",
+   "options": [
+    "believe",
+    "behave",
+    "belong",
+    "relieve"
+   ],
+   "answer": "believe",
+   "uk": "вважати, вірити",
+   "example": "I believe she's telling the truth."
+  },
+  {
+   "id": "f408",
+   "definition": "to make pain or worry less unpleasant",
+   "options": [
+    "relieve",
+    "believe",
+    "receive",
+    "retrieve"
+   ],
+   "answer": "relieve",
+   "uk": "полегшувати",
+   "example": "This medicine will relieve the pain."
+  },
+  {
+   "id": "f409",
+   "definition": "to get something that someone gives or sends you",
+   "options": [
+    "receive",
+    "relieve",
+    "deceive",
+    "perceive"
+   ],
+   "answer": "receive",
+   "uk": "отримувати",
+   "example": "Did you receive my email?"
+  },
+  {
+   "id": "f410",
+   "definition": "to make someone believe something that is not true",
+   "options": [
+    "deceive",
+    "receive",
+    "perceive",
+    "conceive"
+   ],
+   "answer": "deceive",
+   "uk": "обманювати",
+   "example": "He deceived everyone with his lies."
+  },
+  {
+   "id": "f411",
+   "definition": "to get something back after losing it",
+   "options": [
+    "retrieve",
+    "relieve",
+    "retire",
+    "revise"
+   ],
+   "answer": "retrieve",
+   "uk": "повертати, відновлювати",
+   "example": "She retrieved her bag from the lost property office."
+  },
+  {
+   "id": "f412",
+   "definition": "to succeed in getting something, usually after trying hard",
+   "options": [
+    "obtain",
+    "contain",
+    "retain",
+    "maintain"
+   ],
+   "answer": "obtain",
+   "uk": "отримувати, здобувати",
+   "example": "You need to obtain a visa first."
+  },
+  {
+   "id": "f413",
+   "definition": "to have something inside",
+   "options": [
+    "contain",
+    "obtain",
+    "maintain",
+    "retain"
+   ],
+   "answer": "contain",
+   "uk": "містити",
+   "example": "This drink contains a lot of sugar."
+  },
+  {
+   "id": "f414",
+   "definition": "to keep something in good condition",
+   "options": [
+    "maintain",
+    "contain",
+    "obtain",
+    "entertain"
+   ],
+   "answer": "maintain",
+   "uk": "підтримувати (в належному стані)",
+   "example": "It's expensive to maintain an old house."
+  },
+  {
+   "id": "f415",
+   "definition": "to keep people interested and amused",
+   "options": [
+    "entertain",
+    "maintain",
+    "contain",
+    "attain"
+   ],
+   "answer": "entertain",
+   "uk": "розважати",
+   "example": "The clown entertained the children."
+  },
+  {
+   "id": "f416",
+   "definition": "to break something into small pieces or damage it completely",
+   "options": [
+    "destroy",
+    "deploy",
+    "annoy",
+    "employ"
+   ],
+   "answer": "destroy",
+   "uk": "руйнувати",
+   "example": "The storm destroyed the bridge."
+  },
+  {
+   "id": "f417",
+   "definition": "to put things in a particular order or position",
+   "options": [
+    "arrange",
+    "arrest",
+    "argue",
+    "assume"
+   ],
+   "answer": "arrange",
+   "uk": "впорядковувати, організовувати",
+   "example": "Can you arrange the books by size?"
+  },
+  {
+   "id": "f418",
+   "definition": "to think something is true without checking",
+   "options": [
+    "assume",
+    "resume",
+    "consume",
+    "subsume"
+   ],
+   "answer": "assume",
+   "uk": "припускати (без доказів)",
+   "example": "I assumed you'd already eaten."
+  },
+  {
+   "id": "f419",
+   "definition": "to use energy, fuel or food",
+   "options": [
+    "consume",
+    "assume",
+    "resume",
+    "costume"
+   ],
+   "answer": "consume",
+   "uk": "споживати",
+   "example": "Old cars consume a lot of fuel."
+  },
+  {
+   "id": "f420",
+   "definition": "to start doing something again after a pause",
+   "options": [
+    "resume",
+    "consume",
+    "assume",
+    "reuse"
+   ],
+   "answer": "resume",
+   "uk": "відновлювати (після паузи)",
+   "example": "The game resumed after the rain stopped."
+  },
+  {
+   "id": "f421",
+   "definition": "to take the place of something",
+   "options": [
+    "replace",
+    "repair",
+    "repeat",
+    "reply"
+   ],
+   "answer": "replace",
+   "uk": "замінювати",
+   "example": "We need to replace the old windows."
+  },
+  {
+   "id": "f422",
+   "definition": "to fix something that is broken",
+   "options": [
+    "repair",
+    "replace",
+    "prepare",
+    "compare"
+   ],
+   "answer": "repair",
+   "uk": "лагодити",
+   "example": "Can you repair my bike?"
+  },
+  {
+   "id": "f423",
+   "definition": "to make something ready",
+   "options": [
+    "prepare",
+    "repair",
+    "compare",
+    "prepay"
+   ],
+   "answer": "prepare",
+   "uk": "готувати",
+   "example": "I need to prepare for the meeting."
+  },
+  {
+   "id": "f424",
+   "definition": "to be enough",
+   "options": [
+    "suffice",
+    "sacrifice",
+    "suffocate",
+    "surface"
+   ],
+   "answer": "suffice",
+   "uk": "бути достатнім",
+   "example": "A short answer will suffice."
+  },
+  {
+   "id": "f425",
+   "definition": "to give up something important for a good purpose",
+   "options": [
+    "sacrifice",
+    "suffice",
+    "satisfy",
+    "sanctify"
+   ],
+   "answer": "sacrifice",
+   "uk": "жертвувати",
+   "example": "Parents sacrifice a lot for their children."
+  },
+  {
+   "id": "f426",
+   "definition": "to make someone pleased by giving them what they want",
+   "options": [
+    "satisfy",
+    "sacrifice",
+    "signify",
+    "specify"
+   ],
+   "answer": "satisfy",
+   "uk": "задовольняти",
+   "example": "Nothing satisfies him."
+  },
+  {
+   "id": "f427",
+   "definition": "to walk slowly and without a particular direction",
+   "options": [
+    "wander",
+    "wonder",
+    "wonderful",
+    "wade"
+   ],
+   "answer": "wander",
+   "uk": "блукати",
+   "example": "We wandered around the market."
+  },
+  {
+   "id": "f428",
+   "definition": "to think about something and want to know more",
+   "options": [
+    "wonder",
+    "wander",
+    "warn",
+    "whisper"
+   ],
+   "answer": "wonder",
+   "uk": "цікавитися, дивуватися",
+   "example": "I wonder why she left."
+  },
+  {
+   "id": "f429",
+   "definition": "to tell someone about a possible danger",
+   "options": [
+    "warn",
+    "worn",
+    "warm",
+    "want"
+   ],
+   "answer": "warn",
+   "uk": "попереджати",
+   "example": "I warned you about the ice."
+  },
+  {
+   "id": "f430",
+   "definition": "to speak very quietly",
+   "options": [
+    "whisper",
+    "whistle",
+    "wander",
+    "wink"
+   ],
+   "answer": "whisper",
+   "uk": "шепотіти",
+   "example": "She whispered something in his ear."
+  },
+  {
+   "id": "f431",
+   "definition": "to make a high sound by blowing air through your lips",
+   "options": [
+    "whistle",
+    "whisper",
+    "wink",
+    "sigh"
+   ],
+   "answer": "whistle",
+   "uk": "свистіти",
+   "example": "He whistled a happy tune."
+  },
+  {
+   "id": "f432",
+   "definition": "to close and open one eye quickly, often as a signal",
+   "options": [
+    "wink",
+    "blink",
+    "whistle",
+    "nod"
+   ],
+   "answer": "wink",
+   "uk": "підморгнути",
+   "example": "He winked at me across the room."
+  },
+  {
+   "id": "f433",
+   "definition": "to move your head up and down to show agreement",
+   "options": [
+    "nod",
+    "shake",
+    "wink",
+    "shrug"
+   ],
+   "answer": "nod",
+   "uk": "кивати",
+   "example": "She nodded and smiled."
+  },
+  {
+   "id": "f434",
+   "definition": "to raise your shoulders to show that you do not know or care",
+   "options": [
+    "shrug",
+    "nod",
+    "shake",
+    "sigh"
+   ],
+   "answer": "shrug",
+   "uk": "знизувати плечима",
+   "example": "He just shrugged when I asked."
+  },
+  {
+   "id": "f435",
+   "definition": "to breathe out loudly because you are tired, sad or relieved",
+   "options": [
+    "sigh",
+    "sign",
+    "sing",
+    "shrug"
+   ],
+   "answer": "sigh",
+   "uk": "зітхати",
+   "example": "She sighed and closed the book."
+  },
+  {
+   "id": "f436",
+   "definition": "to look at someone or something for a long time",
+   "options": [
+    "stare",
+    "glance",
+    "glimpse",
+    "star"
+   ],
+   "answer": "stare",
+   "uk": "витріщатися",
+   "example": "Don't stare at people — it's rude."
+  },
+  {
+   "id": "f437",
+   "definition": "to look at something very quickly",
+   "options": [
+    "glance",
+    "stare",
+    "gaze",
+    "glare"
+   ],
+   "answer": "glance",
+   "uk": "глянути мигцем",
+   "example": "He glanced at his watch."
+  },
+  {
+   "id": "f438",
+   "definition": "to look at someone angrily",
+   "options": [
+    "glare",
+    "glance",
+    "gaze",
+    "glimpse"
+   ],
+   "answer": "glare",
+   "uk": "зиркнути сердито",
+   "example": "She glared at me when I laughed."
+  },
+  {
+   "id": "f439",
+   "definition": "to make sounds of pleasure by laughing quietly",
+   "options": [
+    "giggle",
+    "gargle",
+    "wiggle",
+    "goggle"
+   ],
+   "answer": "giggle",
+   "uk": "хихикати",
+   "example": "The girls giggled at the joke."
+  },
+  {
+   "id": "f440",
+   "definition": "to shake because you are cold or afraid",
+   "options": [
+    "shiver",
+    "shimmer",
+    "shave",
+    "shove"
+   ],
+   "answer": "shiver",
+   "uk": "тремтіти",
+   "example": "I was shivering with cold."
+  },
+  {
+   "id": "f441",
+   "definition": "to cut hair from your face with a razor",
+   "options": [
+    "shave",
+    "shove",
+    "save",
+    "shape"
+   ],
+   "answer": "shave",
+   "uk": "голитися",
+   "example": "He shaves every morning."
+  },
+  {
+   "id": "f442",
+   "definition": "to push someone or something roughly",
+   "options": [
+    "shove",
+    "shave",
+    "shiver",
+    "show"
+   ],
+   "answer": "shove",
+   "uk": "штовхати",
+   "example": "Stop shoving!"
+  },
+  {
+   "id": "f443",
+   "definition": "to hold something tightly",
+   "options": [
+    "grip",
+    "grab",
+    "grin",
+    "grind"
+   ],
+   "answer": "grip",
+   "uk": "міцно тримати",
+   "example": "Grip the rope with both hands."
+  },
+  {
+   "id": "f444",
+   "definition": "to take something suddenly and roughly",
+   "options": [
+    "grab",
+    "grip",
+    "grin",
+    "grill"
+   ],
+   "answer": "grab",
+   "uk": "хапати",
+   "example": "He grabbed my phone and ran."
+  },
+  {
+   "id": "f445",
+   "definition": "to smile widely",
+   "options": [
+    "grin",
+    "grab",
+    "grip",
+    "groan"
+   ],
+   "answer": "grin",
+   "uk": "широко усміхатися",
+   "example": "He grinned when he saw the present."
+  },
+  {
+   "id": "f446",
+   "definition": "to make a long low sound because of pain or unhappiness",
+   "options": [
+    "groan",
+    "grin",
+    "grow",
+    "grown"
+   ],
+   "answer": "groan",
+   "uk": "стогнати",
+   "example": "He groaned with pain."
+  },
+  {
+   "id": "f447",
+   "definition": "(of food) not cooked",
+   "options": [
+    "raw",
+    "rare",
+    "row",
+    "roar"
+   ],
+   "answer": "raw",
+   "uk": "сирий (не приготований)",
+   "example": "Sushi is made with raw fish."
+  },
+  {
+   "id": "f448",
+   "definition": "(of meat) cooked for a short time so it is still red inside",
+   "options": [
+    "rare",
+    "raw",
+    "ripe",
+    "rich"
+   ],
+   "answer": "rare",
+   "uk": "з кров'ю (про м'ясо)",
+   "example": "I'd like my steak rare."
+  },
+  {
+   "id": "f449",
+   "definition": "(of fruit) ready to eat",
+   "options": [
+    "ripe",
+    "rare",
+    "raw",
+    "rip"
+   ],
+   "answer": "ripe",
+   "uk": "стиглий",
+   "example": "These bananas aren't ripe yet."
+  },
+  {
+   "id": "f450",
+   "definition": "having a strong, hot taste",
+   "options": [
+    "spicy",
+    "salty",
+    "sour",
+    "sweet"
+   ],
+   "answer": "spicy",
+   "uk": "гострий",
+   "example": "Mexican food is often spicy."
+  },
+  {
+   "id": "f451",
+   "definition": "having a taste like lemon",
+   "options": [
+    "sour",
+    "sore",
+    "sweet",
+    "salty"
+   ],
+   "answer": "sour",
+   "uk": "кислий",
+   "example": "This milk has gone sour."
+  },
+  {
+   "id": "f452",
+   "definition": "painful, especially because of an injury or infection",
+   "options": [
+    "sore",
+    "sour",
+    "soar",
+    "sure"
+   ],
+   "answer": "sore",
+   "uk": "хворий, що болить",
+   "example": "I have a sore throat."
+  },
+  {
+   "id": "f453",
+   "definition": "(of food) old and decaying so that it cannot be eaten",
+   "options": [
+    "rotten",
+    "ripe",
+    "raw",
+    "fresh"
+   ],
+   "answer": "rotten",
+   "uk": "гнилий, зіпсований",
+   "example": "The apples were rotten."
+  },
+  {
+   "id": "f454",
+   "definition": "(of bread or cake) no longer fresh",
+   "options": [
+    "stale",
+    "steel",
+    "stable",
+    "stall"
+   ],
+   "answer": "stale",
+   "uk": "черствий",
+   "example": "This bread is stale."
+  },
+  {
+   "id": "f455",
+   "definition": "(of a person) having a lot of body fat",
+   "options": [
+    "overweight",
+    "overwhelmed",
+    "overworked",
+    "overdue"
+   ],
+   "answer": "overweight",
+   "uk": "з надмірною вагою",
+   "example": "The doctor said I'm a bit overweight."
+  },
+  {
+   "id": "f456",
+   "definition": "(of a person) thin in an attractive way",
+   "options": [
+    "slim",
+    "slum",
+    "slam",
+    "sly"
+   ],
+   "answer": "slim",
+   "uk": "стрункий",
+   "example": "She's tall and slim."
+  },
+  {
+   "id": "f457",
+   "definition": "the joint in the middle of your leg",
+   "options": [
+    "knee",
+    "elbow",
+    "ankle",
+    "wrist"
+   ],
+   "answer": "knee",
+   "uk": "коліно",
+   "example": "I hurt my knee playing football."
+  },
+  {
+   "id": "f458",
+   "definition": "the joint in the middle of your arm",
+   "options": [
+    "elbow",
+    "knee",
+    "shoulder",
+    "wrist"
+   ],
+   "answer": "elbow",
+   "uk": "лікоть",
+   "example": "He leaned on his elbow."
+  },
+  {
+   "id": "f459",
+   "definition": "the joint between your foot and your leg",
+   "options": [
+    "ankle",
+    "knee",
+    "wrist",
+    "heel"
+   ],
+   "answer": "ankle",
+   "uk": "щиколотка",
+   "example": "I twisted my ankle."
+  },
+  {
+   "id": "f460",
+   "definition": "the joint between your hand and your arm",
+   "options": [
+    "wrist",
+    "ankle",
+    "elbow",
+    "palm"
+   ],
+   "answer": "wrist",
+   "uk": "зап'ясток",
+   "example": "She wears a watch on her left wrist."
+  },
+  {
+   "id": "f461",
+   "definition": "the back part of your foot",
+   "options": [
+    "heel",
+    "toe",
+    "ankle",
+    "sole"
+   ],
+   "answer": "heel",
+   "uk": "п'ята",
+   "example": "These shoes hurt my heels."
+  },
+  {
+   "id": "f462",
+   "definition": "the inside surface of your hand",
+   "options": [
+    "palm",
+    "wrist",
+    "thumb",
+    "fist"
+   ],
+   "answer": "palm",
+   "uk": "долоня",
+   "example": "Read my palm!"
+  },
+  {
+   "id": "f463",
+   "definition": "a hand with the fingers closed tightly",
+   "options": [
+    "fist",
+    "palm",
+    "thumb",
+    "finger"
+   ],
+   "answer": "fist",
+   "uk": "кулак",
+   "example": "He banged his fist on the table."
+  },
+  {
+   "id": "f464",
+   "definition": "a person who does not eat meat or fish",
+   "options": [
+    "vegetarian",
+    "vegetable",
+    "vet",
+    "veteran"
+   ],
+   "answer": "vegetarian",
+   "uk": "вегетаріанець",
+   "example": "My sister is a vegetarian."
+  },
+  {
+   "id": "f465",
+   "definition": "a doctor for animals",
+   "options": [
+    "vet",
+    "veteran",
+    "vegetarian",
+    "surgeon"
+   ],
+   "answer": "vet",
+   "uk": "ветеринар",
+   "example": "We took the dog to the vet."
+  },
+  {
+   "id": "f466",
+   "definition": "a person who fought in a war",
+   "options": [
+    "veteran",
+    "vet",
+    "victim",
+    "volunteer"
+   ],
+   "answer": "veteran",
+   "uk": "ветеран",
+   "example": "He's a war veteran."
+  },
+  {
+   "id": "f467",
+   "definition": "a mark left on the skin after a wound has healed",
+   "options": [
+    "scar",
+    "scare",
+    "star",
+    "scarf"
+   ],
+   "answer": "scar",
+   "uk": "шрам",
+   "example": "He has a scar on his forehead."
+  },
+  {
+   "id": "f468",
+   "definition": "a piece of cloth worn around the neck to keep warm",
+   "options": [
+    "scarf",
+    "scar",
+    "sleeve",
+    "scale"
+   ],
+   "answer": "scarf",
+   "uk": "шарф",
+   "example": "Take a scarf — it's cold."
+  },
+  {
+   "id": "f469",
+   "definition": "the part of a piece of clothing that covers your arm",
+   "options": [
+    "sleeve",
+    "collar",
+    "pocket",
+    "glove"
+   ],
+   "answer": "sleeve",
+   "uk": "рукав",
+   "example": "Roll up your sleeves."
+  },
+  {
+   "id": "f470",
+   "definition": "the part of a shirt or coat that goes around your neck",
+   "options": [
+    "collar",
+    "sleeve",
+    "cuff",
+    "belt"
+   ],
+   "answer": "collar",
+   "uk": "комір",
+   "example": "His collar was dirty."
+  },
+  {
+   "id": "f471",
+   "definition": "a small bag sewn into clothes for keeping things in",
+   "options": [
+    "pocket",
+    "purse",
+    "packet",
+    "parcel"
+   ],
+   "answer": "pocket",
+   "uk": "кишеня",
+   "example": "My keys are in my pocket."
+  },
+  {
+   "id": "f472",
+   "definition": "a small bag for money, used especially by women",
+   "options": [
+    "purse",
+    "pocket",
+    "parcel",
+    "packet"
+   ],
+   "answer": "purse",
+   "uk": "гаманець (жіночий)",
+   "example": "She took a coin from her purse."
+  },
+  {
+   "id": "f473",
+   "definition": "a thing that is used for a particular job",
+   "options": [
+    "tool",
+    "toll",
+    "tile",
+    "tall"
+   ],
+   "answer": "tool",
+   "uk": "інструмент",
+   "example": "You need the right tools for the job."
+  },
+  {
+   "id": "f474",
+   "definition": "money you pay to use a road or bridge",
+   "options": [
+    "toll",
+    "tool",
+    "tax",
+    "till"
+   ],
+   "answer": "toll",
+   "uk": "плата за проїзд (дорогою, мостом)",
+   "example": "We paid a toll to cross the bridge."
+  },
+  {
+   "id": "f475",
+   "definition": "a public event at which people show that they strongly disagree with something",
+   "options": [
+    "protest",
+    "contest",
+    "pretext",
+    "process"
+   ],
+   "answer": "protest",
+   "uk": "протест",
+   "example": "Thousands joined the protest."
+  },
+  {
+   "id": "f476",
+   "definition": "a competition to find the best at something",
+   "options": [
+    "contest",
+    "protest",
+    "context",
+    "content"
+   ],
+   "answer": "contest",
+   "uk": "конкурс",
+   "example": "She won a singing contest."
+  },
+  {
+   "id": "f477",
+   "definition": "the situation in which something happens, which helps you understand it",
+   "options": [
+    "context",
+    "contest",
+    "contact",
+    "content"
+   ],
+   "answer": "context",
+   "uk": "контекст",
+   "example": "You can guess the word from the context."
+  },
+  {
+   "id": "f478",
+   "definition": "to arrive at a place, especially after a long or difficult journey",
+   "options": [
+    "reach",
+    "teach",
+    "preach",
+    "breach"
+   ],
+   "answer": "reach",
+   "uk": "досягати, діставатися",
+   "example": "We reached the top of the mountain at noon."
+  },
+  {
+   "id": "f479",
+   "definition": "a child whose parents have died",
+   "options": [
+    "orphan",
+    "organ",
+    "origin",
+    "urchin"
+   ],
+   "answer": "orphan",
+   "uk": "сирота",
+   "example": "The orphan was raised by her aunt."
+  },
+  {
+   "id": "f480",
+   "definition": "the place or moment where something begins",
+   "options": [
+    "origin",
+    "orphan",
+    "organ",
+    "orbit"
+   ],
+   "answer": "origin",
+   "uk": "походження",
+   "example": "What is the origin of this word?"
+  },
+  {
+   "id": "f481",
+   "definition": "the path of a planet or satellite around another object",
+   "options": [
+    "orbit",
+    "origin",
+    "habit",
+    "rabbit"
+   ],
+   "answer": "orbit",
+   "uk": "орбіта",
+   "example": "The Moon is in orbit around the Earth."
+  },
+  {
+   "id": "f482",
+   "definition": "something you do regularly, often without thinking",
+   "options": [
+    "habit",
+    "hobby",
+    "habitat",
+    "orbit"
+   ],
+   "answer": "habit",
+   "uk": "звичка",
+   "example": "Smoking is a bad habit."
+  },
+  {
+   "id": "f483",
+   "definition": "an activity you do for pleasure in your free time",
+   "options": [
+    "hobby",
+    "habit",
+    "lobby",
+    "job"
+   ],
+   "answer": "hobby",
+   "uk": "хобі",
+   "example": "My hobby is photography."
+  },
+  {
+   "id": "f484",
+   "definition": "the natural home of an animal or plant",
+   "options": [
+    "habitat",
+    "habit",
+    "inhabitant",
+    "heritage"
+   ],
+   "answer": "habitat",
+   "uk": "середовище існування",
+   "example": "The forest is the habitat of many birds."
+  },
+  {
+   "id": "f485",
+   "definition": "a person who lives in a particular place",
+   "options": [
+    "inhabitant",
+    "habitat",
+    "immigrant",
+    "inmate"
+   ],
+   "answer": "inhabitant",
+   "uk": "мешканець",
+   "example": "The town has 5,000 inhabitants."
+  },
+  {
+   "id": "f486",
+   "definition": "a person who comes to live permanently in a new country",
+   "options": [
+    "immigrant",
+    "emigrant",
+    "inhabitant",
+    "tourist"
+   ],
+   "answer": "immigrant",
+   "uk": "іммігрант",
+   "example": "Many immigrants arrived in New York."
+  },
+  {
+   "id": "f487",
+   "definition": "traditions, buildings and culture that a country has had for many years",
+   "options": [
+    "heritage",
+    "hermitage",
+    "habitat",
+    "vintage"
+   ],
+   "answer": "heritage",
+   "uk": "спадщина",
+   "example": "Kyiv has a rich cultural heritage."
+  },
+  {
+   "id": "f488",
+   "definition": "the amount of space between two places",
+   "options": [
+    "distance",
+    "district",
+    "destination",
+    "difference"
+   ],
+   "answer": "distance",
+   "uk": "відстань",
+   "example": "What's the distance from Kyiv to Lviv?"
+  },
+  {
+   "id": "f489",
+   "definition": "an area of a town or country",
+   "options": [
+    "district",
+    "distance",
+    "distinct",
+    "destiny"
+   ],
+   "answer": "district",
+   "uk": "район",
+   "example": "They live in a quiet district."
+  },
+  {
+   "id": "f490",
+   "definition": "the things that will happen to someone in the future, which they cannot control",
+   "options": [
+    "destiny",
+    "destination",
+    "density",
+    "district"
+   ],
+   "answer": "destiny",
+   "uk": "доля",
+   "example": "He believed it was his destiny to be a writer."
+  },
+  {
+   "id": "f491",
+   "definition": "the way in which two things are not the same",
+   "options": [
+    "difference",
+    "deference",
+    "preference",
+    "reference"
+   ],
+   "answer": "difference",
+   "uk": "різниця",
+   "example": "What's the difference between these two phones?"
+  },
+  {
+   "id": "f492",
+   "definition": "a liking for one thing more than another",
+   "options": [
+    "preference",
+    "reference",
+    "difference",
+    "conference"
+   ],
+   "answer": "preference",
+   "uk": "перевага, вподобання",
+   "example": "Do you have a preference for tea or coffee?"
+  },
+  {
+   "id": "f493",
+   "definition": "a letter from a former employer describing your character and ability",
+   "options": [
+    "reference",
+    "preference",
+    "conference",
+    "inference"
+   ],
+   "answer": "reference",
+   "uk": "рекомендаційний лист",
+   "example": "My old boss wrote me a reference."
+  },
+  {
+   "id": "f494",
+   "definition": "a statement of what will happen if someone does not do what you want",
+   "options": [
+    "threat",
+    "treat",
+    "thread",
+    "throat"
+   ],
+   "answer": "threat",
+   "uk": "погроза",
+   "example": "He ignored the threat."
+  },
+  {
+   "id": "f495",
+   "definition": "something special that you give someone or do for them",
+   "options": [
+    "treat",
+    "threat",
+    "trait",
+    "trend"
+   ],
+   "answer": "treat",
+   "uk": "частування, приємний сюрприз",
+   "example": "Let's go out for dinner — my treat."
+  },
+  {
+   "id": "f496",
+   "definition": "a general development or change in a situation or in the way people behave",
+   "options": [
+    "trend",
+    "treat",
+    "tread",
+    "trait"
+   ],
+   "answer": "trend",
+   "uk": "тенденція, тренд",
+   "example": "There's a trend towards working from home."
+  },
+  {
+   "id": "f497",
+   "definition": "a particular quality in someone's character",
+   "options": [
+    "trait",
+    "trend",
+    "treat",
+    "trail"
+   ],
+   "answer": "trait",
+   "uk": "риса (характеру)",
+   "example": "Patience is her best trait."
+  },
+  {
+   "id": "f498",
+   "definition": "a long, thin piece of cotton or silk used for sewing",
+   "options": [
+    "thread",
+    "threat",
+    "throat",
+    "thrill"
+   ],
+   "answer": "thread",
+   "uk": "нитка",
+   "example": "I need a needle and thread."
+  },
+  {
+   "id": "f499",
+   "definition": "a sudden strong feeling of excitement and pleasure",
+   "options": [
+    "thrill",
+    "threat",
+    "thread",
+    "drill"
+   ],
+   "answer": "thrill",
+   "uk": "трепет, захват",
+   "example": "It was a thrill to meet my favourite singer."
+  },
+  {
+   "id": "f500",
+   "definition": "the front part of your neck and the passage inside it",
+   "options": [
+    "throat",
+    "threat",
+    "thread",
+    "throne"
+   ],
+   "answer": "throat",
+   "uk": "горло",
+   "example": "I've got a sore throat."
+  },
+  {
+   "id": "f501",
+   "definition": "the chair where a king or queen sits",
+   "options": [
+    "throne",
+    "throat",
+    "thorn",
+    "thrown"
+   ],
+   "answer": "throne",
+   "uk": "трон",
+   "example": "The king sat on his throne."
+  },
+  {
+   "id": "f502",
+   "definition": "a sharp point on the stem of a plant, such as a rose",
+   "options": [
+    "thorn",
+    "throne",
+    "horn",
+    "thumb"
+   ],
+   "answer": "thorn",
+   "uk": "колючка, шип",
+   "example": "I cut my finger on a thorn."
+  }
+ ]
+}

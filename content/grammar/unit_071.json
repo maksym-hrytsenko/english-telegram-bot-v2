@@ -1,0 +1,506 @@
+{
+  "unit": 71,
+  "title": "Countable nouns with a/an and some",
+  "version": 2,
+  "theory": [
+    {
+      "title": "a/an with singular countable nouns",
+      "body": "Countable nouns can be singular or plural: a dog / dogs, a child / some children, the evening / the evenings, this party / these parties, an umbrella / two umbrellas.\n\nBefore singular countable nouns you can use *a/an*:\nBye! Have a nice evening.\nDo you need an umbrella?\nYou cannot use singular countable nouns *alone* (without a/the/my etc.):\nShe never wears a hat. (not wears hat)\nBe careful of the dog.\nWhat a beautiful day!\nDid you hurt your leg?",
+      "title_uk": "a/an з одниною злічуваних",
+      "body_uk": "Злічувані іменники мають однину й множину: a dog / dogs, a child / some children, the evening / the evenings, this party / these parties, an umbrella / two umbrellas.\n\nПеред одниною злічуваних можна вжити *a/an*:\nBye! Have a nice evening.\nDo you need an umbrella?\nОднину злічуваного іменника не вживаємо *саму* (без a/the/my тощо):\nShe never wears a hat. (не wears hat)\nBe careful of the dog.\nWhat a beautiful day!\nDid you hurt your leg?"
+    },
+    {
+      "title": "a/an to say what kind of thing/person",
+      "body": "We use *a/an …* to say what kind of thing something is, or what kind of person somebody is:\nThat's a nice table.\nIn the plural we use the noun alone (not some …): Those are nice chairs. (not some nice chairs)\nCompare singular and plural:\nA dog is an animal. / Dogs are animals.\nI'm an optimist. / We're optimists.\nMy father is a doctor. / My parents are both doctors.\nJane is a really nice person. / Jane and Ben are really nice people.\nWhat a lovely dress! / What awful shoes!\n\nWe say that somebody has *a long nose / a nice face / blue eyes / long fingers* etc.:\nJack has a long nose. (not the long nose) / Jack has blue eyes. (not the blue eyes)\n\nWe use a/an when we say what somebody's *job* is:\nSandra is a nurse. (not Sandra is nurse)\nWould you like to be an English teacher?",
+      "title_uk": "a/an — що це за річ / хто це",
+      "body_uk": "*a/an …* вживаємо, щоб сказати, що це за річ чи людина:\nThat's a nice table.\nУ множині іменник без артикля (не some …): Those are nice chairs. (не some nice chairs)\nПорівняйте однину й множину:\nA dog is an animal. / Dogs are animals.\nI'm an optimist. / We're optimists.\nMy father is a doctor. / My parents are both doctors.\nJane is a really nice person. / Jane and Ben are really nice people.\nWhat a lovely dress! / What awful shoes!\n\nКажемо, що в когось *a long nose / a nice face / blue eyes / long fingers* тощо:\nJack has a long nose. (не the long nose) / Jack has blue eyes. (не the blue eyes)\n\na/an вживаємо, називаючи *професію*:\nSandra is a nurse. (не Sandra is nurse)\nWould you like to be an English teacher?"
+    },
+    {
+      "title": "some with plural countable nouns",
+      "body": "We use *some* in two ways.\n(1) *some* = a number (of) / a few (of) / a pair (of):\nI've seen some good movies recently. (not I've seen good movies)\nSome friends of mine are coming to stay at the weekend.\nI need some new sunglasses. (= a new pair of sunglasses)\nOften you can say the same thing with or without some:\nI need (some) new clothes.\nThe room was empty apart from a table and (some) chairs.\nDo not use some when you are talking about things *in general* (see Unit 75):\nI love bananas. (not some bananas)\nMy aunt is a writer. She writes books. (not some books)\n\n(2) *some* = some but not all:\nSome children learn very quickly. (but not all children)\nTomorrow there will be rain in some places, but most of the country will be dry.\n\nSee also: countable and uncountable — Units 69–70; a/an and the — Unit 72; some and any — Unit 85.",
+      "title_uk": "some з множиною злічуваних",
+      "body_uk": "*some* вживаємо у двох значеннях.\n(1) *some* = кілька, декілька, пара:\nI've seen some good movies recently. (не I've seen good movies)\nSome friends of mine are coming to stay at the weekend.\nI need some new sunglasses. (= нову пару окулярів)\nЧасто можна сказати й із some, і без:\nI need (some) new clothes.\nThe room was empty apart from a table and (some) chairs.\nНе вживаємо some, коли говоримо про речі *загалом* (юніт 75):\nI love bananas. (не some bananas)\nMy aunt is a writer. She writes books. (не some books)\n\n(2) *some* = деякі, але не всі:\nSome children learn very quickly. (але не всі)\nTomorrow there will be rain in some places, but most of the country will be dry.\n\nДив. також: злічувані й незлічувані — юніти 69–70; a/an і the — 72; some і any — 85."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*a / an + singular countable noun*\na before a consonant sound: a car, a university (/j/), a one-way street\nan before a vowel sound: an apple, an hour (silent h), an MP (/em/)\n\n*Use a / an to say what somebody / something is*\nShe's a doctor. (not She's doctor.) · That's a nice idea. · It's an old house.\nAlso: What a lovely day! · twice a week · 50 km an hour\n\n*some + plural or uncountable (an indefinite amount)*\nI bought some apples. · Can I have some water?\nIn general statements, no some: Apples are good for you. · I like music.\nPlural nouns: no a: They are students. · Dogs are loyal.",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*a / an + злічуваний іменник в однині*\na — перед приголосним звуком: a car, a university (/j/), a one-way street\nan — перед голосним звуком: an apple, an hour (h не вимовляється), an MP (/em/)\n\n*a / an — щоб сказати, ким / чим хтось чи щось є*\nShe's a doctor. (не She's doctor.) · That's a nice idea. · It's an old house.\nТакож: What a lovely day! · twice a week · 50 km an hour\n\n*some + множина або незлічуване (невизначена кількість)*\nI bought some apples. · Can I have some water?\nУ загальних твердженнях без some: Apples are good for you. · I like music.\nІз множиною — без a: They are students. · Dogs are loyal."
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ My brother is engineer. → ✓ My brother is an engineer.\n✗ an university → ✓ a university · ✗ a hour → ✓ an hour\n✗ They are a teachers. → ✓ They are teachers.\n✗ I like the music. (music in general) → ✓ I like music.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ My brother is engineer. → ✓ My brother is an engineer.\n✗ an university → ✓ a university · ✗ a hour → ✓ an hour\n✗ They are a teachers. → ✓ They are teachers.\n✗ I like the music. (музика загалом) → ✓ I like music."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "71.1.3",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\ncarrots and onions",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\ncarrots and onions",
+      "answers": [
+        "They're vegetables.",
+        "They are vegetables."
+      ]
+    },
+    {
+      "ref": "71.1.4",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\na tulip",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\na tulip",
+      "answers": [
+        "It's a flower.",
+        "It is a flower."
+      ]
+    },
+    {
+      "ref": "71.1.5",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\nEarth, Mars and Jupiter",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\nEarth, Mars and Jupiter",
+      "answers": [
+        "They're planets.",
+        "They are planets."
+      ]
+    },
+    {
+      "ref": "71.1.6",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\nchess",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\nchess",
+      "answers": [
+        "It's a game.",
+        "It is a game."
+      ]
+    },
+    {
+      "ref": "71.1.7",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\na hammer, a saw and a screwdriver",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\na hammer, a saw and a screwdriver",
+      "answers": [
+        "They're tools.",
+        "They are tools."
+      ]
+    },
+    {
+      "ref": "71.1.8",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\nthe Nile, the Rhine and the Mekong",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\nthe Nile, the Rhine and the Mekong",
+      "answers": [
+        "They're rivers.",
+        "They are rivers."
+      ]
+    },
+    {
+      "ref": "71.1.9",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\na mosquito",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\na mosquito",
+      "answers": [
+        "It's an insect.",
+        "It is an insect."
+      ]
+    },
+    {
+      "ref": "71.1.10",
+      "type": "transform",
+      "prompt": "What are these things? Choose from: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Write It's a … or They're … .\n\nHindi, Arabic and Swahili",
+      "prompt_uk": "Що це? Оберіть із: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишіть It's a … або They're … .\n\nHindi, Arabic and Swahili",
+      "answers": [
+        "They're languages.",
+        "They are languages."
+      ]
+    },
+    {
+      "ref": "71.2.2",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nGary works in a restaurant. He brings the food to the tables.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nҐері працює в ресторані. Він приносить їжу до столиків.",
+      "answers": [
+        "He's a waiter.",
+        "He is a waiter."
+      ]
+    },
+    {
+      "ref": "71.2.3",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nJane writes articles for a newspaper.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДжейн пише статті для газети.",
+      "answers": [
+        "She's a journalist.",
+        "She is a journalist."
+      ]
+    },
+    {
+      "ref": "71.2.4",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nKevin works in a hospital. He operates on people.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nКевін працює в лікарні. Він оперує людей.",
+      "answers": [
+        "He's a surgeon.",
+        "He is a surgeon."
+      ]
+    },
+    {
+      "ref": "71.2.5",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nJonathan cooks in a restaurant.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДжонатан готує в ресторані.",
+      "answers": [
+        "He's a chef.",
+        "He is a chef."
+      ]
+    },
+    {
+      "ref": "71.2.6",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nDave installs and repairs water pipes.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДейв встановлює й ремонтує водопровідні труби.",
+      "answers": [
+        "He's a plumber.",
+        "He is a plumber."
+      ]
+    },
+    {
+      "ref": "71.2.7",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nAnna shows visitors round her city and tells them about it.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nАнна показує гостям своє місто й розповідає про нього.",
+      "answers": [
+        "She's a tour guide.",
+        "She is a tour guide."
+      ]
+    },
+    {
+      "ref": "71.2.8",
+      "type": "transform",
+      "prompt": "What is the person's job? Choose from: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nLisa translates what people are saying from one language into another, so that they can understand each other.",
+      "prompt_uk": "Яка професія в цієї людини? Оберіть із: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nЛіза перекладає, що кажуть люди, з однієї мови на іншу, щоб вони розуміли одне одного.",
+      "answers": [
+        "She's an interpreter.",
+        "She is an interpreter."
+      ]
+    },
+    {
+      "ref": "71.3.2",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nAre you ___?",
+      "prompt_uk": "Який варіант правильний?\n\nТи ___?",
+      "options": [
+        "careful driver",
+        "a careful driver"
+      ],
+      "correct_index": 1,
+      "explanation": "Singular countable: a.",
+      "explanation_uk": "Однина злічуваного: a."
+    },
+    {
+      "ref": "71.3.3",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI went to the library and borrowed ___.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ пішов у бібліотеку й узяв ___.",
+      "options": [
+        "books",
+        "some books"
+      ],
+      "correct_index": 1,
+      "explanation": "some = a number of (not books in general).",
+      "explanation_uk": "some = кілька (а не книжки загалом)."
+    },
+    {
+      "ref": "71.3.4",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nMark works in a bookshop. He sells ___.",
+      "prompt_uk": "Який варіант правильний?\n\nМарк працює в книгарні. Він продає ___.",
+      "options": [
+        "books",
+        "some books"
+      ],
+      "correct_index": 0,
+      "explanation": "Books in general: no some.",
+      "explanation_uk": "Книжки загалом — без some."
+    },
+    {
+      "ref": "71.3.5",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI've been walking for hours. I've got ___.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ йду вже кілька годин. У мене ___.",
+      "options": [
+        "sore feet",
+        "some sore feet"
+      ],
+      "correct_index": 0,
+      "explanation": "Body parts: have sore feet.",
+      "explanation_uk": "Частини тіла: have sore feet."
+    },
+    {
+      "ref": "71.3.6",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI don't feel very well. I've got ___.",
+      "prompt_uk": "Який варіант правильний?\n\nМені недобре. У мене ___.",
+      "options": [
+        "sore throat",
+        "a sore throat"
+      ],
+      "correct_index": 1,
+      "explanation": "Singular countable: a.",
+      "explanation_uk": "Однина злічуваного: a."
+    },
+    {
+      "ref": "71.3.7",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nWhat ___! Thank you very much.",
+      "prompt_uk": "Який варіант правильний?\n\nЯкий ___! Дуже дякую.",
+      "options": [
+        "lovely present",
+        "a lovely present"
+      ],
+      "correct_index": 1,
+      "explanation": "What a + singular countable.",
+      "explanation_uk": "What a + однина злічуваного."
+    },
+    {
+      "ref": "71.3.8",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nI met ___ in a cafe yesterday. They were from China.",
+      "prompt_uk": "Який варіант правильний?\n\nЯ вчора зустрів ___ в кафе. Вони були з Китаю.",
+      "options": [
+        "students",
+        "some students"
+      ],
+      "correct_index": 1,
+      "explanation": "some = a number of.",
+      "explanation_uk": "some = кілька."
+    },
+    {
+      "ref": "71.3.9",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\nIt might rain. Don't go out ___.",
+      "prompt_uk": "Який варіант правильний?\n\nМоже піти дощ. Не виходь ___.",
+      "options": [
+        "without umbrella",
+        "without an umbrella"
+      ],
+      "correct_index": 1,
+      "explanation": "Singular countable: an.",
+      "explanation_uk": "Однина злічуваного: an."
+    },
+    {
+      "ref": "71.3.10",
+      "type": "multiple_choice",
+      "prompt": "Which is right?\n\n___ learn languages more easily than others.",
+      "prompt_uk": "Який варіант правильний?\n\n___ вивчають мови легше за інших.",
+      "options": [
+        "People",
+        "Some people"
+      ],
+      "correct_index": 1,
+      "explanation": "some = some but not all.",
+      "explanation_uk": "some = деякі, але не всі."
+    },
+    {
+      "ref": "71.4.4",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nWhen I was ___ child, I used to be very shy.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nКоли я був ___ дитиною, я був дуже сором'язливим.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 0
+    },
+    {
+      "ref": "71.4.5",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\n___ birds, for example the penguin, cannot fly.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\n___ птахи, наприклад пінгвін, не літають.",
+      "options": [
+        "A",
+        "Some",
+        "—"
+      ],
+      "correct_index": 1,
+      "explanation": "some = some but not all.",
+      "explanation_uk": "some = деякі, не всі."
+    },
+    {
+      "ref": "71.4.6",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nWould you like to be ___ actor?",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nХотів би ти бути ___ актором?",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 1,
+      "explanation": "A job: a/an (an before a vowel sound).",
+      "explanation_uk": "Професія: a/an (an перед голосним)."
+    },
+    {
+      "ref": "71.4.7",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nQuestions, questions, questions! You're always asking ___ questions!",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nПитання, питання, питання! Ти постійно ставиш ___ питання!",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 2,
+      "explanation": "In general: no word.",
+      "explanation_uk": "Загалом — без слова."
+    },
+    {
+      "ref": "71.4.8",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nI didn't expect to see you. What ___ surprise!",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nНе очікував тебе побачити. Який ___ сюрприз!",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 0,
+      "explanation": "What a + singular countable.",
+      "explanation_uk": "What a + однина злічуваного."
+    },
+    {
+      "ref": "71.4.9",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nDo you like staying in ___ hotels?",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nТобі подобається зупинятися в ___ готелях?",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 2,
+      "explanation": "Hotels in general: no word.",
+      "explanation_uk": "Готелі загалом — без слова."
+    },
+    {
+      "ref": "71.4.10",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nTomorrow is a holiday. ___ shops will be open, but most of them will be closed.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nЗавтра свято. ___ магазини працюватимуть, але більшість буде зачинена.",
+      "options": [
+        "A",
+        "Some",
+        "—"
+      ],
+      "correct_index": 1,
+      "explanation": "some = some but not all.",
+      "explanation_uk": "some = деякі, не всі."
+    },
+    {
+      "ref": "71.4.11",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nThose are ___ nice shoes. Where did you get them?",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nЦе ___ гарні туфлі. Де ти їх узяв?",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 2,
+      "explanation": "Plural, what kind of thing: no word.",
+      "explanation_uk": "Множина, яка це річ — без слова."
+    },
+    {
+      "ref": "71.4.12a",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nYou need ___ visa to visit some countries, but not all of them.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nТобі потрібна ___ віза, щоб відвідати деякі країни, але не всі.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 0,
+      "explanation": "Singular countable: a.",
+      "explanation_uk": "Однина злічуваного: a."
+    },
+    {
+      "ref": "71.4.12b",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nYou need a visa to visit ___ countries, but not all of them.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nТобі потрібна віза, щоб відвідати ___ країни, але не всі.",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 1,
+      "explanation": "some = some but not all.",
+      "explanation_uk": "some = деякі, не всі."
+    },
+    {
+      "ref": "71.4.13a",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nKate is ___ teacher. Her parents were teachers too.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nКейт ___ вчителька. Її батьки теж були вчителями.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 0,
+      "explanation": "A job: a.",
+      "explanation_uk": "Професія: a."
+    },
+    {
+      "ref": "71.4.13b",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nKate is a teacher. Her parents were ___ teachers too.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nКейт — учителька. Її батьки теж були ___ вчителями.",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 2,
+      "explanation": "Plural jobs: no word.",
+      "explanation_uk": "Професія в множині — без слова."
+    },
+    {
+      "ref": "71.4.14a",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nI don't believe him. He's ___ liar.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nЯ йому не вірю. Він ___ брехун.",
+      "options": [
+        "a",
+        "an",
+        "some",
+        "—"
+      ],
+      "correct_index": 0,
+      "explanation": "What kind of person: a.",
+      "explanation_uk": "Що за людина: a."
+    },
+    {
+      "ref": "71.4.14b",
+      "type": "multiple_choice",
+      "prompt": "Choose a/an, some, or — (no word).\n\nI don't believe him. He's a liar. He's always telling ___ lies.",
+      "prompt_uk": "Оберіть a/an, some або — (без слова).\n\nЯ йому не вірю. Він брехун. Він постійно розповідає ___ неправду.",
+      "options": [
+        "a",
+        "some",
+        "—"
+      ],
+      "correct_index": 2,
+      "explanation": "In general: no word.",
+      "explanation_uk": "Загалом — без слова."
+    }
+  ]
+}

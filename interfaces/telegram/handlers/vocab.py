@@ -1,10 +1,14 @@
 import io
 import logging
+import random
 
 from core.common import clock, tts
-from core.common.ai.provider import AIGenerationError
+from core.common.ai.provider import WORD_OK, WORD_TYPO, AIGenerationError
 from core.vocab import exercises
+from core.vocab import sentences as fb_sentences
 from core.vocab import session as vocab_session
+from core.vocab import study_modes
+from core.vocab.study_modes import CARDS_EN_UK, CARDS_UK_EN, FILL_BLANK, FILL_BLANK_CHOICE, FILL_BLANK_WRITE
 from core.vocab.models import (
     EXERCISE_MULTIPLE_CHOICE,
     EXERCISE_SENTENCE,
@@ -22,14 +26,23 @@ from interfaces.telegram.context import BotContext, require_access
 logger = logging.getLogger(__name__)
 
 
-def _word_list_text(new_words, review_words) -> str:
-    lines = [f"📚 *Сьогодні:* {len(new_words)} нових + {len(review_words)} на повторення\n"]
+def _word_list_text(words) -> str:
+    """`words` is the pack's full 20 (or fewer); "new" vs "learned" for
+    display is read live off each word's `learned_at` rather than stored on
+    the pack, so a word graduates from "Нові" to "Вивчені" the moment "✅
+    Пакет вивчено" fires - without needing a separate snapshot."""
+    new_words = [w for w in words if not w.is_learned]
+    learned_words = [w for w in words if w.is_learned]
+    lines = [f"📚 *Слова на день:* {len(new_words)} нових + {len(learned_words)} вивчених\n"]
     if new_words:
         lines.append("*Нові:*")
         lines.extend(f"• {w.english}" for w in new_words)
-    if review_words:
-        lines.append("\n*На повторення:*")
-        lines.extend(f"• {w.english}" for w in review_words)
+    if learned_words:
+        lines.append("\n*Вивчені (для повторення):*")
+        lines.extend(f"• {w.english}" for w in learned_words)
+    else:
+        lines.append("\n_Вивчених слів ще немає — вони з'являться, коли ти позначиш весь пакет вивченим._")
+    lines.append("\nОбери режим у меню внизу 👇 Коли опануєш усі слова — тисни «✅ Пакет вивчено».")
     return "\n".join(lines)
 
 
@@ -52,6 +65,86 @@ def register(ctx: BotContext) -> dict:
         _show_today(message.chat.id)
 
     def _show_today(chat_id: int) -> None:
+        """Hub: the current active word pack (SPEC.md 6.1) - the SAME pack,
+        every word every time, regardless of date, how many times the bot
+        restarted, or how many times a mode was already played through -
+        until the user explicitly completes it via "✅ Пакет вивчено" in the
+        words menu below (never automatically, never one word at a time)."""
+        pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
+        words = repo.get_words_by_ids(pack.word_ids)
+        bot.send_message(chat_id, _word_list_text(words), parse_mode="Markdown")
+        _show_words_menu(chat_id)
+
+    def _confirm_pack_learned(chat_id: int) -> None:
+        """"✅ Пакет вивчено" can't be undone (the words move to the learned
+        pool and a new pack is built), so it is asked first."""
+        pack = repo.get_active_pack(ctx.user.id)
+        if pack is None or not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        bot.send_message(
+            chat_id,
+            f"Ви впевнені, що вивчили цей пакет ({len(pack.word_ids)} слів)? "
+            "Слова перейдуть до вивчених, і ти отримаєш новий пакет.",
+            reply_markup=keyboards.buttons_row([("✅ Так", "v:pack:yes"), ("❌ Ні", "v:pack:no")]),
+        )
+
+    def _mark_pack_learned(chat_id: int) -> None:
+        """"✅ Пакет вивчено" (words menu) - the ONLY way any word's
+        `learned_at` gets set (SPEC.md 6.1): transfers the whole current pack
+        at once, never per-word from inside a study mode. Completes the pack
+        and immediately shows the hub again, which lazily builds the next one."""
+        pack = repo.get_active_pack(ctx.user.id)
+        if pack is None or not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        repo.mark_words_learned(pack.word_ids)
+        repo.complete_pack(pack.id, clock.now())
+        vocab_session.clear_runtime(ctx.user.id)
+        bot.send_message(chat_id, "🎉 Пакет позначено вивченим! Ось новий пакет:")
+        _show_today(chat_id)
+
+    def _show_words_menu(chat_id: int) -> None:
+        """Back from a mode's variant menu to the list of study modes."""
+        bot.send_message(chat_id, "Обери режим вивчення:", reply_markup=menu.keyboard(menu.WORDS_MENU))
+
+    # ------------------------------------------------------------------
+    # study modes. `_mode_starters` maps (mode key, variant key or None) ->
+    # runner. Everything in core/vocab/study_modes.py that has no runner here
+    # answers "in development"; a mode with variants first swaps the bottom
+    # menu for its own one, with a button per variant.
+    # ------------------------------------------------------------------
+
+    def _start_mode(chat_id: int, key: str, variant_key: str | None = None) -> None:
+        starter = _mode_starters.get((key, variant_key))
+        if starter is not None:
+            starter(chat_id)
+            return
+
+        mode = study_modes.get_mode(key)
+        if mode is None:
+            bot.send_message(chat_id, "Невідомий режим.")
+            return
+
+        if variant_key is None and mode.variants:
+            lines = [f"*{mode.label}* — {mode.description}\n", "Обери варіант у меню внизу:"]
+            lines.extend(f"• {v.title} — {v.description}" for v in mode.variants)
+            bot.send_message(
+                chat_id,
+                "\n".join(lines),
+                parse_mode="Markdown",
+                reply_markup=menu.keyboard(menu.variants_menu(mode.key)),
+            )
+            return
+
+        variant = mode.get_variant(variant_key) if variant_key else None
+        if variant_key and variant is None:
+            bot.send_message(chat_id, "Невідомий варіант режиму.")
+            return
+        name = f"{mode.label} — {variant.title}" if variant else mode.label
+        bot.send_message(chat_id, f"🚧 Режим «{name}» ще в розробці.")
+
+    def _start_full_cycle(chat_id: int) -> None:
         session = vocab_session.get_or_create_today_session(repo, ctx.user.id)
         if session.completed_at is not None:
             bot.send_message(
@@ -69,45 +162,575 @@ def register(ctx: BotContext) -> dict:
         state["results"] = {}
         state["practice_mode"] = False
         state["mc_options"] = {}
-
-        new_words = repo.get_words_by_ids(session.new_word_ids)
-        review_words = repo.get_words_by_ids(session.review_word_ids)
-        bot.send_message(chat_id, _word_list_text(new_words, review_words), parse_mode="Markdown")
         _start_stage(chat_id, session.stage)
+
+    # ------------------------------------------------------------------
+    # study mode 1: cards (SPEC.md 6.2 #1)
+    #
+    # Round 1 is the WHOLE current pack, every time this mode is (re)started
+    # - no per-word memory carries over between runs, and nothing here ever
+    # touches `words.learned_at` (SPEC.md 6.1: only "✅ Пакет вивчено" does,
+    # for the whole pack at once). "✅ Вивчив" / "🔁 Ще ні" are purely local
+    # to this one run: "вивчив" just means "don't show me this card again
+    # THIS round", "ще ні" queues it for the next round. Restarting cards
+    # from the words menu forgets all of that and deals the full pack again.
+    # ------------------------------------------------------------------
+
+    def _card_sides(word, direction: str) -> tuple[str, str]:
+        return (word.english, word.translation) if direction == CARDS_EN_UK else (word.translation, word.english)
+
+    def _start_cards(chat_id: int, direction: str) -> None:
+        pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
+        if not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        word_ids = list(pack.word_ids)
+        random.shuffle(word_ids)
+        state = rt()
+        state.clear()
+        state["mode"] = "cards"
+        state["direction"] = direction
+        state["round_word_ids"] = word_ids
+        state["retry_ids"] = []
+        state["index"] = 0
+        _send_card(chat_id)
+
+    def _send_card(chat_id: int) -> None:
+        state = rt()
+        word_ids = state["round_word_ids"]
+        index = state["index"]
+        word = repo.get_word(word_ids[index])
+        front, _ = _card_sides(word, state["direction"])
+        text = f"{keyboards.progress_bar(index + 1, len(word_ids))}\n\n*{front}*"
+        show_audio = state["direction"] == CARDS_EN_UK
+        bot.send_message(
+            chat_id, text, parse_mode="Markdown",
+            reply_markup=keyboards.cards_keyboard(word.id, revealed=False, show_audio=show_audio),
+        )
+
+    def _reveal_card(call, word_id: int) -> None:
+        state = rt()
+        word = repo.get_word(word_id)
+        front, back = _card_sides(word, state["direction"])
+        text = f"*{front}* — _{back}_"
+        if word.example:
+            text += f"\n\n{word.example}"
+        bot.edit_message_text(
+            text,
+            chat_id=call.message.chat.id,
+            message_id=call.message.message_id,
+            parse_mode="Markdown",
+            reply_markup=keyboards.cards_keyboard(word.id, revealed=True, show_audio=True),
+        )
+
+    def _say_card(call, word_id: int) -> None:
+        word = repo.get_word(word_id)
+        if word is not None:
+            _send_word_audio(call.message.chat.id, word)
+
+    def _mark_card(chat_id: int, word_id: int, learned: bool) -> None:
+        state = rt()
+        if not learned:
+            state["retry_ids"].append(word_id)  # "ще ні" - back in the next round
+        index = state["index"]
+        word_ids = state["round_word_ids"]
+        if index + 1 < len(word_ids):
+            state["index"] = index + 1
+            _send_card(chat_id)
+        else:
+            _finish_round(chat_id)
+
+    def _finish_round(chat_id: int) -> None:
+        state = rt()
+        total = len(state["round_word_ids"])
+        remaining_ids = state["retry_ids"]
+        random.shuffle(remaining_ids)
+        state["round_word_ids"] = remaining_ids
+        state["retry_ids"] = []
+        state["index"] = 0
+        if not remaining_ids:
+            bot.send_message(chat_id, "🎉 Пройдено всі слова цього кола карток!")
+            vocab_session.clear_runtime(ctx.user.id)
+            return
+        text = f"Коло завершено ✅\nЛишилось повторити: {len(remaining_ids)} з {total}"
+        bot.send_message(chat_id, text, reply_markup=keyboards.cards_round_summary_keyboard(has_remaining=True))
+
+    def _restart_cards_round(chat_id: int) -> None:
+        rt()["index"] = 0
+        _send_card(chat_id)
+
+    def _finish_cards(chat_id: int) -> None:
+        vocab_session.clear_runtime(ctx.user.id)
+        bot.send_message(chat_id, "Гарна робота! 👍")
+
+    # ------------------------------------------------------------------
+    # study mode 3: translate uk -> en (SPEC.md 6.2 #3)
+    #
+    # `queue` starts as the WHOLE pack shuffled, every time this mode is
+    # (re)started - no per-word memory carries over between runs, and
+    # nothing here touches `words.learned_at` (SPEC.md 6.1: only "✅ Пакет
+    # вивчено" does, for the whole pack at once). A correct answer just
+    # drops the word for the rest of THIS run (never asked again this
+    # session), a wrong one pushes it to the back of the queue (asked again
+    # later, still this session). Progress is measured by distinct words
+    # still in the queue, since a wrong word can be in there more than
+    # once-worth of "turns" without inflating the total.
+    #
+    # Autocorrection: the Telegram Bot API has no way to turn off the
+    # client-side keyboard's autocorrect/predictive text for a chat - a bot
+    # only ever receives the final text, after the OS keyboard has already
+    # "fixed" it. So this can't be switched off from the bot's side; the
+    # mitigations below are what's actually possible instead.
+    # ------------------------------------------------------------------
+
+    def _start_translate(chat_id: int) -> None:
+        pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
+        if not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        queue = list(pack.word_ids)
+        random.shuffle(queue)
+        state = rt()
+        state.clear()
+        state["mode"] = "translate"
+        state["queue"] = queue
+        state["total"] = len(queue)
+        state["mistakes"] = 0
+        bot.send_message(
+            chat_id,
+            "✍️ Переклад укр → англ\n\n"
+            "Порада: клавіатура телефона любить автовиправляти англійські слова. "
+            "Якщо відповідь через це зарахують неправильно — під нею буде кнопка "
+            "«це автокорекція», яка перезарахує її на правильну. Вимкнути автовиправлення "
+            "самому можна в налаштуваннях клавіатури телефона.",
+        )
+        _ask_translate_word(chat_id)
+
+    def _ask_translate_word(chat_id: int) -> None:
+        state = rt()
+        word = repo.get_word(state["queue"][0])
+        done = state["total"] - len(set(state["queue"]))
+        text = (
+            f"{keyboards.progress_bar(done + 1, state['total'])}\n\n"
+            f"🇺🇦 *{word.translation}*\n\nНапиши переклад англійською:" + menu.MENU_HINT
+        )
+        sent = bot.send_message(chat_id, text, parse_mode="Markdown")
+        bot.register_next_step_handler(sent, _handle_translate_answer)
+
+    @guarded
+    def _handle_translate_answer(message) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            vocab_session.clear_runtime(ctx.user.id)
+            menu.dispatch(nav, message.chat.id)
+            return
+        state = rt()
+        if state.get("mode") != "translate" or not state.get("queue"):
+            return  # stray answer left over from an already-finished/abandoned session
+        chat_id = message.chat.id
+        word_id = state["queue"].pop(0)
+        word = repo.get_word(word_id)
+        candidates = repo.get_words_by_translation(ctx.user.id, word.translation) or [word]
+        answer = message.text.strip()
+        correct = any(exercises.check_write_answer(answer, c.english) for c in candidates)
+        if correct:
+            bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}")
+        else:
+            state["mistakes"] += 1
+            state["queue"].append(word_id)  # ask again later in this session
+            right_answers = ", ".join(sorted({c.english for c in candidates}))
+            bot.send_message(
+                chat_id,
+                f"❌ Твоя відповідь: {answer}\nПравильно: *{right_answers}*",
+                parse_mode="Markdown",
+                reply_markup=keyboards.single_button(
+                    "✏️ Це автокорекція — зарахувати", f"v:tr:ok:{word_id}"
+                ),
+            )
+        if state["queue"]:
+            _ask_translate_word(chat_id)
+        else:
+            _finish_translate(chat_id)
+
+    def _accept_autocorrect(chat_id: int, word_id: int) -> None:
+        """"✏️ Це автокорекція — зарахувати" on a wrong-answer message. The
+        session has already moved on to the next word (or finished) by the
+        time this can be tapped, so this only fixes the bookkeeping - it
+        must not re-send a question or it would duplicate the live prompt."""
+        state = rt()
+        if state.get("mode") != "translate" or word_id not in state.get("queue", []):
+            bot.send_message(chat_id, "Це слово вже опрацьоване.")
+            return
+        state["queue"].remove(word_id)
+        state["mistakes"] = max(0, state["mistakes"] - 1)
+        bot.send_message(chat_id, "Зараховано ✅ Більше не питатиму це слово в цій сесії.")
+
+    def _finish_translate(chat_id: int) -> None:
+        mistakes = rt().get("mistakes", 0)
+        vocab_session.clear_runtime(ctx.user.id)
+        text = "🎉 Переклад завершено!" + (f"\nПомилок: {mistakes}" if mistakes else " Без жодної помилки!")
+        bot.send_message(chat_id, text)
+
+    # ------------------------------------------------------------------
+    # study mode 4: fill the blank (SPEC.md 6.2 #4)
+    #
+    # `queue` starts as the WHOLE pack, shuffled, every time this mode is
+    # (re)started - no per-word memory carries over between runs, and
+    # nothing here touches `words.learned_at` (SPEC.md 6.1: only "✅ Пакет
+    # вивчено" does, for the whole pack at once). A correct answer just
+    # drops the word for the rest of THIS run; a wrong one (or "не знаю")
+    # re-inserts it FB_REQUEUE_GAP words later. `attempts[word_id]` picks the
+    # sentence: the N-th try shows the word's N-th sentence, so a retry never
+    # repeats the previous one - after the 3 prepared ones, core/vocab/
+    # sentences.py generates more via AI. Sentences go out as plain text:
+    # "___" would open italics in Telegram Markdown.
+    # ------------------------------------------------------------------
+
+    FB_REQUEUE_GAP = 3
+
+    def _start_fill_blank(chat_id: int, variant: str) -> None:
+        pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
+        if not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        queue = list(pack.word_ids)
+        random.shuffle(queue)
+        state = rt()
+        state.clear()
+        state.update(
+            mode=FILL_BLANK,
+            variant=variant,
+            pack_word_ids=list(pack.word_ids),
+            queue=queue,
+            total=len(queue),
+            attempts={},
+            mistakes=0,
+            repeated=[],
+            no_sentence=[],
+            current=None,
+        )
+        intro = "🧩 Речення з пропуском\n\nВстав пропущене слово. Якщо в реченні є інші незнайомі слова — тисни «🇺🇦 Переклад речення»."
+        if variant == FILL_BLANK_WRITE:
+            intro += "\n\nПорада: якщо клавіатура автовиправить слово й відповідь не зарахують — під нею буде кнопка «це автокорекція»."
+        bot.send_message(chat_id, intro)
+        _ask_fill_blank(chat_id)
+
+    def _fill_blank_options(word, sentence) -> list[str]:
+        """The right answer + 2 other words of the pack (random words of the
+        whole base when the pack is too small), shuffled."""
+        state = rt()
+        taken = {sentence.answer.lower(), word.english.lower()}
+        pool = [w.english for w in repo.get_words_by_ids(state["pack_word_ids"]) if w.id != word.id]
+        random.shuffle(pool)
+        if len(pool) < 2:
+            pool += [w.english for w in repo.get_random_words(ctx.user.id, 10)]
+        distractors = []
+        for english in pool:
+            if english.lower() not in taken:
+                distractors.append(english)
+                taken.add(english.lower())
+            if len(distractors) == 2:
+                break
+        # A blank at the start of the sentence has a capitalised answer
+        # ("Both"); capitalise the distractors too, or the case gives it away.
+        if sentence.answer[:1].isupper():
+            distractors = [d[:1].upper() + d[1:] for d in distractors]
+        options = distractors + [sentence.answer]
+        random.shuffle(options)
+        return options
+
+    def _ask_fill_blank(chat_id: int) -> None:
+        state = rt()
+        while state["queue"]:
+            word = repo.get_word(state["queue"][0])
+            attempt = state["attempts"].get(word.id, 0)
+            sentence = fb_sentences.sentence_for_attempt(repo, provider, word, attempt)
+            if sentence is not None:
+                break
+            state["queue"].pop(0)
+            state["no_sentence"].append(word.english)
+        else:
+            _finish_fill_blank(chat_id)
+            return
+
+        options = _fill_blank_options(word, sentence) if state["variant"] == FILL_BLANK_CHOICE else None
+        state["current"] = {"word_id": word.id, "sentence_id": sentence.id, "options": options}
+        done = state["total"] - len(set(state["queue"]))
+        prompt = "Обери пропущене слово:" if options else "Напиши пропущене слово:" + menu.MENU_HINT
+        text = f"{keyboards.progress_bar(done + 1, state['total'])}\n\n{sentence.sentence}\n\n{prompt}"
+        sent = bot.send_message(
+            chat_id,
+            text,
+            reply_markup=keyboards.fill_blank_keyboard(word.id, sentence.id, options, show_translation=True),
+        )
+        if state["variant"] == FILL_BLANK_WRITE:
+            bot.clear_step_handler_by_chat_id(chat_id)  # never two live answer handlers
+            bot.register_next_step_handler(sent, _handle_fill_blank_text)
+
+    def _fill_blank_current(word_id: int) -> dict | None:
+        state = rt()
+        current = state.get("current") if state.get("mode") == FILL_BLANK else None
+        if current is None or current["word_id"] != word_id:
+            return None
+        return current
+
+    @guarded
+    def _handle_fill_blank_text(message) -> None:
+        nav = menu.navigation_action(message.text)
+        if nav:
+            vocab_session.clear_runtime(ctx.user.id)
+            menu.dispatch(nav, message.chat.id)
+            return
+        state = rt()
+        if state.get("mode") != FILL_BLANK or state.get("current") is None:
+            return  # stray answer left over from an already-finished/abandoned run
+        _grade_fill_blank(message.chat.id, (message.text or "").strip(), is_skip=False)
+
+    def _pick_fill_blank_option(chat_id: int, word_id: int, index: int) -> None:
+        current = _fill_blank_current(word_id)
+        if current is None or not current["options"] or index >= len(current["options"]):
+            bot.send_message(chat_id, "Це питання вже неактуальне.")
+            return
+        _grade_fill_blank(chat_id, current["options"][index], is_skip=False)
+
+    def _skip_fill_blank(chat_id: int, word_id: int) -> None:
+        if _fill_blank_current(word_id) is None:
+            bot.send_message(chat_id, "Це питання вже неактуальне.")
+            return
+        _grade_fill_blank(chat_id, "", is_skip=True)
+
+    def _grade_fill_blank(chat_id: int, answer: str, is_skip: bool) -> None:
+        state = rt()
+        current = state["current"]
+        state["current"] = None
+        word_id = state["queue"].pop(0)
+        word = repo.get_word(word_id)
+        sentence = repo.get_sentence(current["sentence_id"])
+        full = sentence.sentence.replace(fb_sentences.BLANK, sentence.answer.upper())
+        if not is_skip and fb_sentences.check_answer(answer, word, sentence):
+            bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}\n\n{full}")
+        else:
+            state["mistakes"] += 1
+            state["attempts"][word_id] = state["attempts"].get(word_id, 0) + 1
+            if word.english not in state["repeated"]:
+                state["repeated"].append(word.english)
+            state["queue"].insert(min(FB_REQUEUE_GAP, len(state["queue"])), word_id)
+            head = "🤷 Нічого страшного." if is_skip else f"❌ Твоя відповідь: {answer}"
+            markup = None
+            if not is_skip and state["variant"] == FILL_BLANK_WRITE:
+                markup = keyboards.single_button("✏️ Це автокорекція — зарахувати", f"v:fb:ok:{word_id}")
+            bot.send_message(
+                chat_id,
+                f"{head}\nПравильно: {sentence.answer}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.",
+                reply_markup=markup,
+            )
+        _ask_fill_blank(chat_id)
+
+    def _accept_fill_blank_autocorrect(chat_id: int, word_id: int) -> None:
+        """"✏️ Це автокорекція — зарахувати": the run has already moved on,
+        and the word waits in the queue for its retry. Take it out and count
+        it as correct; if its retry is the question on screen right now,
+        move on to the next one instead."""
+        state = rt()
+        if state.get("mode") != FILL_BLANK or word_id not in state.get("queue", []):
+            bot.send_message(chat_id, "Це слово вже опрацьоване.")
+            return
+        is_live = state.get("current") is not None and state["current"]["word_id"] == word_id
+        state["queue"].remove(word_id)
+        state["mistakes"] = max(0, state["mistakes"] - 1)
+        if word_id in state["attempts"]:
+            english = repo.get_word(word_id).english
+            if english in state["repeated"]:
+                state["repeated"].remove(english)
+        bot.send_message(chat_id, "Зараховано ✅ Більше не питатиму це слово в цій сесії.")
+        if is_live:
+            state["current"] = None
+            _ask_fill_blank(chat_id)
+
+    def _show_fill_blank_translation(call, sentence_id: int) -> None:
+        """Adds the sentence's Ukrainian translation under it, in place. The
+        other buttons stay while this is still the live question."""
+        sentence = repo.get_sentence(sentence_id)
+        if sentence is None:
+            return
+        state = rt()
+        current = state.get("current") if state.get("mode") == FILL_BLANK else None
+        markup = None
+        if current is not None and current["sentence_id"] == sentence_id:
+            markup = keyboards.fill_blank_keyboard(
+                current["word_id"], sentence_id, current["options"], show_translation=False
+            )
+        bot.edit_message_text(
+            f"{call.message.text}\n\n🇺🇦 {sentence.translation}",
+            chat_id=call.message.chat.id,
+            message_id=call.message.message_id,
+            reply_markup=markup,
+        )
+
+    def _finish_fill_blank(chat_id: int) -> None:
+        state = rt()
+        if state.get("mode") != FILL_BLANK:
+            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            return
+        bot.clear_step_handler_by_chat_id(chat_id)
+        passed = state["total"] - len(set(state["queue"])) - len(state["no_sentence"])
+        lines = ["🧩 Речення з пропуском завершено!" if not state["queue"] else "🧩 Вправу зупинено."]
+        lines.append(f"Правильно вставлено слів: {passed} з {state['total']}")
+        lines.append(f"Помилок: {state['mistakes']}" if state["mistakes"] else "Без жодної помилки!")
+        if state["repeated"]:
+            lines.append("Довелося повторювати: " + ", ".join(state["repeated"]))
+        if state["no_sentence"]:
+            lines.append(f"Не вдалося підготувати речення для {len(state['no_sentence'])} слів — спробуй пізніше.")
+        vocab_session.clear_runtime(ctx.user.id)
+        bot.send_message(chat_id, "\n".join(lines))
+
+    # "full_cycle" is the old five-stage session: no longer offered as a
+    # button (not in the final mode set), still reachable via v:mode:full_cycle
+    # until it is deleted for good.
+    _mode_starters = {
+        ("full_cycle", None): _start_full_cycle,
+        ("cards", CARDS_EN_UK): lambda chat_id: _start_cards(chat_id, CARDS_EN_UK),
+        ("cards", CARDS_UK_EN): lambda chat_id: _start_cards(chat_id, CARDS_UK_EN),
+        ("translate", None): _start_translate,
+        (FILL_BLANK, FILL_BLANK_CHOICE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_CHOICE),
+        (FILL_BLANK, FILL_BLANK_WRITE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_WRITE),
+    }
+
+    # ------------------------------------------------------------------
+    # "✍️ Додати слово": a mode that takes words one after another until
+    # the user leaves it through the menu. Each word: already in the base ->
+    # say so (checked before any AI call, and once more against the
+    # spelling the AI corrected it to); otherwise the AI checks it - a typo
+    # gets "можливо, ви мали на увазі" buttons (`v:add:pick:<i>`, the list
+    # lives in the runtime state), gibberish gets "такого слова не існує",
+    # a correct word gets its translation, is stored, and gets its 3
+    # fill-the-blank sentences generated right away.
+    # ------------------------------------------------------------------
+
+    ADD_MODE = "add_word"
 
     @bot.message_handler(commands=["add"])
     @guarded
     def handle_add(message):
-        _start_add_prompt(message.chat.id)
+        _start_add_mode(message.chat.id)
 
-    def _start_add_prompt(chat_id: int) -> None:
-        sent = bot.send_message(chat_id, "Яке слово чи фразу хочеш додати?" + menu.MENU_HINT)
+    def _start_add_mode(chat_id: int) -> None:
+        state = rt()
+        state.clear()
+        state["mode"] = ADD_MODE
+        state["suggestions"] = []
+        bot.send_message(
+            chat_id,
+            "✍️ Додавання слів\n\n"
+            "Напиши англійське слово або вираз — я перевірю написання, покажу переклад "
+            "і додам його в базу разом із 3 реченнями для режиму «Речення з пропуском». "
+            "Можна додавати слова одне за одним; щоб вийти — скористайся меню внизу.",
+            reply_markup=menu.keyboard(menu.ADD_WORD_MENU),
+        )
+        _ask_add_word(chat_id)
+
+    def _ask_add_word(chat_id: int, text: str = "Напиши слово:") -> None:
+        sent = bot.send_message(chat_id, text)
+        bot.clear_step_handler_by_chat_id(chat_id)  # never two live word handlers
         bot.register_next_step_handler(sent, _handle_add_word)
 
     @guarded
     def _handle_add_word(message) -> None:
         nav = menu.navigation_action(message.text)
         if nav:
+            vocab_session.clear_runtime(ctx.user.id)
             menu.dispatch(nav, message.chat.id)
             return
-        english = message.text.strip()
-        if not english:
-            bot.send_message(message.chat.id, "Порожній ввід. Спробуй /add ще раз.")
+        if rt().get("mode") != ADD_MODE:
+            return  # stray text left over from an abandoned add mode
+        chat_id = message.chat.id
+        text = " ".join((message.text or "").split())
+        if not text:
+            _ask_add_word(chat_id, "Надішли слово текстом:")
             return
-        if repo.word_exists(ctx.user.id, english):
-            bot.send_message(message.chat.id, f"«{english}» вже є у твоєму списку слів.")
+        rt()["suggestions"] = []
+        if _report_existing(chat_id, text):
+            _ask_add_word(chat_id, "Наступне слово:")
             return
         try:
-            translation = provider.translate(english)
-            example = provider.generate_example(english, translation)
+            check = provider.check_word(text)
         except AIGenerationError:
-            bot.send_message(message.chat.id, "Не вдалося згенерувати, спробуй ще раз за хвилину.")
+            _ask_add_word(chat_id, "Не вдалося перевірити слово, спробуй ще раз за хвилину.")
             return
-        word = repo.add_word(ctx.user.id, english, translation, example)
+        if check.status == WORD_OK:
+            _add_checked_word(chat_id, check.word, check.translation)
+            _ask_add_word(chat_id, "Наступне слово:")
+        elif check.status == WORD_TYPO:
+            rt()["suggestions"] = [(s.word, s.translation) for s in check.suggestions]
+            lines = [f"🤔 Слова «{text}» не знайшов. Можливо, ви мали на увазі:"]
+            lines.extend(f"• {s.word} — {s.translation}" if s.translation else f"• {s.word}" for s in check.suggestions)
+            bot.send_message(
+                chat_id,
+                "\n".join(lines),
+                reply_markup=keyboards.add_word_suggestions_keyboard([s.word for s in check.suggestions]),
+            )
+            _ask_add_word(chat_id, "Обери варіант або напиши слово ще раз:")
+        else:
+            bot.send_message(chat_id, f"🚫 Слова «{text}» не існує. Перевір, що написав, і спробуй ще раз.")
+            _ask_add_word(chat_id, "Напиши слово:")
+
+    def _pick_add_suggestion(chat_id: int, index: int) -> None:
+        state = rt()
+        suggestions = state.get("suggestions") if state.get("mode") == ADD_MODE else None
+        if not suggestions or index >= len(suggestions):
+            bot.send_message(chat_id, "Ці варіанти вже неактуальні.")
+            return
+        state["suggestions"] = []
+        english, translation = suggestions[index]
+        if not _report_existing(chat_id, english):
+            if translation:
+                _add_checked_word(chat_id, english, translation)
+            else:
+                try:
+                    _add_checked_word(chat_id, english, provider.translate(english))
+                except AIGenerationError:
+                    bot.send_message(chat_id, "Не вдалося отримати переклад, спробуй ще раз за хвилину.")
+        _ask_add_word(chat_id, "Наступне слово:")
+
+    def _report_existing(chat_id: int, english: str) -> bool:
+        """Tells the user if `english` is already in their base (it is not
+        added twice); returns whether it was."""
+        word = repo.find_word(ctx.user.id, english)
+        if word is None:
+            return False
+        when = "Ти його вже вивчив 🎓" if word.is_learned else "Воно ще буде у твоїх пакетах для вивчення 📚"
         bot.send_message(
-            message.chat.id,
-            f"Додано ✅\n*{word.english}* — _{word.translation}_\n{word.example}",
-            parse_mode="Markdown",
+            chat_id,
+            f"«{word.english}» — {word.translation}\n\nЦе слово вже є в базі, тож повторно не додаю. {when}",
+            reply_markup=keyboards.single_button("🔊 Озвучити", f"v:say:{word.id}"),
+        )
+        return True
+
+    def _add_checked_word(chat_id: int, english: str, translation: str) -> None:
+        """`english` is known to be a correctly spelled word. Shows its
+        translation, then - unless it is a duplicate - stores it with its
+        fill-the-blank sentences. If the sentences fail, the word is still
+        added: the fill-blank mode generates them when it gets there."""
+        if _report_existing(chat_id, english):
+            return
+        try:
+            generated = provider.generate_fill_blank_sentences(english, translation, fb_sentences.PREPARED_PER_WORD)
+        except AIGenerationError:
+            generated = []
+        example = None
+        if generated and not getattr(provider, "is_fake", False):
+            example = generated[0].sentence.replace(fb_sentences.BLANK, generated[0].answer)
+        word = repo.add_word(ctx.user.id, english, translation, example)
+        fb_sentences.save_generated(repo, provider, word.id, generated)
+        lines = [f"✅ Додано: {word.english} — {word.translation}"]
+        if generated:
+            lines.append(f"\nРечення для вправи «Речення з пропуском» ({len(generated)}):")
+            lines.extend(f"• {s.sentence.replace(fb_sentences.BLANK, s.answer)}\n  {s.translation}" for s in generated)
+        else:
+            lines.append("\nРечення зараз не вдалося згенерувати — вони з'являться, коли слово дійде до вправи.")
+        bot.send_message(
+            chat_id,
+            "\n".join(lines),
             reply_markup=keyboards.single_button("🔊 Озвучити", f"v:say:{word.id}"),
         )
 
@@ -354,7 +977,20 @@ def register(ctx: BotContext) -> dict:
         action = parts[1]
         chat_id = call.message.chat.id
 
-        if action == "repeat":
+        if action == "mode":
+            _start_mode(chat_id, parts[2], parts[3] if len(parts) > 3 else None)
+        elif action == "hub":
+            _show_today(chat_id)
+        elif action == "pack":
+            if parts[2] == "yes":
+                # drop the Так/Ні buttons so the answer can't be sent twice
+                bot.edit_message_text(f"{call.message.text} — так", chat_id=chat_id, message_id=call.message.message_id)
+                _mark_pack_learned(chat_id)
+            else:
+                bot.edit_message_text(
+                    "Добре, пакет лишається — вчимо далі.", chat_id=chat_id, message_id=call.message.message_id
+                )
+        elif action == "repeat":
             _start_practice_repeat(chat_id)
         elif action == "fc":
             sub, idx = parts[2], int(parts[3])
@@ -368,6 +1004,40 @@ def register(ctx: BotContext) -> dict:
                 _advance_stage(chat_id)
         elif action == "say":
             _say_word_by_id(call, int(parts[2]))
+        elif action == "cards":
+            sub = parts[2]
+            if sub == "round":
+                _restart_cards_round(chat_id)
+            elif sub == "done":
+                _finish_cards(chat_id)
+            else:
+                word_id = int(parts[3])
+                if sub == "show":
+                    _reveal_card(call, word_id)
+                elif sub == "say":
+                    _say_card(call, word_id)
+                elif sub == "know":
+                    _mark_card(chat_id, word_id, True)
+                elif sub == "again":
+                    _mark_card(chat_id, word_id, False)
+        elif action == "add":
+            if parts[2] == "pick":
+                _pick_add_suggestion(chat_id, int(parts[3]))
+        elif action == "tr":
+            if parts[2] == "ok":
+                _accept_autocorrect(chat_id, int(parts[3]))
+        elif action == "fb":
+            sub = parts[2]
+            if sub == "tr":
+                _show_fill_blank_translation(call, int(parts[3]))
+            elif sub == "pick":
+                _pick_fill_blank_option(chat_id, int(parts[3]), int(parts[4]))
+            elif sub == "skip":
+                _skip_fill_blank(chat_id, int(parts[3]))
+            elif sub == "ok":
+                _accept_fill_blank_autocorrect(chat_id, int(parts[3]))
+            elif sub == "done":
+                _finish_fill_blank(chat_id)
         elif action == "mc":
             _handle_mc_answer(call, int(parts[2]), int(parts[3]))
         elif action == "read":
@@ -376,4 +1046,16 @@ def register(ctx: BotContext) -> dict:
             elif parts[2] == "retry":
                 _send_reading(chat_id)
 
-    return {"today": _show_today, "add": _start_add_prompt}
+    actions = {
+        "today": _show_today,
+        "words": _show_words_menu,
+        "add": _start_add_mode,
+        menu.PACK_LEARNED_ACTION: _confirm_pack_learned,
+    }
+    for mode in study_modes.STUDY_MODES:
+        actions[menu.mode_action(mode.key)] = lambda chat_id, key=mode.key: _start_mode(chat_id, key)
+        for variant in mode.variants:
+            actions[menu.mode_action(mode.key, variant.key)] = (
+                lambda chat_id, key=mode.key, variant_key=variant.key: _start_mode(chat_id, key, variant_key)
+            )
+    return actions

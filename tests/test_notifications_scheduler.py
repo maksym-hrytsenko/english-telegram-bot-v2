@@ -1,7 +1,13 @@
 from datetime import datetime
+from unittest.mock import MagicMock
 
-from core.notifications.repository import NotificationSettings
-from core.notifications.scheduler import is_due, is_quiet_hour
+import telebot
+
+from core.common import clock
+from core.common.storage.users import get_or_create_singleton_user
+from core.notifications.repository import NotificationRepository, NotificationSettings
+from core.notifications.scheduler import NotificationScheduler, is_due, is_quiet_hour
+from core.vocab.repository import VocabRepository
 
 
 def test_is_quiet_hour_wraps_past_midnight():
@@ -50,3 +56,46 @@ def test_is_due_false_before_interval_elapsed():
 
 def test_is_due_true_after_interval_elapsed():
     assert is_due(_settings(last_sent_at=datetime(2026, 1, 1, 10, 0)), datetime(2026, 1, 1, 14, 0))
+
+
+def test_reminder_is_sent_with_sound_while_bot_default_is_silent(db, monkeypatch):
+    monkeypatch.setattr(clock, "now", lambda: datetime(2026, 1, 1, 15, 0))
+    user = get_or_create_singleton_user(db, telegram_id=1)
+    vocab_repo = VocabRepository(db)
+    vocab_repo.add_word(user.id, "hello", "привіт", example="Hello there.")
+    bot = MagicMock()
+
+    NotificationScheduler(bot, user, NotificationRepository(db), vocab_repo)._tick()
+
+    bot.send_message.assert_called_once()
+    assert bot.send_message.call_args.kwargs["disable_notification"] is False
+
+
+def test_bot_with_silent_default_sends_regular_messages_silently(monkeypatch):
+    payloads = []
+    monkeypatch.setattr(
+        telebot.apihelper,
+        "send_message",
+        lambda token, chat_id, text, **kwargs: payloads.append(kwargs)
+        or {"message_id": 1, "date": 0, "chat": {"id": chat_id, "type": "private"}, "text": text},
+    )
+    bot = telebot.TeleBot("123456:TEST-TOKEN", parse_mode=None, disable_notification=True)
+
+    bot.send_message(1, "regular reply")
+    bot.send_message(1, "reminder", disable_notification=False)
+
+    assert payloads[0]["disable_notification"] is True
+    assert payloads[1]["disable_notification"] is False
+
+
+def test_reminder_without_stored_example_does_not_call_ai(db, monkeypatch):
+    monkeypatch.setattr(clock, "now", lambda: datetime(2026, 1, 1, 15, 0))
+    user = get_or_create_singleton_user(db, telegram_id=1)
+    vocab_repo = VocabRepository(db)
+    vocab_repo.add_word(user.id, "hello", "привіт")
+    bot = MagicMock()
+
+    NotificationScheduler(bot, user, NotificationRepository(db), vocab_repo)._tick()
+
+    assert bot.send_message.call_args.args[1] == "*hello* — _привіт_"
+    assert vocab_repo.get_random_word(user.id).example in (None, "")

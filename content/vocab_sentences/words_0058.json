@@ -1,0 +1,424 @@
+{
+ "words": [
+  {
+   "english": "relationship",
+   "sentences": [
+    {
+     "en": "They have a good ___.",
+     "answer": "relationship",
+     "uk": "У них хороші стосунки."
+    },
+    {
+     "en": "Are you in a ___?",
+     "answer": "relationship",
+     "uk": "Ти у стосунках?"
+    },
+    {
+     "en": "My ___ with my boss is difficult.",
+     "answer": "relationship",
+     "uk": "У мене складні стосунки з начальником."
+    }
+   ]
+  },
+  {
+   "english": "partner",
+   "sentences": [
+    {
+     "en": "This is my ___, Alex.",
+     "answer": "partner",
+     "uk": "Це мій партнер, Алекс."
+    },
+    {
+     "en": "She's a ___ in a law firm.",
+     "answer": "partner",
+     "uk": "Вона партнерка в юридичній фірмі."
+    },
+    {
+     "en": "Find a ___ and practise the dialogue.",
+     "answer": "partner",
+     "uk": "Знайдіть пару й попрактикуйте діалог."
+    }
+   ]
+  },
+  {
+   "english": "boyfriend",
+   "sentences": [
+    {
+     "en": "Her ___ is from Italy.",
+     "answer": "boyfriend",
+     "uk": "Її хлопець з Італії."
+    },
+    {
+     "en": "Do you have a ___?",
+     "answer": "boyfriend",
+     "uk": "У тебе є хлопець?"
+    },
+    {
+     "en": "She broke up with her ___.",
+     "answer": "boyfriend",
+     "uk": "Вона розійшлася зі своїм хлопцем."
+    }
+   ]
+  },
+  {
+   "english": "girlfriend",
+   "sentences": [
+    {
+     "en": "He's going to meet his ___'s parents.",
+     "answer": "girlfriend",
+     "uk": "Він збирається познайомитися з батьками своєї дівчини."
+    },
+    {
+     "en": "My ___ loves cooking.",
+     "answer": "girlfriend",
+     "uk": "Моя дівчина любить готувати."
+    },
+    {
+     "en": "He bought flowers for his ___.",
+     "answer": "girlfriend",
+     "uk": "Він купив квіти для своєї дівчини."
+    }
+   ]
+  },
+  {
+   "english": "fiancé",
+   "sentences": [
+    {
+     "en": "This is my ___, John.",
+     "answer": "fiancé",
+     "uk": "Це мій наречений, Джон."
+    },
+    {
+     "en": "Her ___ lives in London.",
+     "answer": "fiancé",
+     "uk": "Її наречений живе в Лондоні."
+    },
+    {
+     "en": "She met her ___ at university.",
+     "answer": "fiancé",
+     "uk": "Вона познайомилася з нареченим в університеті."
+    }
+   ]
+  },
+  {
+   "english": "engagement",
+   "sentences": [
+    {
+     "en": "They announced their ___.",
+     "answer": "engagement",
+     "uk": "Вони оголосили про свої заручини."
+    },
+    {
+     "en": "Congratulations on your ___!",
+     "answer": "engagement",
+     "uk": "Вітаю із заручинами!"
+    },
+    {
+     "en": "She showed us her ___ ring.",
+     "answer": "engagement",
+     "uk": "Вона показала нам свою заручальну каблучку."
+    }
+   ]
+  },
+  {
+   "english": "wedding anniversary",
+   "sentences": [
+    {
+     "en": "Today is our tenth ___.",
+     "answer": "wedding anniversary",
+     "uk": "Сьогодні наша десята річниця весілля."
+    },
+    {
+     "en": "He forgot their ___.",
+     "answer": "wedding anniversary",
+     "uk": "Він забув про їхню річницю весілля."
+    },
+    {
+     "en": "We celebrated our ___ in Paris.",
+     "answer": "wedding anniversary",
+     "uk": "Ми відсвяткували річницю весілля в Парижі."
+    }
+   ]
+  },
+  {
+   "english": "go on a date",
+   "sentences": [
+    {
+     "en": "We ___ last Friday.",
+     "answer": "went on a date",
+     "uk": "Минулої п'ятниці ми ходили на побачення."
+    },
+    {
+     "en": "Would you like to ___ with me?",
+     "answer": "go on a date",
+     "uk": "Хочеш піти зі мною на побачення?"
+    },
+    {
+     "en": "They ___ to the cinema.",
+     "answer": "went on a date",
+     "uk": "Вони пішли на побачення в кіно."
+    }
+   ]
+  },
+  {
+   "english": "ask someone out",
+   "sentences": [
+    {
+     "en": "He finally ___.",
+     "answer": "asked her out",
+     "uk": "Він нарешті запросив її на побачення."
+    },
+    {
+     "en": "I want to ___, but I'm shy.",
+     "answer": "ask her out",
+     "uk": "Я хочу запросити її на побачення, але соромлюся."
+    },
+    {
+     "en": "Did he ___?",
+     "answer": "ask you out",
+     "uk": "Він запросив тебе на побачення?"
+    }
+   ]
+  },
+  {
+   "english": "get engaged",
+   "sentences": [
+    {
+     "en": "They ___ on holiday in Paris.",
+     "answer": "got engaged",
+     "uk": "Вони заручилися у відпустці в Парижі."
+    },
+    {
+     "en": "When did you ___?",
+     "answer": "get engaged",
+     "uk": "Коли ви заручилися?"
+    },
+    {
+     "en": "My brother is ___ to his girlfriend.",
+     "answer": "engaged",
+     "uk": "Мій брат заручений зі своєю дівчиною."
+    }
+   ]
+  },
+  {
+   "english": "have a crush on",
+   "sentences": [
+    {
+     "en": "I think she ___ you.",
+     "answer": "has a crush on",
+     "uk": "Здається, ти їй подобаєшся."
+    },
+    {
+     "en": "I ___ my teacher when I was twelve.",
+     "answer": "had a crush on",
+     "uk": "У дванадцять я був закоханий у свою вчительку."
+    },
+    {
+     "en": "Does he ___ anyone?",
+     "answer": "have a crush on",
+     "uk": "Він у когось закоханий?"
+    }
+   ]
+  },
+  {
+   "english": "trust issues",
+   "sentences": [
+    {
+     "en": "She has ___ after her last relationship.",
+     "answer": "trust issues",
+     "uk": "Після останніх стосунків у неї проблеми з довірою."
+    },
+    {
+     "en": "His ___ ruined our friendship.",
+     "answer": "trust issues",
+     "uk": "Його проблеми з довірою зруйнували нашу дружбу."
+    },
+    {
+     "en": "We need to talk about our ___.",
+     "answer": "trust issues",
+     "uk": "Нам треба поговорити про наші проблеми з довірою."
+    }
+   ]
+  },
+  {
+   "english": "apologize",
+   "sentences": [
+    {
+     "en": "You should ___ to your sister.",
+     "answer": "apologize",
+     "uk": "Тобі треба вибачитися перед сестрою."
+    },
+    {
+     "en": "I ___ for being late.",
+     "answer": "apologize",
+     "uk": "Перепрошую за запізнення."
+    },
+    {
+     "en": "He never ___.",
+     "answer": "apologizes",
+     "uk": "Він ніколи не вибачається."
+    }
+   ]
+  },
+  {
+   "english": "miss someone",
+   "sentences": [
+    {
+     "en": "I ___ so much!",
+     "answer": "miss you",
+     "uk": "Я так за тобою сумую!"
+    },
+    {
+     "en": "She ___ when he's away.",
+     "answer": "misses him",
+     "uk": "Вона сумує за ним, коли його немає."
+    },
+    {
+     "en": "We ___ after they moved.",
+     "answer": "missed them",
+     "uk": "Ми сумували за ними після їхнього переїзду."
+    }
+   ]
+  },
+  {
+   "english": "feel lonely",
+   "sentences": [
+    {
+     "en": "I ___ in the new city.",
+     "answer": "feel lonely",
+     "uk": "Мені самотньо в новому місті."
+    },
+    {
+     "en": "Old people often ___.",
+     "answer": "feel lonely",
+     "uk": "Літні люди часто почуваються самотніми."
+    },
+    {
+     "en": "She ___ after her friends left.",
+     "answer": "felt lonely",
+     "uk": "Вона почувалася самотньою, коли друзі поїхали."
+    }
+   ]
+  },
+  {
+   "english": "mood swings",
+   "sentences": [
+    {
+     "en": "Teenagers often have ___.",
+     "answer": "mood swings",
+     "uk": "У підлітків часто бувають перепади настрою."
+    },
+    {
+     "en": "Her ___ are hard to deal with.",
+     "answer": "mood swings",
+     "uk": "З її перепадами настрою важко впоратися."
+    },
+    {
+     "en": "Lack of sleep can cause ___.",
+     "answer": "mood swings",
+     "uk": "Нестача сну може спричиняти перепади настрою."
+    }
+   ]
+  },
+  {
+   "english": "self-esteem",
+   "sentences": [
+    {
+     "en": "Praise helps children build ___.",
+     "answer": "self-esteem",
+     "uk": "Похвала допомагає дітям формувати самооцінку."
+    },
+    {
+     "en": "She has low ___.",
+     "answer": "self-esteem",
+     "uk": "У неї низька самооцінка."
+    },
+    {
+     "en": "Sport can boost your ___.",
+     "answer": "self-esteem",
+     "uk": "Спорт може підвищити самооцінку."
+    }
+   ]
+  },
+  {
+   "english": "mental health",
+   "sentences": [
+    {
+     "en": "Take care of your ___.",
+     "answer": "mental health",
+     "uk": "Дбай про своє психічне здоров'я."
+    },
+    {
+     "en": "Stress is bad for your ___.",
+     "answer": "mental health",
+     "uk": "Стрес шкодить психічному здоров'ю."
+    },
+    {
+     "en": "We need to talk more about ___.",
+     "answer": "mental health",
+     "uk": "Нам треба більше говорити про психічне здоров'я."
+    }
+   ]
+  },
+  {
+   "english": "comfort zone",
+   "sentences": [
+    {
+     "en": "Try to step out of your ___.",
+     "answer": "comfort zone",
+     "uk": "Спробуй вийти зі своєї зони комфорту."
+    },
+    {
+     "en": "Moving abroad took me out of my ___.",
+     "answer": "comfort zone",
+     "uk": "Переїзд за кордон вивів мене із зони комфорту."
+    },
+    {
+     "en": "Growth starts outside your ___.",
+     "answer": "comfort zone",
+     "uk": "Розвиток починається за межами зони комфорту."
+    }
+   ]
+  },
+  {
+   "english": "bad habit",
+   "sentences": [
+    {
+     "en": "Biting your nails is a ___.",
+     "answer": "bad habit",
+     "uk": "Гризти нігті — шкідлива звичка."
+    },
+    {
+     "en": "Smoking is a ___ that's hard to break.",
+     "answer": "bad habit",
+     "uk": "Куріння — шкідлива звичка, якої важко позбутися."
+    },
+    {
+     "en": "I have a ___ of checking my phone at night.",
+     "answer": "bad habit",
+     "uk": "У мене погана звичка перевіряти телефон уночі."
+    }
+   ]
+  },
+  {
+   "english": "peace of mind",
+   "sentences": [
+    {
+     "en": "Insurance gives you ___.",
+     "answer": "peace of mind",
+     "uk": "Страховка дає душевний спокій."
+    },
+    {
+     "en": "I checked the door twice for ___.",
+     "answer": "peace of mind",
+     "uk": "Я перевірив двері двічі для власного спокою."
+    },
+    {
+     "en": "Money can't buy ___.",
+     "answer": "peace of mind",
+     "uk": "Душевний спокій не купиш за гроші."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+  "unit": 103,
+  "title": "enough and too",
+  "version": 2,
+  "theory": [
+    {
+      "title": "enough",
+      "body": "*Enough* goes *after* adjectives and adverbs:\nI can't run very far. I'm not fit enough. (not enough fit)\nLet's go. We've waited long enough.\nEnough normally goes *before* nouns:\nWe have enough money. We don't need any more.\nThere weren't enough chairs. Some of us had to sit on the floor.\nWe also use enough alone: We don't need more money. We have enough.",
+      "title_uk": "enough",
+      "body_uk": "*Enough* стоїть *після* прикметників і прислівників:\nI can't run very far. I'm not fit enough. (не enough fit)\nLet's go. We've waited long enough.\nПеред іменниками enough зазвичай стоїть *перед* ними:\nWe have enough money. We don't need any more.\nThere weren't enough chairs. Some of us had to sit on the floor.\nМожна й окремо: We don't need more money. We have enough."
+    },
+    {
+      "title": "too and enough",
+      "body": "Compare *too …* and *not … enough*:\nYou never stop working. You work too hard. (= more than is necessary)\nYou're lazy. You don't work hard enough. (= less than is necessary)\nCompare *too much/many* and *enough*:\nThere's too much furniture in this room. There's not enough space.\nThere were too many people and not enough chairs.",
+      "title_uk": "too і enough",
+      "body_uk": "Порівняйте *too …* (занадто) і *not … enough* (недостатньо):\nYou never stop working. You work too hard. (= більше, ніж треба)\nYou're lazy. You don't work hard enough. (= менше, ніж треба)\nПорівняйте *too much/many* і *enough*:\nThere's too much furniture in this room. There's not enough space.\nThere were too many people and not enough chairs."
+    },
+    {
+      "title": "enough/too + for … and to …",
+      "body": "We say *enough/too … for somebody/something*:\nDoes Joe have enough experience for the job?\nThis bag isn't big enough for all my clothes.\nThat shirt is too small for you. You need a larger size.\nWe say *enough/too … to do something*:\nDoes Joe have enough experience to do the job?\nLet's get a taxi. It's too far to walk home from here.\nShe's not old enough to have a driving licence.\nBoth for … and to …: The bridge is just wide enough for two cars to pass one another.",
+      "title_uk": "enough/too + for … і to …",
+      "body_uk": "Кажемо *enough/too … for somebody/something*:\nDoes Joe have enough experience for the job?\nThis bag isn't big enough for all my clothes.\nThat shirt is too small for you. You need a larger size.\nКажемо *enough/too … to do something*:\nDoes Joe have enough experience to do the job?\nLet's get a taxi. It's too far to walk home from here.\nShe's not old enough to have a driving licence.\nІ for …, і to …: The bridge is just wide enough for two cars to pass one another."
+    },
+    {
+      "title": "too hot to eat (not to eat it)",
+      "body": "We say:\nThe food was very hot. We couldn't eat it. / The food was so hot that we couldn't eat it.\nbut: The food was too hot to eat. (not to eat it)\nIn the same way:\nThese boxes are too heavy to carry. (not to carry them)\nThe wallet was too big to put in my pocket. (not to put it)\nThis chair isn't strong enough to stand on. (not to stand on it)\n\nSee also: to … and for … (purpose) — Unit 64; adjective + to … — Unit 65.",
+      "title_uk": "too hot to eat (не to eat it)",
+      "body_uk": "Кажемо:\nThe food was very hot. We couldn't eat it. / The food was so hot that we couldn't eat it.\nале: The food was too hot to eat. (не to eat it)\nТак само:\nThese boxes are too heavy to carry. (не to carry them)\nThe wallet was too big to put in my pocket. (не to put it)\nThis chair isn't strong enough to stand on. (не to stand on it)\n\nДив. також: to … і for … (мета) — юніт 64; прикметник + to … — 65."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*enough: after an adjective / adverb, before a noun*\nHe isn't old enough. · You didn't run fast enough.\nHave we got enough time? · There aren't enough chairs.\nenough of + the / my / pronoun: I've had enough of this.\n\n*too + adjective / adverb = more than necessary (a problem)*\nIt's too expensive. · You're driving too fast.\ntoo much / too many + noun: too much sugar, too many people\n\n*Structures with to and for*\ntoo / enough + (for somebody) + to do:\nIt's too cold to swim. · She's old enough to vote.\nThe box was too heavy for me to carry. (not to carry it)",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*enough: після прикметника / прислівника, перед іменником*\nHe isn't old enough. · You didn't run fast enough.\nHave we got enough time? · There aren't enough chairs.\nenough of + the / my / займенник: I've had enough of this.\n\n*too + прикметник / прислівник = більше, ніж треба (проблема)*\nIt's too expensive. · You're driving too fast.\ntoo much / too many + іменник: too much sugar, too many people\n\n*Конструкції з to і for*\ntoo / enough + (for somebody) + to do:\nIt's too cold to swim. · She's old enough to vote.\nThe box was too heavy for me to carry. (не to carry it)"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ He isn't enough old. → ✓ He isn't old enough.\n✗ There isn't time enough. (possible, old-fashioned) → ✓ There isn't enough time.\n✗ It's very expensive, I can't buy it. (not possible) → ✓ It's too expensive to buy.\n✗ The tea is too hot to drink it. → ✓ The tea is too hot to drink.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ He isn't enough old. → ✓ He isn't old enough.\n✗ There isn't time enough. (можливо, застаріло) → ✓ There isn't enough time.\n✗ It's very expensive, I can't buy it. (про неможливість) → ✓ It's too expensive to buy.\n✗ The tea is too hot to drink it. → ✓ The tea is too hot to drink."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "103.1.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nPublic transport isn't good here. There aren't ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nГромадський транспорт тут поганий. Не вистачає ___.",
+      "answers": [
+        "enough buses"
+      ]
+    },
+    {
+      "ref": "103.1.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nI can't park the car here. The space isn't ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nЯ не можу тут припаркуватися. Місце недостатньо ___.",
+      "answers": [
+        "wide enough"
+      ]
+    },
+    {
+      "ref": "103.1.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nI always have to rush. There's never ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМені завжди доводиться поспішати. Ніколи не вистачає ___.",
+      "answers": [
+        "enough time"
+      ]
+    },
+    {
+      "ref": "103.1.6",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nYou need to change your diet. You don't eat ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nТобі треба змінити харчування. Ти їси недостатньо ___.",
+      "answers": [
+        "enough vegetables"
+      ]
+    },
+    {
+      "ref": "103.1.7",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nI'm not good at basketball. I'm not ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nЯ погано граю в баскетбол. Я недостатньо ___.",
+      "answers": [
+        "tall enough"
+      ]
+    },
+    {
+      "ref": "103.1.8",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nThe car is quite small. Do you think there's ___ for five of us?",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМашина досить маленька. Думаєш, там вистачить ___ для п'ятьох?",
+      "answers": [
+        "enough room"
+      ]
+    },
+    {
+      "ref": "103.1.9",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nAre you ___? Or shall I switch on the heating?",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nТобі досить ___? Чи ввімкнути опалення?",
+      "answers": [
+        "warm enough"
+      ]
+    },
+    {
+      "ref": "103.1.10",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using enough + one of these words: buses, cups, room, tall, time, vegetables, warm, wide.\n\nWe can't all have coffee at the same time. We don't have ___.",
+      "prompt_uk": "Доповніть речення: enough + одне зі слів: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМи не можемо всі одночасно пити каву. У нас не вистачає ___.",
+      "answers": [
+        "enough cups"
+      ]
+    },
+    {
+      "ref": "103.2.2",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: I need to talk to you about something.\nB: Well, I'm afraid I'm ___ to you now. (busy)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Мені треба дещо з тобою обговорити.\nB: Боюся, я зараз ___ з тобою. (busy)",
+      "answers": [
+        "too busy to talk"
+      ]
+    },
+    {
+      "ref": "103.2.3",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Let's go to the cinema.\nB: No, it's ___ to the cinema. (late)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Ходімо в кіно.\nB: Ні, уже ___ в кіно. (late)",
+      "answers": [
+        "too late to go"
+      ]
+    },
+    {
+      "ref": "103.2.4",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Why don't we sit outside?\nB: It's not ___ outside. (warm)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Може, посидимо надворі?\nB: Не досить ___ надворі. (warm)",
+      "answers": [
+        "warm enough to sit"
+      ]
+    },
+    {
+      "ref": "103.2.5",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Would you like to be a politician?\nB: No, I'm ___ a politician. (shy)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Ти хотів би бути політиком?\nB: Ні, я ___ політиком. (shy)",
+      "answers": [
+        "too shy to be"
+      ]
+    },
+    {
+      "ref": "103.2.6",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Would you like to be a teacher?\nB: No, I don't have ___ a teacher. (patience)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Ти хотів би бути вчителем?\nB: Ні, у мене не вистачить ___ вчителем. (patience)",
+      "answers": [
+        "enough patience to be"
+      ]
+    },
+    {
+      "ref": "103.2.7",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Did you hear what he was saying?\nB: No, we were ___ what he was saying. (far away)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Ти чув, що він казав?\nB: Ні, ми були ___, що він казав. (far away)",
+      "answers": [
+        "too far away to hear"
+      ]
+    },
+    {
+      "ref": "103.2.8",
+      "type": "fill_blank",
+      "prompt": "Complete the answer. Use too or enough + the word in brackets.\n\nA: Can he read a newspaper in English?\nB: No, he doesn't know ___ a newspaper. (English)",
+      "prompt_uk": "Доповніть відповідь: too або enough + слово в дужках.\n\nA: Він може читати газету англійською?\nB: Ні, він не знає ___ газету. (English)",
+      "answers": [
+        "enough English to read"
+      ]
+    },
+    {
+      "ref": "103.3.2",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nI can't drink this coffee. It's too hot.\nThis coffee is …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nЯ не можу пити цю каву. Вона надто гаряча.\nThis coffee is …",
+      "answers": [
+        "This coffee is too hot to drink."
+      ]
+    },
+    {
+      "ref": "103.3.3",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nNobody could move the piano. It was too heavy.\nThe piano …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nНіхто не зміг пересунути піаніно. Воно було надто важке.\nThe piano …",
+      "answers": [
+        "The piano was too heavy to move."
+      ]
+    },
+    {
+      "ref": "103.3.4",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nDon't eat these apples. They're not ripe enough.\nThese apples …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nНе їж ці яблука. Вони недостиглі.\nThese apples …",
+      "answers": [
+        "These apples aren't ripe enough to eat.",
+        "These apples are not ripe enough to eat."
+      ]
+    },
+    {
+      "ref": "103.3.5",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nI can't explain the situation. It is too complicated.\nThe situation …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nЯ не можу пояснити ситуацію. Вона надто складна.\nThe situation …",
+      "answers": [
+        "The situation is too complicated to explain."
+      ]
+    },
+    {
+      "ref": "103.3.6",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nWe couldn't climb over the wall. It was too high.\nThe wall …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nМи не змогли перелізти через стіну. Вона була надто висока.\nThe wall …",
+      "answers": [
+        "The wall was too high to climb over."
+      ]
+    },
+    {
+      "ref": "103.3.7",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nThree people can't sit on this sofa. It isn't big enough.\nThis sofa …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nТроє людей не вмістяться на цьому дивані. Він замалий.\nThis sofa …",
+      "answers": [
+        "This sofa isn't big enough for three people.",
+        "This sofa isn't big enough for three people to sit on.",
+        "This sofa is not big enough for three people."
+      ]
+    },
+    {
+      "ref": "103.3.8",
+      "type": "transform",
+      "prompt": "Make one sentence from two. Complete the new sentence using too or enough + to … .\n\nYou can't see some things without a microscope. They are too small.\nSome …",
+      "prompt_uk": "Об'єднайте два речення. Доповніть нове речення: too або enough + to … .\n\nДеякі речі не видно без мікроскопа. Вони надто малі.\nSome …",
+      "answers": [
+        "Some things are too small to see without a microscope.",
+        "Some things are too small to be seen without a microscope."
+      ]
+    }
+  ]
+}

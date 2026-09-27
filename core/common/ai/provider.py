@@ -23,6 +23,34 @@ class RuleExplanation:
 
 
 @dataclass
+class FillBlankSentence:
+    sentence: str  # exactly one "___"
+    answer: str  # the word in the form the blank needs ("went" for "go")
+    translation: str  # the whole sentence in Ukrainian
+
+
+WORD_OK = "ok"  # a real English word/phrase, spelled correctly
+WORD_TYPO = "typo"  # looks like a misspelled English word
+WORD_UNKNOWN = "unknown"  # gibberish / not an English word
+
+
+@dataclass
+class WordSuggestion:
+    word: str
+    translation: str
+
+
+@dataclass
+class WordCheck:
+    """Result of checking what the user typed in "✍️ Додати слово"."""
+
+    status: str  # WORD_OK | WORD_TYPO | WORD_UNKNOWN
+    word: str = ""  # WORD_OK: the correct spelling to store
+    translation: str = ""  # WORD_OK
+    suggestions: list[WordSuggestion] | None = None  # WORD_TYPO: likely intended words
+
+
+@dataclass
 class Exercise:
     exercise_type: str  # 'fill_blank' | 'multiple_choice' | 'error_correction' | 'transform'
     prompt: str
@@ -37,12 +65,18 @@ class LLMProvider(Protocol):
     def generate_reading_text(self, words: list[str]) -> str: ...
     def check_sentence(self, sentence: str, target_words: list[str]) -> Feedback: ...
     def translate(self, word: str) -> str: ...
+    def check_word(self, text: str) -> WordCheck: ...
 
     # граматика
     def explain_grammar_rule(self, topic: str) -> RuleExplanation: ...
     def generate_grammar_exercise(self, topic: str, exercise_type: str) -> Exercise: ...
     def check_grammar_answer(self, exercise: Exercise, answer: str) -> Feedback: ...
 
-    # тренування (швидкі вправи)
-    def generate_word_clue(self, word: str) -> str: ...
-    def generate_fill_blank_sentence(self, word: str) -> str: ...
+    # речення з пропуском (слова на день)
+    def generate_fill_blank_sentence(self, word: str, translation: str) -> FillBlankSentence: ...
+    def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]: ...
+
+    # тренування: `count` нових завдань типу `mode` у форматі content/practice/README.md;
+    # `examples` - зразки з файлу (формат і якість), `avoid` - що вже є (не повторювати).
+    # Сирі dict-и: перевіряє їх core/practice/content.py.
+    def generate_practice_tasks(self, mode: str, examples: list[dict], avoid: list[str], count: int) -> list[dict]: ...

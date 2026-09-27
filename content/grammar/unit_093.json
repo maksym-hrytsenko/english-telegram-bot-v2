@@ -1,0 +1,354 @@
+{
+  "unit": 93,
+  "title": "Relative clauses 2: clauses with and without who/that/which",
+  "version": 2,
+  "theory": [
+    {
+      "title": "who/that/which as subject: you can't leave it out",
+      "body": "Look at these sentences from Unit 92:\nThe woman who lives next door to me is a doctor. (or The woman that lives …) — who (= the woman) is the *subject*: the woman lives next door to me.\nWhere are the keys that were on the table? (or … the keys which were …) — that (= the keys) is the *subject*: the keys were on the table.\nYou must use who/that/which when it is the subject of the relative clause. You cannot leave it out in these examples.",
+      "title_uk": "who/that/which як підмет: пропускати не можна",
+      "body_uk": "Згадаймо речення з юніту 92:\nThe woman who lives next door to me is a doctor. (або The woman that lives …) — who (= the woman) — *підмет*: the woman lives next door to me.\nWhere are the keys that were on the table? (або … the keys which were …) — that (= the keys) — *підмет*: the keys were on the table.\nЯкщо who/that/which — підмет підрядного речення, його обов'язково вживаємо, пропустити не можна."
+    },
+    {
+      "title": "who/that/which as object: you can leave it out",
+      "body": "Sometimes who/that/which is the *object* of the verb:\nThe woman who I wanted to see was away on holiday. (I wanted to see the woman — I is the subject)\nDid you find the keys that you lost? (you lost the keys — you is the subject)\nWhen who/that/which is the object, you can *leave it out*:\nThe woman I wanted to see was away. / The woman who I wanted to see …\nDid you find the keys you lost? / … the keys that you lost?\nThe dress Lisa bought doesn't fit her very well. / The dress that Lisa bought …\nIs there anything I can do? / … anything that I can do?\nNote that we say: the keys you lost (not the keys you lost them), the dress Lisa bought (not the dress Lisa bought it).",
+      "title_uk": "who/that/which як додаток: можна пропустити",
+      "body_uk": "Іноді who/that/which — *додаток* дієслова:\nThe woman who I wanted to see was away on holiday. (I wanted to see the woman — підмет I)\nDid you find the keys that you lost? (you lost the keys — підмет you)\nКоли who/that/which — додаток, його *можна пропустити*:\nThe woman I wanted to see was away. / The woman who I wanted to see …\nDid you find the keys you lost? / … the keys that you lost?\nThe dress Lisa bought doesn't fit her very well. / The dress that Lisa bought …\nIs there anything I can do? / … anything that I can do?\nЗверніть увагу: the keys you lost (не the keys you lost them), the dress Lisa bought (не the dress Lisa bought it)."
+    },
+    {
+      "title": "Prepositions in relative clauses",
+      "body": "Note the position of prepositions (to/in/for etc.):\nTom is talking to a woman. Do you know her? → Do you know the woman Tom is talking to? (or … the woman who/that Tom is talking to)\nI slept in a bed. It wasn't comfortable. → The bed I slept in wasn't comfortable. (or The bed that/which I slept in …)\nAre these the books you were looking for? / … the books that/which you were …\nThe man I was sitting next to on the plane talked all the time. / The man who/that I was sitting next to …\nNote: the books you were looking for (not … looking for them), the man I was sitting next to (not … next to him).",
+      "title_uk": "Прийменники в підрядних означальних",
+      "body_uk": "Зверніть увагу на місце прийменників (to/in/for тощо) — у кінці:\nTom is talking to a woman. Do you know her? → Do you know the woman Tom is talking to? (або … the woman who/that Tom is talking to)\nI slept in a bed. It wasn't comfortable. → The bed I slept in wasn't comfortable. (або The bed that/which I slept in …)\nAre these the books you were looking for? / … the books that/which you were …\nThe man I was sitting next to on the plane talked all the time. / The man who/that I was sitting next to …\nКажемо: the books you were looking for (не … looking for them), the man I was sitting next to (не … next to him)."
+    },
+    {
+      "title": "everything (that), not everything what",
+      "body": "We say:\nEverything (that) they said was true. (not Everything what they said)\nI gave her all the money (that) I had. (not all the money what I had)\n*What* = the thing(s) that: What they said was true. (= The things that they said)\n\nSee also: relative clauses 1 — Unit 92; relative clauses 3–5 — Units 94–96; whom — Unit 94B.",
+      "title_uk": "everything (that), а не everything what",
+      "body_uk": "Кажемо:\nEverything (that) they said was true. (не Everything what they said)\nI gave her all the money (that) I had. (не all the money what I had)\n*What* = те, що: What they said was true. (= те, що вони сказали)\n\nДив. також: підрядні означальні 1 — юніт 92; 3–5 — 94–96; whom — 94B."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*The relative pronoun can be left out when it is the OBJECT*\nThe book (that) I bought is great. (I bought the book → that = object)\nThe people (who) we met were nice.\nIt CANNOT be left out when it is the SUBJECT:\nThe man who lives here is a teacher. (✗ The man lives here is a teacher)\n\n*How to check: is there a new subject after who / that / which?*\nThe film (that) we saw … → yes (\"we\") → can drop that\nThe film that won the prize … → no → keep that\n\n*Prepositions go at the end of the clause*\nThe girl (who) I was talking to is my sister.\nThe house (that) we live in is old.\nFormal: The house in which we live … (then which is required, not that)",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*Займенник можна опустити, коли він — ДОДАТОК*\nThe book (that) I bought is great. (I bought the book → that = додаток)\nThe people (who) we met were nice.\nНЕ можна опустити, коли він — ПІДМЕТ:\nThe man who lives here is a teacher. (✗ The man lives here is a teacher)\n\n*Як перевірити: чи є новий підмет після who / that / which?*\nThe film (that) we saw … → так (\"we\") → that можна опустити\nThe film that won the prize … → ні → that залишаємо\n\n*Прийменники — у кінці підрядного*\nThe girl (who) I was talking to is my sister.\nThe house (that) we live in is old.\nОфіційно: The house in which we live … (тоді лише which, не that)"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ The woman lives next door is nice. → ✓ The woman who lives next door is nice.\n✗ The music that I like it → ✓ The music (that) I like\n✗ The man to who I spoke → ✓ The man (who) I spoke to / The man to whom I spoke\n✗ The hotel we stayed was nice. → ✓ The hotel we stayed at was nice.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ The woman lives next door is nice. → ✓ The woman who lives next door is nice.\n✗ The music that I like it → ✓ The music (that) I like\n✗ The man to who I spoke → ✓ The man (who) I spoke to / The man to whom I spoke\n✗ The hotel we stayed was nice. → ✓ The hotel we stayed at was nice."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "93.1.3",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nThe people we met last night were very friendly.",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЛюди, з якими ми познайомилися вчора, були дуже привітні.",
+      "answers": [
+        "OK"
+      ],
+      "explanation": "Object: who/that can be left out.",
+      "explanation_uk": "Додаток: who/that можна пропустити."
+    },
+    {
+      "ref": "93.1.4",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nThe people work in the office are very friendly.",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЛюди, які працюють в офісі, дуже привітні.",
+      "answers": [
+        "The people who work in the office",
+        "The people that work in the office",
+        "The people who work in the office are very friendly."
+      ],
+      "explanation": "Subject: who/that is necessary.",
+      "explanation_uk": "Підмет: who/that обов'язкове."
+    },
+    {
+      "ref": "93.1.5",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nI like the people I work with.",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nМені подобаються люди, з якими я працюю.",
+      "answers": [
+        "OK"
+      ],
+      "explanation": "Object: can be left out.",
+      "explanation_uk": "Додаток: можна пропустити."
+    },
+    {
+      "ref": "93.1.6",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nWhat have you done with the money I gave you?",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЩо ти зробив з грошима, які я тобі дав?",
+      "answers": [
+        "OK"
+      ],
+      "explanation": "Object: can be left out.",
+      "explanation_uk": "Додаток: можна пропустити."
+    },
+    {
+      "ref": "93.1.7",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nWhat happened to the money was on the table?",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЩо сталося з грошима, які лежали на столі?",
+      "answers": [
+        "the money that was on the table",
+        "the money which was on the table",
+        "What happened to the money that was on the table?"
+      ],
+      "explanation": "Subject: that/which is necessary.",
+      "explanation_uk": "Підмет: that/which обов'язкове."
+    },
+    {
+      "ref": "93.1.8",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nWhat's the worst film you've ever seen?",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЯкий найгірший фільм ти бачив?",
+      "answers": [
+        "OK"
+      ],
+      "explanation": "Object: can be left out.",
+      "explanation_uk": "Додаток: можна пропустити."
+    },
+    {
+      "ref": "93.1.9",
+      "type": "error_correction",
+      "prompt": "In some of these sentences you need who or that. If the sentence is OK, write OK. If not, write the corrected part.\n\nWhat's the best thing it has ever happened to you?",
+      "prompt_uk": "У деяких реченнях потрібне who або that. Якщо речення правильне, напишіть OK. Якщо ні — напишіть виправлену частину.\n\nЩо найкраще з тобою траплялося?",
+      "answers": [
+        "the best thing that has ever happened to you",
+        "the best thing which has ever happened to you",
+        "What's the best thing that has ever happened to you?"
+      ],
+      "explanation": "Subject: that, not it.",
+      "explanation_uk": "Підмет: that, а не it."
+    },
+    {
+      "ref": "93.2.2",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nA friend is wearing a dress. You like it. You tell her:\nI like the dress ___.",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nПодруга в сукні. Вам вона подобається. Ви кажете:\nI like the dress ___.",
+      "answers": [
+        "you're wearing",
+        "you are wearing",
+        "that you're wearing",
+        "which you're wearing"
+      ]
+    },
+    {
+      "ref": "93.2.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nA friend is going to the cinema. You want to know the name of the film. You say:\nWhat's the name of the film ___?",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nДруг іде в кіно. Ви хочете знати назву фільму. Ви кажете:\nWhat's the name of the film ___?",
+      "answers": [
+        "you're going to see",
+        "you are going to see",
+        "that you're going to see",
+        "which you're going to see"
+      ]
+    },
+    {
+      "ref": "93.2.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nYou wanted to visit a museum, but it was shut. You tell a friend:\nThe museum ___ was shut.",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nВи хотіли сходити в музей, але він був зачинений. Ви кажете другові:\nThe museum ___ was shut.",
+      "answers": [
+        "I wanted to visit",
+        "we wanted to visit",
+        "that I wanted to visit",
+        "which I wanted to visit"
+      ]
+    },
+    {
+      "ref": "93.2.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nYou invited people to your party. Some of them couldn't come. You tell someone:\nSome of the people ___ couldn't come.",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nВи запросили людей на вечірку. Дехто не зміг прийти. Ви кажете:\nSome of the people ___ couldn't come.",
+      "answers": [
+        "I invited",
+        "we invited",
+        "I invited to the party",
+        "we invited to the party",
+        "who I invited",
+        "that I invited"
+      ]
+    },
+    {
+      "ref": "93.2.6",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nYour friend had to do some work. You want to know if she has finished. You say:\nHave you finished the work ___?",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nПодруга мала зробити роботу. Ви хочете знати, чи вона закінчила. Ви кажете:\nHave you finished the work ___?",
+      "answers": [
+        "you had to do",
+        "that you had to do",
+        "which you had to do"
+      ]
+    },
+    {
+      "ref": "93.2.7",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with a relative clause.\n\nYou rented a car. It broke down after a few miles. You tell a friend:\nUnfortunately the car ___ broke down after a few miles.",
+      "prompt_uk": "Доповніть речення підрядним означальним.\n\nВи орендували машину. Вона зламалася через кілька миль. Ви кажете другові:\nUnfortunately the car ___ broke down after a few miles.",
+      "answers": [
+        "I rented",
+        "we rented",
+        "that I rented",
+        "which I rented",
+        "that we rented"
+      ]
+    },
+    {
+      "ref": "93.3.2",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nWe couldn't go to ___. (we / invited / to / were / the wedding)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nМи не змогли піти на ___. (we / invited / to / were / the wedding)",
+      "answers": [
+        "the wedding we were invited to"
+      ]
+    },
+    {
+      "ref": "93.3.3",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nWhat's the name of ___? (the hotel / about / me / told / you)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nЯк називається ___? (the hotel / about / me / told / you)",
+      "answers": [
+        "the hotel you told me about"
+      ]
+    },
+    {
+      "ref": "93.3.4",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nUnfortunately I didn't get ___. (applied / I / the job / for)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nНа жаль, я не отримав ___. (applied / I / the job / for)",
+      "answers": [
+        "the job I applied for"
+      ]
+    },
+    {
+      "ref": "93.3.5",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nDid you enjoy ___? (you / the concert / to / went)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nТобі сподобався ___? (you / the concert / to / went)",
+      "answers": [
+        "the concert you went to"
+      ]
+    },
+    {
+      "ref": "93.3.6",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nGary is a good person to know. He's ___. (on / rely / can / somebody / you)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nЗ Ґері варто бути знайомим. Він ___. (on / rely / can / somebody / you)",
+      "answers": [
+        "somebody you can rely on"
+      ]
+    },
+    {
+      "ref": "93.3.7",
+      "type": "fill_blank",
+      "prompt": "Put the words in the correct order.\n\nWho were ___ in the restaurant yesterday? (the people / with / were / you)",
+      "prompt_uk": "Розставте слова в правильному порядку.\n\nХто були ___ в ресторані вчора? (the people / with / were / you)",
+      "answers": [
+        "the people you were with"
+      ]
+    },
+    {
+      "ref": "93.4.3",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nShe gives her children everything ___ they want.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nВона дає дітям усе, ___ вони хочуть.",
+      "options": [
+        "what",
+        "that only",
+        "nothing (or that)"
+      ],
+      "correct_index": 2,
+      "explanation": "Object: that can be left out; not what.",
+      "explanation_uk": "Додаток: that можна пропустити; не what."
+    },
+    {
+      "ref": "93.4.4",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nTell me ___ you want and I'll try to get it for you.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nСкажи, ___ ти хочеш, і я спробую це дістати.",
+      "options": [
+        "what",
+        "that",
+        "nothing (or that)"
+      ],
+      "correct_index": 0,
+      "explanation": "what = the thing that.",
+      "explanation_uk": "what = те, що."
+    },
+    {
+      "ref": "93.4.5",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nWhy do you blame me for everything ___ goes wrong?",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nЧому ти звинувачуєш мене в усьому, ___ йде не так?",
+      "options": [
+        "what",
+        "that",
+        "nothing (or that)"
+      ],
+      "correct_index": 1,
+      "explanation": "Subject: that is necessary.",
+      "explanation_uk": "Підмет: that обов'язкове."
+    },
+    {
+      "ref": "93.4.6",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nI won't be able to do much, but I'll do ___ I can.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nЯ небагато зможу, але зроблю ___ зможу.",
+      "options": [
+        "what",
+        "that",
+        "nothing (or that)"
+      ],
+      "correct_index": 0,
+      "explanation": "what = the thing that.",
+      "explanation_uk": "what = те, що."
+    },
+    {
+      "ref": "93.4.7",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nI won't be able to do much, but I'll do the best ___ I can.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nЯ небагато зможу, але зроблю найкраще, ___ зможу.",
+      "options": [
+        "what",
+        "that only",
+        "nothing (or that)"
+      ],
+      "correct_index": 2,
+      "explanation": "Object: that can be left out.",
+      "explanation_uk": "Додаток: that можна пропустити."
+    },
+    {
+      "ref": "93.4.8",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nI don't agree with ___ you said.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nЯ не згоден з ___ ти сказав.",
+      "options": [
+        "what",
+        "that",
+        "nothing (or that)"
+      ],
+      "correct_index": 0,
+      "explanation": "what = the thing that.",
+      "explanation_uk": "what = те, що."
+    },
+    {
+      "ref": "93.4.9",
+      "type": "multiple_choice",
+      "prompt": "Choose that, what, or nothing (the sentence is already complete; that is also possible).\n\nI don't trust him. I don't believe anything ___ he says.",
+      "prompt_uk": "Оберіть that, what або нічого (речення вже повне; that теж можливе).\n\nЯ йому не довіряю. Не вірю нічому, ___ він каже.",
+      "options": [
+        "what",
+        "that only",
+        "nothing (or that)"
+      ],
+      "correct_index": 2,
+      "explanation": "Object: that can be left out.",
+      "explanation_uk": "Додаток: that можна пропустити."
+    }
+  ]
+}

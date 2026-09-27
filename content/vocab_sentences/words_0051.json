@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "disgusting",
+   "sentences": [
+    {
+     "en": "This coffee tastes ___.",
+     "answer": "disgusting",
+     "uk": "Ця кава огидна на смак."
+    },
+    {
+     "en": "Smoking in the car is ___.",
+     "answer": "disgusting",
+     "uk": "Курити в машині — огидно."
+    },
+    {
+     "en": "What's that ___ smell?",
+     "answer": "disgusting",
+     "uk": "Що це за огидний запах?"
+    }
+   ]
+  },
+  {
+   "english": "spicy",
+   "sentences": [
+    {
+     "en": "Do you like ___ food?",
+     "answer": "spicy",
+     "uk": "Ти любиш гостру їжу?"
+    },
+    {
+     "en": "This curry is too ___ for me.",
+     "answer": "spicy",
+     "uk": "Це карі для мене надто гостре."
+    },
+    {
+     "en": "Mexican dishes are often ___.",
+     "answer": "spicy",
+     "uk": "Мексиканські страви часто гострі."
+    }
+   ]
+  },
+  {
+   "english": "exciting",
+   "sentences": [
+    {
+     "en": "It was the most ___ game of the season.",
+     "answer": "exciting",
+     "uk": "Це була найзахопливіша гра сезону."
+    },
+    {
+     "en": "Moving to a new country is ___.",
+     "answer": "exciting",
+     "uk": "Переїзд до нової країни — це захопливо."
+    },
+    {
+     "en": "We have some ___ news for you.",
+     "answer": "exciting",
+     "uk": "У нас для тебе захопливі новини."
+    }
+   ]
+  },
+  {
+   "english": "boring",
+   "sentences": [
+    {
+     "en": "The lecture was so ___ that I fell asleep.",
+     "answer": "boring",
+     "uk": "Лекція була така нудна, що я заснув."
+    },
+    {
+     "en": "My job isn't ___ at all.",
+     "answer": "boring",
+     "uk": "Моя робота зовсім не нудна."
+    },
+    {
+     "en": "Waiting in queues is ___.",
+     "answer": "boring",
+     "uk": "Стояти в чергах нудно."
+    }
+   ]
+  },
+  {
+   "english": "annoying",
+   "sentences": [
+    {
+     "en": "That noise is really ___.",
+     "answer": "annoying",
+     "uk": "Цей шум справді дратує."
+    },
+    {
+     "en": "It's ___ when people are late.",
+     "answer": "annoying",
+     "uk": "Мене дратує, коли люди запізнюються."
+    },
+    {
+     "en": "My little brother can be so ___.",
+     "answer": "annoying",
+     "uk": "Мій молодший брат буває таким набридливим."
+    }
+   ]
+  },
+  {
+   "english": "impressive",
+   "sentences": [
+    {
+     "en": "Your English is really ___.",
+     "answer": "impressive",
+     "uk": "Твоя англійська справді вражає."
+    },
+    {
+     "en": "The view from the tower was ___.",
+     "answer": "impressive",
+     "uk": "Краєвид із вежі був вражаючим."
+    },
+    {
+     "en": "She has an ___ CV.",
+     "answer": "impressive",
+     "uk": "У неї вражаюче резюме."
+    }
+   ]
+  },
+  {
+   "english": "challenging",
+   "sentences": [
+    {
+     "en": "This job is ___ but interesting.",
+     "answer": "challenging",
+     "uk": "Ця робота складна, але цікава."
+    },
+    {
+     "en": "Learning a language is ___.",
+     "answer": "challenging",
+     "uk": "Вивчати мову — непросто."
+    },
+    {
+     "en": "It was a ___ year for our company.",
+     "answer": "challenging",
+     "uk": "Це був складний рік для нашої компанії."
+    }
+   ]
+  },
+  {
+   "english": "rewarding",
+   "sentences": [
+    {
+     "en": "Teaching is a very ___ job.",
+     "answer": "rewarding",
+     "uk": "Викладання — робота, що приносить велике задоволення."
+    },
+    {
+     "en": "Helping others is ___.",
+     "answer": "rewarding",
+     "uk": "Допомагати іншим — це приносить задоволення."
+    },
+    {
+     "en": "It was hard work, but very ___.",
+     "answer": "rewarding",
+     "uk": "Це була важка праця, але вона була того варта."
+    }
+   ]
+  },
+  {
+   "english": "time-consuming",
+   "sentences": [
+    {
+     "en": "Cooking every day is ___.",
+     "answer": "time-consuming",
+     "uk": "Готувати щодня забирає багато часу."
+    },
+    {
+     "en": "The process is slow and ___.",
+     "answer": "time-consuming",
+     "uk": "Процес повільний і забирає багато часу."
+    },
+    {
+     "en": "Filling in these forms is so ___.",
+     "answer": "time-consuming",
+     "uk": "Заповнення цих бланків забирає стільки часу."
+    }
+   ]
+  },
+  {
+   "english": "pointless",
+   "sentences": [
+    {
+     "en": "It's ___ to argue with him.",
+     "answer": "pointless",
+     "uk": "Сперечатися з ним марно."
+    },
+    {
+     "en": "This meeting is ___.",
+     "answer": "pointless",
+     "uk": "Ця зустріч безглузда."
+    },
+    {
+     "en": "I think it's ___ to wait any longer.",
+     "answer": "pointless",
+     "uk": "Я думаю, що чекати довше немає сенсу."
+    }
+   ]
+  },
+  {
+   "english": "unbearable",
+   "sentences": [
+    {
+     "en": "The heat was ___.",
+     "answer": "unbearable",
+     "uk": "Спека була нестерпною."
+    },
+    {
+     "en": "The pain became ___.",
+     "answer": "unbearable",
+     "uk": "Біль став нестерпним."
+    },
+    {
+     "en": "Living with him is ___.",
+     "answer": "unbearable",
+     "uk": "Жити з ним нестерпно."
+    }
+   ]
+  },
+  {
+   "english": "brand-new",
+   "sentences": [
+    {
+     "en": "He bought a ___ car.",
+     "answer": "brand-new",
+     "uk": "Він купив абсолютно нову машину."
+    },
+    {
+     "en": "These shoes are ___, I've never worn them.",
+     "answer": "brand-new",
+     "uk": "Ці черевики зовсім нові, я їх ніколи не носив."
+    },
+    {
+     "en": "The hospital has ___ equipment.",
+     "answer": "brand-new",
+     "uk": "У лікарні новісіньке обладнання."
+    }
+   ]
+  },
+  {
+   "english": "second-hand",
+   "sentences": [
+    {
+     "en": "I bought a ___ bike.",
+     "answer": "second-hand",
+     "uk": "Я купив уживаний велосипед."
+    },
+    {
+     "en": "She loves shopping in ___ shops.",
+     "answer": "second-hand",
+     "uk": "Вона обожнює ходити по секонд-хендах."
+    },
+    {
+     "en": "___ books are much cheaper.",
+     "answer": "Second-hand",
+     "uk": "Вживані книжки набагато дешевші."
+    }
+   ]
+  },
+  {
+   "english": "well-known",
+   "sentences": [
+    {
+     "en": "He's a ___ actor.",
+     "answer": "well-known",
+     "uk": "Він відомий актор."
+    },
+    {
+     "en": "It's a ___ fact that smoking is bad for you.",
+     "answer": "well-known",
+     "uk": "Загальновідомо, що куріння шкідливе."
+    },
+    {
+     "en": "The restaurant is ___ for its fish dishes.",
+     "answer": "well-known",
+     "uk": "Ресторан відомий своїми рибними стравами."
+    }
+   ]
+  },
+  {
+   "english": "up to date",
+   "sentences": [
+    {
+     "en": "I try to keep ___ with the news.",
+     "answer": "up to date",
+     "uk": "Я намагаюся бути в курсі новин."
+    },
+    {
+     "en": "Is this timetable ___?",
+     "answer": "up to date",
+     "uk": "Цей розклад актуальний?"
+    },
+    {
+     "en": "Make sure your software is ___.",
+     "answer": "up to date",
+     "uk": "Переконайся, що твоє програмне забезпечення оновлене."
+    }
+   ]
+  },
+  {
+   "english": "out of date",
+   "sentences": [
+    {
+     "en": "This map is ___.",
+     "answer": "out of date",
+     "uk": "Ця мапа застаріла."
+    },
+    {
+     "en": "My passport is ___, I need a new one.",
+     "answer": "out of date",
+     "uk": "У мого паспорта закінчився термін дії, мені потрібен новий."
+    },
+    {
+     "en": "The information on the website is ___.",
+     "answer": "out of date",
+     "uk": "Інформація на сайті застаріла."
+    }
+   ]
+  },
+  {
+   "english": "last-minute",
+   "sentences": [
+    {
+     "en": "We booked a ___ holiday.",
+     "answer": "last-minute",
+     "uk": "Ми забронювали відпустку в останню хвилину."
+    },
+    {
+     "en": "There were some ___ changes to the plan.",
+     "answer": "last-minute",
+     "uk": "У план внесли зміни в останню хвилину."
+    },
+    {
+     "en": "I hate ___ decisions.",
+     "answer": "last-minute",
+     "uk": "Ненавиджу рішення, ухвалені в останню хвилину."
+    }
+   ]
+  },
+  {
+   "english": "long-term",
+   "sentences": [
+    {
+     "en": "Smoking has ___ effects on your health.",
+     "answer": "long-term",
+     "uk": "Куріння має довгострокові наслідки для здоров'я."
+    },
+    {
+     "en": "What are your ___ plans?",
+     "answer": "long-term",
+     "uk": "Які в тебе довгострокові плани?"
+    },
+    {
+     "en": "They're in a ___ relationship.",
+     "answer": "long-term",
+     "uk": "Вони в тривалих стосунках."
+    }
+   ]
+  },
+  {
+   "english": "short-term",
+   "sentences": [
+    {
+     "en": "This is only a ___ solution.",
+     "answer": "short-term",
+     "uk": "Це лише тимчасове рішення."
+    },
+    {
+     "en": "I'm looking for a ___ job for the summer.",
+     "answer": "short-term",
+     "uk": "Я шукаю тимчасову роботу на літо."
+    },
+    {
+     "en": "___ memory gets worse with age.",
+     "answer": "Short-term",
+     "uk": "Короткочасна пам'ять погіршується з віком."
+    }
+   ]
+  },
+  {
+   "english": "full-time",
+   "sentences": [
+    {
+     "en": "She has a ___ job at a bank.",
+     "answer": "full-time",
+     "uk": "У неї робота на повний день у банку."
+    },
+    {
+     "en": "Being a parent is a ___ job.",
+     "answer": "full-time",
+     "uk": "Бути батьком чи матір'ю — робота на повну ставку."
+    },
+    {
+     "en": "He works ___ and studies in the evening.",
+     "answer": "full-time",
+     "uk": "Він працює на повний день, а ввечері навчається."
+    }
+   ]
+  },
+  {
+   "english": "deadline",
+   "sentences": [
+    {
+     "en": "The ___ for the project is Friday.",
+     "answer": "deadline",
+     "uk": "Кінцевий термін проєкту — п'ятниця."
+    },
+    {
+     "en": "I work best under the pressure of a ___.",
+     "answer": "deadline",
+     "uk": "Я найкраще працюю під тиском дедлайну."
+    },
+    {
+     "en": "Can we extend the ___?",
+     "answer": "deadline",
+     "uk": "Чи можемо ми продовжити термін?"
+    }
+   ]
+  },
+  {
+   "english": "meeting",
+   "sentences": [
+    {
+     "en": "I have a ___ with my boss at ten.",
+     "answer": "meeting",
+     "uk": "О десятій у мене зустріч з начальником."
+    },
+    {
+     "en": "The ___ lasted three hours.",
+     "answer": "meeting",
+     "uk": "Нарада тривала три години."
+    },
+    {
+     "en": "Let's schedule a ___ for next week.",
+     "answer": "meeting",
+     "uk": "Давай призначимо зустріч на наступний тиждень."
+    }
+   ]
+  },
+  {
+   "english": "colleague",
+   "sentences": [
+    {
+     "en": "She's a ___ of mine from work.",
+     "answer": "colleague",
+     "uk": "Вона моя колега з роботи."
+    },
+    {
+     "en": "I went for lunch with my ___.",
+     "answer": "colleagues",
+     "uk": "Я пішов на обід із колегами."
+    },
+    {
+     "en": "My ___ helped me with the report.",
+     "answer": "colleague",
+     "uk": "Колега допоміг мені зі звітом."
+    }
+   ]
+  },
+  {
+   "english": "employer",
+   "sentences": [
+    {
+     "en": "My ___ pays for my English lessons.",
+     "answer": "employer",
+     "uk": "Мій роботодавець оплачує мої уроки англійської."
+    },
+    {
+     "en": "He's the biggest ___ in the town.",
+     "answer": "employer",
+     "uk": "Він найбільший роботодавець у місті."
+    },
+    {
+     "en": "Your ___ must give you a contract.",
+     "answer": "employer",
+     "uk": "Твій роботодавець мусить дати тобі контракт."
+    }
+   ]
+  },
+  {
+   "english": "employee",
+   "sentences": [
+    {
+     "en": "The company has 200 ___.",
+     "answer": "employees",
+     "uk": "У компанії 200 працівників."
+    },
+    {
+     "en": "She was the best ___ of the month.",
+     "answer": "employee",
+     "uk": "Вона була найкращим працівником місяця."
+    },
+    {
+     "en": "All ___ must wear a badge.",
+     "answer": "employees",
+     "uk": "Усі працівники мають носити бейдж."
+    }
+   ]
+  },
+  {
+   "english": "candidate",
+   "sentences": [
+    {
+     "en": "There were ten ___ for the job.",
+     "answer": "candidates",
+     "uk": "На цю посаду було десять кандидатів."
+    },
+    {
+     "en": "She is the best ___ for the position.",
+     "answer": "candidate",
+     "uk": "Вона найкращий кандидат на цю посаду."
+    },
+    {
+     "en": "Which ___ will you vote for?",
+     "answer": "candidate",
+     "uk": "За якого кандидата ти голосуватимеш?"
+    }
+   ]
+  },
+  {
+   "english": "application",
+   "sentences": [
+    {
+     "en": "I sent my job ___ yesterday.",
+     "answer": "application",
+     "uk": "Я вчора надіслав заявку на роботу."
+    },
+    {
+     "en": "Your visa ___ has been approved.",
+     "answer": "application",
+     "uk": "Вашу заяву на візу схвалено."
+    },
+    {
+     "en": "This ___ helps you learn words every day.",
+     "answer": "application",
+     "uk": "Цей застосунок допомагає вивчати слова щодня."
+    }
+   ]
+  },
+  {
+   "english": "interview",
+   "sentences": [
+    {
+     "en": "I have a job ___ tomorrow morning.",
+     "answer": "interview",
+     "uk": "Завтра вранці в мене співбесіда."
+    },
+    {
+     "en": "The actor gave an ___ to a magazine.",
+     "answer": "interview",
+     "uk": "Актор дав інтерв'ю журналу."
+    },
+    {
+     "en": "How did your ___ go?",
+     "answer": "interview",
+     "uk": "Як пройшла твоя співбесіда?"
+    }
+   ]
+  },
+  {
+   "english": "promotion",
+   "sentences": [
+    {
+     "en": "She got a ___ and a pay rise.",
+     "answer": "promotion",
+     "uk": "Вона отримала підвищення й прибавку до зарплати."
+    },
+    {
+     "en": "He's hoping for a ___ this year.",
+     "answer": "promotion",
+     "uk": "Він сподівається на підвищення цього року."
+    },
+    {
+     "en": "The shop has a special ___ this week.",
+     "answer": "promotion",
+     "uk": "Цього тижня в магазині спеціальна акція."
+    }
+   ]
+  },
+  {
+   "english": "resignation",
+   "sentences": [
+    {
+     "en": "He handed in his ___ this morning.",
+     "answer": "resignation",
+     "uk": "Сьогодні вранці він подав заяву на звільнення."
+    },
+    {
+     "en": "Her ___ surprised everyone.",
+     "answer": "resignation",
+     "uk": "Її звільнення за власним бажанням усіх здивувало."
+    },
+    {
+     "en": "The minister announced his ___.",
+     "answer": "resignation",
+     "uk": "Міністр оголосив про свою відставку."
+    }
+   ]
+  },
+  {
+   "english": "retirement",
+   "sentences": [
+    {
+     "en": "My dad is looking forward to his ___.",
+     "answer": "retirement",
+     "uk": "Мій тато з нетерпінням чекає виходу на пенсію."
+    },
+    {
+     "en": "She's saving money for her ___.",
+     "answer": "retirement",
+     "uk": "Вона відкладає гроші на пенсію."
+    },
+    {
+     "en": "What will you do after ___?",
+     "answer": "retirement",
+     "uk": "Що ти робитимеш після виходу на пенсію?"
+    }
+   ]
+  },
+  {
+   "english": "pension",
+   "sentences": [
+    {
+     "en": "My grandmother lives on a small ___.",
+     "answer": "pension",
+     "uk": "Моя бабуся живе на невелику пенсію."
+    },
+    {
+     "en": "The company pays into your ___.",
+     "answer": "pension",
+     "uk": "Компанія робить внески до твого пенсійного фонду."
+    },
+    {
+     "en": "He gets his ___ every month.",
+     "answer": "pension",
+     "uk": "Він отримує пенсію щомісяця."
+    }
+   ]
+  },
+  {
+   "english": "skill set",
+   "sentences": [
+    {
+     "en": "This job requires a different ___.",
+     "answer": "skill set",
+     "uk": "Ця робота вимагає іншого набору навичок."
+    },
+    {
+     "en": "She has the perfect ___ for this role.",
+     "answer": "skill set",
+     "uk": "У неї ідеальний набір навичок для цієї посади."
+    },
+    {
+     "en": "I want to expand my ___.",
+     "answer": "skill set",
+     "uk": "Я хочу розширити свій набір навичок."
+    }
+   ]
+  },
+  {
+   "english": "workload",
+   "sentences": [
+    {
+     "en": "My ___ has doubled this month.",
+     "answer": "workload",
+     "uk": "Цього місяця моє навантаження подвоїлося."
+    },
+    {
+     "en": "Teachers have a heavy ___.",
+     "answer": "workload",
+     "uk": "У вчителів велике навантаження."
+    },
+    {
+     "en": "Can you help me with my ___?",
+     "answer": "workload",
+     "uk": "Можеш допомогти мені з моїм обсягом роботи?"
+    }
+   ]
+  },
+  {
+   "english": "teamwork",
+   "sentences": [
+    {
+     "en": "Good ___ is the key to success.",
+     "answer": "teamwork",
+     "uk": "Хороша командна робота — ключ до успіху."
+    },
+    {
+     "en": "The project was a result of great ___.",
+     "answer": "teamwork",
+     "uk": "Проєкт став результатом чудової командної роботи."
+    },
+    {
+     "en": "This job needs a lot of ___.",
+     "answer": "teamwork",
+     "uk": "Ця робота потребує багато командної взаємодії."
+    }
+   ]
+  },
+  {
+   "english": "responsibility",
+   "sentences": [
+    {
+     "en": "Looking after a pet is a big ___.",
+     "answer": "responsibility",
+     "uk": "Доглядати за твариною — велика відповідальність."
+    },
+    {
+     "en": "It's your ___ to lock the door.",
+     "answer": "responsibility",
+     "uk": "Твій обов'язок — зачинити двері."
+    },
+    {
+     "en": "He took ___ for the mistake.",
+     "answer": "responsibility",
+     "uk": "Він узяв на себе відповідальність за помилку."
+    }
+   ]
+  },
+  {
+   "english": "achievement",
+   "sentences": [
+    {
+     "en": "Finishing the marathon was a great ___.",
+     "answer": "achievement",
+     "uk": "Пробігти марафон — велике досягнення."
+    },
+    {
+     "en": "Winning the award was her biggest ___.",
+     "answer": "achievement",
+     "uk": "Отримання нагороди стало її найбільшим досягненням."
+    },
+    {
+     "en": "We celebrated his ___ at school.",
+     "answer": "achievements",
+     "uk": "Ми відсвяткували його шкільні досягнення."
+    }
+   ]
+  },
+  {
+   "english": "presentation",
+   "sentences": [
+    {
+     "en": "I have to give a ___ tomorrow.",
+     "answer": "presentation",
+     "uk": "Завтра мені треба виступити з презентацією."
+    },
+    {
+     "en": "Her ___ was clear and interesting.",
+     "answer": "presentation",
+     "uk": "Її презентація була зрозумілою й цікавою."
+    },
+    {
+     "en": "I'm nervous about the ___.",
+     "answer": "presentation",
+     "uk": "Я нервую через презентацію."
+    }
+   ]
+  },
+  {
+   "english": "negotiation",
+   "sentences": [
+    {
+     "en": "After long ___, they signed the deal.",
+     "answer": "negotiations",
+     "uk": "Після тривалих переговорів вони підписали угоду."
+    },
+    {
+     "en": "The price is open to ___.",
+     "answer": "negotiation",
+     "uk": "Ціну можна обговорити."
+    },
+    {
+     "en": "___ between the two countries failed.",
+     "answer": "Negotiations",
+     "uk": "Переговори між двома країнами зазнали невдачі."
+    }
+   ]
+  },
+  {
+   "english": "client",
+   "sentences": [
+    {
+     "en": "We have a meeting with a new ___.",
+     "answer": "client",
+     "uk": "У нас зустріч з новим клієнтом."
+    },
+    {
+     "en": "The lawyer is talking to his ___.",
+     "answer": "client",
+     "uk": "Адвокат розмовляє зі своїм клієнтом."
+    },
+    {
+     "en": "Our ___ are very happy with the service.",
+     "answer": "clients",
+     "uk": "Наші клієнти дуже задоволені обслуговуванням."
+    }
+   ]
+  },
+  {
+   "english": "supplier",
+   "sentences": [
+    {
+     "en": "We need to find a cheaper ___.",
+     "answer": "supplier",
+     "uk": "Нам треба знайти дешевшого постачальника."
+    },
+    {
+     "en": "Our ___ delivers every Monday.",
+     "answer": "supplier",
+     "uk": "Наш постачальник привозить товар щопонеділка."
+    },
+    {
+     "en": "The ___ raised its prices again.",
+     "answer": "supplier",
+     "uk": "Постачальник знову підвищив ціни."
+    }
+   ]
+  },
+  {
+   "english": "invoice",
+   "sentences": [
+    {
+     "en": "Please send us an ___ for the work.",
+     "answer": "invoice",
+     "uk": "Будь ласка, надішліть нам рахунок за роботу."
+    },
+    {
+     "en": "The ___ must be paid within 30 days.",
+     "answer": "invoice",
+     "uk": "Рахунок має бути сплачений протягом 30 днів."
+    },
+    {
+     "en": "I haven't received the ___ yet.",
+     "answer": "invoice",
+     "uk": "Я ще не отримав рахунок-фактуру."
+    }
+   ]
+  },
+  {
+   "english": "budget",
+   "sentences": [
+    {
+     "en": "We're on a tight ___ this month.",
+     "answer": "budget",
+     "uk": "Цього місяця в нас обмежений бюджет."
+    },
+    {
+     "en": "The project went over ___.",
+     "answer": "budget",
+     "uk": "Проєкт вийшов за межі бюджету."
+    },
+    {
+     "en": "What's your ___ for the trip?",
+     "answer": "budget",
+     "uk": "Який у тебе бюджет на поїздку?"
+    }
+   ]
+  },
+  {
+   "english": "tax return",
+   "sentences": [
+    {
+     "en": "I need to file my ___ by April.",
+     "answer": "tax return",
+     "uk": "Мені треба подати податкову декларацію до квітня."
+    },
+    {
+     "en": "My accountant helps me with my ___.",
+     "answer": "tax return",
+     "uk": "Бухгалтер допомагає мені з податковою декларацією."
+    },
+    {
+     "en": "Have you sent your ___ yet?",
+     "answer": "tax return",
+     "uk": "Ти вже подав податкову декларацію?"
+    }
+   ]
+  },
+  {
+   "english": "job offer",
+   "sentences": [
+    {
+     "en": "She got a ___ from a big company.",
+     "answer": "job offer",
+     "uk": "Вона отримала пропозицію роботи від великої компанії."
+    },
+    {
+     "en": "I accepted the ___ yesterday.",
+     "answer": "job offer",
+     "uk": "Я вчора прийняв пропозицію роботи."
+    },
+    {
+     "en": "He turned down the ___ because of the salary.",
+     "answer": "job offer",
+     "uk": "Він відхилив пропозицію роботи через зарплату."
+    }
+   ]
+  },
+  {
+   "english": "job interview",
+   "sentences": [
+    {
+     "en": "What should I wear to a ___?",
+     "answer": "job interview",
+     "uk": "Що мені вдягнути на співбесіду?"
+    },
+    {
+     "en": "I was nervous before my first ___.",
+     "answer": "job interview",
+     "uk": "Я нервував перед першою співбесідою."
+    },
+    {
+     "en": "She prepared answers for the ___.",
+     "answer": "job interview",
+     "uk": "Вона підготувала відповіді на співбесіду."
+    }
+   ]
+  },
+  {
+   "english": "cover letter",
+   "sentences": [
+    {
+     "en": "Send your CV with a short ___.",
+     "answer": "cover letter",
+     "uk": "Надішліть резюме з коротким супровідним листом."
+    },
+    {
+     "en": "I spent hours writing my ___.",
+     "answer": "cover letter",
+     "uk": "Я кілька годин писав супровідний лист."
+    },
+    {
+     "en": "A good ___ explains why you want the job.",
+     "answer": "cover letter",
+     "uk": "Хороший супровідний лист пояснює, чому ви хочете цю роботу."
+    }
+   ]
+  },
+  {
+   "english": "résumé",
+   "sentences": [
+    {
+     "en": "Please attach your ___ to the email.",
+     "answer": "résumé",
+     "uk": "Будь ласка, додайте резюме до листа."
+    },
+    {
+     "en": "I need to update my ___.",
+     "answer": "résumé",
+     "uk": "Мені треба оновити своє резюме."
+    },
+    {
+     "en": "Her ___ is very impressive.",
+     "answer": "résumé",
+     "uk": "Її резюме дуже вражає."
+    }
+   ]
+  },
+  {
+   "english": "workplace",
+   "sentences": [
+    {
+     "en": "Safety in the ___ is very important.",
+     "answer": "workplace",
+     "uk": "Безпека на робочому місці дуже важлива."
+    },
+    {
+     "en": "Smoking is not allowed in the ___.",
+     "answer": "workplace",
+     "uk": "На роботі палити заборонено."
+    },
+    {
+     "en": "She wants a friendly ___.",
+     "answer": "workplace",
+     "uk": "Вона хоче дружню атмосферу на роботі."
+    }
+   ]
+  },
+  {
+   "english": "remote work",
+   "sentences": [
+    {
+     "en": "___ has become very popular.",
+     "answer": "Remote work",
+     "uk": "Віддалена робота стала дуже популярною."
+    },
+    {
+     "en": "I prefer ___ to going to the office.",
+     "answer": "remote work",
+     "uk": "Я надаю перевагу віддаленій роботі, а не походам в офіс."
+    },
+    {
+     "en": "The company allows ___ twice a week.",
+     "answer": "remote work",
+     "uk": "Компанія дозволяє працювати віддалено двічі на тиждень."
+    }
+   ]
+  },
+  {
+   "english": "work from home",
+   "sentences": [
+    {
+     "en": "I ___ on Fridays.",
+     "answer": "work from home",
+     "uk": "По п'ятницях я працюю з дому."
+    },
+    {
+     "en": "Many people started to ___ during the pandemic.",
+     "answer": "work from home",
+     "uk": "Під час пандемії багато людей почали працювати з дому."
+    },
+    {
+     "en": "Can I ___ tomorrow?",
+     "answer": "work from home",
+     "uk": "Можна мені завтра попрацювати з дому?"
+    }
+   ]
+  },
+  {
+   "english": "day job",
+   "sentences": [
+    {
+     "en": "He writes songs, but his ___ is teaching.",
+     "answer": "day job",
+     "uk": "Він пише пісні, але його основна робота — викладання."
+    },
+    {
+     "en": "Don't quit your ___ yet.",
+     "answer": "day job",
+     "uk": "Поки що не кидай основну роботу."
+    },
+    {
+     "en": "She paints in the evenings after her ___.",
+     "answer": "day job",
+     "uk": "Вона малює вечорами після основної роботи."
+    }
+   ]
+  },
+  {
+   "english": "sick leave",
+   "sentences": [
+    {
+     "en": "She's on ___ this week.",
+     "answer": "sick leave",
+     "uk": "Цього тижня вона на лікарняному."
+    },
+    {
+     "en": "I took three days of ___.",
+     "answer": "sick leave",
+     "uk": "Я взяв три дні лікарняного."
+    },
+    {
+     "en": "How many days of ___ do we get?",
+     "answer": "sick leave",
+     "uk": "Скільки днів лікарняного нам належить?"
+    }
+   ]
+  },
+  {
+   "english": "maternity leave",
+   "sentences": [
+    {
+     "en": "My colleague is on ___.",
+     "answer": "maternity leave",
+     "uk": "Моя колега в декретній відпустці."
+    },
+    {
+     "en": "She's going on ___ next month.",
+     "answer": "maternity leave",
+     "uk": "Наступного місяця вона йде в декрет."
+    },
+    {
+     "en": "After her ___, she went back to work.",
+     "answer": "maternity leave",
+     "uk": "Після декретної відпустки вона повернулася на роботу."
+    }
+   ]
+  },
+  {
+   "english": "paid leave",
+   "sentences": [
+    {
+     "en": "Employees get 20 days of ___ a year.",
+     "answer": "paid leave",
+     "uk": "Працівники мають 20 днів оплачуваної відпустки на рік."
+    },
+    {
+     "en": "I still have some ___ left.",
+     "answer": "paid leave",
+     "uk": "У мене ще залишилося кілька днів оплачуваної відпустки."
+    },
+    {
+     "en": "Is this ___ or unpaid?",
+     "answer": "paid leave",
+     "uk": "Це оплачувана відпустка чи неоплачувана?"
+    }
+   ]
+  },
+  {
+   "english": "take time off",
+   "sentences": [
+    {
+     "en": "I need to ___ to rest.",
+     "answer": "take time off",
+     "uk": "Мені треба взяти відгул, щоб відпочити."
+    },
+    {
+     "en": "She ___ to look after her mother.",
+     "answer": "took time off",
+     "uk": "Вона взяла відпустку, щоб доглядати за мамою."
+    },
+    {
+     "en": "Can you ___ next week?",
+     "answer": "take time off",
+     "uk": "Ти можеш взяти вихідні наступного тижня?"
+    }
+   ]
+  },
+  {
+   "english": "get fired",
+   "sentences": [
+    {
+     "en": "If you're late again, you'll ___.",
+     "answer": "get fired",
+     "uk": "Якщо ти знову запізнишся, тебе звільнять."
+    },
+    {
+     "en": "He ___ for stealing money.",
+     "answer": "got fired",
+     "uk": "Його звільнили за крадіжку грошей."
+    },
+    {
+     "en": "I'm afraid I might ___.",
+     "answer": "get fired",
+     "uk": "Я боюся, що мене можуть звільнити."
+    }
+   ]
+  },
+  {
+   "english": "get promoted",
+   "sentences": [
+    {
+     "en": "She ___ after only a year.",
+     "answer": "got promoted",
+     "uk": "Її підвищили на посаді всього через рік."
+    },
+    {
+     "en": "If I work hard, I might ___.",
+     "answer": "get promoted",
+     "uk": "Якщо я наполегливо працюватиму, мене можуть підвищити."
+    },
+    {
+     "en": "He hopes to ___ to manager.",
+     "answer": "get promoted",
+     "uk": "Він сподівається, що його підвищать до менеджера."
+    }
+   ]
+  },
+  {
+   "english": "apply for",
+   "sentences": [
+    {
+     "en": "I'm going to ___ that job.",
+     "answer": "apply for",
+     "uk": "Я збираюся подати заявку на цю роботу."
+    },
+    {
+     "en": "She ___ a visa last month.",
+     "answer": "applied for",
+     "uk": "Минулого місяця вона подала документи на візу."
+    },
+    {
+     "en": "You can ___ a loan online.",
+     "answer": "apply for",
+     "uk": "Ви можете подати заявку на кредит онлайн."
+    }
+   ]
+  },
+  {
+   "english": "meet a deadline",
+   "sentences": [
+    {
+     "en": "We worked all night to ___.",
+     "answer": "meet the deadline",
+     "uk": "Ми працювали всю ніч, щоб устигнути до терміну."
+    },
+    {
+     "en": "It's hard to ___ when you're ill.",
+     "answer": "meet a deadline",
+     "uk": "Важко встигнути до терміну, коли ти хворий."
+    },
+    {
+     "en": "She always ___.",
+     "answer": "meets her deadlines",
+     "uk": "Вона завжди встигає вчасно."
+    }
+   ]
+  },
+  {
+   "english": "miss a deadline",
+   "sentences": [
+    {
+     "en": "If we ___, we'll lose the client.",
+     "answer": "miss the deadline",
+     "uk": "Якщо ми не встигнемо до терміну, втратимо клієнта."
+    },
+    {
+     "en": "He has never ___ before.",
+     "answer": "missed a deadline",
+     "uk": "Він ніколи раніше не зривав термінів."
+    },
+    {
+     "en": "Sorry, I ___ because I was sick.",
+     "answer": "missed the deadline",
+     "uk": "Вибачте, я не встиг до терміну, бо хворів."
+    }
+   ]
+  },
+  {
+   "english": "on track",
+   "sentences": [
+    {
+     "en": "The project is ___ to finish in May.",
+     "answer": "on track",
+     "uk": "Проєкт іде за планом і завершиться в травні."
+    },
+    {
+     "en": "Are we still ___ for the launch?",
+     "answer": "on track",
+     "uk": "Ми все ще встигаємо до запуску за планом?"
+    },
+    {
+     "en": "Her diet helped her stay ___.",
+     "answer": "on track",
+     "uk": "Дієта допомогла їй не збитися з курсу."
+    }
+   ]
+  },
+  {
+   "english": "behind schedule",
+   "sentences": [
+    {
+     "en": "The building work is ___.",
+     "answer": "behind schedule",
+     "uk": "Будівельні роботи відстають від графіка."
+    },
+    {
+     "en": "The train is running ___.",
+     "answer": "behind schedule",
+     "uk": "Потяг іде із запізненням."
+    },
+    {
+     "en": "We're two weeks ___.",
+     "answer": "behind schedule",
+     "uk": "Ми відстаємо від графіка на два тижні."
+    }
+   ]
+  },
+  {
+   "english": "ahead of schedule",
+   "sentences": [
+    {
+     "en": "We finished the project ___.",
+     "answer": "ahead of schedule",
+     "uk": "Ми закінчили проєкт раніше запланованого."
+    },
+    {
+     "en": "The plane landed ___.",
+     "answer": "ahead of schedule",
+     "uk": "Літак приземлився раніше за розкладом."
+    },
+    {
+     "en": "The work is going ___.",
+     "answer": "ahead of schedule",
+     "uk": "Робота йде з випередженням графіка."
+    }
+   ]
+  },
+  {
+   "english": "to-do list",
+   "sentences": [
+    {
+     "en": "My ___ is getting longer every day.",
+     "answer": "to-do list",
+     "uk": "Мій список справ стає довшим щодня."
+    },
+    {
+     "en": "Write it on your ___.",
+     "answer": "to-do list",
+     "uk": "Запиши це у свій список справ."
+    },
+    {
+     "en": "I finally finished everything on my ___.",
+     "answer": "to-do list",
+     "uk": "Я нарешті виконав усе зі свого списку справ."
+    }
+   ]
+  },
+  {
+   "english": "follow up",
+   "sentences": [
+    {
+     "en": "I'll ___ with an email after the meeting.",
+     "answer": "follow up",
+     "uk": "Після зустрічі я надішлю лист із подальшими кроками."
+    },
+    {
+     "en": "Did you ___ on that customer's complaint?",
+     "answer": "follow up",
+     "uk": "Ти розібрався далі зі скаргою того клієнта?"
+    },
+    {
+     "en": "She ___ with a phone call.",
+     "answer": "followed up",
+     "uk": "Згодом вона ще й зателефонувала."
+    }
+   ]
+  },
+  {
+   "english": "touch base",
+   "sentences": [
+    {
+     "en": "Let's ___ next week.",
+     "answer": "touch base",
+     "uk": "Давай зв'яжемося наступного тижня."
+    },
+    {
+     "en": "I just wanted to ___ about the project.",
+     "answer": "touch base",
+     "uk": "Я просто хотів звіритися щодо проєкту."
+    },
+    {
+     "en": "We ___ every Monday morning.",
+     "answer": "touch base",
+     "uk": "Ми звіряємося щопонеділка вранці."
+    }
+   ]
+  },
+  {
+   "english": "team player",
+   "sentences": [
+    {
+     "en": "We're looking for a ___.",
+     "answer": "team player",
+     "uk": "Ми шукаємо командного гравця."
+    },
+    {
+     "en": "She's a real ___.",
+     "answer": "team player",
+     "uk": "Вона справжній командний гравець."
+    },
+    {
+     "en": "Being a ___ is important in this job.",
+     "answer": "team player",
+     "uk": "На цій роботі важливо вміти працювати в команді."
+    }
+   ]
+  },
+  {
+   "english": "hands-on",
+   "sentences": [
+    {
+     "en": "I need some ___ experience.",
+     "answer": "hands-on",
+     "uk": "Мені потрібен практичний досвід."
+    },
+    {
+     "en": "The course is very ___.",
+     "answer": "hands-on",
+     "uk": "Курс дуже практичний."
+    },
+    {
+     "en": "Our manager has a ___ approach.",
+     "answer": "hands-on",
+     "uk": "Наш менеджер сам залучається до всіх процесів."
+    }
+   ]
+  },
+  {
+   "english": "brainstorm",
+   "sentences": [
+    {
+     "en": "Let's ___ some ideas for the party.",
+     "answer": "brainstorm",
+     "uk": "Давай накидаємо ідеї для вечірки."
+    },
+    {
+     "en": "We had a ___ session this morning.",
+     "answer": "brainstorm",
+     "uk": "Сьогодні вранці в нас був мозковий штурм."
+    },
+    {
+     "en": "The team ___ names for the new product.",
+     "answer": "brainstormed",
+     "uk": "Команда обговорювала варіанти назви для нового продукту."
+    }
+   ]
+  },
+  {
+   "english": "multitask",
+   "sentences": [
+    {
+     "en": "Mothers often have to ___.",
+     "answer": "multitask",
+     "uk": "Матерям часто доводиться робити кілька справ одночасно."
+    },
+    {
+     "en": "I can't ___ very well.",
+     "answer": "multitask",
+     "uk": "Я не дуже вмію робити кілька справ водночас."
+    },
+    {
+     "en": "She can ___ like nobody else.",
+     "answer": "multitask",
+     "uk": "Вона вміє робити кілька справ одночасно, як ніхто інший."
+    }
+   ]
+  },
+  {
+   "english": "prioritize",
+   "sentences": [
+    {
+     "en": "You need to ___ your tasks.",
+     "answer": "prioritize",
+     "uk": "Тобі треба розставити пріоритети у завданнях."
+    },
+    {
+     "en": "I ___ my health over my job.",
+     "answer": "prioritize",
+     "uk": "Для мене здоров'я важливіше за роботу."
+    },
+    {
+     "en": "Learn to ___ what matters most.",
+     "answer": "prioritize",
+     "uk": "Навчися ставити на перше місце найважливіше."
+    }
+   ]
+  },
+  {
+   "english": "delegate",
+   "sentences": [
+    {
+     "en": "A good manager knows how to ___.",
+     "answer": "delegate",
+     "uk": "Хороший менеджер уміє делегувати."
+    },
+    {
+     "en": "You can't do everything yourself — ___ some tasks.",
+     "answer": "delegate",
+     "uk": "Ти не можеш усе зробити сам — доручи комусь частину завдань."
+    },
+    {
+     "en": "She ___ the report to her assistant.",
+     "answer": "delegated",
+     "uk": "Вона доручила звіт своєму асистентові."
+    }
+   ]
+  },
+  {
+   "english": "lecture",
+   "sentences": [
+    {
+     "en": "The ___ starts at nine.",
+     "answer": "lecture",
+     "uk": "Лекція починається о дев'ятій."
+    },
+    {
+     "en": "I missed yesterday's ___.",
+     "answer": "lecture",
+     "uk": "Я пропустив учорашню лекцію."
+    },
+    {
+     "en": "Please don't give me a ___ about money.",
+     "answer": "lecture",
+     "uk": "Будь ласка, не читай мені нотацій про гроші."
+    }
+   ]
+  },
+  {
+   "english": "assignment",
+   "sentences": [
+    {
+     "en": "I have to finish my ___ by Monday.",
+     "answer": "assignment",
+     "uk": "Я маю закінчити своє завдання до понеділка."
+    },
+    {
+     "en": "The teacher gave us a difficult ___.",
+     "answer": "assignment",
+     "uk": "Учитель дав нам складне завдання."
+    },
+    {
+     "en": "She's on an ___ in Paris.",
+     "answer": "assignment",
+     "uk": "Вона у відрядженні в Парижі."
+    }
+   ]
+  },
+  {
+   "english": "homework",
+   "sentences": [
+    {
+     "en": "Have you done your ___?",
+     "answer": "homework",
+     "uk": "Ти зробив домашнє завдання?"
+    },
+    {
+     "en": "We have a lot of ___ tonight.",
+     "answer": "homework",
+     "uk": "Сьогодні ввечері в нас багато домашнього завдання."
+    },
+    {
+     "en": "The dog ate my ___!",
+     "answer": "homework",
+     "uk": "Собака з'їв мою домашку!"
+    }
+   ]
+  },
+  {
+   "english": "exam",
+   "sentences": [
+    {
+     "en": "I have an English ___ tomorrow.",
+     "answer": "exam",
+     "uk": "Завтра в мене іспит з англійської."
+    },
+    {
+     "en": "She's studying for her ___.",
+     "answer": "exams",
+     "uk": "Вона готується до іспитів."
+    },
+    {
+     "en": "The ___ results come out in July.",
+     "answer": "exam",
+     "uk": "Результати іспитів оголосять у липні."
+    }
+   ]
+  },
+  {
+   "english": "course",
+   "sentences": [
+    {
+     "en": "I'm taking a cooking ___.",
+     "answer": "course",
+     "uk": "Я відвідую кулінарні курси."
+    },
+    {
+     "en": "The ___ lasts six weeks.",
+     "answer": "course",
+     "uk": "Курс триває шість тижнів."
+    },
+    {
+     "en": "She signed up for an online ___.",
+     "answer": "course",
+     "uk": "Вона записалася на онлайн-курс."
+    }
+   ]
+  },
+  {
+   "english": "semester",
+   "sentences": [
+    {
+     "en": "The ___ starts in September.",
+     "answer": "semester",
+     "uk": "Семестр починається у вересні."
+    },
+    {
+     "en": "I'm taking five courses this ___.",
+     "answer": "semester",
+     "uk": "Цього семестру в мене п'ять курсів."
+    },
+    {
+     "en": "She studied abroad for one ___.",
+     "answer": "semester",
+     "uk": "Вона один семестр навчалася за кордоном."
+    }
+   ]
+  },
+  {
+   "english": "tuition fee",
+   "sentences": [
+    {
+     "en": "The ___ at this university are very high.",
+     "answer": "tuition fees",
+     "uk": "Плата за навчання в цьому університеті дуже висока."
+    },
+    {
+     "en": "She works to pay her ___.",
+     "answer": "tuition fees",
+     "uk": "Вона працює, щоб оплачувати навчання."
+    },
+    {
+     "en": "The ___ includes all books.",
+     "answer": "tuition fee",
+     "uk": "Плата за навчання включає всі книжки."
+    }
+   ]
+  },
+  {
+   "english": "take an exam",
+   "sentences": [
+    {
+     "en": "I have to ___ next week.",
+     "answer": "take an exam",
+     "uk": "Наступного тижня мені треба складати іспит."
+    },
+    {
+     "en": "You can ___ online now.",
+     "answer": "take the exam",
+     "uk": "Тепер іспит можна складати онлайн."
+    },
+    {
+     "en": "She ___ in history yesterday.",
+     "answer": "took an exam",
+     "uk": "Учора вона складала іспит з історії."
+    }
+   ]
+  },
+  {
+   "english": "pass an exam",
+   "sentences": [
+    {
+     "en": "I finally ___ my driving exam!",
+     "answer": "passed",
+     "uk": "Я нарешті склав іспит з водіння!"
+    },
+    {
+     "en": "You need to study hard to ___.",
+     "answer": "pass the exam",
+     "uk": "Треба багато вчитися, щоб скласти іспит."
+    },
+    {
+     "en": "Did you ___?",
+     "answer": "pass the exam",
+     "uk": "Ти склав іспит?"
+    }
+   ]
+  },
+  {
+   "english": "fail an exam",
+   "sentences": [
+    {
+     "en": "He ___ because he didn't study.",
+     "answer": "failed the exam",
+     "uk": "Він провалив іспит, бо не вчився."
+    },
+    {
+     "en": "Don't worry if you ___, you can try again.",
+     "answer": "fail the exam",
+     "uk": "Не хвилюйся, якщо провалиш іспит, можна спробувати ще раз."
+    },
+    {
+     "en": "I'm afraid I'll ___ tomorrow.",
+     "answer": "fail the exam",
+     "uk": "Боюся, що завтра провалю іспит."
+    }
+   ]
+  },
+  {
+   "english": "take notes",
+   "sentences": [
+    {
+     "en": "Please ___ during the lecture.",
+     "answer": "take notes",
+     "uk": "Будь ласка, робіть нотатки під час лекції."
+    },
+    {
+     "en": "I always ___ in meetings.",
+     "answer": "take notes",
+     "uk": "Я завжди занотовую на нарадах."
+    },
+    {
+     "en": "She ___ while he was talking.",
+     "answer": "took notes",
+     "uk": "Вона робила нотатки, поки він говорив."
+    }
+   ]
+  },
+  {
+   "english": "learn by heart",
+   "sentences": [
+    {
+     "en": "I had to ___ the poem.",
+     "answer": "learn by heart",
+     "uk": "Мені довелося вивчити вірш напам'ять."
+    },
+    {
+     "en": "Actors have to ___ their lines.",
+     "answer": "learn by heart",
+     "uk": "Актори мають вивчати свої репліки напам'ять."
+    },
+    {
+     "en": "She ___ all the phone numbers.",
+     "answer": "learned by heart",
+     "uk": "Вона вивчила напам'ять усі номери телефонів."
+    }
+   ]
+  },
+  {
+   "english": "price tag",
+   "sentences": [
+    {
+     "en": "I can't find the ___ on this shirt.",
+     "answer": "price tag",
+     "uk": "Я не можу знайти цінник на цій сорочці."
+    },
+    {
+     "en": "Remove the ___ before you give the gift.",
+     "answer": "price tag",
+     "uk": "Зніми цінник, перш ніж дарувати подарунок."
+    },
+    {
+     "en": "The ___ says fifty dollars.",
+     "answer": "price tag",
+     "uk": "На цінику написано п'ятдесят доларів."
+    }
+   ]
+  },
+  {
+   "english": "checkout",
+   "sentences": [
+    {
+     "en": "Please pay at the ___.",
+     "answer": "checkout",
+     "uk": "Будь ласка, оплатіть на касі."
+    },
+    {
+     "en": "There was a long queue at the ___.",
+     "answer": "checkout",
+     "uk": "На касі була довга черга."
+    },
+    {
+     "en": "Click \"___\" to complete your order.",
+     "answer": "checkout",
+     "uk": "Натисніть «Оформити замовлення», щоб завершити покупку."
+    }
+   ]
+  },
+  {
+   "english": "shopping cart",
+   "sentences": [
+    {
+     "en": "Put the milk in the ___.",
+     "answer": "shopping cart",
+     "uk": "Поклади молоко у візок."
+    },
+    {
+     "en": "You have three items in your ___.",
+     "answer": "shopping cart",
+     "uk": "У вашому кошику три товари."
+    },
+    {
+     "en": "The ___ has a broken wheel.",
+     "answer": "shopping cart",
+     "uk": "У візка для покупок зламане колесо."
+    }
+   ]
+  },
+  {
+   "english": "delivery",
+   "sentences": [
+    {
+     "en": "Is ___ free?",
+     "answer": "delivery",
+     "uk": "Доставка безкоштовна?"
+    },
+    {
+     "en": "The ___ will arrive tomorrow.",
+     "answer": "delivery",
+     "uk": "Доставка прибуде завтра."
+    },
+    {
+     "en": "We ordered pizza for ___.",
+     "answer": "delivery",
+     "uk": "Ми замовили піцу з доставкою."
+    }
+   ]
+  },
+  {
+   "english": "out of stock",
+   "sentences": [
+    {
+     "en": "Sorry, this item is ___.",
+     "answer": "out of stock",
+     "uk": "Вибачте, цього товару немає в наявності."
+    },
+    {
+     "en": "The shoes I wanted were ___.",
+     "answer": "out of stock",
+     "uk": "Черевиків, які я хотів, не було в наявності."
+    },
+    {
+     "en": "Bread was ___ by noon.",
+     "answer": "out of stock",
+     "uk": "До полудня хліб розкупили."
+    }
+   ]
+  },
+  {
+   "english": "in stock",
+   "sentences": [
+    {
+     "en": "Is this jacket ___ in my size?",
+     "answer": "in stock",
+     "uk": "Ця куртка є в наявності мого розміру?"
+    },
+    {
+     "en": "The blue version is ___ again.",
+     "answer": "in stock",
+     "uk": "Синя версія знову в наявності."
+    },
+    {
+     "en": "We only sell items that are ___.",
+     "answer": "in stock",
+     "uk": "Ми продаємо лише ті товари, що є в наявності."
+    }
+   ]
+  },
+  {
+   "english": "on sale",
+   "sentences": [
+    {
+     "en": "These jeans are ___ for half price.",
+     "answer": "on sale",
+     "uk": "Ці джинси продаються за півціни."
+    },
+    {
+     "en": "I bought this coat when it was ___.",
+     "answer": "on sale",
+     "uk": "Я купив це пальто, коли на нього була знижка."
+    },
+    {
+     "en": "Tickets go ___ next Monday.",
+     "answer": "on sale",
+     "uk": "Квитки надійдуть у продаж наступного понеділка."
+    }
+   ]
+  },
+  {
+   "english": "sold out",
+   "sentences": [
+    {
+     "en": "The concert is ___.",
+     "answer": "sold out",
+     "uk": "Усі квитки на концерт розпродано."
+    },
+    {
+     "en": "The new phone ___ in one day.",
+     "answer": "sold out",
+     "uk": "Новий телефон розкупили за один день."
+    },
+    {
+     "en": "Sorry, we're ___ of that size.",
+     "answer": "sold out",
+     "uk": "Вибачте, цей розмір розпродано."
+    }
+   ]
+  },
+  {
+   "english": "for free",
+   "sentences": [
+    {
+     "en": "You can get a coffee ___ with this card.",
+     "answer": "for free",
+     "uk": "З цією карткою можна отримати каву безкоштовно."
+    },
+    {
+     "en": "Children travel ___.",
+     "answer": "for free",
+     "uk": "Діти їздять безкоштовно."
+    },
+    {
+     "en": "He fixed my computer ___.",
+     "answer": "for free",
+     "uk": "Він полагодив мій комп'ютер безкоштовно."
+    }
+   ]
+  },
+  {
+   "english": "pay in cash",
+   "sentences": [
+    {
+     "en": "Can I ___?",
+     "answer": "pay in cash",
+     "uk": "Можна заплатити готівкою?"
+    },
+    {
+     "en": "I prefer to ___.",
+     "answer": "pay in cash",
+     "uk": "Я волію платити готівкою."
+    },
+    {
+     "en": "She ___ for the car.",
+     "answer": "paid in cash",
+     "uk": "Вона заплатила за машину готівкою."
+    }
+   ]
+  },
+  {
+   "english": "pay by card",
+   "sentences": [
+    {
+     "en": "Can I ___ here?",
+     "answer": "pay by card",
+     "uk": "Тут можна заплатити карткою?"
+    },
+    {
+     "en": "Most people ___ these days.",
+     "answer": "pay by card",
+     "uk": "Нині більшість людей платить карткою."
+    },
+    {
+     "en": "I ___ because I had no cash.",
+     "answer": "paid by card",
+     "uk": "Я заплатив карткою, бо не мав готівки."
+    }
+   ]
+  },
+  {
+   "english": "split the bill",
+   "sentences": [
+    {
+     "en": "Shall we ___?",
+     "answer": "split the bill",
+     "uk": "Розділимо рахунок?"
+    },
+    {
+     "en": "We always ___ when we go out.",
+     "answer": "split the bill",
+     "uk": "Коли ми кудись ходимо, ми завжди ділимо рахунок."
+    },
+    {
+     "en": "They ___ between four people.",
+     "answer": "split the bill",
+     "uk": "Вони розділили рахунок на чотирьох."
+    }
+   ]
+  },
+  {
+   "english": "keep the change",
+   "sentences": [
+    {
+     "en": "Here's twenty. ___.",
+     "answer": "Keep the change",
+     "uk": "Ось двадцять. Решти не треба."
+    },
+    {
+     "en": "He paid the taxi driver and told him to ___.",
+     "answer": "keep the change",
+     "uk": "Він розрахувався з таксистом і сказав залишити решту собі."
+    },
+    {
+     "en": "Thanks, you can ___.",
+     "answer": "keep the change",
+     "uk": "Дякую, решту залиште собі."
+    }
+   ]
+  },
+  {
+   "english": "cost a fortune",
+   "sentences": [
+    {
+     "en": "That car must have ___!",
+     "answer": "cost a fortune",
+     "uk": "Ця машина, мабуть, коштувала цілий статок!"
+    },
+    {
+     "en": "Renting a flat in London ___.",
+     "answer": "costs a fortune",
+     "uk": "Оренда квартири в Лондоні коштує цілий статок."
+    },
+    {
+     "en": "The repairs will ___.",
+     "answer": "cost a fortune",
+     "uk": "Ремонт обійдеться в копієчку."
+    }
+   ]
+  },
+  {
+   "english": "make ends meet",
+   "sentences": [
+    {
+     "en": "It's hard to ___ on one salary.",
+     "answer": "make ends meet",
+     "uk": "Важко зводити кінці з кінцями на одну зарплату."
+    },
+    {
+     "en": "She works two jobs to ___.",
+     "answer": "make ends meet",
+     "uk": "Вона працює на двох роботах, щоб звести кінці з кінцями."
+    },
+    {
+     "en": "Many families struggle to ___.",
+     "answer": "make ends meet",
+     "uk": "Багатьом родинам важко зводити кінці з кінцями."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "actually",
+   "sentences": [
+    {
+     "en": "I thought he was Canadian, but he's ___ from Australia.",
+     "answer": "actually",
+     "uk": "Я думав, що він канадець, але насправді він з Австралії."
+    },
+    {
+     "en": "The film was ___ better than I expected.",
+     "answer": "actually",
+     "uk": "Фільм насправді виявився кращим, ніж я очікував."
+    },
+    {
+     "en": "\"Do you want some tea?\" \"___, I'd prefer coffee.\"",
+     "answer": "Actually",
+     "uk": "«Хочеш чаю?» — «Взагалі-то я б краще випив кави.»"
+    }
+   ]
+  },
+  {
+   "english": "basically",
+   "sentences": [
+    {
+     "en": "The plan is ___ ready, we only need to check the details.",
+     "answer": "basically",
+     "uk": "План по суті готовий, треба лише перевірити деталі."
+    },
+    {
+     "en": "___, you just press this button and wait.",
+     "answer": "Basically",
+     "uk": "Загалом, ти просто натискаєш цю кнопку й чекаєш."
+    },
+    {
+     "en": "The two phones are ___ the same.",
+     "answer": "basically",
+     "uk": "Ці два телефони по суті однакові."
+    }
+   ]
+  },
+  {
+   "english": "seriously",
+   "sentences": [
+    {
+     "en": "Are you ___ going to quit your job?",
+     "answer": "seriously",
+     "uk": "Ти серйозно збираєшся звільнитися?"
+    },
+    {
+     "en": "She was ___ injured in the accident.",
+     "answer": "seriously",
+     "uk": "Вона серйозно постраждала в аварії."
+    },
+    {
+     "en": "You need to take your health more ___.",
+     "answer": "seriously",
+     "uk": "Тобі треба серйозніше ставитися до свого здоров'я."
+    }
+   ]
+  },
+  {
+   "english": "unfortunately",
+   "sentences": [
+    {
+     "en": "___, the shop was already closed when we arrived.",
+     "answer": "Unfortunately",
+     "uk": "На жаль, коли ми приїхали, магазин уже був зачинений."
+    },
+    {
+     "en": "I'd love to come, but ___ I have to work.",
+     "answer": "unfortunately",
+     "uk": "Я б з радістю прийшов, але, на жаль, мушу працювати."
+    },
+    {
+     "en": "___, there are no tickets left for tonight.",
+     "answer": "Unfortunately",
+     "uk": "На жаль, квитків на сьогоднішній вечір не залишилося."
+    }
+   ]
+  },
+  {
+   "english": "fortunately",
+   "sentences": [
+    {
+     "en": "___, nobody was hurt in the fire.",
+     "answer": "Fortunately",
+     "uk": "На щастя, під час пожежі ніхто не постраждав."
+    },
+    {
+     "en": "I forgot my wallet, but ___ my friend paid for me.",
+     "answer": "fortunately",
+     "uk": "Я забув гаманець, але, на щастя, мій друг заплатив за мене."
+    },
+    {
+     "en": "It started raining, but ___ we had an umbrella.",
+     "answer": "fortunately",
+     "uk": "Почався дощ, але, на щастя, у нас була парасолька."
+    }
+   ]
+  },
+  {
+   "english": "apparently",
+   "sentences": [
+    {
+     "en": "___, the meeting has been moved to Friday.",
+     "answer": "Apparently",
+     "uk": "Судячи з усього, зустріч перенесли на п'ятницю."
+    },
+    {
+     "en": "She ___ didn't get my message.",
+     "answer": "apparently",
+     "uk": "Мабуть, вона не отримала мого повідомлення."
+    },
+    {
+     "en": "The restaurant is ___ very popular with tourists.",
+     "answer": "apparently",
+     "uk": "Кажуть, цей ресторан дуже популярний серед туристів."
+    }
+   ]
+  },
+  {
+   "english": "definitely",
+   "sentences": [
+    {
+     "en": "I'll ___ call you tomorrow.",
+     "answer": "definitely",
+     "uk": "Я точно подзвоню тобі завтра."
+    },
+    {
+     "en": "This is ___ the best pizza in town.",
+     "answer": "definitely",
+     "uk": "Це безперечно найкраща піца в місті."
+    },
+    {
+     "en": "\"Are you coming to the party?\" \"___!\"",
+     "answer": "Definitely",
+     "uk": "«Ти прийдеш на вечірку?» — «Звісно, точно!»"
+    }
+   ]
+  },
+  {
+   "english": "honestly",
+   "sentences": [
+    {
+     "en": "___, I don't know what to do.",
+     "answer": "Honestly",
+     "uk": "Чесно кажучи, я не знаю, що робити."
+    },
+    {
+     "en": "Please answer ___: did you break the vase?",
+     "answer": "honestly",
+     "uk": "Будь ласка, відповідай чесно: це ти розбив вазу?"
+    },
+    {
+     "en": "I ___ thought it was a joke.",
+     "answer": "honestly",
+     "uk": "Я чесно думав, що це жарт."
+    }
+   ]
+  },
+  {
+   "english": "literally",
+   "sentences": [
+    {
+     "en": "I was so tired that I ___ fell asleep at my desk.",
+     "answer": "literally",
+     "uk": "Я був такий втомлений, що буквально заснув за столом."
+    },
+    {
+     "en": "Don't take his words ___, he was only joking.",
+     "answer": "literally",
+     "uk": "Не сприймай його слова буквально, він лише жартував."
+    },
+    {
+     "en": "The shop is ___ two minutes from my house.",
+     "answer": "literally",
+     "uk": "Магазин буквально за дві хвилини від мого дому."
+    }
+   ]
+  },
+  {
+   "english": "hopefully",
+   "sentences": [
+    {
+     "en": "___, the weather will be better tomorrow.",
+     "answer": "Hopefully",
+     "uk": "Сподіваюся, завтра погода буде кращою."
+    },
+    {
+     "en": "___ we'll finish the project by Friday.",
+     "answer": "Hopefully",
+     "uk": "Якщо пощастить, ми закінчимо проєкт до п'ятниці."
+    },
+    {
+     "en": "The package should ___ arrive next week.",
+     "answer": "hopefully",
+     "uk": "Посилка, сподіваюся, прийде наступного тижня."
+    }
+   ]
+  },
+  {
+   "english": "eventually",
+   "sentences": [
+    {
+     "en": "After many attempts, he ___ passed his driving test.",
+     "answer": "eventually",
+     "uk": "Після багатьох спроб він зрештою склав іспит з водіння."
+    },
+    {
+     "en": "Don't worry, you'll get used to it ___.",
+     "answer": "eventually",
+     "uk": "Не хвилюйся, врешті-решт ти до цього звикнеш."
+    },
+    {
+     "en": "We waited for an hour, and the bus ___ came.",
+     "answer": "eventually",
+     "uk": "Ми чекали годину, і врешті автобус приїхав."
+    }
+   ]
+  },
+  {
+   "english": "especially",
+   "sentences": [
+    {
+     "en": "I love fruit, ___ strawberries.",
+     "answer": "especially",
+     "uk": "Я люблю фрукти, особливо полуницю."
+    },
+    {
+     "en": "It's very hot here, ___ in July.",
+     "answer": "especially",
+     "uk": "Тут дуже спекотно, особливо в липні."
+    },
+    {
+     "en": "I made this cake ___ for you.",
+     "answer": "especially",
+     "uk": "Я спекла цей торт спеціально для тебе."
+    }
+   ]
+  },
+  {
+   "english": "obviously",
+   "sentences": [
+    {
+     "en": "She was ___ upset about the news.",
+     "answer": "obviously",
+     "uk": "Вона була очевидно засмучена цією новиною."
+    },
+    {
+     "en": "___, we can't go outside in this storm.",
+     "answer": "Obviously",
+     "uk": "Очевидно, що ми не можемо вийти надвір у таку бурю."
+    },
+    {
+     "en": "He ___ didn't read the instructions.",
+     "answer": "obviously",
+     "uk": "Він очевидно не читав інструкції."
+    }
+   ]
+  },
+  {
+   "english": "certainly",
+   "sentences": [
+    {
+     "en": "\"Can you help me?\" \"___!\"",
+     "answer": "Certainly",
+     "uk": "«Можете мені допомогти?» — «Звичайно!»"
+    },
+    {
+     "en": "It will ___ rain later, look at those clouds.",
+     "answer": "certainly",
+     "uk": "Пізніше точно буде дощ, поглянь на ці хмари."
+    },
+    {
+     "en": "This is ___ not the right time to talk about money.",
+     "answer": "certainly",
+     "uk": "Зараз безумовно не час говорити про гроші."
+    }
+   ]
+  },
+  {
+   "english": "frankly",
+   "sentences": [
+    {
+     "en": "___, I don't care what they think.",
+     "answer": "Frankly",
+     "uk": "Відверто кажучи, мені байдуже, що вони думають."
+    },
+    {
+     "en": "He spoke ___ about his problems.",
+     "answer": "frankly",
+     "uk": "Він відверто говорив про свої проблеми."
+    },
+    {
+     "en": "___, the food here is not very good.",
+     "answer": "Frankly",
+     "uk": "Відверто кажучи, їжа тут не дуже смачна."
+    }
+   ]
+  },
+  {
+   "english": "surely",
+   "sentences": [
+    {
+     "en": "___ you don't believe that story!",
+     "answer": "Surely",
+     "uk": "Ти ж не віриш у цю історію!"
+    },
+    {
+     "en": "Slowly but ___, things are getting better.",
+     "answer": "surely",
+     "uk": "Повільно, але впевнено ситуація покращується."
+    },
+    {
+     "en": "___ someone must know where the keys are.",
+     "answer": "Surely",
+     "uk": "Напевно, хтось знає, де ключі."
+    }
+   ]
+  },
+  {
+   "english": "approximately",
+   "sentences": [
+    {
+     "en": "The trip takes ___ three hours.",
+     "answer": "approximately",
+     "uk": "Поїздка триває приблизно три години."
+    },
+    {
+     "en": "___ fifty people came to the meeting.",
+     "answer": "Approximately",
+     "uk": "На зустріч прийшло приблизно п'ятдесят людей."
+    },
+    {
+     "en": "The house was built ___ 100 years ago.",
+     "answer": "approximately",
+     "uk": "Будинок збудували приблизно сто років тому."
+    }
+   ]
+  },
+  {
+   "english": "currently",
+   "sentences": [
+    {
+     "en": "She is ___ working as a nurse.",
+     "answer": "currently",
+     "uk": "Зараз вона працює медсестрою."
+    },
+    {
+     "en": "The product is ___ out of stock.",
+     "answer": "currently",
+     "uk": "На даний момент товару немає в наявності."
+    },
+    {
+     "en": "We are ___ looking for a new flat.",
+     "answer": "currently",
+     "uk": "Зараз ми шукаємо нову квартиру."
+    }
+   ]
+  },
+  {
+   "english": "recently",
+   "sentences": [
+    {
+     "en": "I've ___ started going to the gym.",
+     "answer": "recently",
+     "uk": "Я нещодавно почав ходити в спортзал."
+    },
+    {
+     "en": "Have you seen any good films ___?",
+     "answer": "recently",
+     "uk": "Ти бачив якісь хороші фільми останнім часом?"
+    },
+    {
+     "en": "They ___ moved to a new city.",
+     "answer": "recently",
+     "uk": "Вони нещодавно переїхали до нового міста."
+    }
+   ]
+  },
+  {
+   "english": "lately",
+   "sentences": [
+    {
+     "en": "I've been feeling very tired ___.",
+     "answer": "lately",
+     "uk": "Останнім часом я почуваюся дуже втомленим."
+    },
+    {
+     "en": "What have you been up to ___?",
+     "answer": "lately",
+     "uk": "Чим ти займався останнім часом?"
+    },
+    {
+     "en": "Prices have gone up a lot ___.",
+     "answer": "lately",
+     "uk": "Останнім часом ціни дуже зросли."
+    }
+   ]
+  },
+  {
+   "english": "gradually",
+   "sentences": [
+    {
+     "en": "The weather is ___ getting warmer.",
+     "answer": "gradually",
+     "uk": "Погода поступово теплішає."
+    },
+    {
+     "en": "Add the flour ___ and keep stirring.",
+     "answer": "gradually",
+     "uk": "Поступово додавайте борошно й постійно помішуйте."
+    },
+    {
+     "en": "My English is ___ improving.",
+     "answer": "gradually",
+     "uk": "Моя англійська поступово покращується."
+    }
+   ]
+  },
+  {
+   "english": "entirely",
+   "sentences": [
+    {
+     "en": "I ___ agree with you.",
+     "answer": "entirely",
+     "uk": "Я цілком з тобою згоден."
+    },
+    {
+     "en": "The decision is ___ up to you.",
+     "answer": "entirely",
+     "uk": "Рішення повністю за тобою."
+    },
+    {
+     "en": "The house is made ___ of wood.",
+     "answer": "entirely",
+     "uk": "Будинок повністю зроблений з дерева."
+    }
+   ]
+  },
+  {
+   "english": "occasionally",
+   "sentences": [
+    {
+     "en": "I ___ eat meat, but not very often.",
+     "answer": "occasionally",
+     "uk": "Я час від часу їм м'ясо, але не дуже часто."
+    },
+    {
+     "en": "We ___ meet for coffee after work.",
+     "answer": "occasionally",
+     "uk": "Ми зрідка зустрічаємося на каву після роботи."
+    },
+    {
+     "en": "It ___ snows here in winter.",
+     "answer": "occasionally",
+     "uk": "Тут узимку часом іде сніг."
+    }
+   ]
+  },
+  {
+   "english": "frequently",
+   "sentences": [
+    {
+     "en": "This bus runs ___, every ten minutes.",
+     "answer": "frequently",
+     "uk": "Цей автобус ходить часто, кожні десять хвилин."
+    },
+    {
+     "en": "He ___ travels abroad for work.",
+     "answer": "frequently",
+     "uk": "Він часто їздить за кордон у робочих справах."
+    },
+    {
+     "en": "These are ___ asked questions.",
+     "answer": "frequently",
+     "uk": "Це питання, які часто ставлять."
+    }
+   ]
+  },
+  {
+   "english": "immediately",
+   "sentences": [
+    {
+     "en": "Call an ambulance ___!",
+     "answer": "immediately",
+     "uk": "Негайно викличте швидку!"
+    },
+    {
+     "en": "She recognized him ___.",
+     "answer": "immediately",
+     "uk": "Вона одразу його впізнала."
+    },
+    {
+     "en": "Please reply to this email ___.",
+     "answer": "immediately",
+     "uk": "Будь ласка, негайно дайте відповідь на цей лист."
+    }
+   ]
+  },
+  {
+   "english": "properly",
+   "sentences": [
+    {
+     "en": "Make sure the door is ___ closed.",
+     "answer": "properly",
+     "uk": "Переконайся, що двері як слід зачинені."
+    },
+    {
+     "en": "I didn't sleep ___ last night.",
+     "answer": "properly",
+     "uk": "Я погано спав минулої ночі."
+    },
+    {
+     "en": "You need to learn how to do it ___.",
+     "answer": "properly",
+     "uk": "Тобі треба навчитися робити це правильно."
+    }
+   ]
+  },
+  {
+   "english": "absolutely",
+   "sentences": [
+    {
+     "en": "You're ___ right.",
+     "answer": "absolutely",
+     "uk": "Ти абсолютно правий."
+    },
+    {
+     "en": "The view from the top was ___ amazing.",
+     "answer": "absolutely",
+     "uk": "Краєвид згори був просто неймовірний."
+    },
+    {
+     "en": "\"Can I borrow your pen?\" \"___!\"",
+     "answer": "Absolutely",
+     "uk": "«Можна позичити твою ручку?» — «Звісно!»"
+    }
+   ]
+  },
+  {
+   "english": "completely",
+   "sentences": [
+    {
+     "en": "I ___ forgot about our meeting.",
+     "answer": "completely",
+     "uk": "Я зовсім забув про нашу зустріч."
+    },
+    {
+     "en": "The room was ___ dark.",
+     "answer": "completely",
+     "uk": "У кімнаті було зовсім темно."
+    },
+    {
+     "en": "The two stories are ___ different.",
+     "answer": "completely",
+     "uk": "Ці дві історії абсолютно різні."
+    }
+   ]
+  },
+  {
+   "english": "particularly",
+   "sentences": [
+    {
+     "en": "I don't ___ like horror films.",
+     "answer": "particularly",
+     "uk": "Я не надто люблю фільми жахів."
+    },
+    {
+     "en": "This area is ___ beautiful in autumn.",
+     "answer": "particularly",
+     "uk": "Ця місцевість особливо гарна восени."
+    },
+    {
+     "en": "The exam was ___ difficult this year.",
+     "answer": "particularly",
+     "uk": "Цього року іспит був особливо складним."
+    }
+   ]
+  },
+  {
+   "english": "necessarily",
+   "sentences": [
+    {
+     "en": "Expensive things are not ___ better.",
+     "answer": "necessarily",
+     "uk": "Дорогі речі не обов'язково кращі."
+    },
+    {
+     "en": "You don't ___ have to come to every meeting.",
+     "answer": "necessarily",
+     "uk": "Тобі не обов'язково приходити на кожну зустріч."
+    },
+    {
+     "en": "\"So you think he's lying?\" \"Not ___.\"",
+     "answer": "necessarily",
+     "uk": "«То ти думаєш, що він бреше?» — «Не обов'язково.»"
+    }
+   ]
+  },
+  {
+   "english": "possibly",
+   "sentences": [
+    {
+     "en": "Could you ___ help me with my bags?",
+     "answer": "possibly",
+     "uk": "Чи не могли б ви допомогти мені з сумками?"
+    },
+    {
+     "en": "It's ___ the worst film I've ever seen.",
+     "answer": "possibly",
+     "uk": "Це, можливо, найгірший фільм, який я бачив."
+    },
+    {
+     "en": "I'll come as soon as I ___ can.",
+     "answer": "possibly",
+     "uk": "Я прийду, щойно зможу."
+    }
+   ]
+  },
+  {
+   "english": "typically",
+   "sentences": [
+    {
+     "en": "The journey ___ takes about an hour.",
+     "answer": "typically",
+     "uk": "Поїздка зазвичай займає близько години."
+    },
+    {
+     "en": "In Spain, people ___ have dinner late.",
+     "answer": "typically",
+     "uk": "В Іспанії люди, як правило, вечеряють пізно."
+    },
+    {
+     "en": "___, the shop is busiest on Saturdays.",
+     "answer": "Typically",
+     "uk": "Зазвичай у магазині найбільше людей по суботах."
+    }
+   ]
+  },
+  {
+   "english": "mainly",
+   "sentences": [
+    {
+     "en": "The audience was ___ young people.",
+     "answer": "mainly",
+     "uk": "Глядачами були головним чином молоді люди."
+    },
+    {
+     "en": "I use my phone ___ for messages.",
+     "answer": "mainly",
+     "uk": "Я використовую телефон головним чином для повідомлень."
+    },
+    {
+     "en": "The problem is ___ about money.",
+     "answer": "mainly",
+     "uk": "Проблема переважно в грошах."
+    }
+   ]
+  },
+  {
+   "english": "nearly",
+   "sentences": [
+    {
+     "en": "It's ___ midnight, let's go home.",
+     "answer": "nearly",
+     "uk": "Уже майже північ, ходімо додому."
+    },
+    {
+     "en": "I ___ fell off my bike.",
+     "answer": "nearly",
+     "uk": "Я ледь не впав з велосипеда."
+    },
+    {
+     "en": "We've ___ finished the work.",
+     "answer": "nearly",
+     "uk": "Ми майже закінчили роботу."
+    }
+   ]
+  },
+  {
+   "english": "rarely",
+   "sentences": [
+    {
+     "en": "I ___ watch TV these days.",
+     "answer": "rarely",
+     "uk": "Останнім часом я рідко дивлюся телевізор."
+    },
+    {
+     "en": "She ___ gets angry.",
+     "answer": "rarely",
+     "uk": "Вона рідко злиться."
+    },
+    {
+     "en": "It ___ rains here in summer.",
+     "answer": "rarely",
+     "uk": "Тут влітку рідко йде дощ."
+    }
+   ]
+  },
+  {
+   "english": "generally",
+   "sentences": [
+    {
+     "en": "I ___ go to bed around eleven.",
+     "answer": "generally",
+     "uk": "Зазвичай я лягаю спати близько одинадцятої."
+    },
+    {
+     "en": "The weather here is ___ mild.",
+     "answer": "generally",
+     "uk": "Погода тут загалом м'яка."
+    },
+    {
+     "en": "___ speaking, people here are very friendly.",
+     "answer": "Generally",
+     "uk": "Загалом кажучи, люди тут дуже привітні."
+    }
+   ]
+  },
+  {
+   "english": "exactly",
+   "sentences": [
+    {
+     "en": "That's ___ what I wanted to say!",
+     "answer": "exactly",
+     "uk": "Це саме те, що я хотів сказати!"
+    },
+    {
+     "en": "The train left at ___ nine o'clock.",
+     "answer": "exactly",
+     "uk": "Потяг вирушив рівно о дев'ятій."
+    },
+    {
+     "en": "\"So you want to leave?\" \"___.\"",
+     "answer": "Exactly",
+     "uk": "«То ти хочеш піти?» — «Саме так.»"
+    }
+   ]
+  },
+  {
+   "english": "unexpectedly",
+   "sentences": [
+    {
+     "en": "My aunt arrived ___ yesterday.",
+     "answer": "unexpectedly",
+     "uk": "Учора несподівано приїхала моя тітка."
+    },
+    {
+     "en": "The price went up ___.",
+     "answer": "unexpectedly",
+     "uk": "Ціна несподівано зросла."
+    },
+    {
+     "en": "He ___ won the competition.",
+     "answer": "unexpectedly",
+     "uk": "Він несподівано переміг у змаганні."
+    }
+   ]
+  },
+  {
+   "english": "constantly",
+   "sentences": [
+    {
+     "en": "My neighbour's dog barks ___.",
+     "answer": "constantly",
+     "uk": "Собака мого сусіда постійно гавкає."
+    },
+    {
+     "en": "She is ___ checking her phone.",
+     "answer": "constantly",
+     "uk": "Вона постійно перевіряє телефон."
+    },
+    {
+     "en": "Technology is ___ changing.",
+     "answer": "constantly",
+     "uk": "Технології постійно змінюються."
+    }
+   ]
+  },
+  {
+   "english": "directly",
+   "sentences": [
+    {
+     "en": "This train goes ___ to the airport.",
+     "answer": "directly",
+     "uk": "Цей потяг їде прямо до аеропорту."
+    },
+    {
+     "en": "You should speak to the manager ___.",
+     "answer": "directly",
+     "uk": "Вам варто поговорити безпосередньо з менеджером."
+    },
+    {
+     "en": "The money will be sent ___ to your account.",
+     "answer": "directly",
+     "uk": "Гроші надішлють прямо на ваш рахунок."
+    }
+   ]
+  },
+  {
+   "english": "extremely",
+   "sentences": [
+    {
+     "en": "The exam was ___ difficult.",
+     "answer": "extremely",
+     "uk": "Іспит був надзвичайно складним."
+    },
+    {
+     "en": "I'm ___ sorry for being late.",
+     "answer": "extremely",
+     "uk": "Мені надзвичайно шкода, що я запізнився."
+    },
+    {
+     "en": "It gets ___ cold here in January.",
+     "answer": "extremely",
+     "uk": "У січні тут стає надзвичайно холодно."
+    }
+   ]
+  },
+  {
+   "english": "highly",
+   "sentences": [
+    {
+     "en": "I ___ recommend this book.",
+     "answer": "highly",
+     "uk": "Я дуже рекомендую цю книжку."
+    },
+    {
+     "en": "It's ___ unlikely that he will come.",
+     "answer": "highly",
+     "uk": "Дуже малоймовірно, що він прийде."
+    },
+    {
+     "en": "She is a ___ skilled doctor.",
+     "answer": "highly",
+     "uk": "Вона висококваліфікований лікар."
+    }
+   ]
+  },
+  {
+   "english": "slightly",
+   "sentences": [
+    {
+     "en": "I'm ___ worried about the exam.",
+     "answer": "slightly",
+     "uk": "Я трохи хвилююся через іспит."
+    },
+    {
+     "en": "The new version is ___ cheaper.",
+     "answer": "slightly",
+     "uk": "Нова версія трохи дешевша."
+    },
+    {
+     "en": "Could you move ___ to the left?",
+     "answer": "slightly",
+     "uk": "Не могли б ви трохи посунутися ліворуч?"
+    }
+   ]
+  },
+  {
+   "english": "totally",
+   "sentences": [
+    {
+     "en": "I ___ forgot it was your birthday!",
+     "answer": "totally",
+     "uk": "Я зовсім забув, що в тебе день народження!"
+    },
+    {
+     "en": "You're ___ right about that.",
+     "answer": "totally",
+     "uk": "Ти цілком правий щодо цього."
+    },
+    {
+     "en": "This is a ___ different situation.",
+     "answer": "totally",
+     "uk": "Це зовсім інша ситуація."
+    }
+   ]
+  },
+  {
+   "english": "instantly",
+   "sentences": [
+    {
+     "en": "The pain disappeared almost ___.",
+     "answer": "instantly",
+     "uk": "Біль зник майже миттєво."
+    },
+    {
+     "en": "She ___ fell in love with the puppy.",
+     "answer": "instantly",
+     "uk": "Вона миттєво закохалася в цуценя."
+    },
+    {
+     "en": "The message was sent ___.",
+     "answer": "instantly",
+     "uk": "Повідомлення було надіслано миттєво."
+    }
+   ]
+  },
+  {
+   "english": "briefly",
+   "sentences": [
+    {
+     "en": "Let me ___ explain the rules.",
+     "answer": "briefly",
+     "uk": "Дозвольте коротко пояснити правила."
+    },
+    {
+     "en": "We met ___ at the conference.",
+     "answer": "briefly",
+     "uk": "Ми ненадовго зустрілися на конференції."
+    },
+    {
+     "en": "He ___ looked at the paper and signed it.",
+     "answer": "briefly",
+     "uk": "Він побіжно глянув на папір і підписав його."
+    }
+   ]
+  },
+  {
+   "english": "deliberately",
+   "sentences": [
+    {
+     "en": "He ___ ignored my question.",
+     "answer": "deliberately",
+     "uk": "Він навмисно проігнорував моє питання."
+    },
+    {
+     "en": "I didn't do it ___, it was an accident.",
+     "answer": "deliberately",
+     "uk": "Я зробив це не навмисно, це була випадковість."
+    },
+    {
+     "en": "She ___ arrived late to avoid him.",
+     "answer": "deliberately",
+     "uk": "Вона навмисно прийшла пізно, щоб уникнути його."
+    }
+   ]
+  },
+  {
+   "english": "reluctantly",
+   "sentences": [
+    {
+     "en": "He ___ agreed to help us.",
+     "answer": "reluctantly",
+     "uk": "Він неохоче погодився нам допомогти."
+    },
+    {
+     "en": "She ___ left the party early.",
+     "answer": "reluctantly",
+     "uk": "Вона неохоче пішла з вечірки раніше."
+    },
+    {
+     "en": "I ___ admitted that I was wrong.",
+     "answer": "reluctantly",
+     "uk": "Я неохоче визнав, що помилявся."
+    }
+   ]
+  },
+  {
+   "english": "eagerly",
+   "sentences": [
+    {
+     "en": "The children ___ opened their presents.",
+     "answer": "eagerly",
+     "uk": "Діти з нетерпінням розгорнули подарунки."
+    },
+    {
+     "en": "We are ___ waiting for your reply.",
+     "answer": "eagerly",
+     "uk": "Ми з нетерпінням чекаємо на вашу відповідь."
+    },
+    {
+     "en": "The fans ___ waited for the band to appear.",
+     "answer": "eagerly",
+     "uk": "Фанати з нетерпінням чекали на появу гурту."
+    }
+   ]
+  },
+  {
+   "english": "incredibly",
+   "sentences": [
+    {
+     "en": "The concert was ___ loud.",
+     "answer": "incredibly",
+     "uk": "Концерт був неймовірно гучним."
+    },
+    {
+     "en": "She is ___ talented.",
+     "answer": "incredibly",
+     "uk": "Вона неймовірно талановита."
+    },
+    {
+     "en": "It was ___ kind of you to help.",
+     "answer": "incredibly",
+     "uk": "Було неймовірно мило з твого боку допомогти."
+    }
+   ]
+  },
+  {
+   "english": "somehow",
+   "sentences": [
+    {
+     "en": "We'll finish it on time ___.",
+     "answer": "somehow",
+     "uk": "Ми якось встигнемо це закінчити вчасно."
+    },
+    {
+     "en": "___ the cat got into the locked room.",
+     "answer": "Somehow",
+     "uk": "Якимось чином кіт потрапив у замкнену кімнату."
+    },
+    {
+     "en": "I ___ lost my keys again.",
+     "answer": "somehow",
+     "uk": "Я якось знову загубив ключі."
+    }
+   ]
+  },
+  {
+   "english": "anyhow",
+   "sentences": [
+    {
+     "en": "It's too late now, ___.",
+     "answer": "anyhow",
+     "uk": "У будь-якому разі, зараз уже надто пізно."
+    },
+    {
+     "en": "I didn't like the job, but I took it ___.",
+     "answer": "anyhow",
+     "uk": "Мені не подобалася ця робота, але я все одно погодився."
+    },
+    {
+     "en": "___, let's get back to our topic.",
+     "answer": "Anyhow",
+     "uk": "Так чи інакше, повернімося до нашої теми."
+    }
+   ]
+  },
+  {
+   "english": "whatever",
+   "sentences": [
+    {
+     "en": "You can eat ___ you want.",
+     "answer": "whatever",
+     "uk": "Можеш їсти що завгодно."
+    },
+    {
+     "en": "___ happens, I'll support you.",
+     "answer": "Whatever",
+     "uk": "Що б не сталося, я тебе підтримаю."
+    },
+    {
+     "en": "\"Pizza or pasta?\" \"___, I'm not hungry.\"",
+     "answer": "Whatever",
+     "uk": "«Піца чи паста?» — «Байдуже, я не голодний.»"
+    }
+   ]
+  },
+  {
+   "english": "whenever",
+   "sentences": [
+    {
+     "en": "Come and visit us ___ you like.",
+     "answer": "whenever",
+     "uk": "Приїжджай до нас коли завгодно."
+    },
+    {
+     "en": "___ I see her, she's smiling.",
+     "answer": "Whenever",
+     "uk": "Щоразу, коли я її бачу, вона усміхається."
+    },
+    {
+     "en": "Call me ___ you need help.",
+     "answer": "whenever",
+     "uk": "Дзвони мені щоразу, коли потрібна допомога."
+    }
+   ]
+  },
+  {
+   "english": "wherever",
+   "sentences": [
+    {
+     "en": "You can sit ___ you want.",
+     "answer": "wherever",
+     "uk": "Можеш сісти де завгодно."
+    },
+    {
+     "en": "My dog follows me ___ I go.",
+     "answer": "wherever",
+     "uk": "Мій пес ходить за мною, куди б я не йшов."
+    },
+    {
+     "en": "___ you are, I'll find you.",
+     "answer": "Wherever",
+     "uk": "Де б ти не був, я тебе знайду."
+    }
+   ]
+  },
+  {
+   "english": "whoever",
+   "sentences": [
+    {
+     "en": "___ wins the game will get a prize.",
+     "answer": "Whoever",
+     "uk": "Той, хто виграє гру, отримає приз."
+    },
+    {
+     "en": "You can invite ___ you like.",
+     "answer": "whoever",
+     "uk": "Можеш запросити будь-кого, кого хочеш."
+    },
+    {
+     "en": "___ took my sandwich, please give it back!",
+     "answer": "Whoever",
+     "uk": "Хто б не взяв мій бутерброд, поверніть, будь ласка!"
+    }
+   ]
+  },
+  {
+   "english": "nowadays",
+   "sentences": [
+    {
+     "en": "___ almost everyone has a smartphone.",
+     "answer": "Nowadays",
+     "uk": "Нині майже в кожного є смартфон."
+    },
+    {
+     "en": "Kids ___ spend a lot of time online.",
+     "answer": "nowadays",
+     "uk": "Діти в наш час проводять багато часу в інтернеті."
+    },
+    {
+     "en": "It's hard to find a cheap flat ___.",
+     "answer": "nowadays",
+     "uk": "Нині важко знайти дешеву квартиру."
+    }
+   ]
+  },
+  {
+   "english": "afterwards",
+   "sentences": [
+    {
+     "en": "We went to the cinema and had dinner ___.",
+     "answer": "afterwards",
+     "uk": "Ми сходили в кіно, а потім повечеряли."
+    },
+    {
+     "en": "I felt much better ___.",
+     "answer": "afterwards",
+     "uk": "Згодом мені стало набагато краще."
+    },
+    {
+     "en": "Let's finish the work first and talk ___.",
+     "answer": "afterwards",
+     "uk": "Давай спочатку закінчимо роботу, а поговоримо потім."
+    }
+   ]
+  },
+  {
+   "english": "furthermore",
+   "sentences": [
+    {
+     "en": "The flat is cheap; ___, it's close to the centre.",
+     "answer": "furthermore",
+     "uk": "Квартира дешева; крім того, вона близько до центру."
+    },
+    {
+     "en": "___, the new system saves a lot of time.",
+     "answer": "Furthermore",
+     "uk": "Більше того, нова система заощаджує багато часу."
+    },
+    {
+     "en": "He is smart and, ___, very hard-working.",
+     "answer": "furthermore",
+     "uk": "Він розумний і, до того ж, дуже працьовитий."
+    }
+   ]
+  },
+  {
+   "english": "reliable",
+   "sentences": [
+    {
+     "en": "I need a ___ car that won't break down.",
+     "answer": "reliable",
+     "uk": "Мені потрібна надійна машина, яка не ламатиметься."
+    },
+    {
+     "en": "She is a very ___ friend.",
+     "answer": "reliable",
+     "uk": "Вона дуже надійна подруга."
+    },
+    {
+     "en": "Is this information ___?",
+     "answer": "reliable",
+     "uk": "Ця інформація достовірна?"
+    }
+   ]
+  },
+  {
+   "english": "affordable",
+   "sentences": [
+    {
+     "en": "We're looking for an ___ flat near the centre.",
+     "answer": "affordable",
+     "uk": "Ми шукаємо недорогу квартиру біля центру."
+    },
+    {
+     "en": "The new phone is surprisingly ___.",
+     "answer": "affordable",
+     "uk": "Новий телефон напрочуд доступний за ціною."
+    },
+    {
+     "en": "Healthy food should be ___ for everyone.",
+     "answer": "affordable",
+     "uk": "Здорова їжа має бути доступною для всіх."
+    }
+   ]
+  },
+  {
+   "english": "overpriced",
+   "sentences": [
+    {
+     "en": "The drinks at the airport are ___.",
+     "answer": "overpriced",
+     "uk": "Напої в аеропорту надто дорогі."
+    },
+    {
+     "en": "I think this jacket is ___.",
+     "answer": "overpriced",
+     "uk": "Я вважаю, що ціна на цю куртку завищена."
+    },
+    {
+     "en": "The restaurant was nice but a bit ___.",
+     "answer": "overpriced",
+     "uk": "Ресторан був гарний, але трохи задорогий."
+    }
+   ]
+  },
+  {
+   "english": "reasonable",
+   "sentences": [
+    {
+     "en": "That sounds like a ___ idea.",
+     "answer": "reasonable",
+     "uk": "Це звучить як розумна ідея."
+    },
+    {
+     "en": "The prices here are quite ___.",
+     "answer": "reasonable",
+     "uk": "Ціни тут досить прийнятні."
+    },
+    {
+     "en": "Please be ___ and listen to me.",
+     "answer": "reasonable",
+     "uk": "Будь ласка, будь розсудливим і вислухай мене."
+    }
+   ]
+  },
+  {
+   "english": "inconvenient",
+   "sentences": [
+    {
+     "en": "Sorry, is this an ___ time to call?",
+     "answer": "inconvenient",
+     "uk": "Вибач, я телефоную в незручний час?"
+    },
+    {
+     "en": "The meeting time is ___ for most of us.",
+     "answer": "inconvenient",
+     "uk": "Час зустрічі незручний для більшості з нас."
+    },
+    {
+     "en": "It's very ___ to live so far from work.",
+     "answer": "inconvenient",
+     "uk": "Дуже незручно жити так далеко від роботи."
+    }
+   ]
+  },
+  {
+   "english": "unavailable",
+   "sentences": [
+    {
+     "en": "The manager is ___ right now.",
+     "answer": "unavailable",
+     "uk": "Менеджер зараз недоступний."
+    },
+    {
+     "en": "This service is temporarily ___.",
+     "answer": "unavailable",
+     "uk": "Ця послуга тимчасово недоступна."
+    },
+    {
+     "en": "The product you want is ___ in your country.",
+     "answer": "unavailable",
+     "uk": "Товар, який ви хочете, недоступний у вашій країні."
+    }
+   ]
+  },
+  {
+   "english": "irrelevant",
+   "sentences": [
+    {
+     "en": "His age is ___ to the job.",
+     "answer": "irrelevant",
+     "uk": "Його вік не має значення для цієї роботи."
+    },
+    {
+     "en": "Stop asking ___ questions.",
+     "answer": "irrelevant",
+     "uk": "Перестань ставити недоречні запитання."
+    },
+    {
+     "en": "That information is completely ___.",
+     "answer": "irrelevant",
+     "uk": "Ця інформація абсолютно не стосується справи."
+    }
+   ]
+  },
+  {
+   "english": "inappropriate",
+   "sentences": [
+    {
+     "en": "His jokes were ___ for a business meeting.",
+     "answer": "inappropriate",
+     "uk": "Його жарти були недоречними для ділової зустрічі."
+    },
+    {
+     "en": "Jeans are ___ for a wedding.",
+     "answer": "inappropriate",
+     "uk": "Джинси недоречні на весіллі."
+    },
+    {
+     "en": "That's an ___ thing to say to a child.",
+     "answer": "inappropriate",
+     "uk": "Таке неприпустимо казати дитині."
+    }
+   ]
+  },
+  {
+   "english": "comfortable",
+   "sentences": [
+    {
+     "en": "These shoes are really ___.",
+     "answer": "comfortable",
+     "uk": "Ці черевики справді зручні."
+    },
+    {
+     "en": "Please make yourself ___.",
+     "answer": "comfortable",
+     "uk": "Будь ласка, почувайся як удома."
+    },
+    {
+     "en": "I don't feel ___ talking about it.",
+     "answer": "comfortable",
+     "uk": "Мені некомфортно про це говорити."
+    }
+   ]
+  },
+  {
+   "english": "uncomfortable",
+   "sentences": [
+    {
+     "en": "This chair is very ___.",
+     "answer": "uncomfortable",
+     "uk": "Цей стілець дуже незручний."
+    },
+    {
+     "en": "There was an ___ silence.",
+     "answer": "uncomfortable",
+     "uk": "Запанувала ніякова тиша."
+    },
+    {
+     "en": "I feel ___ when people stare at me.",
+     "answer": "uncomfortable",
+     "uk": "Мені ніяково, коли люди на мене витріщаються."
+    }
+   ]
+  },
+  {
+   "english": "exhausted",
+   "sentences": [
+    {
+     "en": "After the long flight, I was ___.",
+     "answer": "exhausted",
+     "uk": "Після довгого перельоту я був виснажений."
+    },
+    {
+     "en": "You look ___, go and have a rest.",
+     "answer": "exhausted",
+     "uk": "Ти виглядаєш виснаженим, піди відпочинь."
+    },
+    {
+     "en": "The runners were ___ after the race.",
+     "answer": "exhausted",
+     "uk": "Бігуни були виснажені після забігу."
+    }
+   ]
+  },
+  {
+   "english": "overwhelmed",
+   "sentences": [
+    {
+     "en": "I feel ___ by all the work I have to do.",
+     "answer": "overwhelmed",
+     "uk": "Я почуваюся перевантаженим через усю роботу, яку маю зробити."
+    },
+    {
+     "en": "She was ___ by the kindness of strangers.",
+     "answer": "overwhelmed",
+     "uk": "Її приголомшила доброта незнайомців."
+    },
+    {
+     "en": "New students often feel ___ in the first week.",
+     "answer": "overwhelmed",
+     "uk": "Нові студенти часто почуваються розгубленими в перший тиждень."
+    }
+   ]
+  },
+  {
+   "english": "relieved",
+   "sentences": [
+    {
+     "en": "I was ___ to hear that you're safe.",
+     "answer": "relieved",
+     "uk": "Я відчув полегшення, коли почув, що ти в безпеці."
+    },
+    {
+     "en": "She looked ___ when the exam was over.",
+     "answer": "relieved",
+     "uk": "Вона виглядала полегшено, коли іспит закінчився."
+    },
+    {
+     "en": "We were all ___ that nobody was hurt.",
+     "answer": "relieved",
+     "uk": "Ми всі відчули полегшення, що ніхто не постраждав."
+    }
+   ]
+  },
+  {
+   "english": "frustrated",
+   "sentences": [
+    {
+     "en": "I get ___ when my computer is slow.",
+     "answer": "frustrated",
+     "uk": "Мене дратує, коли мій комп'ютер повільно працює."
+    },
+    {
+     "en": "He was ___ that nobody listened to him.",
+     "answer": "frustrated",
+     "uk": "Він був роздратований, що його ніхто не слухав."
+    },
+    {
+     "en": "She felt ___ with her slow progress.",
+     "answer": "frustrated",
+     "uk": "Її засмучував повільний прогрес."
+    }
+   ]
+  },
+  {
+   "english": "embarrassed",
+   "sentences": [
+    {
+     "en": "I was so ___ when I fell in front of everyone.",
+     "answer": "embarrassed",
+     "uk": "Мені було так соромно, коли я впав у всіх на очах."
+    },
+    {
+     "en": "Don't be ___, everyone makes mistakes.",
+     "answer": "embarrassed",
+     "uk": "Не соромся, усі помиляються."
+    },
+    {
+     "en": "He felt ___ about forgetting her name.",
+     "answer": "embarrassed",
+     "uk": "Йому було ніяково, що він забув її ім'я."
+    }
+   ]
+  },
+  {
+   "english": "disappointed",
+   "sentences": [
+    {
+     "en": "I was ___ with my exam results.",
+     "answer": "disappointed",
+     "uk": "Я був розчарований результатами іспиту."
+    },
+    {
+     "en": "She'll be ___ if you don't come.",
+     "answer": "disappointed",
+     "uk": "Вона буде розчарована, якщо ти не прийдеш."
+    },
+    {
+     "en": "The fans were ___ by the match.",
+     "answer": "disappointed",
+     "uk": "Уболівальники були розчаровані матчем."
+    }
+   ]
+  },
+  {
+   "english": "confused",
+   "sentences": [
+    {
+     "en": "I'm ___ — which bus should I take?",
+     "answer": "confused",
+     "uk": "Я заплутався — на який автобус мені сісти?"
+    },
+    {
+     "en": "The instructions left me completely ___.",
+     "answer": "confused",
+     "uk": "Інструкція мене повністю заплутала."
+    },
+    {
+     "en": "He looked ___ by the question.",
+     "answer": "confused",
+     "uk": "Він виглядав розгубленим від цього питання."
+    }
+   ]
+  },
+  {
+   "english": "thrilled",
+   "sentences": [
+    {
+     "en": "I'm ___ with my new job!",
+     "answer": "thrilled",
+     "uk": "Я в захваті від своєї нової роботи!"
+    },
+    {
+     "en": "She was ___ to get the invitation.",
+     "answer": "thrilled",
+     "uk": "Вона була в захваті, коли отримала запрошення."
+    },
+    {
+     "en": "The kids were ___ to see the snow.",
+     "answer": "thrilled",
+     "uk": "Діти були у захваті, коли побачили сніг."
+    }
+   ]
+  },
+  {
+   "english": "nervous",
+   "sentences": [
+    {
+     "en": "I always get ___ before exams.",
+     "answer": "nervous",
+     "uk": "Я завжди нервую перед іспитами."
+    },
+    {
+     "en": "She was too ___ to speak.",
+     "answer": "nervous",
+     "uk": "Вона була надто схвильована, щоб говорити."
+    },
+    {
+     "en": "Don't be ___, you'll do great.",
+     "answer": "nervous",
+     "uk": "Не хвилюйся, у тебе все чудово вийде."
+    }
+   ]
+  },
+  {
+   "english": "grumpy",
+   "sentences": [
+    {
+     "en": "He's always ___ in the morning.",
+     "answer": "grumpy",
+     "uk": "Він завжди буркотливий зранку."
+    },
+    {
+     "en": "Don't be so ___, cheer up!",
+     "answer": "grumpy",
+     "uk": "Не будь таким сердитим, усміхнися!"
+    },
+    {
+     "en": "Our ___ neighbour complains about everything.",
+     "answer": "grumpy",
+     "uk": "Наш буркотливий сусід на все скаржиться."
+    }
+   ]
+  },
+  {
+   "english": "moody",
+   "sentences": [
+    {
+     "en": "Teenagers can be very ___.",
+     "answer": "moody",
+     "uk": "Підлітки можуть бути дуже примхливими."
+    },
+    {
+     "en": "Why are you so ___ today?",
+     "answer": "moody",
+     "uk": "Чого ти сьогодні такий не в настрої?"
+    },
+    {
+     "en": "She's ___, happy one minute and sad the next.",
+     "answer": "moody",
+     "uk": "У неї часто змінюється настрій: то вона щаслива, то сумна."
+    }
+   ]
+  },
+  {
+   "english": "bossy",
+   "sentences": [
+    {
+     "en": "My older sister is really ___.",
+     "answer": "bossy",
+     "uk": "Моя старша сестра дуже любить командувати."
+    },
+    {
+     "en": "Stop being so ___ and let others decide.",
+     "answer": "bossy",
+     "uk": "Досить командувати, дай іншим вирішити."
+    },
+    {
+     "en": "Nobody likes a ___ manager.",
+     "answer": "bossy",
+     "uk": "Ніхто не любить владних менеджерів."
+    }
+   ]
+  },
+  {
+   "english": "easy-going",
+   "sentences": [
+    {
+     "en": "My new boss is very ___.",
+     "answer": "easy-going",
+     "uk": "Мій новий начальник дуже легкий у спілкуванні."
+    },
+    {
+     "en": "She's an ___ person who rarely gets angry.",
+     "answer": "easy-going",
+     "uk": "Вона невимушена людина, яка рідко злиться."
+    },
+    {
+     "en": "Our teacher is strict, but his assistant is more ___.",
+     "answer": "easy-going",
+     "uk": "Наш учитель суворий, а його асистент поблажливіший."
+    }
+   ]
+  },
+  {
+   "english": "hard-working",
+   "sentences": [
+    {
+     "en": "She is a ___ student.",
+     "answer": "hard-working",
+     "uk": "Вона працьовита студентка."
+    },
+    {
+     "en": "We need ___ people on our team.",
+     "answer": "hard-working",
+     "uk": "Нам потрібні працьовиті люди в команду."
+    },
+    {
+     "en": "My parents are very ___.",
+     "answer": "hard-working",
+     "uk": "Мої батьки дуже працьовиті."
+    }
+   ]
+  },
+  {
+   "english": "open-minded",
+   "sentences": [
+    {
+     "en": "Try to be ___ about new ideas.",
+     "answer": "open-minded",
+     "uk": "Намагайся бути відкритим до нових ідей."
+    },
+    {
+     "en": "My grandma is surprisingly ___.",
+     "answer": "open-minded",
+     "uk": "Моя бабуся напрочуд відкрита до нового."
+    },
+    {
+     "en": "Travel makes people more ___.",
+     "answer": "open-minded",
+     "uk": "Подорожі роблять людей більш неупередженими."
+    }
+   ]
+  },
+  {
+   "english": "narrow-minded",
+   "sentences": [
+    {
+     "en": "Don't be so ___, listen to other opinions.",
+     "answer": "narrow-minded",
+     "uk": "Не будь таким обмеженим, прислухайся до інших думок."
+    },
+    {
+     "en": "It's a small, ___ community.",
+     "answer": "narrow-minded",
+     "uk": "Це маленька спільнота з вузькими поглядами."
+    },
+    {
+     "en": "His ___ views annoy me.",
+     "answer": "narrow-minded",
+     "uk": "Його упереджені погляди мене дратують."
+    }
+   ]
+  },
+  {
+   "english": "down-to-earth",
+   "sentences": [
+    {
+     "en": "Despite being famous, she's very ___.",
+     "answer": "down-to-earth",
+     "uk": "Попри свою славу, вона дуже приземлена людина."
+    },
+    {
+     "en": "I like him because he's ___ and honest.",
+     "answer": "down-to-earth",
+     "uk": "Він мені подобається, бо він простий і чесний."
+    },
+    {
+     "en": "We need a ___ solution to this problem.",
+     "answer": "down-to-earth",
+     "uk": "Нам потрібне практичне рішення цієї проблеми."
+    }
+   ]
+  },
+  {
+   "english": "self-confident",
+   "sentences": [
+    {
+     "en": "She became more ___ after the course.",
+     "answer": "self-confident",
+     "uk": "Після курсу вона стала впевненішою в собі."
+    },
+    {
+     "en": "He seems ___, but he's actually shy.",
+     "answer": "self-confident",
+     "uk": "Він здається впевненим у собі, але насправді сором'язливий."
+    },
+    {
+     "en": "A ___ speaker keeps eye contact.",
+     "answer": "self-confident",
+     "uk": "Впевнений у собі промовець тримає зоровий контакт."
+    }
+   ]
+  },
+  {
+   "english": "thoughtful",
+   "sentences": [
+    {
+     "en": "Thank you for the flowers, that was very ___ of you.",
+     "answer": "thoughtful",
+     "uk": "Дякую за квіти, це було дуже уважно з твого боку."
+    },
+    {
+     "en": "He is a kind and ___ person.",
+     "answer": "thoughtful",
+     "uk": "Він добра й турботлива людина."
+    },
+    {
+     "en": "She gave me a ___ look.",
+     "answer": "thoughtful",
+     "uk": "Вона задумливо на мене подивилася."
+    }
+   ]
+  },
+  {
+   "english": "considerate",
+   "sentences": [
+    {
+     "en": "It was ___ of you to call.",
+     "answer": "considerate",
+     "uk": "Було дуже тактовно з твого боку подзвонити."
+    },
+    {
+     "en": "Please be ___ and turn the music down.",
+     "answer": "considerate",
+     "uk": "Будь ласка, зважай на інших і зроби музику тихіше."
+    },
+    {
+     "en": "He's always ___ of other people's feelings.",
+     "answer": "considerate",
+     "uk": "Він завжди зважає на почуття інших людей."
+    }
+   ]
+  },
+  {
+   "english": "punctual",
+   "sentences": [
+    {
+     "en": "Please be ___, the train won't wait.",
+     "answer": "punctual",
+     "uk": "Будь ласка, будь пунктуальним, потяг не чекатиме."
+    },
+    {
+     "en": "The Swiss are famous for being ___.",
+     "answer": "punctual",
+     "uk": "Швейцарці славляться своєю пунктуальністю."
+    },
+    {
+     "en": "She's always ___ for meetings.",
+     "answer": "punctual",
+     "uk": "Вона завжди приходить на зустрічі вчасно."
+    }
+   ]
+  },
+  {
+   "english": "ambitious",
+   "sentences": [
+    {
+     "en": "He's very ___ and wants to be a manager.",
+     "answer": "ambitious",
+     "uk": "Він дуже амбітний і хоче стати менеджером."
+    },
+    {
+     "en": "That's an ___ plan.",
+     "answer": "ambitious",
+     "uk": "Це амбітний план."
+    },
+    {
+     "en": "She has ___ goals for her career.",
+     "answer": "ambitious",
+     "uk": "У неї амбітні цілі щодо кар'єри."
+    }
+   ]
+  },
+  {
+   "english": "trustworthy",
+   "sentences": [
+    {
+     "en": "I need someone ___ to look after my kids.",
+     "answer": "trustworthy",
+     "uk": "Мені потрібен хтось надійний, щоб наглядати за дітьми."
+    },
+    {
+     "en": "Is this website ___?",
+     "answer": "trustworthy",
+     "uk": "Цьому сайту можна довіряти?"
+    },
+    {
+     "en": "He's honest and ___.",
+     "answer": "trustworthy",
+     "uk": "Він чесний і гідний довіри."
+    }
+   ]
+  },
+  {
+   "english": "talented",
+   "sentences": [
+    {
+     "en": "She's a ___ singer.",
+     "answer": "talented",
+     "uk": "Вона талановита співачка."
+    },
+    {
+     "en": "Our team has many ___ young players.",
+     "answer": "talented",
+     "uk": "У нашій команді багато талановитих молодих гравців."
+    },
+    {
+     "en": "He's incredibly ___ at drawing.",
+     "answer": "talented",
+     "uk": "Він неймовірно талановитий у малюванні."
+    }
+   ]
+  },
+  {
+   "english": "skilled",
+   "sentences": [
+    {
+     "en": "We need ___ workers for this job.",
+     "answer": "skilled",
+     "uk": "Для цієї роботи нам потрібні кваліфіковані працівники."
+    },
+    {
+     "en": "She's very ___ at solving problems.",
+     "answer": "skilled",
+     "uk": "Вона дуже вміло розв'язує проблеми."
+    },
+    {
+     "en": "He's a ___ carpenter.",
+     "answer": "skilled",
+     "uk": "Він вправний тесля."
+    }
+   ]
+  },
+  {
+   "english": "experienced",
+   "sentences": [
+    {
+     "en": "We're looking for an ___ teacher.",
+     "answer": "experienced",
+     "uk": "Ми шукаємо досвідченого вчителя."
+    },
+    {
+     "en": "She's more ___ than me in this area.",
+     "answer": "experienced",
+     "uk": "У цій сфері вона досвідченіша за мене."
+    },
+    {
+     "en": "The pilot was very ___.",
+     "answer": "experienced",
+     "uk": "Пілот був дуже досвідченим."
+    }
+   ]
+  },
+  {
+   "english": "qualified",
+   "sentences": [
+    {
+     "en": "She is ___ to teach English.",
+     "answer": "qualified",
+     "uk": "Вона має кваліфікацію, щоб викладати англійську."
+    },
+    {
+     "en": "We only hire ___ staff.",
+     "answer": "qualified",
+     "uk": "Ми наймаємо лише кваліфікований персонал."
+    },
+    {
+     "en": "I don't feel ___ to give advice on this.",
+     "answer": "qualified",
+     "uk": "Я не вважаю себе достатньо компетентним, щоб радити щодо цього."
+    }
+   ]
+  },
+  {
+   "english": "crowded",
+   "sentences": [
+    {
+     "en": "The bus was so ___ I couldn't sit down.",
+     "answer": "crowded",
+     "uk": "Автобус був такий переповнений, що я не міг сісти."
+    },
+    {
+     "en": "I don't like ___ places.",
+     "answer": "crowded",
+     "uk": "Я не люблю людних місць."
+    },
+    {
+     "en": "The beach gets very ___ in August.",
+     "answer": "crowded",
+     "uk": "У серпні на пляжі дуже багато людей."
+    }
+   ]
+  },
+  {
+   "english": "spacious",
+   "sentences": [
+    {
+     "en": "The new flat is bright and ___.",
+     "answer": "spacious",
+     "uk": "Нова квартира світла й простора."
+    },
+    {
+     "en": "We need a more ___ car for the family.",
+     "answer": "spacious",
+     "uk": "Нам потрібна просторіша машина для сім'ї."
+    },
+    {
+     "en": "The kitchen is surprisingly ___.",
+     "answer": "spacious",
+     "uk": "Кухня напрочуд простора."
+    }
+   ]
+  },
+  {
+   "english": "noisy",
+   "sentences": [
+    {
+     "en": "Our neighbours are very ___.",
+     "answer": "noisy",
+     "uk": "Наші сусіди дуже галасливі."
+    },
+    {
+     "en": "It's too ___ here, let's go somewhere quieter.",
+     "answer": "noisy",
+     "uk": "Тут надто шумно, ходімо кудись, де тихіше."
+    },
+    {
+     "en": "The street outside my window is ___ at night.",
+     "answer": "noisy",
+     "uk": "Вулиця за моїм вікном уночі галаслива."
+    }
+   ]
+  },
+  {
+   "english": "messy",
+   "sentences": [
+    {
+     "en": "Your room is so ___!",
+     "answer": "messy",
+     "uk": "У твоїй кімнаті такий безлад!"
+    },
+    {
+     "en": "He's a ___ eater.",
+     "answer": "messy",
+     "uk": "Він неохайно їсть."
+    },
+    {
+     "en": "The divorce was long and ___.",
+     "answer": "messy",
+     "uk": "Розлучення було довгим і заплутаним."
+    }
+   ]
+  }
+ ]
+}

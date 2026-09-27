@@ -5,7 +5,6 @@ from datetime import datetime
 import telebot
 
 from core.common import clock
-from core.common.ai.provider import AIGenerationError, LLMProvider
 from core.common.models import User
 from core.notifications.repository import NotificationRepository, NotificationSettings
 from core.vocab.repository import VocabRepository
@@ -44,13 +43,11 @@ class NotificationScheduler:
         user: User,
         notif_repo: NotificationRepository,
         vocab_repo: VocabRepository,
-        provider: LLMProvider,
     ):
         self._bot = bot
         self._user = user
         self._notif_repo = notif_repo
         self._vocab_repo = vocab_repo
-        self._provider = provider
         self._stop_event = threading.Event()
         self._thread: threading.Thread | None = None
 
@@ -79,20 +76,17 @@ class NotificationScheduler:
         if word is None:
             return
 
-        example = word.example
-        if not example:
-            try:
-                example = self._provider.generate_example(word.english, word.translation)
-                self._vocab_repo.set_example(word.id, example)
-            except AIGenerationError:
-                logger.warning("Could not generate example for notification word %s", word.english)
-                example = ""
-
+        # Reminders never call the AI: only an example already stored for the
+        # word is shown, otherwise just the word and its translation.
         text = f"*{word.english}* — _{word.translation}_"
-        if example:
-            text += f"\n\n{example}"
+        if word.example:
+            text += f"\n\n{word.example}"
         try:
-            self._bot.send_message(self._user.telegram_id, text, parse_mode="Markdown")
+            # The bot sends everything silently by default; reminders are the
+            # one message meant to ping the user.
+            self._bot.send_message(
+                self._user.telegram_id, text, parse_mode="Markdown", disable_notification=False
+            )
         except telebot.apihelper.ApiTelegramException as exc:
             # Most commonly "chat not found" - Telegram won't let a bot message
             # someone who hasn't started a conversation with it yet. Not fatal:

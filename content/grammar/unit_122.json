@@ -1,0 +1,296 @@
+{
+  "unit": 122,
+  "title": "on time and in time; at the end and in the end",
+  "version": 2,
+  "theory": [
+    {
+      "title": "on time and in time",
+      "body": "*on time* = punctual, not late. If something happens on time, it happens at the time that was planned:\nThe 11.45 train left on time. (= it left at 11.45)\nPlease be on time. Don't be late.\nThe conference was well-organised. Everything began and finished on time.\n\n*in time (for something / to do something)* = soon enough:\nWill you be home in time for dinner? (= soon enough for dinner)\nI sent Amy a birthday present. I hope it arrives in time. (= on or before her birthday)\nI'm in a hurry. I want to get home in time to watch the game on TV.\nThe opposite of in time is *too late*: I got home too late to watch the game on TV.\nYou can say *just in time* (= almost too late):\nWe got to the station just in time for our train.\nA child ran into the road in front of the car, but I managed to stop just in time.",
+      "title_uk": "on time і in time",
+      "body_uk": "*on time* = вчасно, за розкладом, не запізнюючись:\nThe 11.45 train left on time. (= відійшов о 11:45)\nPlease be on time. Don't be late.\nThe conference was well-organised. Everything began and finished on time.\n\n*in time (for something / to do something)* = завчасно, встигнути (до чогось):\nWill you be home in time for dinner? (= встигнеш до вечері?)\nI sent Amy a birthday present. I hope it arrives in time. (= до дня народження)\nI'm in a hurry. I want to get home in time to watch the game on TV.\nПротилежне до in time — *too late*: I got home too late to watch the game on TV.\n*just in time* = в останню мить, ледь встигнувши:\nWe got to the station just in time for our train.\nA child ran into the road in front of the car, but I managed to stop just in time."
+    },
+    {
+      "title": "at the end and in the end",
+      "body": "*at the end (of something)* = at the time when something ends: at the end of the month / of January / of the game / of the film / of the course / of the concert:\nI'm going away at the end of January / at the end of the month.\nAt the end of the concert, everyone applauded.\nThe players shook hands at the end of the game.\nWe do not say 'in the end of …' (not in the end of January).\nThe opposite of at the end is *at the beginning*: I'm going away at the beginning of January. (not in the beginning)\n\n*in the end* = *finally*. We use in the end when we say what the final result of a situation was:\nWe had a lot of problems with our car. We sold it in the end.\nHe got more and more angry. In the end he just walked out of the room.\nAlan couldn't decide where to go for his holidays. He didn't go anywhere in the end. (not at the end)\nThe opposite of in the end is *at first*:\nAt first we didn't get on very well, but in the end we became good friends.\n\nSee also: at/on/in (time) — Unit 121.",
+      "title_uk": "at the end і in the end",
+      "body_uk": "*at the end (of something)* = наприкінці чогось: at the end of the month / of January / of the game / of the film / of the course / of the concert:\nI'm going away at the end of January / at the end of the month.\nAt the end of the concert, everyone applauded.\nThe players shook hands at the end of the game.\nНе кажемо 'in the end of …' (не in the end of January).\nПротилежне — *at the beginning*: I'm going away at the beginning of January. (не in the beginning)\n\n*in the end* = *зрештою, врешті-решт* — яким був кінцевий результат:\nWe had a lot of problems with our car. We sold it in the end.\nHe got more and more angry. In the end he just walked out of the room.\nAlan couldn't decide where to go for his holidays. He didn't go anywhere in the end. (не at the end)\nПротилежне до in the end — *at first* («спочатку»):\nAt first we didn't get on very well, but in the end we became good friends.\n\nДив. також: at/on/in (час) — юніт 121."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*on time = at the planned time, punctual*\nThe train left on time. · Please be on time.\n*in time = early enough (before it's too late)*\nWe got to the station in time to catch the train.\njust in time = almost too late\n\n*at the end (of something) = at the time when it ends*\nat the end of the month · at the end of the film\n*in the end = finally, after a long time or many changes*\nWe had a lot of problems, but in the end everything was OK.\n\n*at the beginning (of) / in the beginning = at first*",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*on time = вчасно, за планом, пунктуально*\nThe train left on time. · Please be on time.\n*in time = завчасно, встигнути (поки не пізно)*\nWe got to the station in time to catch the train.\njust in time = ледь встигли\n\n*at the end (of something) = наприкінці (чогось)*\nat the end of the month · at the end of the film\n*in the end = зрештою, після довгого часу чи багатьох змін*\nWe had a lot of problems, but in the end everything was OK.\n\n*at the beginning (of) / in the beginning = спочатку*"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ in the end of the film → ✓ at the end of the film\n✗ At the end we decided to stay. (= finally) → ✓ In the end we decided to stay.\n✗ The meeting started in time. (at the planned time) → ✓ … started on time.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ in the end of the film → ✓ at the end of the film\n✗ At the end we decided to stay. (= зрештою) → ✓ In the end we decided to stay.\n✗ The meeting started in time. (за розкладом) → ✓ … started on time."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "122.1.2",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nThe film was supposed to start at 8.30, but it didn't begin ___.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nФільм мав початися о 8:30, але почався не ___.",
+      "answers": [
+        "on time"
+      ]
+    },
+    {
+      "ref": "122.1.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nThe train service isn't very good. The trains are rarely ___.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nПотяги ходять погано. Рідко коли ___.",
+      "answers": [
+        "on time"
+      ]
+    },
+    {
+      "ref": "122.1.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nWe nearly missed our train. We got to the station just ___.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nМи ледь не запізнилися на потяг. Прибігли на вокзал в останню мить (just ___).",
+      "answers": [
+        "in time"
+      ]
+    },
+    {
+      "ref": "122.1.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nWe want to start the meeting ___, so please don't be late.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nМи хочемо почати зустріч ___, тож не запізнюйтеся.",
+      "answers": [
+        "on time"
+      ]
+    },
+    {
+      "ref": "122.1.6",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nI've just washed this shirt. I want to wear it this evening, so I hope it will be dry ___.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nЯ щойно виправ цю сорочку. Хочу вдягти її ввечері, тож сподіваюся, вона висохне ___.",
+      "answers": [
+        "in time"
+      ]
+    },
+    {
+      "ref": "122.1.7",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nI almost forgot that it was Joe's birthday. Fortunately I remembered ___.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nЯ мало не забув, що в Джо день народження. На щастя, згадав ___.",
+      "answers": [
+        "in time"
+      ]
+    },
+    {
+      "ref": "122.1.8",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nWhy are you never ___? You always keep everybody waiting.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nЧому ти ніколи не приходиш ___? Ти завжди змушуєш усіх чекати.",
+      "answers": [
+        "on time"
+      ]
+    },
+    {
+      "ref": "122.1.9",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence with on time or in time.\n\nIt is hoped that the new stadium will be ready ___ for the tournament later this year.",
+      "prompt_uk": "Доповніть речення: on time або in time.\n\nСподіваються, що новий стадіон буде готовий ___ до турніру цього року.",
+      "answers": [
+        "in time"
+      ]
+    },
+    {
+      "ref": "122.2.2",
+      "type": "transform",
+      "prompt": "Read the situation and make a sentence using just in time.\n\nYou were walking home. Just after you got home, it started to rain very heavily.\n(get / home) I …",
+      "prompt_uk": "Прочитайте ситуацію й складіть речення з just in time.\n\nВи йшли додому. Щойно зайшли — почалася злива.\n(get / home) I …",
+      "answers": [
+        "I got home just in time."
+      ]
+    },
+    {
+      "ref": "122.2.3",
+      "type": "transform",
+      "prompt": "Read the situation and make a sentence using just in time.\n\nYour friend was going to sit on the chair you had just painted. You said, 'Don't sit on that chair!', so he didn't.\n(stop / him) I …",
+      "prompt_uk": "Прочитайте ситуацію й складіть речення з just in time.\n\nВаш друг збирався сісти на щойно пофарбований стілець. Ви крикнули «Не сідай!», і він не сів.\n(stop / him) I …",
+      "answers": [
+        "I stopped him just in time."
+      ]
+    },
+    {
+      "ref": "122.2.4",
+      "type": "transform",
+      "prompt": "Read the situation and make a sentence using just in time.\n\nYou and a friend were late for the cinema, but the film began just as you sat down.\n(get / cinema / beginning / film) We …",
+      "prompt_uk": "Прочитайте ситуацію й складіть речення з just in time.\n\nВи з другом запізнювалися в кіно, але фільм почався саме тоді, коли ви сіли.\n(get / cinema / beginning / film) We …",
+      "answers": [
+        "We got to the cinema just in time for the beginning of the film.",
+        "We got to the cinema just in time to see the beginning of the film."
+      ]
+    },
+    {
+      "ref": "122.3.2",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using at the end + one of these: the course, the interview, the month, the race.\n\nI get paid ___.",
+      "prompt_uk": "Доповніть речення: at the end + одне з: the course, the interview, the month, the race.\n\nМені платять ___.",
+      "answers": [
+        "at the end of the month"
+      ]
+    },
+    {
+      "ref": "122.3.3",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using at the end + one of these: the course, the interview, the month, the race.\n\nThe students had a party ___.",
+      "prompt_uk": "Доповніть речення: at the end + одне з: the course, the interview, the month, the race.\n\nСтуденти влаштували вечірку ___.",
+      "answers": [
+        "at the end of the course"
+      ]
+    },
+    {
+      "ref": "122.3.4",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using at the end + one of these: the course, the interview, the month, the race.\n\nTwo of the runners collapsed ___.",
+      "prompt_uk": "Доповніть речення: at the end + одне з: the course, the interview, the month, the race.\n\nДвоє бігунів знепритомніли ___.",
+      "answers": [
+        "at the end of the race"
+      ]
+    },
+    {
+      "ref": "122.3.5",
+      "type": "fill_blank",
+      "prompt": "Complete the sentence using at the end + one of these: the course, the interview, the month, the race.\n\nI was surprised when I was offered the job ___.",
+      "prompt_uk": "Доповніть речення: at the end + одне з: the course, the interview, the month, the race.\n\nЯ здивувався, коли мені запропонували роботу ___.",
+      "answers": [
+        "at the end of the interview"
+      ]
+    },
+    {
+      "ref": "122.4.2",
+      "type": "transform",
+      "prompt": "Write a sentence with in the end. Use the verb in brackets.\n\nAnna got more and more fed up with her job. (resign)",
+      "prompt_uk": "Напишіть речення з in the end. Вживайте дієслово в дужках.\n\nАнні дедалі більше набридала робота. (resign)",
+      "answers": [
+        "In the end she resigned.",
+        "She resigned in the end.",
+        "In the end she resigned from her job.",
+        "She resigned from her job in the end."
+      ]
+    },
+    {
+      "ref": "122.4.3",
+      "type": "transform",
+      "prompt": "Write a sentence with in the end. Use the verb in brackets.\n\nI tried to learn Japanese, but I found it too difficult. (give up)",
+      "prompt_uk": "Напишіть речення з in the end. Вживайте дієслово в дужках.\n\nЯ намагався вивчити японську, але це було надто важко. (give up)",
+      "answers": [
+        "In the end I gave up.",
+        "I gave up in the end.",
+        "In the end I gave up learning Japanese.",
+        "In the end I gave up trying to learn Japanese."
+      ]
+    },
+    {
+      "ref": "122.4.4",
+      "type": "transform",
+      "prompt": "Write a sentence with in the end. Use the verb in brackets.\n\nWe couldn't decide whether to go to the party or not. (not / go)",
+      "prompt_uk": "Напишіть речення з in the end. Вживайте дієслово в дужках.\n\nМи не могли вирішити, чи йти на вечірку. (not / go)",
+      "answers": [
+        "In the end we didn't go.",
+        "In the end we decided not to go.",
+        "We didn't go in the end.",
+        "In the end we didn't go to the party.",
+        "We decided not to go in the end."
+      ]
+    },
+    {
+      "ref": "122.5.2",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nIt took Gary a long time to find work. ___ the end he got a job as a bus driver.",
+      "prompt_uk": "Вставте at або in.\n\nҐері довго шукав роботу. ___ the end він влаштувався водієм автобуса.",
+      "answers": [
+        "In"
+      ]
+    },
+    {
+      "ref": "122.5.3",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nI couldn't decide what to buy Amy for her birthday. I didn't buy her anything ___ the end.",
+      "prompt_uk": "Вставте at або in.\n\nЯ не міг вирішити, що подарувати Емі. Зрештою нічого не купив (___ the end).",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "ref": "122.5.4",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nI'm going away ___ the end of this week.",
+      "prompt_uk": "Вставте at або in.\n\nЯ їду ___ the end цього тижня.",
+      "answers": [
+        "at"
+      ]
+    },
+    {
+      "ref": "122.5.5",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nWe waited ages for a bus. ___ the end we had to get a taxi.",
+      "prompt_uk": "Вставте at або in.\n\nМи довго чекали на автобус. ___ the end довелося взяти таксі.",
+      "answers": [
+        "In"
+      ]
+    },
+    {
+      "ref": "122.5.6",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\n___ the end of the lesson, all the students left the classroom.",
+      "prompt_uk": "Вставте at або in.\n\n___ the end уроку всі студенти вийшли з класу.",
+      "answers": [
+        "At"
+      ]
+    },
+    {
+      "ref": "122.5.7",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nWe had a few problems at first, but ___ the end everything was OK.",
+      "prompt_uk": "Вставте at або in.\n\nСпершу були проблеми, але ___ the end усе було гаразд.",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "ref": "122.5.8",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nYou were in a difficult position. What did you do ___ the end?",
+      "prompt_uk": "Вставте at або in.\n\nТи був у скрутному становищі. Що ти зрештою зробив (___ the end)?",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "ref": "122.5.9",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nThe journey took a very long time, but we got there ___ the end.",
+      "prompt_uk": "Вставте at або in.\n\nДорога тривала дуже довго, але ми зрештою дісталися (___ the end).",
+      "answers": [
+        "in"
+      ]
+    },
+    {
+      "ref": "122.5.10a",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nAre you going away ___ the beginning of August or at the end?",
+      "prompt_uk": "Вставте at або in.\n\nТи їдеш ___ the beginning серпня чи at the end?",
+      "answers": [
+        "at"
+      ]
+    },
+    {
+      "ref": "122.5.10b",
+      "type": "fill_blank",
+      "prompt": "Put in at or in.\n\nAre you going away at the beginning of August or ___ the end?",
+      "prompt_uk": "Вставте at або in.\n\nТи їдеш at the beginning серпня чи ___ the end?",
+      "answers": [
+        "at"
+      ]
+    }
+  ]
+}

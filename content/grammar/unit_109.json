@@ -1,0 +1,306 @@
+{
+  "unit": 109,
+  "title": "Word order 1: verb + object; place and time",
+  "version": 2,
+  "theory": [
+    {
+      "title": "Verb + object",
+      "body": "The verb and the object normally go *together*. We do not usually put other words between them:\nI like my job very much. (not I like very much my job)\nOur guide spoke English fluently. (not spoke fluently English)\nI didn't use my phone yesterday.\nDo you eat meat every day?\nI lost all my money and I also lost my passport. (not I lost also my passport)\nAt the end of this street you'll see a supermarket on your left. (not see on your left a supermarket)",
+      "title_uk": "Дієслово + додаток",
+      "body_uk": "Дієслово й додаток зазвичай стоять *разом*, між ними інших слів не ставимо:\nI like my job very much. (не I like very much my job)\nOur guide spoke English fluently. (не spoke fluently English)\nI didn't use my phone yesterday.\nDo you eat meat every day?\nI lost all my money and I also lost my passport. (не I lost also my passport)\nAt the end of this street you'll see a supermarket on your left. (не see on your left a supermarket)"
+    },
+    {
+      "title": "Place",
+      "body": "The verb and place (where?) normally go together: go home, live in a city, walk to work etc.\nIf the verb has an object, the order is *verb + object + place*:\nWe took the children to the zoo. (not took to the zoo the children)\nDon't put anything on the table.\nDid you learn English at school?",
+      "title_uk": "Місце",
+      "body_uk": "Дієслово й місце (де? куди?) зазвичай разом: go home, live in a city, walk to work тощо.\nЯкщо є додаток, порядок такий: *дієслово + додаток + місце*:\nWe took the children to the zoo. (не took to the zoo the children)\nDon't put anything on the table.\nDid you learn English at school?"
+    },
+    {
+      "title": "Time after place",
+      "body": "Normally *time* (when? / how often? / how long?) goes *after place*:\nBen walks to work every morning. (not every morning to work)\nI'm going to Paris on Monday.\nThey've lived in the same house for a long time.\nWe need to be at the airport by 8 o'clock.\nSarah gave me a lift home after the party.\nYou really shouldn't go to bed so late.\nSometimes we put time at the beginning of the sentence:\nOn Monday I'm going to Paris.\nAfter the party Sarah gave me a lift home.\nSome time words (always/never/usually) go with the verb in the middle of the sentence. See Unit 110.\n\nSee also: word order in questions — Units 49–50; adjective order — Unit 99; word order 2 — Unit 110.",
+      "title_uk": "Час після місця",
+      "body_uk": "Зазвичай *час* (коли? як часто? як довго?) стоїть *після місця*:\nBen walks to work every morning. (не every morning to work)\nI'm going to Paris on Monday.\nThey've lived in the same house for a long time.\nWe need to be at the airport by 8 o'clock.\nSarah gave me a lift home after the party.\nYou really shouldn't go to bed so late.\nІноді час ставимо на початок речення:\nOn Monday I'm going to Paris.\nAfter the party Sarah gave me a lift home.\nДеякі слова часу (always/never/usually) стоять біля дієслова в середині речення. Див. юніт 110.\n\nДив. також: порядок слів у питаннях — юніти 49–50; порядок прикметників — 99; порядок слів 2 — 110."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*Verb + object together: don't put anything between them*\nsubject + verb + object: I like English very much. (not I like very much English)\nShe speaks English well. · Did you enjoy the party?\n\n*Place before time*\nverb (+ object) + place + time\nWe went to the cinema last night. · I've lived in Kyiv since 2010.\nShe walks to work every morning.\n\n*Order inside: how? + where? + when?*\nShe sang beautifully at the concert last night.\n\n*Time can also go at the start*\nLast night we went to the cinema.",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*Дієслово + додаток разом: між ними нічого не ставимо*\nпідмет + дієслово + додаток: I like English very much. (не I like very much English)\nShe speaks English well. · Did you enjoy the party?\n\n*Місце перед часом*\nдієслово (+ додаток) + місце + час\nWe went to the cinema last night. · I've lived in Kyiv since 2010.\nShe walks to work every morning.\n\n*Порядок: як? + де? + коли?*\nShe sang beautifully at the concert last night.\n\n*Час може стояти й на початку*\nLast night we went to the cinema."
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ I like very much football. → ✓ I like football very much.\n✗ She speaks very well English. → ✓ She speaks English very well.\n✗ We go every summer to the sea. → ✓ We go to the sea every summer.\n✗ I met yesterday Anna. → ✓ I met Anna yesterday.",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ I like very much football. → ✓ I like football very much.\n✗ She speaks very well English. → ✓ She speaks English very well.\n✗ We go every summer to the sea. → ✓ We go to the sea every summer.\n✗ I met yesterday Anna. → ✓ I met Anna yesterday."
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "109.1.3",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nJoe doesn't like very much football.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nДжо не дуже любить футбол.",
+      "answers": [
+        "Joe doesn't like football very much."
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.4",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nDan won easily the race.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nДен легко виграв забіг.",
+      "answers": [
+        "Dan won the race easily."
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.5",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nTanya speaks German quite well.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nТаня досить добре говорить німецькою.",
+      "answers": [
+        "OK"
+      ]
+    },
+    {
+      "ref": "109.1.6",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nHave you seen recently Chris?",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nТи бачив Кріса останнім часом?",
+      "answers": [
+        "Have you seen Chris recently?"
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.7",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nI borrowed from a friend some money.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nЯ позичив трохи грошей у друга.",
+      "answers": [
+        "I borrowed some money from a friend."
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.8",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nPlease don't ask that question again.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nБудь ласка, не став більше цього запитання.",
+      "answers": [
+        "OK"
+      ]
+    },
+    {
+      "ref": "109.1.9",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nI ate quickly my breakfast and went out.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nЯ швидко поснідав і вийшов.",
+      "answers": [
+        "I ate my breakfast quickly and went out.",
+        "I quickly ate my breakfast and went out."
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.10",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nDid you invite to the party a lot of people?",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nТи запросив на вечірку багато людей?",
+      "answers": [
+        "Did you invite a lot of people to the party?"
+      ],
+      "explanation": "Verb + object + place.",
+      "explanation_uk": "Дієслово + додаток + місце."
+    },
+    {
+      "ref": "109.1.11",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nSam watches all the time TV.",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nСем постійно дивиться телевізор.",
+      "answers": [
+        "Sam watches TV all the time."
+      ],
+      "explanation": "Verb + object together.",
+      "explanation_uk": "Дієслово + додаток разом."
+    },
+    {
+      "ref": "109.1.12",
+      "type": "error_correction",
+      "prompt": "Is the word order OK? If it is, write OK. If not, write the corrected sentence.\n\nDoes Kevin play football every weekend?",
+      "prompt_uk": "Чи правильний порядок слів? Якщо так, напишіть OK. Якщо ні — напишіть виправлене речення.\n\nКевін грає у футбол щовихідних?",
+      "answers": [
+        "OK"
+      ]
+    },
+    {
+      "ref": "109.2.2",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI (a friend of mine / on my way home / met).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI (a friend of mine / on my way home / met).",
+      "answers": [
+        "I met a friend of mine on my way home."
+      ]
+    },
+    {
+      "ref": "109.2.3",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI (to put / on the envelope / a stamp / forgot).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI (to put / on the envelope / a stamp / forgot).",
+      "answers": [
+        "I forgot to put a stamp on the envelope."
+      ]
+    },
+    {
+      "ref": "109.2.4",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nWe (a lot of fruit / bought / in the market).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nWe (a lot of fruit / bought / in the market).",
+      "answers": [
+        "We bought a lot of fruit in the market."
+      ]
+    },
+    {
+      "ref": "109.2.5",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nThey (opposite the park / a new hotel / built).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nThey (opposite the park / a new hotel / built).",
+      "answers": [
+        "They built a new hotel opposite the park."
+      ]
+    },
+    {
+      "ref": "109.2.6",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nDid you (at school / today / a lot of things / learn)?",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nDid you (at school / today / a lot of things / learn)?",
+      "answers": [
+        "Did you learn a lot of things at school today?"
+      ]
+    },
+    {
+      "ref": "109.2.7",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nWe (some interesting books / found / in the library).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nWe (some interesting books / found / in the library).",
+      "answers": [
+        "We found some interesting books in the library."
+      ]
+    },
+    {
+      "ref": "109.2.8",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nPlease (at the top / write / of the page / your name).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nPlease (at the top / write / of the page / your name).",
+      "answers": [
+        "Please write your name at the top of the page."
+      ]
+    },
+    {
+      "ref": "109.3.2",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI (to the supermarket / every Friday / go).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI (to the supermarket / every Friday / go).",
+      "answers": [
+        "I go to the supermarket every Friday."
+      ]
+    },
+    {
+      "ref": "109.3.3",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nWhy (home / did you come / so late)?",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nWhy (home / did you come / so late)?",
+      "answers": [
+        "Why did you come home so late?"
+      ]
+    },
+    {
+      "ref": "109.3.4",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nSarah (her children / takes / every day / to school).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nSarah (her children / takes / every day / to school).",
+      "answers": [
+        "Sarah takes her children to school every day."
+      ]
+    },
+    {
+      "ref": "109.3.5",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI haven't (been / recently / to the cinema).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI haven't (been / recently / to the cinema).",
+      "answers": [
+        "I haven't been to the cinema recently."
+      ]
+    },
+    {
+      "ref": "109.3.6",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI (her name / after a few minutes / remembered).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI (her name / after a few minutes / remembered).",
+      "answers": [
+        "I remembered her name after a few minutes."
+      ]
+    },
+    {
+      "ref": "109.3.7",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nWe (around the town / all morning / walked).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nWe (around the town / all morning / walked).",
+      "answers": [
+        "We walked around the town all morning."
+      ]
+    },
+    {
+      "ref": "109.3.8",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nMy brother (has been / since April / in Canada).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nMy brother (has been / since April / in Canada).",
+      "answers": [
+        "My brother has been in Canada since April."
+      ]
+    },
+    {
+      "ref": "109.3.9",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nI (on Saturday night / didn't see you / at the party).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nI (on Saturday night / didn't see you / at the party).",
+      "answers": [
+        "I didn't see you at the party on Saturday night."
+      ]
+    },
+    {
+      "ref": "109.3.10",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nLisa (her umbrella / last night / in a restaurant / left).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nLisa (her umbrella / last night / in a restaurant / left).",
+      "answers": [
+        "Lisa left her umbrella in a restaurant last night."
+      ]
+    },
+    {
+      "ref": "109.3.11",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nThe moon (round the earth / every 27 days / goes).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nThe moon (round the earth / every 27 days / goes).",
+      "answers": [
+        "The moon goes round the earth every 27 days."
+      ]
+    },
+    {
+      "ref": "109.3.12",
+      "type": "transform",
+      "prompt": "Put the parts in the correct order.\n\nAnna (Italian / for the last three years / has been teaching / in London).",
+      "prompt_uk": "Розставте частини в правильному порядку.\n\nAnna (Italian / for the last three years / has been teaching / in London).",
+      "answers": [
+        "Anna has been teaching Italian in London for the last three years."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "sleep in",
+   "sentences": [
+    {
+     "en": "On Sundays I like to ___.",
+     "answer": "sleep in",
+     "uk": "По неділях я люблю поспати довше."
+    },
+    {
+     "en": "I ___ until ten this morning.",
+     "answer": "slept in",
+     "uk": "Сьогодні я проспав до десятої."
+    },
+    {
+     "en": "You can ___ tomorrow, it's a holiday.",
+     "answer": "sleep in",
+     "uk": "Завтра можеш відіспатися, це вихідний."
+    }
+   ]
+  },
+  {
+   "english": "take a nap",
+   "sentences": [
+    {
+     "en": "I ___ after lunch.",
+     "answer": "took a nap",
+     "uk": "Я подрімав після обіду."
+    },
+    {
+     "en": "The baby ___ every afternoon.",
+     "answer": "takes a nap",
+     "uk": "Малюк дрімає щодня після обіду."
+    },
+    {
+     "en": "You look tired, go ___.",
+     "answer": "take a nap",
+     "uk": "Ти виглядаєш втомленим, піди подрімай."
+    }
+   ]
+  },
+  {
+   "english": "have breakfast",
+   "sentences": [
+    {
+     "en": "I ___ at seven every day.",
+     "answer": "have breakfast",
+     "uk": "Я снідаю щодня о сьомій."
+    },
+    {
+     "en": "Did you ___ this morning?",
+     "answer": "have breakfast",
+     "uk": "Ти снідав сьогодні вранці?"
+    },
+    {
+     "en": "We ___ at a café near the hotel.",
+     "answer": "had breakfast",
+     "uk": "Ми поснідали в кафе біля готелю."
+    }
+   ]
+  },
+  {
+   "english": "grab a bite",
+   "sentences": [
+    {
+     "en": "Let's ___ before the film.",
+     "answer": "grab a bite",
+     "uk": "Давай перекусимо перед фільмом."
+    },
+    {
+     "en": "I ___ at the station.",
+     "answer": "grabbed a bite",
+     "uk": "Я перекусив на вокзалі."
+    },
+    {
+     "en": "Do you want to ___ after work?",
+     "answer": "grab a bite",
+     "uk": "Хочеш перекусити після роботи?"
+    }
+   ]
+  },
+  {
+   "english": "leftovers",
+   "sentences": [
+    {
+     "en": "We had ___ for lunch.",
+     "answer": "leftovers",
+     "uk": "На обід ми доїдали вчорашнє."
+    },
+    {
+     "en": "Put the ___ in the fridge.",
+     "answer": "leftovers",
+     "uk": "Поклади залишки їжі в холодильник."
+    },
+    {
+     "en": "I can make soup from the ___.",
+     "answer": "leftovers",
+     "uk": "Я можу зварити суп із залишків."
+    }
+   ]
+  },
+  {
+   "english": "takeaway",
+   "sentences": [
+    {
+     "en": "Let's get a ___ tonight.",
+     "answer": "takeaway",
+     "uk": "Давай сьогодні замовимо їжу на винос."
+    },
+    {
+     "en": "We ordered a Chinese ___.",
+     "answer": "takeaway",
+     "uk": "Ми замовили китайську їжу на винос."
+    },
+    {
+     "en": "Is this to eat here or ___?",
+     "answer": "takeaway",
+     "uk": "Це їсти тут чи на винос?"
+    }
+   ]
+  },
+  {
+   "english": "dishwasher",
+   "sentences": [
+    {
+     "en": "Put the plates in the ___.",
+     "answer": "dishwasher",
+     "uk": "Поклади тарілки в посудомийку."
+    },
+    {
+     "en": "Our ___ is broken.",
+     "answer": "dishwasher",
+     "uk": "Наша посудомийна машина зламалася."
+    },
+    {
+     "en": "Can you empty the ___?",
+     "answer": "dishwasher",
+     "uk": "Можеш розвантажити посудомийку?"
+    }
+   ]
+  },
+  {
+   "english": "washing machine",
+   "sentences": [
+    {
+     "en": "The ___ is making a strange noise.",
+     "answer": "washing machine",
+     "uk": "Пральна машина видає дивний звук."
+    },
+    {
+     "en": "Put your clothes in the ___.",
+     "answer": "washing machine",
+     "uk": "Поклади свій одяг у пральну машину."
+    },
+    {
+     "en": "We need a new ___.",
+     "answer": "washing machine",
+     "uk": "Нам потрібна нова пральна машина."
+    }
+   ]
+  },
+  {
+   "english": "vacuum cleaner",
+   "sentences": [
+    {
+     "en": "I cleaned the carpet with the ___.",
+     "answer": "vacuum cleaner",
+     "uk": "Я почистив килим пилососом."
+    },
+    {
+     "en": "Our ___ is very loud.",
+     "answer": "vacuum cleaner",
+     "uk": "Наш пилосос дуже гучний."
+    },
+    {
+     "en": "Where's the ___?",
+     "answer": "vacuum cleaner",
+     "uk": "Де пилосос?"
+    }
+   ]
+  },
+  {
+   "english": "microwave",
+   "sentences": [
+    {
+     "en": "Heat the soup in the ___.",
+     "answer": "microwave",
+     "uk": "Розігрій суп у мікрохвильовці."
+    },
+    {
+     "en": "Don't put metal in the ___.",
+     "answer": "microwave",
+     "uk": "Не клади метал у мікрохвильову піч."
+    },
+    {
+     "en": "I ___ my lunch at work.",
+     "answer": "microwaved",
+     "uk": "Я розігрів обід у мікрохвильовці на роботі."
+    }
+   ]
+  },
+  {
+   "english": "fridge",
+   "sentences": [
+    {
+     "en": "Put the milk back in the ___.",
+     "answer": "fridge",
+     "uk": "Постав молоко назад у холодильник."
+    },
+    {
+     "en": "There's nothing in the ___.",
+     "answer": "fridge",
+     "uk": "У холодильнику нічого немає."
+    },
+    {
+     "en": "The ___ is full of vegetables.",
+     "answer": "fridge",
+     "uk": "Холодильник повний овочів."
+    }
+   ]
+  },
+  {
+   "english": "utility bills",
+   "sentences": [
+    {
+     "en": "Rent doesn't include ___.",
+     "answer": "utility bills",
+     "uk": "Орендна плата не включає комунальні послуги."
+    },
+    {
+     "en": "Our ___ are higher in winter.",
+     "answer": "utility bills",
+     "uk": "Узимку наші комунальні рахунки вищі."
+    },
+    {
+     "en": "I pay the ___ online.",
+     "answer": "utility bills",
+     "uk": "Я оплачую комунальні рахунки онлайн."
+    }
+   ]
+  },
+  {
+   "english": "flatmate",
+   "sentences": [
+    {
+     "en": "My ___ is from Spain.",
+     "answer": "flatmate",
+     "uk": "Мій сусід по квартирі з Іспанії."
+    },
+    {
+     "en": "I'm looking for a new ___.",
+     "answer": "flatmate",
+     "uk": "Я шукаю нового сусіда по квартирі."
+    },
+    {
+     "en": "My ___ and I share the cooking.",
+     "answer": "flatmates",
+     "uk": "Ми з сусідами по квартирі готуємо по черзі."
+    }
+   ]
+  },
+  {
+   "english": "neighbourhood",
+   "sentences": [
+    {
+     "en": "We live in a quiet ___.",
+     "answer": "neighbourhood",
+     "uk": "Ми живемо в тихому районі."
+    },
+    {
+     "en": "Is this ___ safe at night?",
+     "answer": "neighbourhood",
+     "uk": "Цей район безпечний уночі?"
+    },
+    {
+     "en": "There's a nice park in our ___.",
+     "answer": "neighbourhood",
+     "uk": "У нашому районі є гарний парк."
+    }
+   ]
+  },
+  {
+   "english": "move in",
+   "sentences": [
+    {
+     "en": "When are you going to ___?",
+     "answer": "move in",
+     "uk": "Коли ти заселяєшся?"
+    },
+    {
+     "en": "They ___ together last year.",
+     "answer": "moved in",
+     "uk": "Минулого року вони з'їхалися."
+    },
+    {
+     "en": "New neighbours ___ next door.",
+     "answer": "moved in",
+     "uk": "По сусідству заселилися нові сусіди."
+    }
+   ]
+  },
+  {
+   "english": "move house",
+   "sentences": [
+    {
+     "en": "We're going to ___ next month.",
+     "answer": "move house",
+     "uk": "Наступного місяця ми переїжджаємо."
+    },
+    {
+     "en": "___ is very stressful.",
+     "answer": "Moving house",
+     "uk": "Переїзд — це дуже стресово."
+    },
+    {
+     "en": "They ___ three times last year.",
+     "answer": "moved house",
+     "uk": "Минулого року вони тричі переїжджали."
+    }
+   ]
+  },
+  {
+   "english": "tidy up",
+   "sentences": [
+    {
+     "en": "Please ___ your room.",
+     "answer": "tidy up",
+     "uk": "Будь ласка, прибери у своїй кімнаті."
+    },
+    {
+     "en": "I need to ___ before the guests arrive.",
+     "answer": "tidy up",
+     "uk": "Мені треба прибрати до приходу гостей."
+    },
+    {
+     "en": "She ___ the kitchen after dinner.",
+     "answer": "tidied up",
+     "uk": "Вона прибрала на кухні після вечері."
+    }
+   ]
+  },
+  {
+   "english": "password",
+   "sentences": [
+    {
+     "en": "I forgot my ___ again.",
+     "answer": "password",
+     "uk": "Я знову забув свій пароль."
+    },
+    {
+     "en": "Your ___ must have at least eight characters.",
+     "answer": "password",
+     "uk": "Пароль має містити щонайменше вісім символів."
+    },
+    {
+     "en": "Never share your ___ with anyone.",
+     "answer": "password",
+     "uk": "Ніколи нікому не повідомляй свій пароль."
+    }
+   ]
+  },
+  {
+   "english": "username",
+   "sentences": [
+    {
+     "en": "Enter your ___ and password.",
+     "answer": "username",
+     "uk": "Введіть ім'я користувача та пароль."
+    },
+    {
+     "en": "This ___ is already taken.",
+     "answer": "username",
+     "uk": "Це ім'я користувача вже зайняте."
+    },
+    {
+     "en": "What's your ___ on Instagram?",
+     "answer": "username",
+     "uk": "Який у тебе нікнейм в Instagram?"
+    }
+   ]
+  },
+  {
+   "english": "log in",
+   "sentences": [
+    {
+     "en": "I can't ___ to my account.",
+     "answer": "log in",
+     "uk": "Я не можу увійти у свій акаунт."
+    },
+    {
+     "en": "You need to ___ to see this page.",
+     "answer": "log in",
+     "uk": "Щоб побачити цю сторінку, потрібно увійти."
+    },
+    {
+     "en": "She ___ and checked her emails.",
+     "answer": "logged in",
+     "uk": "Вона увійшла в систему й перевірила пошту."
+    }
+   ]
+  },
+  {
+   "english": "log out",
+   "sentences": [
+    {
+     "en": "Don't forget to ___ on a public computer.",
+     "answer": "log out",
+     "uk": "Не забудь вийти з акаунта на загальному комп'ютері."
+    },
+    {
+     "en": "I ___ and closed the laptop.",
+     "answer": "logged out",
+     "uk": "Я вийшов із системи й закрив ноутбук."
+    },
+    {
+     "en": "The app ___ me automatically.",
+     "answer": "logged out",
+     "uk": "Застосунок автоматично вийшов з мого акаунта."
+    }
+   ]
+  },
+  {
+   "english": "sign in",
+   "sentences": [
+    {
+     "en": "Please ___ with your email.",
+     "answer": "sign in",
+     "uk": "Будь ласка, увійдіть за допомогою електронної пошти."
+    },
+    {
+     "en": "I ___ with my Google account.",
+     "answer": "signed in",
+     "uk": "Я увійшов через свій акаунт Google."
+    },
+    {
+     "en": "You have to ___ to leave a comment.",
+     "answer": "sign in",
+     "uk": "Щоб залишити коментар, треба увійти."
+    }
+   ]
+  },
+  {
+   "english": "download",
+   "sentences": [
+    {
+     "en": "I ___ the app yesterday.",
+     "answer": "downloaded",
+     "uk": "Я вчора завантажив цей застосунок."
+    },
+    {
+     "en": "The file is too big to ___.",
+     "answer": "download",
+     "uk": "Файл завеликий, щоб його завантажити."
+    },
+    {
+     "en": "You can ___ the book for free.",
+     "answer": "download",
+     "uk": "Книжку можна завантажити безкоштовно."
+    }
+   ]
+  },
+  {
+   "english": "upload",
+   "sentences": [
+    {
+     "en": "She ___ the photos to her blog.",
+     "answer": "uploaded",
+     "uk": "Вона завантажила фотографії в блог."
+    },
+    {
+     "en": "It takes ages to ___ a video.",
+     "answer": "upload",
+     "uk": "Відео завантажується в мережу цілу вічність."
+    },
+    {
+     "en": "Please ___ your CV here.",
+     "answer": "upload",
+     "uk": "Будь ласка, завантажте сюди своє резюме."
+    }
+   ]
+  },
+  {
+   "english": "device",
+   "sentences": [
+    {
+     "en": "Turn off all electronic ___.",
+     "answer": "devices",
+     "uk": "Вимкніть усі електронні пристрої."
+    },
+    {
+     "en": "You can use the app on any ___.",
+     "answer": "device",
+     "uk": "Застосунком можна користуватися на будь-якому пристрої."
+    },
+    {
+     "en": "This small ___ measures your heart rate.",
+     "answer": "device",
+     "uk": "Цей маленький пристрій вимірює пульс."
+    }
+   ]
+  },
+  {
+   "english": "battery",
+   "sentences": [
+    {
+     "en": "My phone ___ is almost dead.",
+     "answer": "battery",
+     "uk": "Батарея мого телефона майже сіла."
+    },
+    {
+     "en": "The ___ lasts all day.",
+     "answer": "battery",
+     "uk": "Батареї вистачає на весь день."
+    },
+    {
+     "en": "I need to change the ___ in the remote.",
+     "answer": "battery",
+     "uk": "Мені треба поміняти батарейку в пульті."
+    }
+   ]
+  },
+  {
+   "english": "charger",
+   "sentences": [
+    {
+     "en": "Can I borrow your phone ___?",
+     "answer": "charger",
+     "uk": "Можна позичити твою зарядку для телефона?"
+    },
+    {
+     "en": "I left my ___ at home.",
+     "answer": "charger",
+     "uk": "Я залишив зарядку вдома."
+    },
+    {
+     "en": "This ___ doesn't fit my laptop.",
+     "answer": "charger",
+     "uk": "Цей зарядний пристрій не підходить до мого ноутбука."
+    }
+   ]
+  },
+  {
+   "english": "run out of battery",
+   "sentences": [
+    {
+     "en": "My phone ___ in the middle of the call.",
+     "answer": "ran out of battery",
+     "uk": "Мій телефон розрядився посеред розмови."
+    },
+    {
+     "en": "Take a power bank so you don't ___.",
+     "answer": "run out of battery",
+     "uk": "Візьми павербанк, щоб телефон не розрядився."
+    },
+    {
+     "en": "My laptop always ___ at the worst moment.",
+     "answer": "runs out of battery",
+     "uk": "Мій ноутбук завжди розряджається в найгірший момент."
+    }
+   ]
+  },
+  {
+   "english": "settings",
+   "sentences": [
+    {
+     "en": "Go to ___ and turn on Bluetooth.",
+     "answer": "settings",
+     "uk": "Зайди в налаштування й увімкни Bluetooth."
+    },
+    {
+     "en": "You can change the language in the ___.",
+     "answer": "settings",
+     "uk": "Мову можна змінити в налаштуваннях."
+    },
+    {
+     "en": "I reset the phone to factory ___.",
+     "answer": "settings",
+     "uk": "Я скинув телефон до заводських налаштувань."
+    }
+   ]
+  },
+  {
+   "english": "notification",
+   "sentences": [
+    {
+     "en": "I turned off all ___ on my phone.",
+     "answer": "notifications",
+     "uk": "Я вимкнув усі сповіщення на телефоні."
+    },
+    {
+     "en": "I got a ___ about a new message.",
+     "answer": "notification",
+     "uk": "Я отримав сповіщення про нове повідомлення."
+    },
+    {
+     "en": "Too many ___ are distracting.",
+     "answer": "notifications",
+     "uk": "Забагато сповіщень відволікає."
+    }
+   ]
+  },
+  {
+   "english": "attachment",
+   "sentences": [
+    {
+     "en": "Please see the ___ for details.",
+     "answer": "attachment",
+     "uk": "Подробиці дивіться у вкладенні."
+    },
+    {
+     "en": "I forgot to add the ___ to the email.",
+     "answer": "attachment",
+     "uk": "Я забув додати вкладення до листа."
+    },
+    {
+     "en": "Don't open ___ from strangers.",
+     "answer": "attachments",
+     "uk": "Не відкривай вкладення від незнайомців."
+    }
+   ]
+  },
+  {
+   "english": "browser",
+   "sentences": [
+    {
+     "en": "Which ___ do you use?",
+     "answer": "browser",
+     "uk": "Яким браузером ти користуєшся?"
+    },
+    {
+     "en": "Clear your ___ history.",
+     "answer": "browser",
+     "uk": "Очисти історію браузера."
+    },
+    {
+     "en": "The site doesn't work in my ___.",
+     "answer": "browser",
+     "uk": "Сайт не працює в моєму браузері."
+    }
+   ]
+  },
+  {
+   "english": "website",
+   "sentences": [
+    {
+     "en": "You can book tickets on our ___.",
+     "answer": "website",
+     "uk": "Квитки можна забронювати на нашому сайті."
+    },
+    {
+     "en": "The ___ is down right now.",
+     "answer": "website",
+     "uk": "Сайт зараз не працює."
+    },
+    {
+     "en": "She designs ___ for small businesses.",
+     "answer": "websites",
+     "uk": "Вона створює сайти для малого бізнесу."
+    }
+   ]
+  },
+  {
+   "english": "search engine",
+   "sentences": [
+    {
+     "en": "Google is the most popular ___.",
+     "answer": "search engine",
+     "uk": "Google — найпопулярніша пошукова система."
+    },
+    {
+     "en": "Type the question into a ___.",
+     "answer": "search engine",
+     "uk": "Введи питання в пошукову систему."
+    },
+    {
+     "en": "Our website is easy to find on ___.",
+     "answer": "search engines",
+     "uk": "Наш сайт легко знайти в пошукових системах."
+    }
+   ]
+  },
+  {
+   "english": "storage",
+   "sentences": [
+    {
+     "en": "My phone has 128 GB of ___.",
+     "answer": "storage",
+     "uk": "Мій телефон має 128 ГБ пам'яті."
+    },
+    {
+     "en": "We keep old furniture in ___.",
+     "answer": "storage",
+     "uk": "Ми зберігаємо старі меблі на складі."
+    },
+    {
+     "en": "You're running out of ___ space.",
+     "answer": "storage",
+     "uk": "У вас закінчується місце для зберігання."
+    }
+   ]
+  },
+  {
+   "english": "backup",
+   "sentences": [
+    {
+     "en": "Always make a ___ of your files.",
+     "answer": "backup",
+     "uk": "Завжди роби резервну копію своїх файлів."
+    },
+    {
+     "en": "Luckily, I had a ___ of my photos.",
+     "answer": "backup",
+     "uk": "На щастя, у мене була резервна копія фотографій."
+    },
+    {
+     "en": "The phone makes an automatic ___ every night.",
+     "answer": "backup",
+     "uk": "Телефон щоночі автоматично створює резервну копію."
+    }
+   ]
+  },
+  {
+   "english": "screenshot",
+   "sentences": [
+    {
+     "en": "I took a ___ of the conversation.",
+     "answer": "screenshot",
+     "uk": "Я зробив знімок екрана розмови."
+    },
+    {
+     "en": "Send me a ___ of the error.",
+     "answer": "screenshot",
+     "uk": "Надішли мені скриншот помилки."
+    },
+    {
+     "en": "How do you take a ___ on this phone?",
+     "answer": "screenshot",
+     "uk": "Як на цьому телефоні зробити знімок екрана?"
+    }
+   ]
+  },
+  {
+   "english": "glitch",
+   "sentences": [
+    {
+     "en": "There was a ___ in the system.",
+     "answer": "glitch",
+     "uk": "У системі стався збій."
+    },
+    {
+     "en": "A small ___ deleted my file.",
+     "answer": "glitch",
+     "uk": "Невеликий збій видалив мій файл."
+    },
+    {
+     "en": "The game has a lot of ___.",
+     "answer": "glitches",
+     "uk": "У грі багато глюків."
+    }
+   ]
+  },
+  {
+   "english": "Wi-Fi",
+   "sentences": [
+    {
+     "en": "What's the ___ password?",
+     "answer": "Wi-Fi",
+     "uk": "Який пароль від вайфаю?"
+    },
+    {
+     "en": "The ___ in this hotel is very slow.",
+     "answer": "Wi-Fi",
+     "uk": "Вайфай у цьому готелі дуже повільний."
+    },
+    {
+     "en": "Is there free ___ here?",
+     "answer": "Wi-Fi",
+     "uk": "Тут є безкоштовний вайфай?"
+    }
+   ]
+  },
+  {
+   "english": "offline",
+   "sentences": [
+    {
+     "en": "The website is ___ at the moment.",
+     "answer": "offline",
+     "uk": "Сайт зараз не працює."
+    },
+    {
+     "en": "You can use the map ___.",
+     "answer": "offline",
+     "uk": "Мапою можна користуватися без інтернету."
+    },
+    {
+     "en": "I went ___ for the whole weekend.",
+     "answer": "offline",
+     "uk": "Я був офлайн усі вихідні."
+    }
+   ]
+  },
+  {
+   "english": "online",
+   "sentences": [
+    {
+     "en": "I buy most things ___.",
+     "answer": "online",
+     "uk": "Більшість речей я купую онлайн."
+    },
+    {
+     "en": "Is she ___ right now?",
+     "answer": "online",
+     "uk": "Вона зараз у мережі?"
+    },
+    {
+     "en": "We had an ___ meeting.",
+     "answer": "online",
+     "uk": "У нас була онлайн-зустріч."
+    }
+   ]
+  },
+  {
+   "english": "reboot",
+   "sentences": [
+    {
+     "en": "Try to ___ your computer.",
+     "answer": "reboot",
+     "uk": "Спробуй перезавантажити комп'ютер."
+    },
+    {
+     "en": "The phone ___ by itself.",
+     "answer": "rebooted",
+     "uk": "Телефон сам перезавантажився."
+    },
+    {
+     "en": "After the update, the system will ___.",
+     "answer": "reboot",
+     "uk": "Після оновлення система перезавантажиться."
+    }
+   ]
+  },
+  {
+   "english": "uninstall",
+   "sentences": [
+    {
+     "en": "I ___ the game because it was too slow.",
+     "answer": "uninstalled",
+     "uk": "Я видалив гру, бо вона працювала надто повільно."
+    },
+    {
+     "en": "How do I ___ this app?",
+     "answer": "uninstall",
+     "uk": "Як видалити цей застосунок?"
+    },
+    {
+     "en": "___ programs you don't use.",
+     "answer": "Uninstall",
+     "uk": "Видали програми, якими не користуєшся."
+    }
+   ]
+  },
+  {
+   "english": "spam",
+   "sentences": [
+    {
+     "en": "Half of my emails are ___.",
+     "answer": "spam",
+     "uk": "Половина моїх листів — спам."
+    },
+    {
+     "en": "Check your ___ folder.",
+     "answer": "spam",
+     "uk": "Перевір папку «Спам»."
+    },
+    {
+     "en": "Please don't ___ the group chat.",
+     "answer": "spam",
+     "uk": "Будь ласка, не засмічуй груповий чат."
+    }
+   ]
+  },
+  {
+   "english": "scam",
+   "sentences": [
+    {
+     "en": "The email was a ___.",
+     "answer": "scam",
+     "uk": "Цей лист був шахрайством."
+    },
+    {
+     "en": "Don't fall for this ___.",
+     "answer": "scam",
+     "uk": "Не ведися на цю аферу."
+    },
+    {
+     "en": "He lost all his money in a ___.",
+     "answer": "scam",
+     "uk": "Він втратив усі гроші через шахраїв."
+    }
+   ]
+  },
+  {
+   "english": "hacker",
+   "sentences": [
+    {
+     "en": "A ___ stole the passwords.",
+     "answer": "hacker",
+     "uk": "Хакер викрав паролі."
+    },
+    {
+     "en": "The company was attacked by ___.",
+     "answer": "hackers",
+     "uk": "На компанію напали хакери."
+    },
+    {
+     "en": "Use a strong password to stop ___.",
+     "answer": "hackers",
+     "uk": "Використовуй надійний пароль, щоб захиститися від хакерів."
+    }
+   ]
+  },
+  {
+   "english": "malware",
+   "sentences": [
+    {
+     "en": "The file contained ___.",
+     "answer": "malware",
+     "uk": "Файл містив шкідливу програму."
+    },
+    {
+     "en": "Install software to protect against ___.",
+     "answer": "malware",
+     "uk": "Встанови програму для захисту від шкідливого ПЗ."
+    },
+    {
+     "en": "The ___ slowed down my computer.",
+     "answer": "malware",
+     "uk": "Шкідлива програма сповільнила мій комп'ютер."
+    }
+   ]
+  },
+  {
+   "english": "algorithm",
+   "sentences": [
+    {
+     "en": "The ___ shows you videos you might like.",
+     "answer": "algorithm",
+     "uk": "Алгоритм показує тобі відео, які можуть сподобатися."
+    },
+    {
+     "en": "Social media ___ control what we see.",
+     "answer": "algorithms",
+     "uk": "Алгоритми соцмереж контролюють, що ми бачимо."
+    },
+    {
+     "en": "He wrote a new ___ for the app.",
+     "answer": "algorithm",
+     "uk": "Він написав новий алгоритм для застосунку."
+    }
+   ]
+  },
+  {
+   "english": "user-friendly",
+   "sentences": [
+    {
+     "en": "The app is very ___.",
+     "answer": "user-friendly",
+     "uk": "Застосунок дуже зручний у користуванні."
+    },
+    {
+     "en": "We need a more ___ website.",
+     "answer": "user-friendly",
+     "uk": "Нам потрібен зручніший сайт."
+    },
+    {
+     "en": "This camera is simple and ___.",
+     "answer": "user-friendly",
+     "uk": "Цей фотоапарат простий і зручний."
+    }
+   ]
+  },
+  {
+   "english": "touchscreen",
+   "sentences": [
+    {
+     "en": "My laptop has a ___.",
+     "answer": "touchscreen",
+     "uk": "У мого ноутбука сенсорний екран."
+    },
+    {
+     "en": "The ___ doesn't work with gloves.",
+     "answer": "touchscreen",
+     "uk": "Сенсорний екран не працює в рукавичках."
+    },
+    {
+     "en": "Tap the ___ to start.",
+     "answer": "touchscreen",
+     "uk": "Торкніться сенсорного екрана, щоб почати."
+    }
+   ]
+  },
+  {
+   "english": "video call",
+   "sentences": [
+    {
+     "en": "Let's have a ___ tomorrow.",
+     "answer": "video call",
+     "uk": "Давай завтра поспілкуємося по відеозв'язку."
+    },
+    {
+     "en": "I talk to my parents on a ___ every Sunday.",
+     "answer": "video call",
+     "uk": "Щонеділі я розмовляю з батьками по відеодзвінку."
+    },
+    {
+     "en": "The ___ kept freezing.",
+     "answer": "video call",
+     "uk": "Відеодзвінок постійно зависав."
+    }
+   ]
+  },
+  {
+   "english": "voice message",
+   "sentences": [
+    {
+     "en": "She sent me a long ___.",
+     "answer": "voice message",
+     "uk": "Вона надіслала мені довге голосове повідомлення."
+    },
+    {
+     "en": "I prefer texts to ___.",
+     "answer": "voice messages",
+     "uk": "Я віддаю перевагу текстовим повідомленням, а не голосовим."
+    },
+    {
+     "en": "Leave me a ___ if I don't answer.",
+     "answer": "voice message",
+     "uk": "Залиш мені голосове, якщо я не відповім."
+    }
+   ]
+  },
+  {
+   "english": "text message",
+   "sentences": [
+    {
+     "en": "I got a ___ from the bank.",
+     "answer": "text message",
+     "uk": "Я отримав SMS від банку."
+    },
+    {
+     "en": "Send me a ___ when you arrive.",
+     "answer": "text message",
+     "uk": "Надішли мені повідомлення, коли приїдеш."
+    },
+    {
+     "en": "He replied to my ___ an hour later.",
+     "answer": "text message",
+     "uk": "Він відповів на моє повідомлення через годину."
+    }
+   ]
+  },
+  {
+   "english": "forward",
+   "sentences": [
+    {
+     "en": "I'll ___ you the email.",
+     "answer": "forward",
+     "uk": "Я перешлю тобі цей лист."
+    },
+    {
+     "en": "She ___ the message to everyone.",
+     "answer": "forwarded",
+     "uk": "Вона переслала повідомлення всім."
+    },
+    {
+     "en": "Please ___ this to your colleagues.",
+     "answer": "forward",
+     "uk": "Будь ласка, перешліть це своїм колегам."
+    }
+   ]
+  },
+  {
+   "english": "unsubscribe",
+   "sentences": [
+    {
+     "en": "I ___ from their newsletter.",
+     "answer": "unsubscribed",
+     "uk": "Я відписався від їхньої розсилки."
+    },
+    {
+     "en": "Click here to ___.",
+     "answer": "unsubscribe",
+     "uk": "Натисніть тут, щоб відписатися."
+    },
+    {
+     "en": "I want to ___ from these emails.",
+     "answer": "unsubscribe",
+     "uk": "Я хочу відписатися від цих листів."
+    }
+   ]
+  },
+  {
+   "english": "comment",
+   "sentences": [
+    {
+     "en": "She left a nice ___ under my photo.",
+     "answer": "comment",
+     "uk": "Вона залишила гарний коментар під моїм фото."
+    },
+    {
+     "en": "I'd rather not ___ on that.",
+     "answer": "comment",
+     "uk": "Я волів би це не коментувати."
+    },
+    {
+     "en": "Read the ___ before you buy.",
+     "answer": "comments",
+     "uk": "Перш ніж купувати, почитай коментарі."
+    }
+   ]
+  },
+  {
+   "english": "follower",
+   "sentences": [
+    {
+     "en": "She has a million ___ on Instagram.",
+     "answer": "followers",
+     "uk": "У неї мільйон підписників в Instagram."
+    },
+    {
+     "en": "I lost some ___ after that post.",
+     "answer": "followers",
+     "uk": "Після того допису я втратив кількох підписників."
+    },
+    {
+     "en": "He's a loyal ___ of the band.",
+     "answer": "follower",
+     "uk": "Він відданий шанувальник цього гурту."
+    }
+   ]
+  },
+  {
+   "english": "go viral",
+   "sentences": [
+    {
+     "en": "Her video ___ overnight.",
+     "answer": "went viral",
+     "uk": "Її відео стало вірусним за одну ніч."
+    },
+    {
+     "en": "Nobody knows which posts will ___.",
+     "answer": "go viral",
+     "uk": "Ніхто не знає, які дописи стануть вірусними."
+    },
+    {
+     "en": "The joke ___ and everyone was sharing it.",
+     "answer": "went viral",
+     "uk": "Жарт розлетівся мережею, і всі його поширювали."
+    }
+   ]
+  },
+  {
+   "english": "screen time",
+   "sentences": [
+    {
+     "en": "Kids need less ___.",
+     "answer": "screen time",
+     "uk": "Дітям треба менше часу перед екраном."
+    },
+    {
+     "en": "My ___ is six hours a day!",
+     "answer": "screen time",
+     "uk": "Я проводжу перед екраном шість годин на день!"
+    },
+    {
+     "en": "I'm trying to reduce my ___.",
+     "answer": "screen time",
+     "uk": "Я намагаюся скоротити час перед екраном."
+    }
+   ]
+  },
+  {
+   "english": "sort out",
+   "sentences": [
+    {
+     "en": "We need to ___ this problem before Monday.",
+     "answer": "sort out",
+     "uk": "Нам треба владнати цю проблему до понеділка."
+    },
+    {
+     "en": "I'm trying to ___ my old clothes.",
+     "answer": "sort out",
+     "uk": "Я намагаюся розібрати свій старий одяг."
+    },
+    {
+     "en": "Don't worry, everything is ___ now.",
+     "answer": "sorted out",
+     "uk": "Не хвилюйся, тепер усе владнано."
+    }
+   ]
+  },
+  {
+   "english": "carry on",
+   "sentences": [
+    {
+     "en": "___ with your work, I'll wait.",
+     "answer": "Carry on",
+     "uk": "Продовжуй свою роботу, я зачекаю."
+    },
+    {
+     "en": "We ___ walking despite the rain.",
+     "answer": "carried on",
+     "uk": "Ми йшли далі, незважаючи на дощ."
+    },
+    {
+     "en": "If you ___ like this, you'll get sick.",
+     "answer": "carry on",
+     "uk": "Якщо ти й далі так поводитимешся, то захворієш."
+    }
+   ]
+  },
+  {
+   "english": "hang up",
+   "sentences": [
+    {
+     "en": "Don't ___, I need to tell you something.",
+     "answer": "hang up",
+     "uk": "Не клади слухавку, мені треба дещо тобі сказати."
+    },
+    {
+     "en": "She got angry and ___ on me.",
+     "answer": "hung up",
+     "uk": "Вона розлютилася й кинула слухавку."
+    },
+    {
+     "en": "I said goodbye and ___.",
+     "answer": "hung up",
+     "uk": "Я попрощався й поклав слухавку."
+    }
+   ]
+  },
+  {
+   "english": "set up",
+   "sentences": [
+    {
+     "en": "We ___ a new company last year.",
+     "answer": "set up",
+     "uk": "Минулого року ми заснували нову компанію."
+    },
+    {
+     "en": "Can you help me ___ my new phone?",
+     "answer": "set up",
+     "uk": "Можеш допомогти мені налаштувати новий телефон?"
+    },
+    {
+     "en": "They ___ the tent near the lake.",
+     "answer": "set up",
+     "uk": "Вони поставили намет біля озера."
+    }
+   ]
+  },
+  {
+   "english": "fill out",
+   "sentences": [
+    {
+     "en": "Please ___ this form.",
+     "answer": "fill out",
+     "uk": "Будь ласка, заповніть цей бланк."
+    },
+    {
+     "en": "I ___ the application online.",
+     "answer": "filled out",
+     "uk": "Я заповнив заявку онлайн."
+    },
+    {
+     "en": "You need to ___ all the fields.",
+     "answer": "fill out",
+     "uk": "Потрібно заповнити всі поля."
+    }
+   ]
+  },
+  {
+   "english": "hand out",
+   "sentences": [
+    {
+     "en": "The teacher ___ the test papers.",
+     "answer": "handed out",
+     "uk": "Учитель роздав тести."
+    },
+    {
+     "en": "They were ___ free samples in the shop.",
+     "answer": "handing out",
+     "uk": "У магазині роздавали безкоштовні зразки."
+    },
+    {
+     "en": "Can you ___ these leaflets?",
+     "answer": "hand out",
+     "uk": "Можеш роздати ці листівки?"
+    }
+   ]
+  },
+  {
+   "english": "let down",
+   "sentences": [
+    {
+     "en": "I promised to help, and I won't ___.",
+     "answer": "let you down",
+     "uk": "Я пообіцяв допомогти й не підведу тебе."
+    },
+    {
+     "en": "I felt ___ when he didn't come.",
+     "answer": "let down",
+     "uk": "Я відчув розчарування, коли він не прийшов."
+    },
+    {
+     "en": "My old car has never ___.",
+     "answer": "let me down",
+     "uk": "Моя стара машина ніколи мене не підводила."
+    }
+   ]
+  },
+  {
+   "english": "move on",
+   "sentences": [
+    {
+     "en": "It's time to ___ and forget the past.",
+     "answer": "move on",
+     "uk": "Час рухатися далі й забути минуле."
+    },
+    {
+     "en": "Let's ___ to the next question.",
+     "answer": "move on",
+     "uk": "Перейдімо до наступного питання."
+    },
+    {
+     "en": "After the breakup, she ___ quickly.",
+     "answer": "moved on",
+     "uk": "Після розриву вона швидко пішла далі."
+    }
+   ]
+  },
+  {
+   "english": "back off",
+   "sentences": [
+    {
+     "en": "___! Leave me alone!",
+     "answer": "Back off",
+     "uk": "Відчепися! Дай мені спокій!"
+    },
+    {
+     "en": "The dog growled, so I ___.",
+     "answer": "backed off",
+     "uk": "Собака загарчав, тож я відступив."
+    },
+    {
+     "en": "The company ___ from the deal.",
+     "answer": "backed off",
+     "uk": "Компанія відступила від угоди."
+    }
+   ]
+  },
+  {
+   "english": "cut back on",
+   "sentences": [
+    {
+     "en": "I'm trying to ___ sugar.",
+     "answer": "cut back on",
+     "uk": "Я намагаюся їсти менше цукру."
+    },
+    {
+     "en": "We need to ___ spending.",
+     "answer": "cut back on",
+     "uk": "Нам треба скоротити витрати."
+    },
+    {
+     "en": "He ___ coffee and feels better.",
+     "answer": "cut back on",
+     "uk": "Він став пити менше кави й почувається краще."
+    }
+   ]
+  },
+  {
+   "english": "give in",
+   "sentences": [
+    {
+     "en": "He kept asking until I ___.",
+     "answer": "gave in",
+     "uk": "Він просив, поки я не поступився."
+    },
+    {
+     "en": "Don't ___ — you can do it!",
+     "answer": "give in",
+     "uk": "Не здавайся — ти зможеш!"
+    },
+    {
+     "en": "The government refused to ___ to their demands.",
+     "answer": "give in",
+     "uk": "Уряд відмовився поступитися їхнім вимогам."
+    }
+   ]
+  },
+  {
+   "english": "hang on",
+   "sentences": [
+    {
+     "en": "___ a minute, I'll be right back.",
+     "answer": "Hang on",
+     "uk": "Зачекай хвилинку, я зараз повернуся."
+    },
+    {
+     "en": "___ tight, the road is bumpy.",
+     "answer": "Hang on",
+     "uk": "Тримайся міцніше, дорога вибоїста."
+    },
+    {
+     "en": "Can you ___ while I check?",
+     "answer": "hang on",
+     "uk": "Можете зачекати, поки я перевірю?"
+    }
+   ]
+  },
+  {
+   "english": "rely on",
+   "sentences": [
+    {
+     "en": "You can always ___ me.",
+     "answer": "rely on",
+     "uk": "Ти завжди можеш на мене покластися."
+    },
+    {
+     "en": "Many people ___ public transport.",
+     "answer": "rely on",
+     "uk": "Багато людей залежать від громадського транспорту."
+    },
+    {
+     "en": "Don't ___ the weather forecast too much.",
+     "answer": "rely on",
+     "uk": "Не покладайся надто на прогноз погоди."
+    }
+   ]
+  },
+  {
+   "english": "shut down",
+   "sentences": [
+    {
+     "en": "The factory ___ last year.",
+     "answer": "shut down",
+     "uk": "Фабрику закрили минулого року."
+    },
+    {
+     "en": "___ your computer before you leave.",
+     "answer": "Shut down",
+     "uk": "Вимкни комп'ютер, перш ніж піти."
+    },
+    {
+     "en": "The website was ___ by the police.",
+     "answer": "shut down",
+     "uk": "Сайт закрила поліція."
+    }
+   ]
+  },
+  {
+   "english": "stay in",
+   "sentences": [
+    {
+     "en": "Let's ___ tonight and watch a film.",
+     "answer": "stay in",
+     "uk": "Давай сьогодні залишимося вдома й подивимося фільм."
+    },
+    {
+     "en": "I ___ all weekend because of the rain.",
+     "answer": "stayed in",
+     "uk": "Через дощ я всі вихідні просидів удома."
+    },
+    {
+     "en": "Do you want to go out or ___?",
+     "answer": "stay in",
+     "uk": "Хочеш кудись піти чи залишитися вдома?"
+    }
+   ]
+  },
+  {
+   "english": "switch off",
+   "sentences": [
+    {
+     "en": "Please ___ the lights when you leave.",
+     "answer": "switch off",
+     "uk": "Будь ласка, вимикай світло, коли йдеш."
+    },
+    {
+     "en": "I ___ my phone during the film.",
+     "answer": "switched off",
+     "uk": "Я вимкнув телефон під час фільму."
+    },
+    {
+     "en": "On holiday I completely ___.",
+     "answer": "switch off",
+     "uk": "У відпустці я повністю відключаюся."
+    }
+   ]
+  },
+  {
+   "english": "switch on",
+   "sentences": [
+    {
+     "en": "Can you ___ the TV?",
+     "answer": "switch on",
+     "uk": "Можеш увімкнути телевізор?"
+    },
+    {
+     "en": "She ___ the kettle.",
+     "answer": "switched on",
+     "uk": "Вона увімкнула чайник."
+    },
+    {
+     "en": "Don't ___ the heating yet.",
+     "answer": "switch on",
+     "uk": "Поки що не вмикай опалення."
+    }
+   ]
+  },
+  {
+   "english": "take out",
+   "sentences": [
+    {
+     "en": "He ___ his wallet and paid.",
+     "answer": "took out",
+     "uk": "Він дістав гаманець і заплатив."
+    },
+    {
+     "en": "I ___ some money from the bank.",
+     "answer": "took out",
+     "uk": "Я зняв трохи грошей у банку."
+    },
+    {
+     "en": "He ___ her for dinner on her birthday.",
+     "answer": "took out",
+     "uk": "На її день народження він запросив її на вечерю."
+    }
+   ]
+  },
+  {
+   "english": "think through",
+   "sentences": [
+    {
+     "en": "You need to ___ your decision.",
+     "answer": "think through",
+     "uk": "Тобі треба ретельно обдумати своє рішення."
+    },
+    {
+     "en": "I haven't ___ the plan yet.",
+     "answer": "thought through",
+     "uk": "Я ще не обміркував план як слід."
+    },
+    {
+     "en": "Let me ___ it before I answer.",
+     "answer": "think it through",
+     "uk": "Дай мені все обдумати, перш ніж відповісти."
+    }
+   ]
+  },
+  {
+   "english": "turn around",
+   "sentences": [
+    {
+     "en": "___ and look at me.",
+     "answer": "Turn around",
+     "uk": "Обернися й подивися на мене."
+    },
+    {
+     "en": "We had to ___ and go back home.",
+     "answer": "turn around",
+     "uk": "Нам довелося розвернутися й повернутися додому."
+    },
+    {
+     "en": "She ___ when I called her name.",
+     "answer": "turned around",
+     "uk": "Вона обернулася, коли я її покликав."
+    }
+   ]
+  },
+  {
+   "english": "use up",
+   "sentences": [
+    {
+     "en": "We've ___ all the milk.",
+     "answer": "used up",
+     "uk": "Ми використали все молоко."
+    },
+    {
+     "en": "Don't ___ all the hot water!",
+     "answer": "use up",
+     "uk": "Не витрать усю гарячу воду!"
+    },
+    {
+     "en": "I ___ my holiday days by June.",
+     "answer": "used up",
+     "uk": "До червня я використав усі дні відпустки."
+    }
+   ]
+  },
+  {
+   "english": "write down",
+   "sentences": [
+    {
+     "en": "Let me ___ your phone number.",
+     "answer": "write down",
+     "uk": "Дай мені записати твій номер телефона."
+    },
+    {
+     "en": "I ___ everything the teacher said.",
+     "answer": "wrote down",
+     "uk": "Я записав усе, що сказав учитель."
+    },
+    {
+     "en": "___ the address so you don't forget it.",
+     "answer": "Write down",
+     "uk": "Запиши адресу, щоб не забути."
+    }
+   ]
+  },
+  {
+   "english": "warm up",
+   "sentences": [
+    {
+     "en": "Always ___ before running.",
+     "answer": "warm up",
+     "uk": "Завжди розминайся перед бігом."
+    },
+    {
+     "en": "I'll ___ the soup for dinner.",
+     "answer": "warm up",
+     "uk": "Я розігрію суп на вечерю."
+    },
+    {
+     "en": "It's starting to ___ outside.",
+     "answer": "warm up",
+     "uk": "Надворі починає теплішати."
+    }
+   ]
+  },
+  {
+   "english": "wind down",
+   "sentences": [
+    {
+     "en": "I read a book to ___ before bed.",
+     "answer": "wind down",
+     "uk": "Я читаю книжку, щоб розслабитися перед сном."
+    },
+    {
+     "en": "On Friday evening I like to ___.",
+     "answer": "wind down",
+     "uk": "У п'ятницю ввечері я люблю відпочити."
+    },
+    {
+     "en": "The party started to ___ after midnight.",
+     "answer": "wind down",
+     "uk": "Після півночі вечірка почала затихати."
+    }
+   ]
+  },
+  {
+   "english": "work on",
+   "sentences": [
+    {
+     "en": "I'm ___ a new project.",
+     "answer": "working on",
+     "uk": "Я працюю над новим проєктом."
+    },
+    {
+     "en": "You need to ___ your pronunciation.",
+     "answer": "work on",
+     "uk": "Тобі треба попрацювати над вимовою."
+    },
+    {
+     "en": "We're ___ the problem.",
+     "answer": "working on",
+     "uk": "Ми працюємо над цією проблемою."
+    }
+   ]
+  },
+  {
+   "english": "kick off",
+   "sentences": [
+    {
+     "en": "The match ___ at eight.",
+     "answer": "kicks off",
+     "uk": "Матч починається о восьмій."
+    },
+    {
+     "en": "Let's ___ the meeting with some news.",
+     "answer": "kick off",
+     "uk": "Почнімо зустріч із новин."
+    },
+    {
+     "en": "The festival ___ with a concert.",
+     "answer": "kicked off",
+     "uk": "Фестиваль розпочався концертом."
+    }
+   ]
+  },
+  {
+   "english": "settle down",
+   "sentences": [
+    {
+     "en": "He wants to ___ and have kids.",
+     "answer": "settle down",
+     "uk": "Він хоче осісти й мати дітей."
+    },
+    {
+     "en": "___, children, the lesson has started.",
+     "answer": "Settle down",
+     "uk": "Заспокойтеся, діти, урок почався."
+    },
+    {
+     "en": "It took me a month to ___ in the new city.",
+     "answer": "settle down",
+     "uk": "Мені знадобився місяць, щоб облаштуватися в новому місті."
+    }
+   ]
+  },
+  {
+   "english": "sleep over",
+   "sentences": [
+    {
+     "en": "Can my friend ___ tonight?",
+     "answer": "sleep over",
+     "uk": "Можна мій друг сьогодні заночує в нас?"
+    },
+    {
+     "en": "I ___ at my cousin's house.",
+     "answer": "slept over",
+     "uk": "Я заночував у двоюрідного брата."
+    },
+    {
+     "en": "The kids love to ___ at their grandma's.",
+     "answer": "sleep over",
+     "uk": "Діти обожнюють ночувати в бабусі."
+    }
+   ]
+  },
+  {
+   "english": "top up",
+   "sentences": [
+    {
+     "en": "I need to ___ my phone.",
+     "answer": "top up",
+     "uk": "Мені треба поповнити рахунок телефона."
+    },
+    {
+     "en": "Can I ___ your glass?",
+     "answer": "top up",
+     "uk": "Тобі долити?"
+    },
+    {
+     "en": "I ___ my travel card at the station.",
+     "answer": "topped up",
+     "uk": "Я поповнив проїзну картку на вокзалі."
+    }
+   ]
+  },
+  {
+   "english": "back out",
+   "sentences": [
+    {
+     "en": "He agreed to help but ___ at the last minute.",
+     "answer": "backed out",
+     "uk": "Він погодився допомогти, але в останню мить відмовився."
+    },
+    {
+     "en": "You can't ___ now, we've already paid.",
+     "answer": "back out",
+     "uk": "Ти не можеш зараз відмовитися, ми вже заплатили."
+    },
+    {
+     "en": "The buyer ___ of the deal.",
+     "answer": "backed out",
+     "uk": "Покупець вийшов з угоди."
+    }
+   ]
+  },
+  {
+   "english": "boil down to",
+   "sentences": [
+    {
+     "en": "It all ___ money in the end.",
+     "answer": "boils down to",
+     "uk": "Зрештою все зводиться до грошей."
+    },
+    {
+     "en": "The problem ___ a lack of time.",
+     "answer": "boils down to",
+     "uk": "Проблема зводиться до нестачі часу."
+    },
+    {
+     "en": "What it ___ is trust.",
+     "answer": "boils down to",
+     "uk": "Усе зводиться до довіри."
+    }
+   ]
+  },
+  {
+   "english": "brush up on",
+   "sentences": [
+    {
+     "en": "I need to ___ my French before the trip.",
+     "answer": "brush up on",
+     "uk": "Мені треба освіжити французьку перед поїздкою."
+    },
+    {
+     "en": "She's ___ her maths for the exam.",
+     "answer": "brushing up on",
+     "uk": "Вона освіжає знання з математики перед іспитом."
+    },
+    {
+     "en": "It's a good idea to ___ the basics.",
+     "answer": "brush up on",
+     "uk": "Добра ідея — повторити основи."
+    }
+   ]
+  },
+  {
+   "english": "burst into",
+   "sentences": [
+    {
+     "en": "She ___ tears when she heard the news.",
+     "answer": "burst into",
+     "uk": "Почувши новину, вона розплакалася."
+    },
+    {
+     "en": "The audience ___ laughter.",
+     "answer": "burst into",
+     "uk": "Глядачі вибухнули сміхом."
+    },
+    {
+     "en": "The car ___ flames after the crash.",
+     "answer": "burst into",
+     "uk": "Після аварії машина спалахнула."
+    }
+   ]
+  },
+  {
+   "english": "chip in",
+   "sentences": [
+    {
+     "en": "We all ___ to buy her a present.",
+     "answer": "chipped in",
+     "uk": "Ми всі скинулися, щоб купити їй подарунок."
+    },
+    {
+     "en": "Can everyone ___ five dollars?",
+     "answer": "chip in",
+     "uk": "Чи може кожен скинутися по п'ять доларів?"
+    },
+    {
+     "en": "Feel free to ___ with ideas.",
+     "answer": "chip in",
+     "uk": "Не соромтеся долучатися з ідеями."
+    }
+   ]
+  },
+  {
+   "english": "come down with",
+   "sentences": [
+    {
+     "en": "I think I'm ___ a cold.",
+     "answer": "coming down with",
+     "uk": "Здається, я застуджуюся."
+    },
+    {
+     "en": "She ___ the flu last week.",
+     "answer": "came down with",
+     "uk": "Минулого тижня вона захворіла на грип."
+    },
+    {
+     "en": "Half the class ___ chickenpox.",
+     "answer": "came down with",
+     "uk": "Половина класу захворіла на вітрянку."
+    }
+   ]
+  },
+  {
+   "english": "cross off",
+   "sentences": [
+    {
+     "en": "___ the items you've already bought.",
+     "answer": "Cross off",
+     "uk": "Викресли речі, які ти вже купив."
+    },
+    {
+     "en": "I ___ his name from the list.",
+     "answer": "crossed off",
+     "uk": "Я викреслив його ім'я зі списку."
+    },
+    {
+     "en": "It feels good to ___ tasks from my list.",
+     "answer": "cross off",
+     "uk": "Приємно викреслювати завдання зі списку."
+    }
+   ]
+  },
+  {
+   "english": "cut out",
+   "sentences": [
+    {
+     "en": "She ___ a picture from the magazine.",
+     "answer": "cut out",
+     "uk": "Вона вирізала картинку з журналу."
+    },
+    {
+     "en": "I've ___ sugar completely.",
+     "answer": "cut out",
+     "uk": "Я повністю відмовився від цукру."
+    },
+    {
+     "en": "___ the noise, I'm trying to work!",
+     "answer": "Cut out",
+     "uk": "Припиніть шуміти, я намагаюся працювати!"
+    }
+   ]
+  },
+  {
+   "english": "drift off",
+   "sentences": [
+    {
+     "en": "I ___ during the film.",
+     "answer": "drifted off",
+     "uk": "Я задрімав під час фільму."
+    },
+    {
+     "en": "The baby finally ___ to sleep.",
+     "answer": "drifted off",
+     "uk": "Малюк нарешті заснув."
+    },
+    {
+     "en": "I was just ___ when the phone rang.",
+     "answer": "drifting off",
+     "uk": "Я саме засинав, коли задзвонив телефон."
+    }
+   ]
+  },
+  {
+   "english": "drop in",
+   "sentences": [
+    {
+     "en": "___ any time you're in the area.",
+     "answer": "Drop in",
+     "uk": "Заходь будь-коли, як будеш поблизу."
+    },
+    {
+     "en": "My aunt ___ for a coffee yesterday.",
+     "answer": "dropped in",
+     "uk": "Учора тітка заскочила на каву."
+    },
+    {
+     "en": "I'll ___ on my way home.",
+     "answer": "drop in",
+     "uk": "Я заскочу дорогою додому."
+    }
+   ]
+  },
+  {
+   "english": "get across",
+   "sentences": [
+    {
+     "en": "He found it hard to ___ his ideas.",
+     "answer": "get across",
+     "uk": "Йому було важко донести свої ідеї."
+    },
+    {
+     "en": "The ad ___ a clear message.",
+     "answer": "gets across",
+     "uk": "Реклама чітко доносить свою думку."
+    },
+    {
+     "en": "I tried to ___ how important it was.",
+     "answer": "get across",
+     "uk": "Я намагався донести, наскільки це важливо."
+    }
+   ]
+  },
+  {
+   "english": "get around to",
+   "sentences": [
+    {
+     "en": "I'll ___ fixing the door this weekend.",
+     "answer": "get around to",
+     "uk": "Цими вихідними я дійду до ремонту дверей."
+    },
+    {
+     "en": "I never ___ reading that book.",
+     "answer": "got around to",
+     "uk": "Я так і не дійшов до тієї книжки."
+    },
+    {
+     "en": "When will you ___ calling your mum?",
+     "answer": "get around to",
+     "uk": "Коли ти вже подзвониш мамі?"
+    }
+   ]
+  }
+ ]
+}

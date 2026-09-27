@@ -1,0 +1,139 @@
+"""Sentences for the "fill the blank" study mode (SPEC.md 6.2 #4).
+
+Every word gets 3 prepared sentences, written in advance into JSON files in
+content/vocab_sentences/ (see the README there for the format) and loaded
+into the `word_sentences` table at startup by `sync_content`. Within one run
+of the mode, the word's N-th attempt shows its N-th sentence, so a wrong
+answer is always retried with a different sentence. Once the stored
+sentences run out (a word answered wrong with all 3 prepared ones, or a word
+nobody has prepared sentences for yet), `sentence_for_attempt` asks the AI
+provider for a new one and stores it too, so it is paid for only once.
+"""
+
+import json
+import logging
+from dataclasses import dataclass
+from pathlib import Path
+
+from core.common.ai.provider import AIGenerationError, FillBlankSentence, LLMProvider
+from core.common.text_match import fuzzy_match
+from core.vocab.models import SENTENCE_AI, SENTENCE_FAKE, SENTENCE_PREPARED, Word, WordSentence
+from core.vocab.repository import VocabRepository
+
+logger = logging.getLogger(__name__)
+
+CONTENT_DIR = Path(__file__).resolve().parents[2] / "content" / "vocab_sentences"
+BLANK = "___"
+PREPARED_PER_WORD = 3
+
+
+class ContentError(ValueError):
+    """A sentences file is malformed (message names the file and the word)."""
+
+
+@dataclass
+class PreparedSentence:
+    sentence: str
+    answer: str
+    translation: str
+
+
+def _parse_item(item, where: str) -> tuple[str, list[PreparedSentence]]:
+    if not isinstance(item, dict) or not isinstance(item.get("english"), str) or not item["english"].strip():
+        raise ContentError(f'{where}: every item needs a non-empty "english"')
+    english = item["english"].strip()
+    where = f"{where} [{english}]"
+    raw = item.get("sentences")
+    if not isinstance(raw, list) or len(raw) != PREPARED_PER_WORD:
+        raise ContentError(f'{where}: "sentences" must be a list of exactly {PREPARED_PER_WORD}')
+    parsed = []
+    for s in raw:
+        if not isinstance(s, dict) or not all(isinstance(s.get(k), str) and s[k].strip() for k in ("en", "answer", "uk")):
+            raise ContentError(f'{where}: every sentence needs non-empty "en", "answer" and "uk"')
+        if s["en"].count(BLANK) != 1:
+            raise ContentError(f'{where}: "{s["en"]}" must contain exactly one {BLANK}')
+        parsed.append(PreparedSentence(sentence=s["en"].strip(), answer=s["answer"].strip(), translation=s["uk"].strip()))
+    return english, parsed
+
+
+def load_file(path: Path) -> dict[str, list[PreparedSentence]]:
+    """english (lowercased) -> its prepared sentences."""
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as e:
+        raise ContentError(f"{path.name}: invalid JSON ({e})") from e
+    if not isinstance(data, dict) or not isinstance(data.get("words"), list):
+        raise ContentError(f'{path.name}: top level must be an object with a "words" list')
+    result: dict[str, list[PreparedSentence]] = {}
+    for item in data["words"]:
+        english, parsed = _parse_item(item, path.name)
+        result[english.lower()] = parsed
+    return result
+
+
+def load_all(content_dir: Path = CONTENT_DIR) -> dict[str, list[PreparedSentence]]:
+    result: dict[str, list[PreparedSentence]] = {}
+    for path in sorted(content_dir.glob("*.json")):
+        result.update(load_file(path))
+    return result
+
+
+def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTENT_DIR) -> int:
+    """Stores prepared sentences for every word of `user_id` that has them in
+    the content files but none in the database yet. Returns how many words
+    got sentences. A broken file is logged and skipped, it never stops the
+    bot (tests/test_vocab_sentences.py validates every shipped file).
+    Also drops FakeProvider placeholders left by a run without an API key."""
+    repo.delete_sentences_by_source(SENTENCE_FAKE)
+    prepared: dict[str, list[PreparedSentence]] = {}
+    for path in sorted(content_dir.glob("*.json")):
+        try:
+            prepared.update(load_file(path))
+        except ContentError:
+            logger.exception("Skipping broken sentences file %s", path.name)
+    if not prepared:
+        return 0
+    words = repo.get_words_by_english(user_id)
+    already = repo.word_ids_with_sentences(SENTENCE_PREPARED)
+    added = 0
+    for english, items in prepared.items():
+        word = words.get(english)
+        if word is None or word.id in already:
+            continue
+        repo.add_prepared_sentences(word.id, [(s.sentence, s.answer, s.translation) for s in items])
+        added += 1
+    if added:
+        logger.info("Loaded prepared fill-blank sentences for %d words", added)
+    return added
+
+
+def sentence_for_attempt(repo: VocabRepository, provider: LLMProvider, word: Word, attempt: int) -> WordSentence | None:
+    """The sentence to show for the word's `attempt`-th try (0-based) in the
+    current run of the mode: the stored one with that position, or - once
+    they run out - a new AI-generated one (stored for next time). If the AI
+    fails, falls back to reusing a stored sentence; None only when the word
+    has no sentence at all and the AI failed too."""
+    stored = repo.get_sentences(word.id)
+    if attempt < len(stored):
+        return stored[attempt]
+    try:
+        generated = provider.generate_fill_blank_sentence(word.english, word.translation)
+    except AIGenerationError:
+        logger.warning("Could not generate a fill-blank sentence for %r", word.english)
+        return stored[attempt % len(stored)] if stored else None
+    source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
+    return repo.add_sentence(word.id, generated.sentence, generated.answer, generated.translation, source)
+
+
+def save_generated(repo: VocabRepository, provider: LLMProvider, word_id: int, generated: list[FillBlankSentence]) -> None:
+    """Stores AI sentences made up front for a newly added word (see
+    `generate_fill_blank_sentences`), so the fill-blank mode finds them ready."""
+    source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
+    for s in generated:
+        repo.add_sentence(word_id, s.sentence, s.answer, s.translation, source)
+
+
+def check_answer(given: str, word: Word, sentence: WordSentence) -> bool:
+    """Accepts both the form in the blank ("went") and the word as stored
+    ("go"), with the same typo tolerance as the translate mode."""
+    return fuzzy_match(given, sentence.answer) or fuzzy_match(given, word.english)

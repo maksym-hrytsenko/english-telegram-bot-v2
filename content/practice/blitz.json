@@ -1,0 +1,5527 @@
+{
+ "mode": "blitz",
+ "tasks": [
+  {
+   "id": "z001",
+   "q": "🇺🇦 впевнений",
+   "options": [
+    "confident",
+    "careful",
+    "curious",
+    "convenient"
+   ],
+   "answer": "confident"
+  },
+  {
+   "id": "z002",
+   "q": "🇺🇦 зручний (про час, місце)",
+   "options": [
+    "convenient",
+    "comfortable",
+    "confident",
+    "complicated"
+   ],
+   "answer": "convenient"
+  },
+  {
+   "id": "z003",
+   "q": "🇺🇦 уникати",
+   "options": [
+    "avoid",
+    "allow",
+    "admit",
+    "afford"
+   ],
+   "answer": "avoid"
+  },
+  {
+   "id": "z004",
+   "q": "🇺🇦 дозволити собі (фінансово)",
+   "options": [
+    "afford",
+    "allow",
+    "admit",
+    "achieve"
+   ],
+   "answer": "afford"
+  },
+  {
+   "id": "z005",
+   "q": "🇺🇦 досягати",
+   "options": [
+    "achieve",
+    "arrive",
+    "accept",
+    "attach"
+   ],
+   "answer": "achieve"
+  },
+  {
+   "id": "z006",
+   "q": "🇺🇦 поводитися",
+   "options": [
+    "behave",
+    "believe",
+    "belong",
+    "borrow"
+   ],
+   "answer": "behave"
+  },
+  {
+   "id": "z007",
+   "q": "🇺🇦 порівнювати",
+   "options": [
+    "compare",
+    "complain",
+    "compete",
+    "complete"
+   ],
+   "answer": "compare"
+  },
+  {
+   "id": "z008",
+   "q": "🇺🇦 скаржитися",
+   "options": [
+    "complain",
+    "compare",
+    "confess",
+    "consider"
+   ],
+   "answer": "complain"
+  },
+  {
+   "id": "z009",
+   "q": "🇺🇦 розглядати, обмірковувати",
+   "options": [
+    "consider",
+    "consist",
+    "contain",
+    "continue"
+   ],
+   "answer": "consider"
+  },
+  {
+   "id": "z010",
+   "q": "🇺🇦 обіцяти",
+   "options": [
+    "promise",
+    "provide",
+    "prevent",
+    "predict"
+   ],
+   "answer": "promise"
+  },
+  {
+   "id": "z011",
+   "q": "🇺🇦 запобігати",
+   "options": [
+    "prevent",
+    "pretend",
+    "protect",
+    "provide"
+   ],
+   "answer": "prevent"
+  },
+  {
+   "id": "z012",
+   "q": "🇺🇦 вдавати, прикидатися",
+   "options": [
+    "pretend",
+    "prevent",
+    "prepare",
+    "persuade"
+   ],
+   "answer": "pretend"
+  },
+  {
+   "id": "z013",
+   "q": "🇺🇦 переконувати",
+   "options": [
+    "persuade",
+    "pursue",
+    "suppose",
+    "suggest"
+   ],
+   "answer": "persuade"
+  },
+  {
+   "id": "z014",
+   "q": "🇺🇦 пропонувати (ідею)",
+   "options": [
+    "suggest",
+    "suppose",
+    "support",
+    "succeed"
+   ],
+   "answer": "suggest"
+  },
+  {
+   "id": "z015",
+   "q": "🇺🇦 вдаватися, мати успіх",
+   "options": [
+    "succeed",
+    "suggest",
+    "suffer",
+    "survive"
+   ],
+   "answer": "succeed"
+  },
+  {
+   "id": "z016",
+   "q": "🇺🇦 виживати",
+   "options": [
+    "survive",
+    "serve",
+    "suffer",
+    "surround"
+   ],
+   "answer": "survive"
+  },
+  {
+   "id": "z017",
+   "q": "🇺🇦 сором'язливий",
+   "options": [
+    "shy",
+    "shiny",
+    "sly",
+    "shady"
+   ],
+   "answer": "shy"
+  },
+  {
+   "id": "z018",
+   "q": "🇺🇦 щедрий",
+   "options": [
+    "generous",
+    "gentle",
+    "genuine",
+    "general"
+   ],
+   "answer": "generous"
+  },
+  {
+   "id": "z019",
+   "q": "🇺🇦 ледачий",
+   "options": [
+    "lazy",
+    "lonely",
+    "loose",
+    "lucky"
+   ],
+   "answer": "lazy"
+  },
+  {
+   "id": "z020",
+   "q": "🇺🇦 самотній",
+   "options": [
+    "lonely",
+    "lovely",
+    "lively",
+    "likely"
+   ],
+   "answer": "lonely"
+  },
+  {
+   "id": "z021",
+   "q": "interested ___ art",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z022",
+   "q": "proud ___ your work",
+   "options": [
+    "of",
+    "on",
+    "for",
+    "with"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z023",
+   "q": "married ___ a doctor",
+   "options": [
+    "to",
+    "with",
+    "on",
+    "by"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z024",
+   "q": "depend ___ the weather",
+   "options": [
+    "on",
+    "of",
+    "from",
+    "at"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z025",
+   "q": "good ___ maths",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z026",
+   "q": "afraid ___ dogs",
+   "options": [
+    "of",
+    "from",
+    "before",
+    "at"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z027",
+   "q": "wait ___ the bus",
+   "options": [
+    "for",
+    "on",
+    "to",
+    "at"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z028",
+   "q": "listen ___ music",
+   "options": [
+    "to",
+    "at",
+    "for",
+    "on"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z029",
+   "q": "arrive ___ Paris",
+   "options": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z030",
+   "q": "___ Monday morning",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z031",
+   "q": "___ the weekend (UK)",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "by"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z032",
+   "q": "___ 2015",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z033",
+   "q": "responsible ___ the project",
+   "options": [
+    "for",
+    "of",
+    "on",
+    "about"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z034",
+   "q": "similar ___ mine",
+   "options": [
+    "to",
+    "with",
+    "as",
+    "of"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z035",
+   "q": "different ___ others",
+   "options": [
+    "from",
+    "of",
+    "than",
+    "with"
+   ],
+   "answer": "from"
+  },
+  {
+   "id": "z036",
+   "q": "bring → past",
+   "options": [
+    "brought",
+    "bringed",
+    "brang",
+    "brung"
+   ],
+   "answer": "brought"
+  },
+  {
+   "id": "z037",
+   "q": "catch → past",
+   "options": [
+    "caught",
+    "catched",
+    "cought",
+    "catch"
+   ],
+   "answer": "caught"
+  },
+  {
+   "id": "z038",
+   "q": "choose → past",
+   "options": [
+    "chose",
+    "chosed",
+    "choosed",
+    "chosen"
+   ],
+   "answer": "chose"
+  },
+  {
+   "id": "z039",
+   "q": "teach → past",
+   "options": [
+    "taught",
+    "teached",
+    "thought",
+    "tought"
+   ],
+   "answer": "taught"
+  },
+  {
+   "id": "z040",
+   "q": "think → past",
+   "options": [
+    "thought",
+    "thinked",
+    "taught",
+    "thank"
+   ],
+   "answer": "thought"
+  },
+  {
+   "id": "z041",
+   "q": "fall → past participle",
+   "options": [
+    "fallen",
+    "fell",
+    "felt",
+    "falled"
+   ],
+   "answer": "fallen"
+  },
+  {
+   "id": "z042",
+   "q": "write → past participle",
+   "options": [
+    "written",
+    "wrote",
+    "writed",
+    "writen"
+   ],
+   "answer": "written"
+  },
+  {
+   "id": "z043",
+   "q": "lend → past",
+   "options": [
+    "lent",
+    "lended",
+    "leant",
+    "land"
+   ],
+   "answer": "lent"
+  },
+  {
+   "id": "z044",
+   "q": "rise → past",
+   "options": [
+    "rose",
+    "rised",
+    "risen",
+    "raised"
+   ],
+   "answer": "rose"
+  },
+  {
+   "id": "z045",
+   "q": "steal → past participle",
+   "options": [
+    "stolen",
+    "stole",
+    "stealed",
+    "stealt"
+   ],
+   "answer": "stolen"
+  },
+  {
+   "id": "z046",
+   "q": "feel → past",
+   "options": [
+    "felt",
+    "fell",
+    "feeled",
+    "filled"
+   ],
+   "answer": "felt"
+  },
+  {
+   "id": "z047",
+   "q": "hold → past",
+   "options": [
+    "held",
+    "holded",
+    "hild",
+    "hold"
+   ],
+   "answer": "held"
+  },
+  {
+   "id": "z048",
+   "q": "opposite of «cheap»",
+   "options": [
+    "expensive",
+    "poor",
+    "rich",
+    "valuable"
+   ],
+   "answer": "expensive"
+  },
+  {
+   "id": "z049",
+   "q": "opposite of «generous»",
+   "options": [
+    "mean",
+    "kind",
+    "rude",
+    "shy"
+   ],
+   "answer": "mean"
+  },
+  {
+   "id": "z050",
+   "q": "opposite of «ancient»",
+   "options": [
+    "modern",
+    "old",
+    "antique",
+    "historic"
+   ],
+   "answer": "modern"
+  },
+  {
+   "id": "z051",
+   "q": "opposite of «accept»",
+   "options": [
+    "refuse",
+    "except",
+    "agree",
+    "allow"
+   ],
+   "answer": "refuse"
+  },
+  {
+   "id": "z052",
+   "q": "opposite of «increase»",
+   "options": [
+    "decrease",
+    "include",
+    "improve",
+    "invest"
+   ],
+   "answer": "decrease"
+  },
+  {
+   "id": "z053",
+   "q": "opposite of «polite»",
+   "options": [
+    "rude",
+    "brave",
+    "calm",
+    "honest"
+   ],
+   "answer": "rude"
+  },
+  {
+   "id": "z054",
+   "q": "opposite of «narrow»",
+   "options": [
+    "wide",
+    "long",
+    "thick",
+    "tall"
+   ],
+   "answer": "wide"
+  },
+  {
+   "id": "z055",
+   "q": "opposite of «borrow»",
+   "options": [
+    "lend",
+    "take",
+    "give back",
+    "owe"
+   ],
+   "answer": "lend"
+  },
+  {
+   "id": "z056",
+   "q": "synonym of «huge»",
+   "options": [
+    "enormous",
+    "tiny",
+    "heavy",
+    "tall"
+   ],
+   "answer": "enormous"
+  },
+  {
+   "id": "z057",
+   "q": "synonym of «quick»",
+   "options": [
+    "rapid",
+    "steady",
+    "slow",
+    "late"
+   ],
+   "answer": "rapid"
+  },
+  {
+   "id": "z058",
+   "q": "synonym of «start»",
+   "options": [
+    "begin",
+    "finish",
+    "stay",
+    "keep"
+   ],
+   "answer": "begin"
+  },
+  {
+   "id": "z059",
+   "q": "synonym of «difficult»",
+   "options": [
+    "hard",
+    "soft",
+    "easy",
+    "simple"
+   ],
+   "answer": "hard"
+  },
+  {
+   "id": "z060",
+   "q": "synonym of «angry»",
+   "options": [
+    "furious",
+    "anxious",
+    "curious",
+    "nervous"
+   ],
+   "answer": "furious"
+  },
+  {
+   "id": "z061",
+   "q": "synonym of «rich»",
+   "options": [
+    "wealthy",
+    "healthy",
+    "worthy",
+    "weary"
+   ],
+   "answer": "wealthy"
+  },
+  {
+   "id": "z062",
+   "q": "___ hour",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "—"
+   ],
+   "answer": "an"
+  },
+  {
+   "id": "z063",
+   "q": "___ European country",
+   "options": [
+    "a",
+    "an",
+    "some",
+    "any"
+   ],
+   "answer": "a"
+  },
+  {
+   "id": "z064",
+   "q": "___ Netherlands",
+   "options": [
+    "the",
+    "a",
+    "—",
+    "an"
+   ],
+   "answer": "the"
+  },
+  {
+   "id": "z065",
+   "q": "___ honest man",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "—"
+   ],
+   "answer": "an"
+  },
+  {
+   "id": "z066",
+   "q": "person → plural",
+   "options": [
+    "people",
+    "persons",
+    "peoples",
+    "personas"
+   ],
+   "answer": "people"
+  },
+  {
+   "id": "z067",
+   "q": "mouse → plural",
+   "options": [
+    "mice",
+    "mouses",
+    "mices",
+    "mouse"
+   ],
+   "answer": "mice"
+  },
+  {
+   "id": "z068",
+   "q": "child → plural",
+   "options": [
+    "children",
+    "childs",
+    "childrens",
+    "childes"
+   ],
+   "answer": "children"
+  },
+  {
+   "id": "z069",
+   "q": "tooth → plural",
+   "options": [
+    "teeth",
+    "tooths",
+    "teeths",
+    "toothes"
+   ],
+   "answer": "teeth"
+  },
+  {
+   "id": "z070",
+   "q": "good → comparative",
+   "options": [
+    "better",
+    "gooder",
+    "more good",
+    "best"
+   ],
+   "answer": "better"
+  },
+  {
+   "id": "z071",
+   "q": "bad → superlative",
+   "options": [
+    "the worst",
+    "the baddest",
+    "the worse",
+    "the most bad"
+   ],
+   "answer": "the worst"
+  },
+  {
+   "id": "z072",
+   "q": "far → comparative",
+   "options": [
+    "further",
+    "farer",
+    "more far",
+    "farest"
+   ],
+   "answer": "further"
+  },
+  {
+   "id": "z073",
+   "q": "She ___ TV every evening.",
+   "options": [
+    "watches",
+    "watch",
+    "is watch",
+    "watching"
+   ],
+   "answer": "watches"
+  },
+  {
+   "id": "z074",
+   "q": "I ___ here since May.",
+   "options": [
+    "have lived",
+    "live",
+    "am living",
+    "lived"
+   ],
+   "answer": "have lived"
+  },
+  {
+   "id": "z075",
+   "q": "If I ___ you, I'd go.",
+   "options": [
+    "were",
+    "am",
+    "be",
+    "would be"
+   ],
+   "answer": "were"
+  },
+  {
+   "id": "z076",
+   "q": "He ___ to be a teacher.",
+   "options": [
+    "used",
+    "use",
+    "was use",
+    "uses"
+   ],
+   "answer": "used"
+  },
+  {
+   "id": "z077",
+   "q": "I'm looking forward to ___ you.",
+   "options": [
+    "seeing",
+    "see",
+    "saw",
+    "be seeing"
+   ],
+   "answer": "seeing"
+  },
+  {
+   "id": "z078",
+   "q": "She made me ___.",
+   "options": [
+    "laugh",
+    "to laugh",
+    "laughing",
+    "laughed"
+   ],
+   "answer": "laugh"
+  },
+  {
+   "id": "z079",
+   "q": "It ___ by Picasso.",
+   "options": [
+    "was painted",
+    "painted",
+    "was paint",
+    "has paint"
+   ],
+   "answer": "was painted"
+  },
+  {
+   "id": "z080",
+   "q": "How ___ money do you have?",
+   "options": [
+    "much",
+    "many",
+    "lot",
+    "few"
+   ],
+   "answer": "much"
+  },
+  {
+   "id": "z081",
+   "q": "🇺🇦 надійний",
+   "options": [
+    "reliable",
+    "reliant",
+    "relevant",
+    "reluctant"
+   ],
+   "answer": "reliable"
+  },
+  {
+   "id": "z082",
+   "q": "🇺🇦 неохочий",
+   "options": [
+    "reluctant",
+    "relevant",
+    "reliable",
+    "redundant"
+   ],
+   "answer": "reluctant"
+  },
+  {
+   "id": "z083",
+   "q": "🇺🇦 доречний, актуальний",
+   "options": [
+    "relevant",
+    "reliable",
+    "relative",
+    "reluctant"
+   ],
+   "answer": "relevant"
+  },
+  {
+   "id": "z084",
+   "q": "🇺🇦 родич",
+   "options": [
+    "relative",
+    "relevant",
+    "relationship",
+    "related"
+   ],
+   "answer": "relative"
+  },
+  {
+   "id": "z085",
+   "q": "🇺🇦 вимагати",
+   "options": [
+    "require",
+    "acquire",
+    "inquire",
+    "retire"
+   ],
+   "answer": "require"
+  },
+  {
+   "id": "z086",
+   "q": "🇺🇦 набувати, здобувати",
+   "options": [
+    "acquire",
+    "require",
+    "inquire",
+    "admire"
+   ],
+   "answer": "acquire"
+  },
+  {
+   "id": "z087",
+   "q": "🇺🇦 захоплюватися",
+   "options": [
+    "admire",
+    "acquire",
+    "admit",
+    "advise"
+   ],
+   "answer": "admire"
+  },
+  {
+   "id": "z088",
+   "q": "🇺🇦 визнавати (провину)",
+   "options": [
+    "admit",
+    "admire",
+    "omit",
+    "permit"
+   ],
+   "answer": "admit"
+  },
+  {
+   "id": "z089",
+   "q": "🇺🇦 радити",
+   "options": [
+    "advise",
+    "advice",
+    "advertise",
+    "adapt"
+   ],
+   "answer": "advise"
+  },
+  {
+   "id": "z090",
+   "q": "🇺🇦 порада",
+   "options": [
+    "advice",
+    "advise",
+    "device",
+    "advance"
+   ],
+   "answer": "advice"
+  },
+  {
+   "id": "z091",
+   "q": "🇺🇦 пристрій",
+   "options": [
+    "device",
+    "advice",
+    "devise",
+    "divide"
+   ],
+   "answer": "device"
+  },
+  {
+   "id": "z092",
+   "q": "🇺🇦 пристосовуватися",
+   "options": [
+    "adapt",
+    "adopt",
+    "adept",
+    "admit"
+   ],
+   "answer": "adapt"
+  },
+  {
+   "id": "z093",
+   "q": "🇺🇦 усиновлювати, ухвалювати",
+   "options": [
+    "adopt",
+    "adapt",
+    "adept",
+    "adore"
+   ],
+   "answer": "adopt"
+  },
+  {
+   "id": "z094",
+   "q": "🇺🇦 обожнювати",
+   "options": [
+    "adore",
+    "adopt",
+    "adorn",
+    "abort"
+   ],
+   "answer": "adore"
+  },
+  {
+   "id": "z095",
+   "q": "🇺🇦 впливати на",
+   "options": [
+    "affect",
+    "effect",
+    "infect",
+    "reflect"
+   ],
+   "answer": "affect"
+  },
+  {
+   "id": "z096",
+   "q": "🇺🇦 наслідок, ефект",
+   "options": [
+    "effect",
+    "affect",
+    "effort",
+    "defect"
+   ],
+   "answer": "effect"
+  },
+  {
+   "id": "z097",
+   "q": "🇺🇦 зусилля",
+   "options": [
+    "effort",
+    "effect",
+    "afford",
+    "export"
+   ],
+   "answer": "effort"
+  },
+  {
+   "id": "z098",
+   "q": "🇺🇦 відображати",
+   "options": [
+    "reflect",
+    "reject",
+    "respect",
+    "affect"
+   ],
+   "answer": "reflect"
+  },
+  {
+   "id": "z099",
+   "q": "🇺🇦 відхиляти",
+   "options": [
+    "reject",
+    "reflect",
+    "inject",
+    "project"
+   ],
+   "answer": "reject"
+  },
+  {
+   "id": "z100",
+   "q": "🇺🇦 поважати",
+   "options": [
+    "respect",
+    "expect",
+    "inspect",
+    "suspect"
+   ],
+   "answer": "respect"
+  },
+  {
+   "id": "z101",
+   "q": "🇺🇦 підозрювати",
+   "options": [
+    "suspect",
+    "respect",
+    "inspect",
+    "expect"
+   ],
+   "answer": "suspect"
+  },
+  {
+   "id": "z102",
+   "q": "🇺🇦 перевіряти, оглядати",
+   "options": [
+    "inspect",
+    "suspect",
+    "expect",
+    "insist"
+   ],
+   "answer": "inspect"
+  },
+  {
+   "id": "z103",
+   "q": "🇺🇦 наполягати",
+   "options": [
+    "insist",
+    "resist",
+    "persist",
+    "assist"
+   ],
+   "answer": "insist"
+  },
+  {
+   "id": "z104",
+   "q": "🇺🇦 опиратися",
+   "options": [
+    "resist",
+    "insist",
+    "exist",
+    "assist"
+   ],
+   "answer": "resist"
+  },
+  {
+   "id": "z105",
+   "q": "🇺🇦 допомагати, асистувати",
+   "options": [
+    "assist",
+    "insist",
+    "resist",
+    "exist"
+   ],
+   "answer": "assist"
+  },
+  {
+   "id": "z106",
+   "q": "🇺🇦 існувати",
+   "options": [
+    "exist",
+    "exit",
+    "resist",
+    "insist"
+   ],
+   "answer": "exist"
+  },
+  {
+   "id": "z107",
+   "q": "🇺🇦 сумління",
+   "options": [
+    "conscience",
+    "conscious",
+    "science",
+    "consensus"
+   ],
+   "answer": "conscience"
+  },
+  {
+   "id": "z108",
+   "q": "🇺🇦 свідомий, при тямі",
+   "options": [
+    "conscious",
+    "conscience",
+    "cautious",
+    "curious"
+   ],
+   "answer": "conscious"
+  },
+  {
+   "id": "z109",
+   "q": "🇺🇦 обережний",
+   "options": [
+    "cautious",
+    "conscious",
+    "curious",
+    "anxious"
+   ],
+   "answer": "cautious"
+  },
+  {
+   "id": "z110",
+   "q": "🇺🇦 допитливий",
+   "options": [
+    "curious",
+    "cautious",
+    "furious",
+    "serious"
+   ],
+   "answer": "curious"
+  },
+  {
+   "id": "z111",
+   "q": "🇺🇦 розлючений",
+   "options": [
+    "furious",
+    "curious",
+    "glorious",
+    "various"
+   ],
+   "answer": "furious"
+  },
+  {
+   "id": "z112",
+   "q": "🇺🇦 різноманітний",
+   "options": [
+    "various",
+    "valuable",
+    "variable",
+    "vicious"
+   ],
+   "answer": "various"
+  },
+  {
+   "id": "z113",
+   "q": "🇺🇦 цінний",
+   "options": [
+    "valuable",
+    "variable",
+    "available",
+    "vulnerable"
+   ],
+   "answer": "valuable"
+  },
+  {
+   "id": "z114",
+   "q": "🇺🇦 доступний, наявний",
+   "options": [
+    "available",
+    "valuable",
+    "affordable",
+    "avoidable"
+   ],
+   "answer": "available"
+  },
+  {
+   "id": "z115",
+   "q": "🇺🇦 недорогий, доступний за ціною",
+   "options": [
+    "affordable",
+    "available",
+    "admirable",
+    "acceptable"
+   ],
+   "answer": "affordable"
+  },
+  {
+   "id": "z116",
+   "q": "🇺🇦 вразливий",
+   "options": [
+    "vulnerable",
+    "valuable",
+    "variable",
+    "visible"
+   ],
+   "answer": "vulnerable"
+  },
+  {
+   "id": "z117",
+   "q": "🇺🇦 помітний, видимий",
+   "options": [
+    "visible",
+    "valid",
+    "vital",
+    "vivid"
+   ],
+   "answer": "visible"
+  },
+  {
+   "id": "z118",
+   "q": "🇺🇦 яскравий (про спогад, колір)",
+   "options": [
+    "vivid",
+    "valid",
+    "vital",
+    "visible"
+   ],
+   "answer": "vivid"
+  },
+  {
+   "id": "z119",
+   "q": "🇺🇦 життєво важливий",
+   "options": [
+    "vital",
+    "vivid",
+    "valid",
+    "visual"
+   ],
+   "answer": "vital"
+  },
+  {
+   "id": "z120",
+   "q": "🇺🇦 дійсний (про документ)",
+   "options": [
+    "valid",
+    "vivid",
+    "vital",
+    "varied"
+   ],
+   "answer": "valid"
+  },
+  {
+   "id": "z121",
+   "q": "🇺🇦 зникати",
+   "options": [
+    "disappear",
+    "disappoint",
+    "disapprove",
+    "dismiss"
+   ],
+   "answer": "disappear"
+  },
+  {
+   "id": "z122",
+   "q": "🇺🇦 розчаровувати",
+   "options": [
+    "disappoint",
+    "disappear",
+    "disagree",
+    "disapprove"
+   ],
+   "answer": "disappoint"
+  },
+  {
+   "id": "z123",
+   "q": "🇺🇦 не схвалювати",
+   "options": [
+    "disapprove",
+    "disappoint",
+    "disappear",
+    "discover"
+   ],
+   "answer": "disapprove"
+  },
+  {
+   "id": "z124",
+   "q": "🇺🇦 звільняти (з роботи)",
+   "options": [
+    "dismiss",
+    "dismay",
+    "dispose",
+    "discuss"
+   ],
+   "answer": "dismiss"
+  },
+  {
+   "id": "z125",
+   "q": "🇺🇦 обговорювати",
+   "options": [
+    "discuss",
+    "dismiss",
+    "disgust",
+    "discount"
+   ],
+   "answer": "discuss"
+  },
+  {
+   "id": "z126",
+   "q": "🇺🇦 огида",
+   "options": [
+    "disgust",
+    "discuss",
+    "distrust",
+    "dismay"
+   ],
+   "answer": "disgust"
+  },
+  {
+   "id": "z127",
+   "q": "🇺🇦 знижка",
+   "options": [
+    "discount",
+    "account",
+    "amount",
+    "discuss"
+   ],
+   "answer": "discount"
+  },
+  {
+   "id": "z128",
+   "q": "🇺🇦 рахунок (у банку)",
+   "options": [
+    "account",
+    "amount",
+    "count",
+    "discount"
+   ],
+   "answer": "account"
+  },
+  {
+   "id": "z129",
+   "q": "🇺🇦 кількість, сума",
+   "options": [
+    "amount",
+    "account",
+    "mount",
+    "amend"
+   ],
+   "answer": "amount"
+  },
+  {
+   "id": "z130",
+   "q": "🇺🇦 заздрісний, ревнивий",
+   "options": [
+    "jealous",
+    "generous",
+    "zealous",
+    "gorgeous"
+   ],
+   "answer": "jealous"
+  },
+  {
+   "id": "z131",
+   "q": "🇺🇦 розкішний, чудовий (про вигляд)",
+   "options": [
+    "gorgeous",
+    "generous",
+    "jealous",
+    "gracious"
+   ],
+   "answer": "gorgeous"
+  },
+  {
+   "id": "z132",
+   "q": "🇺🇦 небезпечний",
+   "options": [
+    "dangerous",
+    "dangling",
+    "damaged",
+    "daring"
+   ],
+   "answer": "dangerous"
+  },
+  {
+   "id": "z133",
+   "q": "🇺🇦 сміливий",
+   "options": [
+    "brave",
+    "brief",
+    "bright",
+    "broad"
+   ],
+   "answer": "brave"
+  },
+  {
+   "id": "z134",
+   "q": "🇺🇦 короткий, стислий",
+   "options": [
+    "brief",
+    "brave",
+    "broad",
+    "breath"
+   ],
+   "answer": "brief"
+  },
+  {
+   "id": "z135",
+   "q": "🇺🇦 широкий",
+   "options": [
+    "broad",
+    "brief",
+    "brave",
+    "abroad"
+   ],
+   "answer": "broad"
+  },
+  {
+   "id": "z136",
+   "q": "🇺🇦 за кордоном",
+   "options": [
+    "abroad",
+    "aboard",
+    "broad",
+    "about"
+   ],
+   "answer": "abroad"
+  },
+  {
+   "id": "z137",
+   "q": "🇺🇦 на борту",
+   "options": [
+    "aboard",
+    "abroad",
+    "above",
+    "board"
+   ],
+   "answer": "aboard"
+  },
+  {
+   "id": "z138",
+   "q": "🇺🇦 подих",
+   "options": [
+    "breath",
+    "breathe",
+    "breadth",
+    "brief"
+   ],
+   "answer": "breath"
+  },
+  {
+   "id": "z139",
+   "q": "🇺🇦 дихати",
+   "options": [
+    "breathe",
+    "breath",
+    "breed",
+    "bread"
+   ],
+   "answer": "breathe"
+  },
+  {
+   "id": "z140",
+   "q": "🇺🇦 тихий",
+   "options": [
+    "quiet",
+    "quite",
+    "quit",
+    "quilt"
+   ],
+   "answer": "quiet"
+  },
+  {
+   "id": "z141",
+   "q": "🇺🇦 доволі, досить",
+   "options": [
+    "quite",
+    "quiet",
+    "quit",
+    "quick"
+   ],
+   "answer": "quite"
+  },
+  {
+   "id": "z142",
+   "q": "🇺🇦 кидати (роботу, звичку)",
+   "options": [
+    "quit",
+    "quite",
+    "quiet",
+    "quiz"
+   ],
+   "answer": "quit"
+  },
+  {
+   "id": "z143",
+   "q": "🇺🇦 позичати (в когось)",
+   "options": [
+    "borrow",
+    "lend",
+    "owe",
+    "rent"
+   ],
+   "answer": "borrow"
+  },
+  {
+   "id": "z144",
+   "q": "🇺🇦 бути винним (гроші)",
+   "options": [
+    "owe",
+    "own",
+    "borrow",
+    "lend"
+   ],
+   "answer": "owe"
+  },
+  {
+   "id": "z145",
+   "q": "🇺🇦 володіти",
+   "options": [
+    "own",
+    "owe",
+    "owner",
+    "won"
+   ],
+   "answer": "own"
+  },
+  {
+   "id": "z146",
+   "q": "🇺🇦 вигравати",
+   "options": [
+    "win",
+    "earn",
+    "gain",
+    "beat"
+   ],
+   "answer": "win"
+  },
+  {
+   "id": "z147",
+   "q": "🇺🇦 перемагати (суперника)",
+   "options": [
+    "beat",
+    "win",
+    "earn",
+    "bet"
+   ],
+   "answer": "beat"
+  },
+  {
+   "id": "z148",
+   "q": "🇺🇦 заробляти",
+   "options": [
+    "earn",
+    "win",
+    "learn",
+    "gain"
+   ],
+   "answer": "earn"
+  },
+  {
+   "id": "z149",
+   "q": "🇺🇦 набирати (вагу)",
+   "options": [
+    "gain",
+    "earn",
+    "win",
+    "grain"
+   ],
+   "answer": "gain"
+  },
+  {
+   "id": "z150",
+   "q": "🇺🇦 втрачати",
+   "options": [
+    "lose",
+    "loose",
+    "lost",
+    "less"
+   ],
+   "answer": "lose"
+  },
+  {
+   "id": "z151",
+   "q": "🇺🇦 вільний, нещільний",
+   "options": [
+    "loose",
+    "lose",
+    "lost",
+    "loss"
+   ],
+   "answer": "loose"
+  },
+  {
+   "id": "z152",
+   "q": "🇺🇦 втрата",
+   "options": [
+    "loss",
+    "lose",
+    "loose",
+    "less"
+   ],
+   "answer": "loss"
+  },
+  {
+   "id": "z153",
+   "q": "🇺🇦 хоча (на початку речення)",
+   "options": [
+    "although",
+    "through",
+    "thorough",
+    "throughout"
+   ],
+   "answer": "although"
+  },
+  {
+   "id": "z154",
+   "q": "🇺🇦 ретельний",
+   "options": [
+    "thorough",
+    "through",
+    "though",
+    "throughout"
+   ],
+   "answer": "thorough"
+  },
+  {
+   "id": "z155",
+   "q": "🇺🇦 крізь",
+   "options": [
+    "through",
+    "though",
+    "thorough",
+    "threw"
+   ],
+   "answer": "through"
+  },
+  {
+   "id": "z156",
+   "q": "🇺🇦 кинув (минулий час)",
+   "options": [
+    "threw",
+    "through",
+    "thrown",
+    "throw"
+   ],
+   "answer": "threw"
+  },
+  {
+   "id": "z157",
+   "q": "🇺🇦 зручний (про меблі, одяг)",
+   "options": [
+    "comfortable",
+    "convenient",
+    "confident",
+    "comforting"
+   ],
+   "answer": "comfortable"
+  },
+  {
+   "id": "z158",
+   "q": "🇺🇦 складний, заплутаний",
+   "options": [
+    "complicated",
+    "complete",
+    "competent",
+    "compulsory"
+   ],
+   "answer": "complicated"
+  },
+  {
+   "id": "z159",
+   "q": "🇺🇦 обов'язковий",
+   "options": [
+    "compulsory",
+    "complicated",
+    "complimentary",
+    "competitive"
+   ],
+   "answer": "compulsory"
+  },
+  {
+   "id": "z160",
+   "q": "🇺🇦 безкоштовний (у подарунок)",
+   "options": [
+    "complimentary",
+    "complementary",
+    "compulsory",
+    "competitive"
+   ],
+   "answer": "complimentary"
+  },
+  {
+   "id": "z161",
+   "q": "🇺🇦 компетентний",
+   "options": [
+    "competent",
+    "competitive",
+    "complete",
+    "compatible"
+   ],
+   "answer": "competent"
+  },
+  {
+   "id": "z162",
+   "q": "🇺🇦 сумісний",
+   "options": [
+    "compatible",
+    "comparable",
+    "competent",
+    "comfortable"
+   ],
+   "answer": "compatible"
+  },
+  {
+   "id": "z163",
+   "q": "🇺🇦 наполегливий, завзятий",
+   "options": [
+    "persistent",
+    "consistent",
+    "persuasive",
+    "permanent"
+   ],
+   "answer": "persistent"
+  },
+  {
+   "id": "z164",
+   "q": "🇺🇦 послідовний",
+   "options": [
+    "consistent",
+    "persistent",
+    "constant",
+    "convenient"
+   ],
+   "answer": "consistent"
+  },
+  {
+   "id": "z165",
+   "q": "🇺🇦 постійний (назавжди)",
+   "options": [
+    "permanent",
+    "temporary",
+    "persistent",
+    "pertinent"
+   ],
+   "answer": "permanent"
+  },
+  {
+   "id": "z166",
+   "q": "🇺🇦 тимчасовий",
+   "options": [
+    "temporary",
+    "contemporary",
+    "permanent",
+    "temperate"
+   ],
+   "answer": "temporary"
+  },
+  {
+   "id": "z167",
+   "q": "🇺🇦 сучасний (про мистецтво)",
+   "options": [
+    "contemporary",
+    "temporary",
+    "competitive",
+    "complementary"
+   ],
+   "answer": "contemporary"
+  },
+  {
+   "id": "z168",
+   "q": "🇺🇦 переконливий",
+   "options": [
+    "persuasive",
+    "pervasive",
+    "persistent",
+    "possessive"
+   ],
+   "answer": "persuasive"
+  },
+  {
+   "id": "z169",
+   "q": "🇺🇦 власницький (про людину)",
+   "options": [
+    "possessive",
+    "possible",
+    "positive",
+    "persuasive"
+   ],
+   "answer": "possessive"
+  },
+  {
+   "id": "z170",
+   "q": "🇺🇦 уважний, дбайливий",
+   "options": [
+    "thoughtful",
+    "thoughtless",
+    "throughout",
+    "truthful"
+   ],
+   "answer": "thoughtful"
+  },
+  {
+   "id": "z171",
+   "q": "🇺🇦 правдивий",
+   "options": [
+    "truthful",
+    "thoughtful",
+    "trusting",
+    "faithful"
+   ],
+   "answer": "truthful"
+  },
+  {
+   "id": "z172",
+   "q": "🇺🇦 вірний, відданий",
+   "options": [
+    "faithful",
+    "fateful",
+    "truthful",
+    "fearful"
+   ],
+   "answer": "faithful"
+  },
+  {
+   "id": "z173",
+   "q": "🇺🇦 вдячний",
+   "options": [
+    "grateful",
+    "graceful",
+    "great",
+    "greedy"
+   ],
+   "answer": "grateful"
+  },
+  {
+   "id": "z174",
+   "q": "🇺🇦 граційний",
+   "options": [
+    "graceful",
+    "grateful",
+    "gracious",
+    "grassy"
+   ],
+   "answer": "graceful"
+  },
+  {
+   "id": "z175",
+   "q": "🇺🇦 жадібний",
+   "options": [
+    "greedy",
+    "grateful",
+    "needy",
+    "seedy"
+   ],
+   "answer": "greedy"
+  },
+  {
+   "id": "z176",
+   "q": "🇺🇦 гордий",
+   "options": [
+    "proud",
+    "loud",
+    "prude",
+    "prod"
+   ],
+   "answer": "proud"
+  },
+  {
+   "id": "z177",
+   "q": "🇺🇦 гучний",
+   "options": [
+    "loud",
+    "proud",
+    "lord",
+    "load"
+   ],
+   "answer": "loud"
+  },
+  {
+   "id": "z178",
+   "q": "🇺🇦 вантаж",
+   "options": [
+    "load",
+    "loud",
+    "lord",
+    "lead"
+   ],
+   "answer": "load"
+  },
+  {
+   "id": "z179",
+   "q": "🇺🇦 вести, очолювати",
+   "options": [
+    "lead",
+    "load",
+    "led",
+    "lend"
+   ],
+   "answer": "lead"
+  },
+  {
+   "id": "z180",
+   "q": "🇺🇦 вів (минулий час)",
+   "options": [
+    "led",
+    "lead",
+    "lad",
+    "lid"
+   ],
+   "answer": "led"
+  },
+  {
+   "id": "z181",
+   "q": "keen ___ football",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "of"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z182",
+   "q": "fond ___ chocolate",
+   "options": [
+    "of",
+    "on",
+    "to",
+    "with"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z183",
+   "q": "aware ___ the risk",
+   "options": [
+    "of",
+    "about",
+    "on",
+    "in"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z184",
+   "q": "capable ___ winning",
+   "options": [
+    "of",
+    "to",
+    "for",
+    "in"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z185",
+   "q": "famous ___ its wine",
+   "options": [
+    "for",
+    "of",
+    "with",
+    "by"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z186",
+   "q": "full ___ water",
+   "options": [
+    "of",
+    "with",
+    "by",
+    "in"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z187",
+   "q": "tired ___ waiting",
+   "options": [
+    "of",
+    "on",
+    "at",
+    "about"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z188",
+   "q": "jealous ___ her success",
+   "options": [
+    "of",
+    "on",
+    "about",
+    "for"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z189",
+   "q": "kind ___ you to help",
+   "options": [
+    "of",
+    "for",
+    "to",
+    "from"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z190",
+   "q": "rude ___ the waiter",
+   "options": [
+    "to",
+    "with",
+    "for",
+    "at"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z191",
+   "q": "angry ___ me",
+   "options": [
+    "with",
+    "on",
+    "for",
+    "to"
+   ],
+   "answer": "with"
+  },
+  {
+   "id": "z192",
+   "q": "worried ___ the exam",
+   "options": [
+    "about",
+    "for",
+    "of",
+    "on"
+   ],
+   "answer": "about"
+  },
+  {
+   "id": "z193",
+   "q": "excited ___ the trip",
+   "options": [
+    "about",
+    "for",
+    "of",
+    "on"
+   ],
+   "answer": "about"
+  },
+  {
+   "id": "z194",
+   "q": "bad ___ spelling",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "with"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z195",
+   "q": "involved ___ the project",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z196",
+   "q": "used ___ the noise",
+   "options": [
+    "to",
+    "with",
+    "at",
+    "for"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z197",
+   "q": "crowded ___ tourists",
+   "options": [
+    "with",
+    "of",
+    "by",
+    "from"
+   ],
+   "answer": "with"
+  },
+  {
+   "id": "z198",
+   "q": "pleased ___ the result",
+   "options": [
+    "with",
+    "on",
+    "to",
+    "for"
+   ],
+   "answer": "with"
+  },
+  {
+   "id": "z199",
+   "q": "surprised ___ the news",
+   "options": [
+    "at",
+    "of",
+    "on",
+    "for"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z200",
+   "q": "accused ___ stealing",
+   "options": [
+    "of",
+    "for",
+    "in",
+    "with"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z201",
+   "q": "blame him ___ the mistake",
+   "options": [
+    "for",
+    "of",
+    "on",
+    "about"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z202",
+   "q": "congratulate her ___ the win",
+   "options": [
+    "on",
+    "for",
+    "with",
+    "about"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z203",
+   "q": "insist ___ paying",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z204",
+   "q": "succeed ___ passing",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z205",
+   "q": "belong ___ me",
+   "options": [
+    "to",
+    "for",
+    "with",
+    "at"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z206",
+   "q": "agree ___ you",
+   "options": [
+    "with",
+    "to",
+    "on",
+    "about"
+   ],
+   "answer": "with"
+  },
+  {
+   "id": "z207",
+   "q": "apply ___ a job",
+   "options": [
+    "for",
+    "to",
+    "on",
+    "in"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z208",
+   "q": "complain ___ the noise",
+   "options": [
+    "about",
+    "for",
+    "on",
+    "at"
+   ],
+   "answer": "about"
+  },
+  {
+   "id": "z209",
+   "q": "concentrate ___ work",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z210",
+   "q": "consist ___ three parts",
+   "options": [
+    "of",
+    "in",
+    "from",
+    "with"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z211",
+   "q": "rely ___ friends",
+   "options": [
+    "on",
+    "at",
+    "to",
+    "in"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z212",
+   "q": "look forward ___ it",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "on"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z213",
+   "q": "pay ___ the tickets",
+   "options": [
+    "for",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z214",
+   "q": "search ___ the keys",
+   "options": [
+    "for",
+    "at",
+    "after",
+    "to"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z215",
+   "q": "dream ___ a holiday",
+   "options": [
+    "of",
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": "of"
+  },
+  {
+   "id": "z216",
+   "q": "apologise ___ him",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "with"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z217",
+   "q": "explain it ___ me",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "—"
+   ],
+   "answer": "to"
+  },
+  {
+   "id": "z218",
+   "q": "translate ___ English",
+   "options": [
+    "into",
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": "into"
+  },
+  {
+   "id": "z219",
+   "q": "___ foot",
+   "options": [
+    "on",
+    "by",
+    "in",
+    "at"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z220",
+   "q": "___ bus",
+   "options": [
+    "by",
+    "on",
+    "in",
+    "with"
+   ],
+   "answer": "by"
+  },
+  {
+   "id": "z221",
+   "q": "___ the end of the day",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z222",
+   "q": "___ the morning",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z223",
+   "q": "___ night",
+   "options": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z224",
+   "q": "___ Christmas Day",
+   "options": [
+    "on",
+    "at",
+    "in",
+    "to"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z225",
+   "q": "___ summer",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z226",
+   "q": "___ the moment",
+   "options": [
+    "at",
+    "on",
+    "by",
+    "to"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z227",
+   "q": "___ purpose (навмисно)",
+   "options": [
+    "on",
+    "by",
+    "with",
+    "for"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z228",
+   "q": "___ mistake (помилково)",
+   "options": [
+    "by",
+    "on",
+    "with",
+    "in"
+   ],
+   "answer": "by"
+  },
+  {
+   "id": "z229",
+   "q": "___ time (вчасно, точно)",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z230",
+   "q": "___ time (завчасно, не запізнитися)",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z231",
+   "q": "___ holiday",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z232",
+   "q": "___ the radio",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z233",
+   "q": "___ the photo",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z234",
+   "q": "___ the corner of the room",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z235",
+   "q": "___ the top of the page",
+   "options": [
+    "at",
+    "in",
+    "to",
+    "by"
+   ],
+   "answer": "at"
+  },
+  {
+   "id": "z236",
+   "q": "___ average",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z237",
+   "q": "___ advance",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "in"
+  },
+  {
+   "id": "z238",
+   "q": "___ the phone",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "to"
+   ],
+   "answer": "on"
+  },
+  {
+   "id": "z239",
+   "q": "bite → past",
+   "options": [
+    "bit",
+    "bited",
+    "bote",
+    "bitten"
+   ],
+   "answer": "bit"
+  },
+  {
+   "id": "z240",
+   "q": "hide → past participle",
+   "options": [
+    "hidden",
+    "hid",
+    "hided",
+    "hiden"
+   ],
+   "answer": "hidden"
+  },
+  {
+   "id": "z241",
+   "q": "freeze → past",
+   "options": [
+    "froze",
+    "freezed",
+    "frozen",
+    "frose"
+   ],
+   "answer": "froze"
+  },
+  {
+   "id": "z242",
+   "q": "forbid → past",
+   "options": [
+    "forbade",
+    "forbidded",
+    "forbode",
+    "forbid"
+   ],
+   "answer": "forbade"
+  },
+  {
+   "id": "z243",
+   "q": "swim → past participle",
+   "options": [
+    "swum",
+    "swam",
+    "swimmed",
+    "swimed"
+   ],
+   "answer": "swum"
+  },
+  {
+   "id": "z244",
+   "q": "seek → past",
+   "options": [
+    "sought",
+    "seeked",
+    "sighted",
+    "saught"
+   ],
+   "answer": "sought"
+  },
+  {
+   "id": "z245",
+   "q": "dig → past",
+   "options": [
+    "dug",
+    "digged",
+    "dag",
+    "doug"
+   ],
+   "answer": "dug"
+  },
+  {
+   "id": "z246",
+   "q": "hang → past (про речі)",
+   "options": [
+    "hung",
+    "hanged",
+    "hang",
+    "hunged"
+   ],
+   "answer": "hung"
+  },
+  {
+   "id": "z247",
+   "q": "shake → past",
+   "options": [
+    "shook",
+    "shaked",
+    "shaken",
+    "shoke"
+   ],
+   "answer": "shook"
+  },
+  {
+   "id": "z248",
+   "q": "tear → past participle",
+   "options": [
+    "torn",
+    "tore",
+    "teared",
+    "tearn"
+   ],
+   "answer": "torn"
+  },
+  {
+   "id": "z249",
+   "q": "wear → past",
+   "options": [
+    "wore",
+    "weared",
+    "worn",
+    "ware"
+   ],
+   "answer": "wore"
+  },
+  {
+   "id": "z250",
+   "q": "sting → past",
+   "options": [
+    "stung",
+    "stinged",
+    "stang",
+    "stong"
+   ],
+   "answer": "stung"
+  },
+  {
+   "id": "z251",
+   "q": "lie (лежати) → past",
+   "options": [
+    "lay",
+    "lied",
+    "laid",
+    "lain"
+   ],
+   "answer": "lay"
+  },
+  {
+   "id": "z252",
+   "q": "lay (класти) → past",
+   "options": [
+    "laid",
+    "layed",
+    "lay",
+    "lain"
+   ],
+   "answer": "laid"
+  },
+  {
+   "id": "z253",
+   "q": "lie (брехати) → past",
+   "options": [
+    "lied",
+    "lay",
+    "laid",
+    "lain"
+   ],
+   "answer": "lied"
+  },
+  {
+   "id": "z254",
+   "q": "fly → past participle",
+   "options": [
+    "flown",
+    "flew",
+    "flied",
+    "flyed"
+   ],
+   "answer": "flown"
+  },
+  {
+   "id": "z255",
+   "q": "draw → past",
+   "options": [
+    "drew",
+    "drawed",
+    "drawn",
+    "draw"
+   ],
+   "answer": "drew"
+  },
+  {
+   "id": "z256",
+   "q": "grow → past participle",
+   "options": [
+    "grown",
+    "grew",
+    "growed",
+    "grewn"
+   ],
+   "answer": "grown"
+  },
+  {
+   "id": "z257",
+   "q": "blow → past",
+   "options": [
+    "blew",
+    "blowed",
+    "blown",
+    "blowd"
+   ],
+   "answer": "blew"
+  },
+  {
+   "id": "z258",
+   "q": "spend → past",
+   "options": [
+    "spent",
+    "spended",
+    "spand",
+    "spend"
+   ],
+   "answer": "spent"
+  },
+  {
+   "id": "z259",
+   "q": "mean → past",
+   "options": [
+    "meant",
+    "meaned",
+    "ment",
+    "mean"
+   ],
+   "answer": "meant"
+  },
+  {
+   "id": "z260",
+   "q": "deal → past",
+   "options": [
+    "dealt",
+    "dealed",
+    "delt",
+    "dealth"
+   ],
+   "answer": "dealt"
+  },
+  {
+   "id": "z261",
+   "q": "fight → past",
+   "options": [
+    "fought",
+    "fighted",
+    "fight",
+    "faught"
+   ],
+   "answer": "fought"
+  },
+  {
+   "id": "z262",
+   "q": "feed → past",
+   "options": [
+    "fed",
+    "feeded",
+    "fead",
+    "food"
+   ],
+   "answer": "fed"
+  },
+  {
+   "id": "z263",
+   "q": "lead → past",
+   "options": [
+    "led",
+    "leaded",
+    "lead",
+    "lid"
+   ],
+   "answer": "led"
+  },
+  {
+   "id": "z264",
+   "q": "shoot → past",
+   "options": [
+    "shot",
+    "shooted",
+    "shoot",
+    "shotten"
+   ],
+   "answer": "shot"
+  },
+  {
+   "id": "z265",
+   "q": "sink → past",
+   "options": [
+    "sank",
+    "sinked",
+    "sunk",
+    "sanked"
+   ],
+   "answer": "sank"
+  },
+  {
+   "id": "z266",
+   "q": "spread → past",
+   "options": [
+    "spread",
+    "spreaded",
+    "sprod",
+    "spred"
+   ],
+   "answer": "spread"
+  },
+  {
+   "id": "z267",
+   "q": "bet → past",
+   "options": [
+    "bet",
+    "bot",
+    "bat",
+    "betten"
+   ],
+   "answer": "bet"
+  },
+  {
+   "id": "z268",
+   "q": "wake → past",
+   "options": [
+    "woke",
+    "woken",
+    "wake",
+    "wok"
+   ],
+   "answer": "woke"
+  },
+  {
+   "id": "z269",
+   "q": "forgive → past participle",
+   "options": [
+    "forgiven",
+    "forgave",
+    "forgived",
+    "forgiv"
+   ],
+   "answer": "forgiven"
+  },
+  {
+   "id": "z270",
+   "q": "undertake → past",
+   "options": [
+    "undertook",
+    "undertaked",
+    "undertaken",
+    "undertake"
+   ],
+   "answer": "undertook"
+  },
+  {
+   "id": "z271",
+   "q": "overcome → past",
+   "options": [
+    "overcame",
+    "overcomed",
+    "overcome",
+    "overcomen"
+   ],
+   "answer": "overcame"
+  },
+  {
+   "id": "z272",
+   "q": "strike → past",
+   "options": [
+    "struck",
+    "striked",
+    "strake",
+    "stricken"
+   ],
+   "answer": "struck"
+  },
+  {
+   "id": "z273",
+   "q": "ride → past participle",
+   "options": [
+    "ridden",
+    "rode",
+    "rided",
+    "riden"
+   ],
+   "answer": "ridden"
+  },
+  {
+   "id": "z274",
+   "q": "arise → past",
+   "options": [
+    "arose",
+    "arised",
+    "arisen",
+    "arase"
+   ],
+   "answer": "arose"
+  },
+  {
+   "id": "z275",
+   "q": "opposite of «brave»",
+   "options": [
+    "cowardly",
+    "careful",
+    "lazy",
+    "quiet"
+   ],
+   "answer": "cowardly"
+  },
+  {
+   "id": "z276",
+   "q": "opposite of «guilty»",
+   "options": [
+    "innocent",
+    "honest",
+    "proud",
+    "harmless"
+   ],
+   "answer": "innocent"
+  },
+  {
+   "id": "z277",
+   "q": "opposite of «permanent»",
+   "options": [
+    "temporary",
+    "modern",
+    "occasional",
+    "rare"
+   ],
+   "answer": "temporary"
+  },
+  {
+   "id": "z278",
+   "q": "opposite of «shallow»",
+   "options": [
+    "deep",
+    "wide",
+    "thick",
+    "high"
+   ],
+   "answer": "deep"
+  },
+  {
+   "id": "z279",
+   "q": "opposite of «tight»",
+   "options": [
+    "loose",
+    "lose",
+    "free",
+    "light"
+   ],
+   "answer": "loose"
+  },
+  {
+   "id": "z280",
+   "q": "opposite of «rough»",
+   "options": [
+    "smooth",
+    "soft",
+    "gentle",
+    "flat"
+   ],
+   "answer": "smooth"
+  },
+  {
+   "id": "z281",
+   "q": "opposite of «victory»",
+   "options": [
+    "defeat",
+    "triumph",
+    "success",
+    "glory"
+   ],
+   "answer": "defeat"
+  },
+  {
+   "id": "z282",
+   "q": "opposite of «reveal»",
+   "options": [
+    "hide",
+    "show",
+    "open",
+    "reject"
+   ],
+   "answer": "hide"
+  },
+  {
+   "id": "z283",
+   "q": "opposite of «encourage»",
+   "options": [
+    "discourage",
+    "disagree",
+    "dislike",
+    "disallow"
+   ],
+   "answer": "discourage"
+  },
+  {
+   "id": "z284",
+   "q": "opposite of «maximum»",
+   "options": [
+    "minimum",
+    "minority",
+    "minimal",
+    "minor"
+   ],
+   "answer": "minimum"
+  },
+  {
+   "id": "z285",
+   "q": "opposite of «majority»",
+   "options": [
+    "minority",
+    "minimum",
+    "minor",
+    "mayor"
+   ],
+   "answer": "minority"
+  },
+  {
+   "id": "z286",
+   "q": "opposite of «import»",
+   "options": [
+    "export",
+    "report",
+    "support",
+    "transport"
+   ],
+   "answer": "export"
+  },
+  {
+   "id": "z287",
+   "q": "opposite of «include»",
+   "options": [
+    "exclude",
+    "conclude",
+    "preclude",
+    "intrude"
+   ],
+   "answer": "exclude"
+  },
+  {
+   "id": "z288",
+   "q": "opposite of «asleep»",
+   "options": [
+    "awake",
+    "alert",
+    "alive",
+    "aware"
+   ],
+   "answer": "awake"
+  },
+  {
+   "id": "z289",
+   "q": "opposite of «tidy»",
+   "options": [
+    "messy",
+    "dirty",
+    "lazy",
+    "noisy"
+   ],
+   "answer": "messy"
+  },
+  {
+   "id": "z290",
+   "q": "opposite of «strict»",
+   "options": [
+    "lenient",
+    "loose",
+    "lazy",
+    "lucky"
+   ],
+   "answer": "lenient"
+  },
+  {
+   "id": "z291",
+   "q": "opposite of «boring»",
+   "options": [
+    "exciting",
+    "excited",
+    "bored",
+    "exited"
+   ],
+   "answer": "exciting"
+  },
+  {
+   "id": "z292",
+   "q": "opposite of «dead»",
+   "options": [
+    "alive",
+    "awake",
+    "asleep",
+    "alone"
+   ],
+   "answer": "alive"
+  },
+  {
+   "id": "z293",
+   "q": "opposite of «push»",
+   "options": [
+    "pull",
+    "pick",
+    "pour",
+    "put"
+   ],
+   "answer": "pull"
+  },
+  {
+   "id": "z294",
+   "q": "synonym of «tiny»",
+   "options": [
+    "minute",
+    "huge",
+    "tidy",
+    "thin"
+   ],
+   "answer": "minute"
+  },
+  {
+   "id": "z295",
+   "q": "synonym of «to begin»",
+   "options": [
+    "to commence",
+    "to conclude",
+    "to continue",
+    "to convince"
+   ],
+   "answer": "to commence"
+  },
+  {
+   "id": "z296",
+   "q": "synonym of «smart»",
+   "options": [
+    "clever",
+    "clumsy",
+    "cheerful",
+    "careless"
+   ],
+   "answer": "clever"
+  },
+  {
+   "id": "z297",
+   "q": "synonym of «to buy»",
+   "options": [
+    "to purchase",
+    "to pursue",
+    "to perform",
+    "to provide"
+   ],
+   "answer": "to purchase"
+  },
+  {
+   "id": "z298",
+   "q": "synonym of «to help»",
+   "options": [
+    "to assist",
+    "to insist",
+    "to resist",
+    "to exist"
+   ],
+   "answer": "to assist"
+  },
+  {
+   "id": "z299",
+   "q": "synonym of «to try»",
+   "options": [
+    "to attempt",
+    "to tempt",
+    "to attend",
+    "to attach"
+   ],
+   "answer": "to attempt"
+  },
+  {
+   "id": "z300",
+   "q": "synonym of «frightened»",
+   "options": [
+    "scared",
+    "scarce",
+    "scarred",
+    "sacred"
+   ],
+   "answer": "scared"
+  },
+  {
+   "id": "z301",
+   "q": "synonym of «often»",
+   "options": [
+    "frequently",
+    "rarely",
+    "recently",
+    "finally"
+   ],
+   "answer": "frequently"
+  },
+  {
+   "id": "z302",
+   "q": "synonym of «to answer»",
+   "options": [
+    "to reply",
+    "to rely",
+    "to repeat",
+    "to replace"
+   ],
+   "answer": "to reply"
+  },
+  {
+   "id": "z303",
+   "q": "synonym of «to need»",
+   "options": [
+    "to require",
+    "to request",
+    "to retire",
+    "to rescue"
+   ],
+   "answer": "to require"
+  },
+  {
+   "id": "z304",
+   "q": "synonym of «correct»",
+   "options": [
+    "accurate",
+    "accidental",
+    "adequate",
+    "actual"
+   ],
+   "answer": "accurate"
+  },
+  {
+   "id": "z305",
+   "q": "synonym of «to go up»",
+   "options": [
+    "to rise",
+    "to raise",
+    "to arise",
+    "to ride"
+   ],
+   "answer": "to rise"
+  },
+  {
+   "id": "z306",
+   "q": "synonym of «to go down»",
+   "options": [
+    "to fall",
+    "to fail",
+    "to feel",
+    "to fill"
+   ],
+   "answer": "to fall"
+  },
+  {
+   "id": "z307",
+   "q": "synonym of «to go on»",
+   "options": [
+    "to continue",
+    "to contain",
+    "to convince",
+    "to consume"
+   ],
+   "answer": "to continue"
+  },
+  {
+   "id": "z308",
+   "q": "synonym of «to find out»",
+   "options": [
+    "to discover",
+    "to recover",
+    "to cover",
+    "to hover"
+   ],
+   "answer": "to discover"
+  },
+  {
+   "id": "z309",
+   "q": "synonym of «unhappy»",
+   "options": [
+    "miserable",
+    "admirable",
+    "reliable",
+    "valuable"
+   ],
+   "answer": "miserable"
+  },
+  {
+   "id": "z310",
+   "q": "synonym of «nearly»",
+   "options": [
+    "almost",
+    "already",
+    "also",
+    "always"
+   ],
+   "answer": "almost"
+  },
+  {
+   "id": "z311",
+   "q": "synonym of «tired»",
+   "options": [
+    "exhausted",
+    "exciting",
+    "exhaust",
+    "excited"
+   ],
+   "answer": "exhausted"
+  },
+  {
+   "id": "z312",
+   "q": "synonym of «to understand»",
+   "options": [
+    "to realise",
+    "to relax",
+    "to release",
+    "to replace"
+   ],
+   "answer": "to realise"
+  },
+  {
+   "id": "z313",
+   "q": "synonym of «to phone»",
+   "options": [
+    "to ring",
+    "to bring",
+    "to wring",
+    "to sing"
+   ],
+   "answer": "to ring"
+  },
+  {
+   "id": "z314",
+   "q": "He ___ in Paris since 2020.",
+   "options": [
+    "has lived",
+    "lives",
+    "lived",
+    "is living"
+   ],
+   "answer": "has lived"
+  },
+  {
+   "id": "z315",
+   "q": "I ___ him yesterday.",
+   "options": [
+    "saw",
+    "have seen",
+    "see",
+    "had seen"
+   ],
+   "answer": "saw"
+  },
+  {
+   "id": "z316",
+   "q": "She ___ English for two hours now.",
+   "options": [
+    "has been studying",
+    "studies",
+    "studied",
+    "is studying"
+   ],
+   "answer": "has been studying"
+  },
+  {
+   "id": "z317",
+   "q": "By the time we arrived, the film ___.",
+   "options": [
+    "had started",
+    "has started",
+    "started",
+    "starts"
+   ],
+   "answer": "had started"
+  },
+  {
+   "id": "z318",
+   "q": "This time tomorrow I ___ on a beach.",
+   "options": [
+    "will be lying",
+    "will lie",
+    "lie",
+    "am lying"
+   ],
+   "answer": "will be lying"
+  },
+  {
+   "id": "z319",
+   "q": "Look at the clouds! It ___ rain.",
+   "options": [
+    "is going to",
+    "will",
+    "shall",
+    "would"
+   ],
+   "answer": "is going to"
+  },
+  {
+   "id": "z320",
+   "q": "If it rains, we ___ at home.",
+   "options": [
+    "will stay",
+    "would stay",
+    "stay",
+    "stayed"
+   ],
+   "answer": "will stay"
+  },
+  {
+   "id": "z321",
+   "q": "If I won the lottery, I ___ a house.",
+   "options": [
+    "would buy",
+    "will buy",
+    "buy",
+    "bought"
+   ],
+   "answer": "would buy"
+  },
+  {
+   "id": "z322",
+   "q": "If you had asked, I ___ you.",
+   "options": [
+    "would have helped",
+    "would help",
+    "will help",
+    "helped"
+   ],
+   "answer": "would have helped"
+  },
+  {
+   "id": "z323",
+   "q": "I wish I ___ taller.",
+   "options": [
+    "were",
+    "am",
+    "will be",
+    "would"
+   ],
+   "answer": "were"
+  },
+  {
+   "id": "z324",
+   "q": "She asked me where I ___.",
+   "options": [
+    "lived",
+    "live",
+    "do live",
+    "did live"
+   ],
+   "answer": "lived"
+  },
+  {
+   "id": "z325",
+   "q": "He said he ___ tired.",
+   "options": [
+    "was",
+    "is",
+    "has",
+    "be"
+   ],
+   "answer": "was"
+  },
+  {
+   "id": "z326",
+   "q": "The letter ___ yesterday.",
+   "options": [
+    "was sent",
+    "sent",
+    "has sent",
+    "is sent"
+   ],
+   "answer": "was sent"
+  },
+  {
+   "id": "z327",
+   "q": "A new bridge ___ now.",
+   "options": [
+    "is being built",
+    "is building",
+    "builds",
+    "has built"
+   ],
+   "answer": "is being built"
+  },
+  {
+   "id": "z328",
+   "q": "You ___ smoke here. It's forbidden.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "needn't",
+    "haven't to"
+   ],
+   "answer": "mustn't"
+  },
+  {
+   "id": "z329",
+   "q": "You ___ come. It's optional.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "can't",
+    "shouldn't to"
+   ],
+   "answer": "don't have to"
+  },
+  {
+   "id": "z330",
+   "q": "She ___ be at home — the lights are on.",
+   "options": [
+    "must",
+    "can't",
+    "has",
+    "should to"
+   ],
+   "answer": "must"
+  },
+  {
+   "id": "z331",
+   "q": "He ___ be ill — I saw him at the gym.",
+   "options": [
+    "can't",
+    "mustn't",
+    "must",
+    "needn't"
+   ],
+   "answer": "can't"
+  },
+  {
+   "id": "z332",
+   "q": "I'm not used ___ early.",
+   "options": [
+    "to getting up",
+    "to get up",
+    "get up",
+    "getting up"
+   ],
+   "answer": "to getting up"
+  },
+  {
+   "id": "z333",
+   "q": "He stopped ___ — he quit last year.",
+   "options": [
+    "smoking",
+    "to smoke",
+    "smoke",
+    "smoked"
+   ],
+   "answer": "smoking"
+  },
+  {
+   "id": "z334",
+   "q": "I'd like ___ you something.",
+   "options": [
+    "to ask",
+    "asking",
+    "ask",
+    "asked"
+   ],
+   "answer": "to ask"
+  },
+  {
+   "id": "z335",
+   "q": "I enjoy ___ in the rain.",
+   "options": [
+    "walking",
+    "to walk",
+    "walk",
+    "walked"
+   ],
+   "answer": "walking"
+  },
+  {
+   "id": "z336",
+   "q": "She let me ___ her car.",
+   "options": [
+    "drive",
+    "to drive",
+    "driving",
+    "drove"
+   ],
+   "answer": "drive"
+  },
+  {
+   "id": "z337",
+   "q": "I'm too tired ___ out.",
+   "options": [
+    "to go",
+    "going",
+    "go",
+    "for go"
+   ],
+   "answer": "to go"
+  },
+  {
+   "id": "z338",
+   "q": "He isn't old ___ to drive.",
+   "options": [
+    "enough",
+    "too",
+    "very",
+    "so"
+   ],
+   "answer": "enough"
+  },
+  {
+   "id": "z339",
+   "q": "It was ___ a nice day.",
+   "options": [
+    "such",
+    "so",
+    "very",
+    "too"
+   ],
+   "answer": "such"
+  },
+  {
+   "id": "z340",
+   "q": "The film was ___ good.",
+   "options": [
+    "so",
+    "such",
+    "such a",
+    "too much"
+   ],
+   "answer": "so"
+  },
+  {
+   "id": "z341",
+   "q": "There isn't ___ milk left.",
+   "options": [
+    "much",
+    "many",
+    "few",
+    "a few"
+   ],
+   "answer": "much"
+  },
+  {
+   "id": "z342",
+   "q": "I have ___ friends here — only two.",
+   "options": [
+    "few",
+    "little",
+    "a lot",
+    "much"
+   ],
+   "answer": "few"
+  },
+  {
+   "id": "z343",
+   "q": "Can I have ___ water?",
+   "options": [
+    "some",
+    "a",
+    "many",
+    "few"
+   ],
+   "answer": "some"
+  },
+  {
+   "id": "z344",
+   "q": "___ you ever been to Rome?",
+   "options": [
+    "Have",
+    "Did",
+    "Were",
+    "Do"
+   ],
+   "answer": "Have"
+  },
+  {
+   "id": "z345",
+   "q": "Who ___ this cake?",
+   "options": [
+    "made",
+    "make",
+    "does made",
+    "is made"
+   ],
+   "answer": "made"
+  },
+  {
+   "id": "z346",
+   "q": "What ___ you do last weekend?",
+   "options": [
+    "did",
+    "were",
+    "have",
+    "do"
+   ],
+   "answer": "did"
+  },
+  {
+   "id": "z347",
+   "q": "She's the woman ___ car was stolen.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "who's"
+   ],
+   "answer": "whose"
+  },
+  {
+   "id": "z348",
+   "q": "This is the house ___ I was born.",
+   "options": [
+    "where",
+    "which",
+    "who",
+    "what"
+   ],
+   "answer": "where"
+  },
+  {
+   "id": "z349",
+   "q": "He's taller ___ me.",
+   "options": [
+    "than",
+    "then",
+    "as",
+    "that"
+   ],
+   "answer": "than"
+  },
+  {
+   "id": "z350",
+   "q": "She's as clever ___ her sister.",
+   "options": [
+    "as",
+    "than",
+    "so",
+    "like"
+   ],
+   "answer": "as"
+  },
+  {
+   "id": "z351",
+   "q": "It's the ___ day of my life.",
+   "options": [
+    "best",
+    "better",
+    "good",
+    "most good"
+   ],
+   "answer": "best"
+  },
+  {
+   "id": "z352",
+   "q": "Neither Tom ___ Ann came.",
+   "options": [
+    "nor",
+    "or",
+    "and",
+    "neither"
+   ],
+   "answer": "nor"
+  },
+  {
+   "id": "z353",
+   "q": "I've ___ finished. (щойно)",
+   "options": [
+    "just",
+    "yet",
+    "still",
+    "ever"
+   ],
+   "answer": "just"
+  },
+  {
+   "id": "z354",
+   "q": "Have you finished ___?",
+   "options": [
+    "yet",
+    "already",
+    "still",
+    "just"
+   ],
+   "answer": "yet"
+  },
+  {
+   "id": "z355",
+   "q": "I ___ remember his name. (досі не)",
+   "options": [
+    "still don't",
+    "don't still",
+    "yet don't",
+    "don't already"
+   ],
+   "answer": "still don't"
+  },
+  {
+   "id": "z356",
+   "q": "He drives very ___.",
+   "options": [
+    "carefully",
+    "careful",
+    "care",
+    "carefulness"
+   ],
+   "answer": "carefully"
+  },
+  {
+   "id": "z357",
+   "q": "She looks ___ today.",
+   "options": [
+    "happy",
+    "happily",
+    "happiness",
+    "happier than"
+   ],
+   "answer": "happy"
+  },
+  {
+   "id": "z358",
+   "q": "I haven't seen her ___ ages.",
+   "options": [
+    "for",
+    "since",
+    "during",
+    "from"
+   ],
+   "answer": "for"
+  },
+  {
+   "id": "z359",
+   "q": "I've known him ___ 2010.",
+   "options": [
+    "since",
+    "for",
+    "from",
+    "during"
+   ],
+   "answer": "since"
+  },
+  {
+   "id": "z360",
+   "q": "___ the film, I fell asleep.",
+   "options": [
+    "During",
+    "For",
+    "While",
+    "Since"
+   ],
+   "answer": "During"
+  },
+  {
+   "id": "z361",
+   "q": "___ I was cooking, he called.",
+   "options": [
+    "While",
+    "During",
+    "For",
+    "Since"
+   ],
+   "answer": "While"
+  },
+  {
+   "id": "z362",
+   "q": "You'd better ___ now.",
+   "options": [
+    "leave",
+    "to leave",
+    "leaving",
+    "left"
+   ],
+   "answer": "leave"
+  },
+  {
+   "id": "z363",
+   "q": "I'd rather ___ at home.",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "answer": "stay"
+  },
+  {
+   "id": "z364",
+   "q": "happy → noun",
+   "options": [
+    "happiness",
+    "happyness",
+    "happily",
+    "happiest"
+   ],
+   "answer": "happiness"
+  },
+  {
+   "id": "z365",
+   "q": "decide → noun",
+   "options": [
+    "decision",
+    "decidement",
+    "decission",
+    "decidance"
+   ],
+   "answer": "decision"
+  },
+  {
+   "id": "z366",
+   "q": "explain → noun",
+   "options": [
+    "explanation",
+    "explaination",
+    "explainment",
+    "explanning"
+   ],
+   "answer": "explanation"
+  },
+  {
+   "id": "z367",
+   "q": "succeed → noun",
+   "options": [
+    "success",
+    "succeedance",
+    "successful",
+    "succeeding"
+   ],
+   "answer": "success"
+  },
+  {
+   "id": "z368",
+   "q": "succeed → adjective",
+   "options": [
+    "successful",
+    "succesful",
+    "successive",
+    "succeeded"
+   ],
+   "answer": "successful"
+  },
+  {
+   "id": "z369",
+   "q": "danger → adjective",
+   "options": [
+    "dangerous",
+    "dangerful",
+    "dangery",
+    "endangered"
+   ],
+   "answer": "dangerous"
+  },
+  {
+   "id": "z370",
+   "q": "beauty → adjective",
+   "options": [
+    "beautiful",
+    "beautifull",
+    "beautious",
+    "beautied"
+   ],
+   "answer": "beautiful"
+  },
+  {
+   "id": "z371",
+   "q": "patient → opposite",
+   "options": [
+    "impatient",
+    "unpatient",
+    "dispatient",
+    "inpatient"
+   ],
+   "answer": "impatient"
+  },
+  {
+   "id": "z372",
+   "q": "possible → opposite",
+   "options": [
+    "impossible",
+    "unpossible",
+    "inpossible",
+    "dispossible"
+   ],
+   "answer": "impossible"
+  },
+  {
+   "id": "z373",
+   "q": "legal → opposite",
+   "options": [
+    "illegal",
+    "unlegal",
+    "inlegal",
+    "dislegal"
+   ],
+   "answer": "illegal"
+  },
+  {
+   "id": "z374",
+   "q": "regular → opposite",
+   "options": [
+    "irregular",
+    "unregular",
+    "inregular",
+    "disregular"
+   ],
+   "answer": "irregular"
+  },
+  {
+   "id": "z375",
+   "q": "honest → opposite",
+   "options": [
+    "dishonest",
+    "unhonest",
+    "inhonest",
+    "imhonest"
+   ],
+   "answer": "dishonest"
+  },
+  {
+   "id": "z376",
+   "q": "agree → opposite",
+   "options": [
+    "disagree",
+    "unagree",
+    "inagree",
+    "misagree"
+   ],
+   "answer": "disagree"
+  },
+  {
+   "id": "z377",
+   "q": "understand → wrongly",
+   "options": [
+    "misunderstand",
+    "disunderstand",
+    "ununderstand",
+    "overstand"
+   ],
+   "answer": "misunderstand"
+  },
+  {
+   "id": "z378",
+   "q": "employ → person employed",
+   "options": [
+    "employee",
+    "employer",
+    "employment",
+    "employed"
+   ],
+   "answer": "employee"
+  },
+  {
+   "id": "z379",
+   "q": "employ → boss",
+   "options": [
+    "employer",
+    "employee",
+    "employment",
+    "employant"
+   ],
+   "answer": "employer"
+  },
+  {
+   "id": "z380",
+   "q": "friend → adjective",
+   "options": [
+    "friendly",
+    "friendful",
+    "friendish",
+    "friendlike"
+   ],
+   "answer": "friendly"
+  },
+  {
+   "id": "z381",
+   "q": "child → adjective (дитячий, негатив)",
+   "options": [
+    "childish",
+    "childly",
+    "childful",
+    "childlike"
+   ],
+   "answer": "childish"
+  },
+  {
+   "id": "z382",
+   "q": "wide → verb",
+   "options": [
+    "widen",
+    "widify",
+    "widenize",
+    "enwide"
+   ],
+   "answer": "widen"
+  },
+  {
+   "id": "z383",
+   "q": "strong → noun",
+   "options": [
+    "strength",
+    "strongness",
+    "strongth",
+    "strenght"
+   ],
+   "answer": "strength"
+  },
+  {
+   "id": "z384",
+   "q": "long → noun",
+   "options": [
+    "length",
+    "longness",
+    "lenght",
+    "longth"
+   ],
+   "answer": "length"
+  },
+  {
+   "id": "z385",
+   "q": "deep → noun",
+   "options": [
+    "depth",
+    "deepness",
+    "deapth",
+    "deeptitude"
+   ],
+   "answer": "depth"
+  },
+  {
+   "id": "z386",
+   "q": "proud → noun",
+   "options": [
+    "pride",
+    "proudness",
+    "prude",
+    "prowess"
+   ],
+   "answer": "pride"
+  },
+  {
+   "id": "z387",
+   "q": "die → noun",
+   "options": [
+    "death",
+    "dieing",
+    "dead",
+    "deadness"
+   ],
+   "answer": "death"
+  },
+  {
+   "id": "z388",
+   "q": "choose → noun",
+   "options": [
+    "choice",
+    "choise",
+    "chooseness",
+    "chose"
+   ],
+   "answer": "choice"
+  },
+  {
+   "id": "z389",
+   "q": "lose → noun",
+   "options": [
+    "loss",
+    "lose",
+    "lost",
+    "lossing"
+   ],
+   "answer": "loss"
+  },
+  {
+   "id": "z390",
+   "q": "fly → noun (рейс)",
+   "options": [
+    "flight",
+    "flying",
+    "flew",
+    "flyer"
+   ],
+   "answer": "flight"
+  },
+  {
+   "id": "z391",
+   "q": "advertise → noun",
+   "options": [
+    "advertisement",
+    "advertisation",
+    "advertment",
+    "advertise"
+   ],
+   "answer": "advertisement"
+  },
+  {
+   "id": "z392",
+   "q": "comfort → adjective",
+   "options": [
+    "comfortable",
+    "comfortful",
+    "comfortive",
+    "comfortly"
+   ],
+   "answer": "comfortable"
+  },
+  {
+   "id": "z393",
+   "q": "🇺🇦 відкладати (на потім)",
+   "options": [
+    "put off",
+    "put on",
+    "put up",
+    "put out"
+   ],
+   "answer": "put off"
+  },
+  {
+   "id": "z394",
+   "q": "🇺🇦 гасити (вогонь)",
+   "options": [
+    "put out",
+    "put off",
+    "put up",
+    "put on"
+   ],
+   "answer": "put out"
+  },
+  {
+   "id": "z395",
+   "q": "🇺🇦 терпіти (когось)",
+   "options": [
+    "put up with",
+    "put up",
+    "get up with",
+    "come up with"
+   ],
+   "answer": "put up with"
+  },
+  {
+   "id": "z396",
+   "q": "🇺🇦 вигадати (ідею)",
+   "options": [
+    "come up with",
+    "put up with",
+    "catch up with",
+    "keep up with"
+   ],
+   "answer": "come up with"
+  },
+  {
+   "id": "z397",
+   "q": "🇺🇦 наздогнати",
+   "options": [
+    "catch up with",
+    "keep up with",
+    "come up with",
+    "put up with"
+   ],
+   "answer": "catch up with"
+  },
+  {
+   "id": "z398",
+   "q": "🇺🇦 розібратися, з'ясувати",
+   "options": [
+    "figure out",
+    "figure in",
+    "work in",
+    "find in"
+   ],
+   "answer": "figure out"
+  },
+  {
+   "id": "z399",
+   "q": "🇺🇦 рости, дорослішати",
+   "options": [
+    "grow up",
+    "grow out",
+    "bring up",
+    "get up"
+   ],
+   "answer": "grow up"
+  },
+  {
+   "id": "z400",
+   "q": "🇺🇦 виховувати (дітей)",
+   "options": [
+    "bring up",
+    "grow up",
+    "bring in",
+    "take up"
+   ],
+   "answer": "bring up"
+  },
+  {
+   "id": "z401",
+   "q": "🇺🇦 почати займатися (хобі)",
+   "options": [
+    "take up",
+    "take off",
+    "take in",
+    "take over"
+   ],
+   "answer": "take up"
+  },
+  {
+   "id": "z402",
+   "q": "🇺🇦 злітати (про літак)",
+   "options": [
+    "take off",
+    "take on",
+    "take up",
+    "take out"
+   ],
+   "answer": "take off"
+  },
+  {
+   "id": "z403",
+   "q": "🇺🇦 бути схожим на (родича)",
+   "options": [
+    "take after",
+    "look after",
+    "take over",
+    "look like to"
+   ],
+   "answer": "take after"
+  },
+  {
+   "id": "z404",
+   "q": "🇺🇦 перейняти (контроль)",
+   "options": [
+    "take over",
+    "take after",
+    "take on",
+    "take in"
+   ],
+   "answer": "take over"
+  },
+  {
+   "id": "z405",
+   "q": "🇺🇦 ладнати з кимось",
+   "options": [
+    "get on with",
+    "get over",
+    "get off",
+    "get away with"
+   ],
+   "answer": "get on with"
+  },
+  {
+   "id": "z406",
+   "q": "🇺🇦 оговтатися від (хвороби)",
+   "options": [
+    "get over",
+    "get on",
+    "get off",
+    "get through"
+   ],
+   "answer": "get over"
+  },
+  {
+   "id": "z407",
+   "q": "🇺🇦 уникнути покарання за",
+   "options": [
+    "get away with",
+    "get on with",
+    "get over",
+    "get by"
+   ],
+   "answer": "get away with"
+  },
+  {
+   "id": "z408",
+   "q": "🇺🇦 виходити (з автобуса)",
+   "options": [
+    "get off",
+    "get out",
+    "get over",
+    "get down"
+   ],
+   "answer": "get off"
+  },
+  {
+   "id": "z409",
+   "q": "🇺🇦 сідати (в автобус)",
+   "options": [
+    "get on",
+    "get in to",
+    "get up",
+    "get at"
+   ],
+   "answer": "get on"
+  },
+  {
+   "id": "z410",
+   "q": "🇺🇦 зламатися (про машину)",
+   "options": [
+    "break down",
+    "break up",
+    "break out",
+    "break in"
+   ],
+   "answer": "break down"
+  },
+  {
+   "id": "z411",
+   "q": "🇺🇦 розійтися (про пару)",
+   "options": [
+    "break up",
+    "break down",
+    "break out",
+    "break off"
+   ],
+   "answer": "break up"
+  },
+  {
+   "id": "z412",
+   "q": "🇺🇦 спалахнути (про війну, пожежу)",
+   "options": [
+    "break out",
+    "break up",
+    "break down",
+    "break in"
+   ],
+   "answer": "break out"
+  },
+  {
+   "id": "z413",
+   "q": "🇺🇦 вломитися (в будинок)",
+   "options": [
+    "break in",
+    "break out",
+    "break up",
+    "break down"
+   ],
+   "answer": "break in"
+  },
+  {
+   "id": "z414",
+   "q": "🇺🇦 шукати (слово в словнику)",
+   "options": [
+    "look up",
+    "look for",
+    "look after",
+    "look into"
+   ],
+   "answer": "look up"
+  },
+  {
+   "id": "z415",
+   "q": "🇺🇦 розслідувати",
+   "options": [
+    "look into",
+    "look up",
+    "look for",
+    "look over"
+   ],
+   "answer": "look into"
+  },
+  {
+   "id": "z416",
+   "q": "🇺🇦 зневажати",
+   "options": [
+    "look down on",
+    "look up to",
+    "look out for",
+    "look forward to"
+   ],
+   "answer": "look down on"
+  },
+  {
+   "id": "z417",
+   "q": "🇺🇦 захоплюватися (кимось), рівнятися на",
+   "options": [
+    "look up to",
+    "look down on",
+    "look after",
+    "look into"
+   ],
+   "answer": "look up to"
+  },
+  {
+   "id": "z418",
+   "q": "🇺🇦 обережно! (вигук)",
+   "options": [
+    "look out!",
+    "look up!",
+    "look on!",
+    "look over!"
+   ],
+   "answer": "look out!"
+  },
+  {
+   "id": "z419",
+   "q": "🇺🇦 закінчитися (про запаси)",
+   "options": [
+    "run out",
+    "run off",
+    "run over",
+    "run into"
+   ],
+   "answer": "run out"
+  },
+  {
+   "id": "z420",
+   "q": "🇺🇦 випадково зустріти",
+   "options": [
+    "run into",
+    "run out",
+    "run over",
+    "run off"
+   ],
+   "answer": "run into"
+  },
+  {
+   "id": "z421",
+   "q": "🇺🇦 збити (машиною)",
+   "options": [
+    "run over",
+    "run through",
+    "run out",
+    "run off"
+   ],
+   "answer": "run over"
+  },
+  {
+   "id": "z422",
+   "q": "🇺🇦 вимкнути (світло)",
+   "options": [
+    "turn off",
+    "turn down",
+    "turn over",
+    "turn up"
+   ],
+   "answer": "turn off"
+  },
+  {
+   "id": "z423",
+   "q": "🇺🇦 відхилити (пропозицію)",
+   "options": [
+    "turn down",
+    "turn off",
+    "turn up",
+    "turn over"
+   ],
+   "answer": "turn down"
+  },
+  {
+   "id": "z424",
+   "q": "🇺🇦 з'явитися, прийти",
+   "options": [
+    "turn up",
+    "turn down",
+    "turn in",
+    "turn off"
+   ],
+   "answer": "turn up"
+  },
+  {
+   "id": "z425",
+   "q": "🇺🇦 виявитися (що…)",
+   "options": [
+    "turn out",
+    "turn up",
+    "turn over",
+    "turn off"
+   ],
+   "answer": "turn out"
+  },
+  {
+   "id": "z426",
+   "q": "🇺🇦 приміряти (одяг)",
+   "options": [
+    "try on",
+    "try out",
+    "try in",
+    "try up"
+   ],
+   "answer": "try on"
+  },
+  {
+   "id": "z427",
+   "q": "🇺🇦 заповнити (бланк)",
+   "options": [
+    "fill in",
+    "fill up",
+    "fill on",
+    "fill at"
+   ],
+   "answer": "fill in"
+  },
+  {
+   "id": "z428",
+   "q": "🇺🇦 розраховувати на",
+   "options": [
+    "count on",
+    "count in",
+    "count up",
+    "count off"
+   ],
+   "answer": "count on"
+  },
+  {
+   "id": "z429",
+   "q": "🇺🇦 скасувати (захід)",
+   "options": [
+    "call off",
+    "call on",
+    "call up",
+    "call back"
+   ],
+   "answer": "call off"
+  },
+  {
+   "id": "z430",
+   "q": "🇺🇦 передзвонити",
+   "options": [
+    "call back",
+    "call off",
+    "call up",
+    "call in"
+   ],
+   "answer": "call back"
+  },
+  {
+   "id": "z431",
+   "q": "🇺🇦 здаватися, піддаватися",
+   "options": [
+    "give in",
+    "give out",
+    "give off",
+    "give away"
+   ],
+   "answer": "give in"
+  },
+  {
+   "id": "z432",
+   "q": "🇺🇦 роздавати (безкоштовно)",
+   "options": [
+    "give away",
+    "give in",
+    "give up",
+    "give off"
+   ],
+   "answer": "give away"
+  },
+  {
+   "id": "z433",
+   "q": "🇺🇦 продовжувати",
+   "options": [
+    "go on",
+    "go off",
+    "go out",
+    "go over"
+   ],
+   "answer": "go on"
+  },
+  {
+   "id": "z434",
+   "q": "🇺🇦 спрацювати (про будильник)",
+   "options": [
+    "go off",
+    "go on",
+    "go out",
+    "go over"
+   ],
+   "answer": "go off"
+  },
+  {
+   "id": "z435",
+   "q": "🇺🇦 переглянути, перевірити (текст)",
+   "options": [
+    "go over",
+    "go on",
+    "go off",
+    "go out"
+   ],
+   "answer": "go over"
+  },
+  {
+   "id": "z436",
+   "q": "🇺🇦 встигати за, не відставати",
+   "options": [
+    "keep up with",
+    "catch up on",
+    "come up with",
+    "put up with"
+   ],
+   "answer": "keep up with"
+  },
+  {
+   "id": "z437",
+   "q": "🇺🇦 прокидатися",
+   "options": [
+    "wake up",
+    "get over",
+    "stand up",
+    "look up"
+   ],
+   "answer": "wake up"
+  },
+  {
+   "id": "z438",
+   "q": "🇺🇦 вирушати (в подорож)",
+   "options": [
+    "set off",
+    "set up",
+    "set in",
+    "set on"
+   ],
+   "answer": "set off"
+  },
+  {
+   "id": "z439",
+   "q": "🇺🇦 засновувати (компанію)",
+   "options": [
+    "set up",
+    "set off",
+    "set out",
+    "set in"
+   ],
+   "answer": "set up"
+  },
+  {
+   "id": "z440",
+   "q": "🇺🇦 розбиратися (з проблемою)",
+   "options": [
+    "sort out",
+    "sort in",
+    "sort up",
+    "sort on"
+   ],
+   "answer": "sort out"
+  },
+  {
+   "id": "z441",
+   "q": "🇺🇦 заходити (ненадовго)",
+   "options": [
+    "drop in",
+    "drop out",
+    "drop off",
+    "drop by up"
+   ],
+   "answer": "drop in"
+  },
+  {
+   "id": "z442",
+   "q": "🇺🇦 кинути (навчання)",
+   "options": [
+    "drop out",
+    "drop in",
+    "drop off",
+    "drop over"
+   ],
+   "answer": "drop out"
+  },
+  {
+   "id": "z443",
+   "q": "🇺🇦 означати (абревіатура)",
+   "options": [
+    "stand for",
+    "stand by",
+    "stand out",
+    "stand up"
+   ],
+   "answer": "stand for"
+  },
+  {
+   "id": "z444",
+   "q": "🇺🇦 вирізнятися",
+   "options": [
+    "stand out",
+    "stand for",
+    "stand by",
+    "stand in"
+   ],
+   "answer": "stand out"
+  },
+  {
+   "id": "z445",
+   "q": "🇺🇦 підтримати, бути поруч",
+   "options": [
+    "stand by",
+    "stand out",
+    "stand for",
+    "stand off"
+   ],
+   "answer": "stand by"
+  },
+  {
+   "id": "z446",
+   "q": "🇺🇦 виписатися (з готелю)",
+   "options": [
+    "check out",
+    "check in",
+    "check up",
+    "check on"
+   ],
+   "answer": "check out"
+  },
+  {
+   "id": "z447",
+   "q": "🇺🇦 зареєструватися (в аеропорту)",
+   "options": [
+    "check in",
+    "check out",
+    "check up",
+    "check over"
+   ],
+   "answer": "check in"
+  },
+  {
+   "id": "z448",
+   "q": "🇺🇦 випадково натрапити на",
+   "options": [
+    "come across",
+    "come along",
+    "come up",
+    "come over"
+   ],
+   "answer": "come across"
+  },
+  {
+   "id": "z449",
+   "q": "🇺🇦 прийти в гості",
+   "options": [
+    "come over",
+    "come across",
+    "come off",
+    "come out"
+   ],
+   "answer": "come over"
+  },
+  {
+   "id": "z450",
+   "q": "🇺🇦 вийти (про книжку, фільм)",
+   "options": [
+    "come out",
+    "come in",
+    "come up",
+    "come across"
+   ],
+   "answer": "come out"
+  },
+  {
+   "id": "z451",
+   "q": "🇺🇦 виникнути (про питання)",
+   "options": [
+    "come up",
+    "come out",
+    "come off",
+    "come in"
+   ],
+   "answer": "come up"
+  },
+  {
+   "id": "z452",
+   "q": "🇺🇦 записати",
+   "options": [
+    "write down",
+    "write off",
+    "write up",
+    "write out of"
+   ],
+   "answer": "write down"
+  },
+  {
+   "id": "z453",
+   "q": "🇺🇦 вимкнути (прилад)",
+   "options": [
+    "switch off",
+    "switch over",
+    "switch out",
+    "switch down"
+   ],
+   "answer": "switch off"
+  },
+  {
+   "id": "z454",
+   "q": "🇺🇦 прибирати (речі на місце)",
+   "options": [
+    "tidy up",
+    "clean off",
+    "pick out",
+    "put in"
+   ],
+   "answer": "tidy up"
+  },
+  {
+   "id": "z455",
+   "q": "🇺🇦 забрати (когось на машині)",
+   "options": [
+    "pick up",
+    "pick out",
+    "pick on",
+    "pick off"
+   ],
+   "answer": "pick up"
+  },
+  {
+   "id": "z456",
+   "q": "🇺🇦 вибрати",
+   "options": [
+    "pick out",
+    "pick up",
+    "pick on",
+    "pick off"
+   ],
+   "answer": "pick out"
+  },
+  {
+   "id": "z457",
+   "q": "🇺🇦 чіплятися, дражнити",
+   "options": [
+    "pick on",
+    "pick up",
+    "pick out",
+    "pick off"
+   ],
+   "answer": "pick on"
+  },
+  {
+   "id": "z458",
+   "q": "🇺🇦 знайти (інформацію)",
+   "options": [
+    "find out",
+    "find in",
+    "find over",
+    "find up"
+   ],
+   "answer": "find out"
+  },
+  {
+   "id": "z459",
+   "q": "🇺🇦 тренуватися (у спортзалі)",
+   "options": [
+    "work out",
+    "work in",
+    "work up",
+    "work off at"
+   ],
+   "answer": "work out"
+  },
+  {
+   "id": "z460",
+   "q": "🇺🇦 заміняти (когось)",
+   "options": [
+    "fill in for",
+    "fill out for",
+    "fill up for",
+    "fill on for"
+   ],
+   "answer": "fill in for"
+  },
+  {
+   "id": "z461",
+   "q": "🇺🇦 розкласти (ліжко, намет)",
+   "options": [
+    "put up",
+    "put off",
+    "put out",
+    "put down"
+   ],
+   "answer": "put up"
+  },
+  {
+   "id": "z462",
+   "q": "🇺🇦 вдягнути",
+   "options": [
+    "put on",
+    "put in",
+    "put up",
+    "put off"
+   ],
+   "answer": "put on"
+  },
+  {
+   "id": "z463",
+   "q": "🇺🇦 зняти (одяг)",
+   "options": [
+    "take off",
+    "take out",
+    "take away",
+    "take down"
+   ],
+   "answer": "take off"
+  },
+  {
+   "id": "z464",
+   "q": "🇺🇦 винести (сміття)",
+   "options": [
+    "take out",
+    "take off",
+    "take in",
+    "take up"
+   ],
+   "answer": "take out"
+  },
+  {
+   "id": "z465",
+   "q": "🇺🇦 оглядати (місто, будинок)",
+   "options": [
+    "look around",
+    "look after",
+    "look over at",
+    "look up"
+   ],
+   "answer": "look around"
+  },
+  {
+   "id": "z466",
+   "q": "🇺🇦 повернути (борг, річ)",
+   "options": [
+    "pay back",
+    "pay off",
+    "pay out",
+    "pay in"
+   ],
+   "answer": "pay back"
+  },
+  {
+   "id": "z467",
+   "q": "🇺🇦 розплатитися повністю (кредит)",
+   "options": [
+    "pay off",
+    "pay back in",
+    "pay out",
+    "pay up to"
+   ],
+   "answer": "pay off"
+  },
+  {
+   "id": "z468",
+   "q": "🇺🇦 заснути",
+   "options": [
+    "fall asleep",
+    "fall sleep",
+    "fall sleeping",
+    "fall slept"
+   ],
+   "answer": "fall asleep"
+  },
+  {
+   "id": "z469",
+   "q": "🇺🇦 закохатися",
+   "options": [
+    "fall in love",
+    "fall on love",
+    "fall into love",
+    "fall to love"
+   ],
+   "answer": "fall in love"
+  },
+  {
+   "id": "z470",
+   "q": "🇺🇦 посваритися",
+   "options": [
+    "fall out",
+    "fall off",
+    "fall over",
+    "fall down on"
+   ],
+   "answer": "fall out"
+  },
+  {
+   "id": "z471",
+   "q": "🇺🇦 впасти (перечепившись)",
+   "options": [
+    "fall over",
+    "fall out",
+    "fall in",
+    "fall off out"
+   ],
+   "answer": "fall over"
+  },
+  {
+   "id": "z472",
+   "q": "🇺🇦 провалитися (про план)",
+   "options": [
+    "fall through",
+    "fall out",
+    "fall over",
+    "fall back"
+   ],
+   "answer": "fall through"
+  },
+  {
+   "id": "z473",
+   "q": "🇺🇦 розвеселити",
+   "options": [
+    "cheer up",
+    "cheer on",
+    "cheer in",
+    "cheer out"
+   ],
+   "answer": "cheer up"
+  },
+  {
+   "id": "z474",
+   "q": "🇺🇦 заспокоїтися",
+   "options": [
+    "calm down",
+    "calm up",
+    "calm off",
+    "calm in"
+   ],
+   "answer": "calm down"
+  },
+  {
+   "id": "z475",
+   "q": "🇺🇦 зменшити (гучність)",
+   "options": [
+    "turn down",
+    "turn up",
+    "turn off",
+    "turn over"
+   ],
+   "answer": "turn down"
+  },
+  {
+   "id": "z476",
+   "q": "🇺🇦 збільшити (гучність)",
+   "options": [
+    "turn up",
+    "turn down",
+    "turn on",
+    "turn in"
+   ],
+   "answer": "turn up"
+  },
+  {
+   "id": "z477",
+   "q": "🇺🇦 скоротити (витрати)",
+   "options": [
+    "cut down on",
+    "cut up",
+    "cut off",
+    "cut out of"
+   ],
+   "answer": "cut down on"
+  },
+  {
+   "id": "z478",
+   "q": "🇺🇦 перебивати",
+   "options": [
+    "cut in",
+    "cut down",
+    "cut off from",
+    "cut up"
+   ],
+   "answer": "cut in"
+  },
+  {
+   "id": "z479",
+   "q": "🇺🇦 відключити (електрику)",
+   "options": [
+    "cut off",
+    "cut in",
+    "cut down",
+    "cut up"
+   ],
+   "answer": "cut off"
+  },
+  {
+   "id": "z480",
+   "q": "🇺🇦 сприймати, обманювати",
+   "options": [
+    "take in",
+    "take up",
+    "take over",
+    "take on"
+   ],
+   "answer": "take in"
+  },
+  {
+   "id": "z481",
+   "q": "🇺🇦 братися (за роботу)",
+   "options": [
+    "take on",
+    "take in",
+    "take off",
+    "take after"
+   ],
+   "answer": "take on"
+  },
+  {
+   "id": "z482",
+   "q": "🇺🇦 розглядати (детально)",
+   "options": [
+    "look over",
+    "look out",
+    "look up",
+    "look forward"
+   ],
+   "answer": "look over"
+  },
+  {
+   "id": "z483",
+   "q": "🇺🇦 розмовляти з кимось про проблему",
+   "options": [
+    "talk over",
+    "talk back",
+    "talk down",
+    "talk out of"
+   ],
+   "answer": "talk over"
+  },
+  {
+   "id": "z484",
+   "q": "🇺🇦 відмовити когось від чогось",
+   "options": [
+    "talk someone out of",
+    "talk someone into",
+    "talk someone over",
+    "talk someone back"
+   ],
+   "answer": "talk someone out of"
+  },
+  {
+   "id": "z485",
+   "q": "🇺🇦 податок",
+   "options": [
+    "tax",
+    "fee",
+    "fare",
+    "toll"
+   ],
+   "answer": "tax"
+  },
+  {
+   "id": "z486",
+   "q": "🇺🇦 чайові",
+   "options": [
+    "tip",
+    "tax",
+    "fee",
+    "top"
+   ],
+   "answer": "tip"
+  },
+  {
+   "id": "z487",
+   "q": "🇺🇦 зарплата (щомісячна)",
+   "options": [
+    "salary",
+    "wage",
+    "fee",
+    "income tax"
+   ],
+   "answer": "salary"
+  },
+  {
+   "id": "z488",
+   "q": "🇺🇦 борг",
+   "options": [
+    "debt",
+    "dept",
+    "doubt",
+    "depth"
+   ],
+   "answer": "debt"
+  },
+  {
+   "id": "z489",
+   "q": "🇺🇦 сумнів",
+   "options": [
+    "doubt",
+    "debt",
+    "dough",
+    "drought"
+   ],
+   "answer": "doubt"
+  },
+  {
+   "id": "z490",
+   "q": "🇺🇦 посуха",
+   "options": [
+    "drought",
+    "draught",
+    "doubt",
+    "draft"
+   ],
+   "answer": "drought"
+  },
+  {
+   "id": "z491",
+   "q": "🇺🇦 вимога",
+   "options": [
+    "requirement",
+    "retirement",
+    "recruitment",
+    "refreshment"
+   ],
+   "answer": "requirement"
+  },
+  {
+   "id": "z492",
+   "q": "🇺🇦 вихід на пенсію",
+   "options": [
+    "retirement",
+    "requirement",
+    "resentment",
+    "refinement"
+   ],
+   "answer": "retirement"
+  },
+  {
+   "id": "z493",
+   "q": "🇺🇦 досягнення",
+   "options": [
+    "achievement",
+    "agreement",
+    "arrangement",
+    "amusement"
+   ],
+   "answer": "achievement"
+  },
+  {
+   "id": "z494",
+   "q": "🇺🇦 домовленість, організація",
+   "options": [
+    "arrangement",
+    "argument",
+    "agreement",
+    "amendment"
+   ],
+   "answer": "arrangement"
+  },
+  {
+   "id": "z495",
+   "q": "🇺🇦 суперечка",
+   "options": [
+    "argument",
+    "arrangement",
+    "agreement",
+    "augment"
+   ],
+   "answer": "argument"
+  },
+  {
+   "id": "z496",
+   "q": "🇺🇦 вимова",
+   "options": [
+    "pronunciation",
+    "pronouncement",
+    "announcement",
+    "punctuation"
+   ],
+   "answer": "pronunciation"
+  },
+  {
+   "id": "z497",
+   "q": "🇺🇦 розділові знаки",
+   "options": [
+    "punctuation",
+    "pronunciation",
+    "punctuality",
+    "puncture"
+   ],
+   "answer": "punctuation"
+  },
+  {
+   "id": "z498",
+   "q": "🇺🇦 пунктуальність",
+   "options": [
+    "punctuality",
+    "punctuation",
+    "puncture",
+    "reality"
+   ],
+   "answer": "punctuality"
+  },
+  {
+   "id": "z499",
+   "q": "🇺🇦 проколоте колесо",
+   "options": [
+    "puncture",
+    "punctuation",
+    "picture",
+    "pressure"
+   ],
+   "answer": "puncture"
+  },
+  {
+   "id": "z500",
+   "q": "🇺🇦 тиск",
+   "options": [
+    "pressure",
+    "pleasure",
+    "treasure",
+    "measure"
+   ],
+   "answer": "pressure"
+  },
+  {
+   "id": "z501",
+   "q": "🇺🇦 задоволення",
+   "options": [
+    "pleasure",
+    "pressure",
+    "leisure",
+    "treasure"
+   ],
+   "answer": "pleasure"
+  },
+  {
+   "id": "z502",
+   "q": "🇺🇦 дозвілля",
+   "options": [
+    "leisure",
+    "pleasure",
+    "seizure",
+    "measure"
+   ],
+   "answer": "leisure"
+  }
+ ]
+}

@@ -1,0 +1,6505 @@
+{
+ "mode": "find_error",
+ "tasks": [
+  {
+   "id": "e001",
+   "sentence": "She don't like working at weekends.",
+   "error": "don't",
+   "options": [
+    "doesn't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "doesn't",
+   "explanation": "Із he/she/it у запереченні Present Simple — doesn't.",
+   "uk": "Вона не любить працювати у вихідні."
+  },
+  {
+   "id": "e002",
+   "sentence": "I didn't went to school yesterday.",
+   "error": "went",
+   "options": [
+    "go",
+    "gone",
+    "going"
+   ],
+   "answer": "go",
+   "explanation": "Після did/didn't дієслово стоїть у початковій формі: didn't go.",
+   "uk": "Учора я не ходив до школи."
+  },
+  {
+   "id": "e003",
+   "sentence": "He is married with a doctor.",
+   "error": "with",
+   "options": [
+    "to",
+    "on",
+    "for"
+   ],
+   "answer": "to",
+   "explanation": "Одружений з кимось — married to someone.",
+   "uk": "Він одружений з лікаркою."
+  },
+  {
+   "id": "e004",
+   "sentence": "It depends of the weather tomorrow.",
+   "error": "of",
+   "options": [
+    "on",
+    "from",
+    "at"
+   ],
+   "answer": "on",
+   "explanation": "Залежати від — depend on.",
+   "uk": "Це залежить від завтрашньої погоди."
+  },
+  {
+   "id": "e005",
+   "sentence": "I'm looking forward to see you again.",
+   "error": "see",
+   "options": [
+    "seeing",
+    "saw",
+    "seen"
+   ],
+   "answer": "seeing",
+   "explanation": "У look forward to «to» — прийменник, після нього -ing.",
+   "uk": "Я з нетерпінням чекаю, щоб знову тебе побачити."
+  },
+  {
+   "id": "e006",
+   "sentence": "There is too much people in this room.",
+   "error": "much",
+   "options": [
+    "many",
+    "lots",
+    "more"
+   ],
+   "answer": "many",
+   "explanation": "People — злічуваний іменник у множині, тому many, а не much.",
+   "uk": "У цій кімнаті забагато людей."
+  },
+  {
+   "id": "e007",
+   "sentence": "He is the better player in our team.",
+   "error": "better",
+   "options": [
+    "best",
+    "good",
+    "well"
+   ],
+   "answer": "best",
+   "explanation": "Порівняння з усією групою — найвищий ступінь: the best.",
+   "uk": "Він найкращий гравець у нашій команді."
+  },
+  {
+   "id": "e008",
+   "sentence": "I have lived here since five years.",
+   "error": "since",
+   "options": [
+    "for",
+    "during",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "For — з тривалістю (five years), since — з моментом початку (since 2019).",
+   "uk": "Я живу тут п'ять років."
+  },
+  {
+   "id": "e009",
+   "sentence": "If she studied harder, she will pass the exam.",
+   "error": "will",
+   "options": [
+    "would",
+    "shall",
+    "can"
+   ],
+   "answer": "would",
+   "explanation": "Другий тип умовних речень: if + Past Simple, would + дієслово.",
+   "uk": "Якби вона вчилася старанніше, то склала б іспит."
+  },
+  {
+   "id": "e010",
+   "sentence": "Everybody were happy with the results.",
+   "error": "were",
+   "options": [
+    "was",
+    "are",
+    "be"
+   ],
+   "answer": "was",
+   "explanation": "Everybody, everyone, nobody узгоджуються з дієсловом в однині.",
+   "uk": "Усі були задоволені результатами."
+  },
+  {
+   "id": "e011",
+   "sentence": "I need to make my homework tonight.",
+   "error": "make",
+   "options": [
+    "do",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "explanation": "Домашнє завдання «роблять» з do: do homework.",
+   "uk": "Сьогодні ввечері мені треба зробити домашнє завдання."
+  },
+  {
+   "id": "e012",
+   "sentence": "He said me that he was tired.",
+   "error": "said",
+   "options": [
+    "told",
+    "spoke",
+    "talked"
+   ],
+   "answer": "told",
+   "explanation": "Tell someone something, але say something (to someone).",
+   "uk": "Він сказав мені, що втомився."
+  },
+  {
+   "id": "e013",
+   "sentence": "I'm interested on modern art.",
+   "error": "on",
+   "options": [
+    "in",
+    "at",
+    "about"
+   ],
+   "answer": "in",
+   "explanation": "Цікавитися чимось — be interested in.",
+   "uk": "Я цікавлюся сучасним мистецтвом."
+  },
+  {
+   "id": "e014",
+   "sentence": "We arrived to the airport very late.",
+   "error": "to",
+   "options": [
+    "at",
+    "in",
+    "on"
+   ],
+   "answer": "at",
+   "explanation": "Arrive at — до конкретного місця (будівлі), arrive in — до міста чи країни; arrive to — помилка.",
+   "uk": "Ми приїхали в аеропорт дуже пізно."
+  },
+  {
+   "id": "e015",
+   "sentence": "Could you give me an advice about this?",
+   "error": "an",
+   "options": [
+    "some",
+    "many",
+    "a"
+   ],
+   "answer": "some",
+   "explanation": "Advice — незлічуваний іменник: some advice або a piece of advice.",
+   "uk": "Можеш дати мені пораду щодо цього?"
+  },
+  {
+   "id": "e016",
+   "sentence": "I didn't hear nothing about the accident.",
+   "error": "nothing",
+   "options": [
+    "anything",
+    "none",
+    "nobody"
+   ],
+   "answer": "anything",
+   "explanation": "В англійській одне заперечення в реченні: didn't … anything.",
+   "uk": "Я нічого не чув про аварію."
+  },
+  {
+   "id": "e017",
+   "sentence": "The news are very good today.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "News — незлічуваний іменник, дієслово в однині: the news is.",
+   "uk": "Сьогодні дуже гарні новини."
+  },
+  {
+   "id": "e018",
+   "sentence": "I'm used to wake up early.",
+   "error": "wake",
+   "options": [
+    "waking",
+    "woke",
+    "waken"
+   ],
+   "answer": "waking",
+   "explanation": "Be used to + -ing: я звик щось робити.",
+   "uk": "Я звик прокидатися рано."
+  },
+  {
+   "id": "e019",
+   "sentence": "I've been waiting here during two hours.",
+   "error": "during",
+   "options": [
+    "for",
+    "since",
+    "while"
+   ],
+   "answer": "for",
+   "explanation": "Тривалість дії — for; during вживають з іменником-подією (during the film).",
+   "uk": "Я чекаю тут дві години."
+  },
+  {
+   "id": "e020",
+   "sentence": "She is good in maths and physics.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "with"
+   ],
+   "answer": "at",
+   "explanation": "Бути вправним у чомусь — good at.",
+   "uk": "Вона добре знає математику й фізику."
+  },
+  {
+   "id": "e021",
+   "sentence": "How many money do you need?",
+   "error": "many",
+   "options": [
+    "much",
+    "lots",
+    "few"
+   ],
+   "answer": "much",
+   "explanation": "Money — незлічуваний іменник, тому how much.",
+   "uk": "Скільки грошей тобі потрібно?"
+  },
+  {
+   "id": "e022",
+   "sentence": "He's the man which helped me yesterday.",
+   "error": "which",
+   "options": [
+    "who",
+    "whose",
+    "whom"
+   ],
+   "answer": "who",
+   "explanation": "Про людей — who (або that), which — про речі.",
+   "uk": "Це той чоловік, який допоміг мені вчора."
+  },
+  {
+   "id": "e023",
+   "sentence": "I haven't finished my work already.",
+   "error": "already",
+   "options": [
+    "yet",
+    "ever",
+    "just"
+   ],
+   "answer": "yet",
+   "explanation": "У запереченнях і питаннях — yet; already — у стверджувальних реченнях.",
+   "uk": "Я ще не закінчив свою роботу."
+  },
+  {
+   "id": "e024",
+   "sentence": "She speaks English very good.",
+   "error": "good",
+   "options": [
+    "well",
+    "nice",
+    "fine"
+   ],
+   "answer": "well",
+   "explanation": "Як виконується дія — прислівник well; good — прикметник.",
+   "uk": "Вона дуже добре розмовляє англійською."
+  },
+  {
+   "id": "e025",
+   "sentence": "Children under twelve doesn't pay for tickets.",
+   "error": "doesn't",
+   "options": [
+    "don't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "explanation": "Children — множина, тому don't.",
+   "uk": "Діти до дванадцяти років не платять за квитки."
+  },
+  {
+   "id": "e026",
+   "sentence": "I met her in Monday morning.",
+   "error": "in",
+   "options": [
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "explanation": "З днями тижня — on: on Monday, on Monday morning.",
+   "uk": "Я зустрів її в понеділок уранці."
+  },
+  {
+   "id": "e027",
+   "sentence": "The film was so bored that I fell asleep.",
+   "error": "bored",
+   "options": [
+    "boring",
+    "bore",
+    "bores"
+   ],
+   "answer": "boring",
+   "explanation": "-ing описує те, що викликає почуття (boring film), -ed — самі почуття (I was bored).",
+   "uk": "Фільм був такий нудний, що я заснув."
+  },
+  {
+   "id": "e028",
+   "sentence": "She can sings really well.",
+   "error": "sings",
+   "options": [
+    "sing",
+    "singing",
+    "sang"
+   ],
+   "answer": "sing",
+   "explanation": "Після модальних дієслів (can, must, should) — початкова форма без -s.",
+   "uk": "Вона вміє дуже гарно співати."
+  },
+  {
+   "id": "e029",
+   "sentence": "There isn't some milk left in the fridge.",
+   "error": "some",
+   "options": [
+    "any",
+    "many",
+    "no"
+   ],
+   "answer": "any",
+   "explanation": "У запереченнях — any: there isn't any milk.",
+   "uk": "У холодильнику не лишилося молока."
+  },
+  {
+   "id": "e030",
+   "sentence": "My sister is older then me.",
+   "error": "then",
+   "options": [
+    "than",
+    "that",
+    "as"
+   ],
+   "answer": "than",
+   "explanation": "У порівняннях — than; then означає «тоді, потім».",
+   "uk": "Моя сестра старша за мене."
+  },
+  {
+   "id": "e031",
+   "sentence": "I borrowed him my bike last week.",
+   "error": "borrowed",
+   "options": [
+    "lent",
+    "took",
+    "borrow"
+   ],
+   "answer": "lent",
+   "explanation": "Lend — позичати комусь, borrow — позичати в когось.",
+   "uk": "Минулого тижня я позичив йому свій велосипед."
+  },
+  {
+   "id": "e032",
+   "sentence": "She has a lot of informations about it.",
+   "error": "informations",
+   "options": [
+    "information",
+    "informs",
+    "informative"
+   ],
+   "answer": "information",
+   "explanation": "Information — незлічуваний іменник, не має множини.",
+   "uk": "Вона має багато інформації про це."
+  },
+  {
+   "id": "e033",
+   "sentence": "My brother work in a bank in Lviv.",
+   "error": "work",
+   "options": [
+    "works",
+    "working",
+    "workes"
+   ],
+   "answer": "works",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Мій брат працює в банку у Львові."
+  },
+  {
+   "id": "e034",
+   "sentence": "She always drink coffee in the morning.",
+   "error": "drink",
+   "options": [
+    "drinks",
+    "drinking",
+    "drunk"
+   ],
+   "answer": "drinks",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Вона завжди п'є каву вранці."
+  },
+  {
+   "id": "e035",
+   "sentence": "He have two sisters and a brother.",
+   "error": "have",
+   "options": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "answer": "has",
+   "explanation": "Have з he/she/it змінюється на has.",
+   "uk": "У нього дві сестри й брат."
+  },
+  {
+   "id": "e036",
+   "sentence": "The shop open at nine every day.",
+   "error": "open",
+   "options": [
+    "opens",
+    "opening",
+    "opener"
+   ],
+   "answer": "opens",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Магазин відкривається щодня о дев'ятій."
+  },
+  {
+   "id": "e037",
+   "sentence": "It rain a lot here in autumn.",
+   "error": "rain",
+   "options": [
+    "rains",
+    "raining",
+    "rainy"
+   ],
+   "answer": "rains",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Тут восени часто йде дощ."
+  },
+  {
+   "id": "e038",
+   "sentence": "My mother teach English at school.",
+   "error": "teach",
+   "options": [
+    "teaches",
+    "teaching",
+    "teachs"
+   ],
+   "answer": "teaches",
+   "explanation": "Після -ch додається -es: teaches.",
+   "uk": "Моя мама викладає англійську в школі."
+  },
+  {
+   "id": "e039",
+   "sentence": "Our teacher speak three languages.",
+   "error": "speak",
+   "options": [
+    "speaks",
+    "speaking",
+    "spoken"
+   ],
+   "answer": "speaks",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Наш учитель розмовляє трьома мовами."
+  },
+  {
+   "id": "e040",
+   "sentence": "The train leave at half past six.",
+   "error": "leave",
+   "options": [
+    "leaves",
+    "leaving",
+    "leaved"
+   ],
+   "answer": "leaves",
+   "explanation": "Із he/she/it у Present Simple дієслово має закінчення -s.",
+   "uk": "Потяг вирушає о пів на сьому."
+  },
+  {
+   "id": "e041",
+   "sentence": "He watchs TV every evening.",
+   "error": "watchs",
+   "options": [
+    "watches",
+    "watch",
+    "watching"
+   ],
+   "answer": "watches",
+   "explanation": "Після -ch додається -es, а не -s: watches.",
+   "uk": "Він щовечора дивиться телевізор."
+  },
+  {
+   "id": "e042",
+   "sentence": "She studys medicine at university.",
+   "error": "studys",
+   "options": [
+    "studies",
+    "study",
+    "studyes"
+   ],
+   "answer": "studies",
+   "explanation": "Приголосна + y → -ies: studies.",
+   "uk": "Вона вивчає медицину в університеті."
+  },
+  {
+   "id": "e043",
+   "sentence": "My dog go crazy when it sees a cat.",
+   "error": "go",
+   "options": [
+    "goes",
+    "going",
+    "gos"
+   ],
+   "answer": "goes",
+   "explanation": "Після -o додається -es: goes.",
+   "uk": "Мій пес шаленіє, коли бачить кота."
+  },
+  {
+   "id": "e044",
+   "sentence": "Everyone know the answer.",
+   "error": "know",
+   "options": [
+    "knows",
+    "knowing",
+    "known"
+   ],
+   "answer": "knows",
+   "explanation": "Everyone узгоджується з дієсловом в однині: knows.",
+   "uk": "Усі знають відповідь."
+  },
+  {
+   "id": "e045",
+   "sentence": "She don't eat meat.",
+   "error": "don't",
+   "options": [
+    "doesn't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "doesn't",
+   "explanation": "У запереченні з he/she/it — doesn't.",
+   "uk": "Вона не їсть м'яса."
+  },
+  {
+   "id": "e046",
+   "sentence": "Does they live near here?",
+   "error": "Does",
+   "options": [
+    "Do",
+    "Is",
+    "Are"
+   ],
+   "answer": "Do",
+   "explanation": "З they у питанні — do.",
+   "uk": "Вони живуть поблизу?"
+  },
+  {
+   "id": "e047",
+   "sentence": "Do your sister like jazz?",
+   "error": "Do",
+   "options": [
+    "Does",
+    "Is",
+    "Are"
+   ],
+   "answer": "Does",
+   "explanation": "З he/she/it (your sister) у питанні — does.",
+   "uk": "Твоя сестра любить джаз?"
+  },
+  {
+   "id": "e048",
+   "sentence": "He doesn't likes horror films.",
+   "error": "likes",
+   "options": [
+    "like",
+    "liking",
+    "liked"
+   ],
+   "answer": "like",
+   "explanation": "Після doesn't дієслово в початковій формі без -s.",
+   "uk": "Він не любить фільмів жахів."
+  },
+  {
+   "id": "e049",
+   "sentence": "Does she speaks French?",
+   "error": "speaks",
+   "options": [
+    "speak",
+    "speaking",
+    "spoke"
+   ],
+   "answer": "speak",
+   "explanation": "Після does дієслово в початковій формі.",
+   "uk": "Вона розмовляє французькою?"
+  },
+  {
+   "id": "e050",
+   "sentence": "Where did you went last summer?",
+   "error": "went",
+   "options": [
+    "go",
+    "gone",
+    "going"
+   ],
+   "answer": "go",
+   "explanation": "Після did — початкова форма: did you go.",
+   "uk": "Куди ти їздив минулого літа?"
+  },
+  {
+   "id": "e051",
+   "sentence": "I didn't saw him at the party.",
+   "error": "saw",
+   "options": [
+    "see",
+    "seen",
+    "seeing"
+   ],
+   "answer": "see",
+   "explanation": "Після didn't — початкова форма: didn't see.",
+   "uk": "Я не бачив його на вечірці."
+  },
+  {
+   "id": "e052",
+   "sentence": "Did he finished his work?",
+   "error": "finished",
+   "options": [
+    "finish",
+    "finishing",
+    "finishes"
+   ],
+   "answer": "finish",
+   "explanation": "Після did — початкова форма.",
+   "uk": "Він закінчив свою роботу?"
+  },
+  {
+   "id": "e053",
+   "sentence": "I know him since we were children.",
+   "error": "know",
+   "options": [
+    "have known",
+    "knew",
+    "am knowing"
+   ],
+   "answer": "have known",
+   "explanation": "Із since (від якогось моменту дотепер) — Present Perfect: have known.",
+   "uk": "Я знаю його з дитинства."
+  },
+  {
+   "id": "e054",
+   "sentence": "He is working here for ten years.",
+   "error": "is",
+   "options": [
+    "has been",
+    "is being",
+    "had"
+   ],
+   "answer": "has been",
+   "explanation": "Тривалість до теперішнього моменту — has been working.",
+   "uk": "Він працює тут десять років."
+  },
+  {
+   "id": "e055",
+   "sentence": "I buyed a new phone yesterday.",
+   "error": "buyed",
+   "options": [
+    "bought",
+    "buyd",
+    "buy"
+   ],
+   "answer": "bought",
+   "explanation": "Buy — неправильне дієслово: buy – bought – bought.",
+   "uk": "Учора я купив новий телефон."
+  },
+  {
+   "id": "e056",
+   "sentence": "She teached us how to swim.",
+   "error": "teached",
+   "options": [
+    "taught",
+    "thought",
+    "teach"
+   ],
+   "answer": "taught",
+   "explanation": "Teach — неправильне: teach – taught – taught.",
+   "uk": "Вона навчила нас плавати."
+  },
+  {
+   "id": "e057",
+   "sentence": "We catched the last bus home.",
+   "error": "catched",
+   "options": [
+    "caught",
+    "catch",
+    "cought"
+   ],
+   "answer": "caught",
+   "explanation": "Catch — неправильне: catch – caught – caught.",
+   "uk": "Ми встигли на останній автобус додому."
+  },
+  {
+   "id": "e058",
+   "sentence": "He has wrote three books.",
+   "error": "wrote",
+   "options": [
+    "written",
+    "write",
+    "writed"
+   ],
+   "answer": "written",
+   "explanation": "У Present Perfect — третя форма: has written.",
+   "uk": "Він написав три книжки."
+  },
+  {
+   "id": "e059",
+   "sentence": "I have forgot her name.",
+   "error": "forgot",
+   "options": [
+    "forgotten",
+    "forget",
+    "forgeted"
+   ],
+   "answer": "forgotten",
+   "explanation": "Третя форма forget — forgotten.",
+   "uk": "Я забув її ім'я."
+  },
+  {
+   "id": "e060",
+   "sentence": "The children have ate all the cake.",
+   "error": "ate",
+   "options": [
+    "eaten",
+    "eat",
+    "eated"
+   ],
+   "answer": "eaten",
+   "explanation": "Третя форма eat — eaten.",
+   "uk": "Діти з'їли весь торт."
+  },
+  {
+   "id": "e061",
+   "sentence": "She has broke her arm.",
+   "error": "broke",
+   "options": [
+    "broken",
+    "break",
+    "breaked"
+   ],
+   "answer": "broken",
+   "explanation": "Третя форма break — broken.",
+   "uk": "Вона зламала руку."
+  },
+  {
+   "id": "e062",
+   "sentence": "The price of bread has rose again.",
+   "error": "rose",
+   "options": [
+    "risen",
+    "raised",
+    "rise"
+   ],
+   "answer": "risen",
+   "explanation": "Третя форма rise — risen.",
+   "uk": "Ціна на хліб знову зросла."
+  },
+  {
+   "id": "e063",
+   "sentence": "I thinked about you all day.",
+   "error": "thinked",
+   "options": [
+    "thought",
+    "thank",
+    "think"
+   ],
+   "answer": "thought",
+   "explanation": "Think — неправильне: think – thought – thought.",
+   "uk": "Я думав про тебе цілий день."
+  },
+  {
+   "id": "e064",
+   "sentence": "He felt off his bike and hurt his knee.",
+   "error": "felt",
+   "options": [
+    "fell",
+    "fall",
+    "fallen"
+   ],
+   "answer": "fell",
+   "explanation": "Упасти — fall – fell – fallen; felt — минулий час від feel.",
+   "uk": "Він упав з велосипеда й пошкодив коліно."
+  },
+  {
+   "id": "e065",
+   "sentence": "She is married with an Italian.",
+   "error": "with",
+   "options": [
+    "to",
+    "on",
+    "for"
+   ],
+   "answer": "to",
+   "explanation": "Бути одруженим з кимось — married to.",
+   "uk": "Вона одружена з італійцем."
+  },
+  {
+   "id": "e066",
+   "sentence": "We arrived to London at midnight.",
+   "error": "to",
+   "options": [
+    "in",
+    "at",
+    "on"
+   ],
+   "answer": "in",
+   "explanation": "Arrive in — до міста/країни, arrive at — до будівлі.",
+   "uk": "Ми прибули до Лондона опівночі."
+  },
+  {
+   "id": "e067",
+   "sentence": "I'm not interested about politics.",
+   "error": "about",
+   "options": [
+    "in",
+    "on",
+    "for"
+   ],
+   "answer": "in",
+   "explanation": "Цікавитися — be interested in.",
+   "uk": "Мене не цікавить політика."
+  },
+  {
+   "id": "e068",
+   "sentence": "It depends from the price.",
+   "error": "from",
+   "options": [
+    "on",
+    "of",
+    "to"
+   ],
+   "answer": "on",
+   "explanation": "Залежати від — depend on.",
+   "uk": "Це залежить від ціни."
+  },
+  {
+   "id": "e069",
+   "sentence": "He is afraid from dogs.",
+   "error": "from",
+   "options": [
+    "of",
+    "about",
+    "for"
+   ],
+   "answer": "of",
+   "explanation": "Боятися — be afraid of.",
+   "uk": "Він боїться собак."
+  },
+  {
+   "id": "e070",
+   "sentence": "I'm listening music.",
+   "error": "listening",
+   "options": [
+    "listening to",
+    "listened",
+    "listen"
+   ],
+   "answer": "listening to",
+   "explanation": "Слухати щось — listen to something.",
+   "uk": "Я слухаю музику."
+  },
+  {
+   "id": "e071",
+   "sentence": "Wait me here, please.",
+   "error": "Wait",
+   "options": [
+    "Wait for",
+    "Await for",
+    "Waiting"
+   ],
+   "answer": "Wait for",
+   "explanation": "Чекати на когось — wait for someone.",
+   "uk": "Почекай мене тут, будь ласка."
+  },
+  {
+   "id": "e072",
+   "sentence": "I'm good in cooking.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "with"
+   ],
+   "answer": "at",
+   "explanation": "Бути вправним у чомусь — good at.",
+   "uk": "Я добре готую."
+  },
+  {
+   "id": "e073",
+   "sentence": "I'll call you in Monday.",
+   "error": "in",
+   "options": [
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": "on",
+   "explanation": "З днями тижня — on.",
+   "uk": "Я подзвоню тобі в понеділок."
+  },
+  {
+   "id": "e074",
+   "sentence": "My birthday is on July.",
+   "error": "on",
+   "options": [
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "explanation": "З місяцями — in: in July.",
+   "uk": "Мій день народження в липні."
+  },
+  {
+   "id": "e075",
+   "sentence": "The film starts in eight o'clock.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": "at",
+   "explanation": "З точним часом — at.",
+   "uk": "Фільм починається о восьмій."
+  },
+  {
+   "id": "e076",
+   "sentence": "She was born at 1998.",
+   "error": "at",
+   "options": [
+    "in",
+    "on",
+    "by"
+   ],
+   "answer": "in",
+   "explanation": "З роками — in.",
+   "uk": "Вона народилася в 1998 році."
+  },
+  {
+   "id": "e077",
+   "sentence": "I'm tired from this job.",
+   "error": "from",
+   "options": [
+    "of",
+    "at",
+    "about"
+   ],
+   "answer": "of",
+   "explanation": "Набриднути — be tired of.",
+   "uk": "Мені набридла ця робота."
+  },
+  {
+   "id": "e078",
+   "sentence": "Thank you about your help.",
+   "error": "about",
+   "options": [
+    "for",
+    "on",
+    "of"
+   ],
+   "answer": "for",
+   "explanation": "Дякувати за щось — thank for.",
+   "uk": "Дякую за допомогу."
+  },
+  {
+   "id": "e079",
+   "sentence": "We laughed on his joke.",
+   "error": "on",
+   "options": [
+    "at",
+    "to",
+    "with"
+   ],
+   "answer": "at",
+   "explanation": "Сміятися з чогось — laugh at.",
+   "uk": "Ми сміялися з його жарту."
+  },
+  {
+   "id": "e080",
+   "sentence": "She's responsible of the whole project.",
+   "error": "of",
+   "options": [
+    "for",
+    "on",
+    "about"
+   ],
+   "answer": "for",
+   "explanation": "Відповідальний за — responsible for.",
+   "uk": "Вона відповідає за весь проєкт."
+  },
+  {
+   "id": "e081",
+   "sentence": "He's proud for his children.",
+   "error": "for",
+   "options": [
+    "of",
+    "with",
+    "on"
+   ],
+   "answer": "of",
+   "explanation": "Пишатися — be proud of.",
+   "uk": "Він пишається своїми дітьми."
+  },
+  {
+   "id": "e082",
+   "sentence": "Can you give me some informations?",
+   "error": "informations",
+   "options": [
+    "information",
+    "informs",
+    "an information"
+   ],
+   "answer": "information",
+   "explanation": "Information — незлічуваний, без множини.",
+   "uk": "Можете дати мені трохи інформації?"
+  },
+  {
+   "id": "e083",
+   "sentence": "He gave me a good advice.",
+   "error": "a",
+   "options": [
+    "some",
+    "an",
+    "many"
+   ],
+   "answer": "some",
+   "explanation": "Advice — незлічуваний: some advice / a piece of advice.",
+   "uk": "Він дав мені добру пораду."
+  },
+  {
+   "id": "e084",
+   "sentence": "There were too much people at the concert.",
+   "error": "much",
+   "options": [
+    "many",
+    "lot",
+    "more"
+   ],
+   "answer": "many",
+   "explanation": "People — злічуваний: many people.",
+   "uk": "На концерті було забагато людей."
+  },
+  {
+   "id": "e085",
+   "sentence": "How many money did you spend?",
+   "error": "many",
+   "options": [
+    "much",
+    "lots",
+    "more"
+   ],
+   "answer": "much",
+   "explanation": "Money — незлічуваний: how much money.",
+   "uk": "Скільки грошей ти витратив?"
+  },
+  {
+   "id": "e086",
+   "sentence": "I need to buy some furnitures.",
+   "error": "furnitures",
+   "options": [
+    "furniture",
+    "furnishes",
+    "furnish"
+   ],
+   "answer": "furniture",
+   "explanation": "Furniture — незлічуваний, без множини.",
+   "uk": "Мені треба купити меблі."
+  },
+  {
+   "id": "e087",
+   "sentence": "My luggages is too heavy to carry.",
+   "error": "luggages",
+   "options": [
+    "luggage",
+    "luggage's",
+    "lugs"
+   ],
+   "answer": "luggage",
+   "explanation": "Luggage — незлічуваний, без множини.",
+   "uk": "Мій багаж надто важкий, щоб його нести."
+  },
+  {
+   "id": "e088",
+   "sentence": "The news are really bad today.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "News — незлічуваний, дієслово в однині.",
+   "uk": "Сьогодні дуже погані новини."
+  },
+  {
+   "id": "e089",
+   "sentence": "I have less friends than my brother.",
+   "error": "less",
+   "options": [
+    "fewer",
+    "little",
+    "few"
+   ],
+   "answer": "fewer",
+   "explanation": "Зі злічуваними іменниками — fewer.",
+   "uk": "У мене менше друзів, ніж у брата."
+  },
+  {
+   "id": "e090",
+   "sentence": "There isn't many milk in the fridge.",
+   "error": "many",
+   "options": [
+    "much",
+    "lot",
+    "few"
+   ],
+   "answer": "much",
+   "explanation": "Milk — незлічуваний: much milk.",
+   "uk": "У холодильнику небагато молока."
+  },
+  {
+   "id": "e091",
+   "sentence": "I have a few time before the meeting.",
+   "error": "few",
+   "options": [
+    "little",
+    "many",
+    "lot"
+   ],
+   "answer": "little",
+   "explanation": "Time (час) — незлічуваний: a little time.",
+   "uk": "У мене є трохи часу перед зустріччю."
+  },
+  {
+   "id": "e092",
+   "sentence": "We did a lot of homeworks yesterday.",
+   "error": "homeworks",
+   "options": [
+    "homework",
+    "homework's",
+    "homes"
+   ],
+   "answer": "homework",
+   "explanation": "Homework — незлічуваний, без множини.",
+   "uk": "Учора ми зробили багато домашніх завдань."
+  },
+  {
+   "id": "e093",
+   "sentence": "She has long blond hairs.",
+   "error": "hairs",
+   "options": [
+    "hair",
+    "hair's",
+    "haired"
+   ],
+   "answer": "hair",
+   "explanation": "Волосся на голові — hair, незлічуваний.",
+   "uk": "У неї довге світле волосся."
+  },
+  {
+   "id": "e094",
+   "sentence": "The police is looking for the thief.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "Police — завжди множина: the police are.",
+   "uk": "Поліція шукає злодія."
+  },
+  {
+   "id": "e095",
+   "sentence": "There are three childs in the playground.",
+   "error": "childs",
+   "options": [
+    "children",
+    "childrens",
+    "child"
+   ],
+   "answer": "children",
+   "explanation": "Child — неправильна множина: children.",
+   "uk": "На майданчику троє дітей."
+  },
+  {
+   "id": "e096",
+   "sentence": "Two mans were waiting outside.",
+   "error": "mans",
+   "options": [
+    "men",
+    "mens",
+    "man"
+   ],
+   "answer": "men",
+   "explanation": "Man — неправильна множина: men.",
+   "uk": "Надворі чекали двоє чоловіків."
+  },
+  {
+   "id": "e097",
+   "sentence": "I brush my tooths twice a day.",
+   "error": "tooths",
+   "options": [
+    "teeth",
+    "tooth",
+    "teeths"
+   ],
+   "answer": "teeth",
+   "explanation": "Tooth — неправильна множина: teeth.",
+   "uk": "Я чищу зуби двічі на день."
+  },
+  {
+   "id": "e098",
+   "sentence": "The cat caught two mouses.",
+   "error": "mouses",
+   "options": [
+    "mice",
+    "mouse",
+    "mices"
+   ],
+   "answer": "mice",
+   "explanation": "Mouse — неправильна множина: mice.",
+   "uk": "Кіт спіймав двох мишей."
+  },
+  {
+   "id": "e099",
+   "sentence": "Many persons came to the meeting.",
+   "error": "persons",
+   "options": [
+    "people",
+    "peoples",
+    "person"
+   ],
+   "answer": "people",
+   "explanation": "У звичайному мовленні множина від person — people.",
+   "uk": "На зустріч прийшло багато людей."
+  },
+  {
+   "id": "e100",
+   "sentence": "I need new glass for reading.",
+   "error": "glass",
+   "options": [
+    "glasses",
+    "glass's",
+    "a glass"
+   ],
+   "answer": "glasses",
+   "explanation": "Окуляри — glasses (завжди множина).",
+   "uk": "Мені потрібні нові окуляри для читання."
+  },
+  {
+   "id": "e101",
+   "sentence": "These trouser are too long.",
+   "error": "trouser",
+   "options": [
+    "trousers",
+    "trouser's",
+    "trousered"
+   ],
+   "answer": "trousers",
+   "explanation": "Штани — trousers (завжди множина).",
+   "uk": "Ці штани задовгі."
+  },
+  {
+   "id": "e102",
+   "sentence": "We saw a lot of sheeps on the farm.",
+   "error": "sheeps",
+   "options": [
+    "sheep",
+    "sheepes",
+    "ship"
+   ],
+   "answer": "sheep",
+   "explanation": "Sheep у множині не змінюється.",
+   "uk": "Ми бачили на фермі багато овець."
+  },
+  {
+   "id": "e103",
+   "sentence": "She is an university student.",
+   "error": "an",
+   "options": [
+    "a",
+    "the",
+    "one"
+   ],
+   "answer": "a",
+   "explanation": "University починається зі звука [j], тому a.",
+   "uk": "Вона студентка університету."
+  },
+  {
+   "id": "e104",
+   "sentence": "I waited for a hour.",
+   "error": "a",
+   "options": [
+    "an",
+    "the",
+    "one"
+   ],
+   "answer": "an",
+   "explanation": "Hour починається з голосного звука (h не читається), тому an.",
+   "uk": "Я чекав годину."
+  },
+  {
+   "id": "e105",
+   "sentence": "He is a honest man.",
+   "error": "a",
+   "options": [
+    "an",
+    "the",
+    "one"
+   ],
+   "answer": "an",
+   "explanation": "Honest — h не читається, тому an.",
+   "uk": "Він чесна людина."
+  },
+  {
+   "id": "e106",
+   "sentence": "My sister is doctor.",
+   "error": "is",
+   "options": [
+    "is a",
+    "was",
+    "be"
+   ],
+   "answer": "is a",
+   "explanation": "Перед професією в однині потрібен артикль: is a doctor.",
+   "uk": "Моя сестра — лікарка."
+  },
+  {
+   "id": "e107",
+   "sentence": "She plays a violin very well.",
+   "error": "a",
+   "options": [
+    "the",
+    "an",
+    "one"
+   ],
+   "answer": "the",
+   "explanation": "З музичними інструментами — the: play the violin.",
+   "uk": "Вона дуже добре грає на скрипці."
+  },
+  {
+   "id": "e108",
+   "sentence": "He drives very careful.",
+   "error": "careful",
+   "options": [
+    "carefully",
+    "care",
+    "carefulness"
+   ],
+   "answer": "carefully",
+   "explanation": "Як виконується дія — прислівник carefully.",
+   "uk": "Він водить дуже обережно."
+  },
+  {
+   "id": "e109",
+   "sentence": "You look beautifully in that dress.",
+   "error": "beautifully",
+   "options": [
+    "beautiful",
+    "beauty",
+    "beautify"
+   ],
+   "answer": "beautiful",
+   "explanation": "Після look (виглядати) — прикметник: look beautiful.",
+   "uk": "Ти чудово виглядаєш у цій сукні."
+  },
+  {
+   "id": "e110",
+   "sentence": "This soup tastes badly.",
+   "error": "badly",
+   "options": [
+    "bad",
+    "worse",
+    "badness"
+   ],
+   "answer": "bad",
+   "explanation": "Після taste (мати смак) — прикметник: tastes bad.",
+   "uk": "Цей суп несмачний."
+  },
+  {
+   "id": "e111",
+   "sentence": "She sings beautiful.",
+   "error": "beautiful",
+   "options": [
+    "beautifully",
+    "beauty",
+    "beauties"
+   ],
+   "answer": "beautifully",
+   "explanation": "Як виконується дія — прислівник beautifully.",
+   "uk": "Вона гарно співає."
+  },
+  {
+   "id": "e112",
+   "sentence": "I feel terribly today.",
+   "error": "terribly",
+   "options": [
+    "terrible",
+    "terror",
+    "terrify"
+   ],
+   "answer": "terrible",
+   "explanation": "Після feel (почуватися) — прикметник: feel terrible.",
+   "uk": "Сьогодні я жахливо почуваюся."
+  },
+  {
+   "id": "e113",
+   "sentence": "He works very hardly.",
+   "error": "hardly",
+   "options": [
+    "hard",
+    "harder",
+    "hardness"
+   ],
+   "answer": "hard",
+   "explanation": "Hard — і прикметник, і прислівник; hardly означає «ледве».",
+   "uk": "Він дуже старанно працює."
+  },
+  {
+   "id": "e114",
+   "sentence": "They arrived lately because of the traffic.",
+   "error": "lately",
+   "options": [
+    "late",
+    "lateness",
+    "latest"
+   ],
+   "answer": "late",
+   "explanation": "Пізно — late; lately означає «останнім часом».",
+   "uk": "Вони приїхали пізно через затори."
+  },
+  {
+   "id": "e115",
+   "sentence": "I was very boring at the lecture.",
+   "error": "boring",
+   "options": [
+    "bored",
+    "bore",
+    "bores"
+   ],
+   "answer": "bored",
+   "explanation": "Про свої почуття — -ed: I was bored.",
+   "uk": "Мені було дуже нудно на лекції."
+  },
+  {
+   "id": "e116",
+   "sentence": "The match was really excited.",
+   "error": "excited",
+   "options": [
+    "exciting",
+    "excite",
+    "excitement"
+   ],
+   "answer": "exciting",
+   "explanation": "Про те, що викликає почуття — -ing: exciting.",
+   "uk": "Матч був дуже захопливий."
+  },
+  {
+   "id": "e117",
+   "sentence": "She was surprising by the news.",
+   "error": "surprising",
+   "options": [
+    "surprised",
+    "surprise",
+    "surprises"
+   ],
+   "answer": "surprised",
+   "explanation": "Про почуття людини — surprised.",
+   "uk": "Її здивувала новина."
+  },
+  {
+   "id": "e118",
+   "sentence": "That was an embarrassed moment.",
+   "error": "embarrassed",
+   "options": [
+    "embarrassing",
+    "embarrass",
+    "embarrassment"
+   ],
+   "answer": "embarrassing",
+   "explanation": "Про ситуацію, що викликає почуття, — -ing.",
+   "uk": "Це був ніяковий момент."
+  },
+  {
+   "id": "e119",
+   "sentence": "I'm interesting in history.",
+   "error": "interesting",
+   "options": [
+    "interested",
+    "interest",
+    "interests"
+   ],
+   "answer": "interested",
+   "explanation": "Про свою зацікавленість — interested.",
+   "uk": "Я цікавлюся історією."
+  },
+  {
+   "id": "e120",
+   "sentence": "The journey was very tired.",
+   "error": "tired",
+   "options": [
+    "tiring",
+    "tire",
+    "tires"
+   ],
+   "answer": "tiring",
+   "explanation": "Про те, що втомлює, — tiring.",
+   "uk": "Подорож була дуже виснажлива."
+  },
+  {
+   "id": "e121",
+   "sentence": "We were very disappointing with the hotel.",
+   "error": "disappointing",
+   "options": [
+    "disappointed",
+    "disappoint",
+    "disappointment"
+   ],
+   "answer": "disappointed",
+   "explanation": "Про свої почуття — disappointed.",
+   "uk": "Ми були дуже розчаровані готелем."
+  },
+  {
+   "id": "e122",
+   "sentence": "The instructions were very confused.",
+   "error": "confused",
+   "options": [
+    "confusing",
+    "confuse",
+    "confusion"
+   ],
+   "answer": "confusing",
+   "explanation": "Про те, що заплутує, — confusing.",
+   "uk": "Інструкція була дуже заплутана."
+  },
+  {
+   "id": "e123",
+   "sentence": "Can you say me the way to the station?",
+   "error": "say",
+   "options": [
+    "tell",
+    "speak",
+    "talk"
+   ],
+   "answer": "tell",
+   "explanation": "Tell someone something; say — без особи після дієслова.",
+   "uk": "Можете підказати мені дорогу до вокзалу?"
+  },
+  {
+   "id": "e124",
+   "sentence": "She told that she was busy.",
+   "error": "told",
+   "options": [
+    "said",
+    "spoke",
+    "talked"
+   ],
+   "answer": "said",
+   "explanation": "Після told потрібна особа (told me); без неї — said that.",
+   "uk": "Вона сказала, що зайнята."
+  },
+  {
+   "id": "e125",
+   "sentence": "He never says the truth.",
+   "error": "says",
+   "options": [
+    "tells",
+    "talks",
+    "informs"
+   ],
+   "answer": "tells",
+   "explanation": "Казати правду — tell the truth.",
+   "uk": "Він ніколи не каже правди."
+  },
+  {
+   "id": "e126",
+   "sentence": "Do you talk English?",
+   "error": "talk",
+   "options": [
+    "speak",
+    "say",
+    "tell"
+   ],
+   "answer": "speak",
+   "explanation": "Говорити мовою — speak a language.",
+   "uk": "Ти розмовляєш англійською?"
+  },
+  {
+   "id": "e127",
+   "sentence": "She said me a funny story.",
+   "error": "said",
+   "options": [
+    "told",
+    "spoke",
+    "talked"
+   ],
+   "answer": "told",
+   "explanation": "Розповісти історію — tell a story.",
+   "uk": "Вона розповіла мені смішну історію."
+  },
+  {
+   "id": "e128",
+   "sentence": "I have to make my homework now.",
+   "error": "make",
+   "options": [
+    "do",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "explanation": "Домашнє завдання — do homework.",
+   "uk": "Мені зараз треба робити домашнє завдання."
+  },
+  {
+   "id": "e129",
+   "sentence": "Don't do so much noise!",
+   "error": "do",
+   "options": [
+    "make",
+    "take",
+    "give"
+   ],
+   "answer": "make",
+   "explanation": "Шуміти — make noise.",
+   "uk": "Не шуміть так!"
+  },
+  {
+   "id": "e130",
+   "sentence": "She did a big mistake.",
+   "error": "did",
+   "options": [
+    "made",
+    "took",
+    "had"
+   ],
+   "answer": "made",
+   "explanation": "Помилку «роблять» з make: make a mistake.",
+   "uk": "Вона припустилася великої помилки."
+  },
+  {
+   "id": "e131",
+   "sentence": "We need to do a decision today.",
+   "error": "do",
+   "options": [
+    "make",
+    "give",
+    "have"
+   ],
+   "answer": "make",
+   "explanation": "Ухвалити рішення — make a decision.",
+   "uk": "Нам треба ухвалити рішення сьогодні."
+  },
+  {
+   "id": "e132",
+   "sentence": "He makes sport every morning.",
+   "error": "makes",
+   "options": [
+    "does",
+    "takes",
+    "gives"
+   ],
+   "answer": "does",
+   "explanation": "Займатися спортом — do sport.",
+   "uk": "Він займається спортом щоранку."
+  },
+  {
+   "id": "e133",
+   "sentence": "Could you make me a favour?",
+   "error": "make",
+   "options": [
+    "do",
+    "give",
+    "take"
+   ],
+   "answer": "do",
+   "explanation": "Зробити послугу — do someone a favour.",
+   "uk": "Можеш зробити мені послугу?"
+  },
+  {
+   "id": "e134",
+   "sentence": "I always make the shopping on Saturday.",
+   "error": "make",
+   "options": [
+    "do",
+    "take",
+    "have"
+   ],
+   "answer": "do",
+   "explanation": "Робити покупки — do the shopping.",
+   "uk": "Я завжди роблю покупки в суботу."
+  },
+  {
+   "id": "e135",
+   "sentence": "Can you borrow me some money?",
+   "error": "borrow",
+   "options": [
+    "lend",
+    "owe",
+    "rent"
+   ],
+   "answer": "lend",
+   "explanation": "Позичити комусь — lend; позичити в когось — borrow.",
+   "uk": "Можеш позичити мені трохи грошей?"
+  },
+  {
+   "id": "e136",
+   "sentence": "I lent this book from the library.",
+   "error": "lent",
+   "options": [
+    "borrowed",
+    "owed",
+    "rented"
+   ],
+   "answer": "borrowed",
+   "explanation": "Узяти в бібліотеці — borrow.",
+   "uk": "Я взяв цю книжку в бібліотеці."
+  },
+  {
+   "id": "e137",
+   "sentence": "Someone robbed my bike.",
+   "error": "robbed",
+   "options": [
+    "stole",
+    "thieve",
+    "burgled"
+   ],
+   "answer": "stole",
+   "explanation": "Steal — красти річ; rob — грабувати людину чи місце.",
+   "uk": "Хтось украв мій велосипед."
+  },
+  {
+   "id": "e138",
+   "sentence": "They stole a bank last year.",
+   "error": "stole",
+   "options": [
+    "robbed",
+    "thieved",
+    "stolen"
+   ],
+   "answer": "robbed",
+   "explanation": "Грабувати банк — rob a bank.",
+   "uk": "Минулого року вони пограбували банк."
+  },
+  {
+   "id": "e139",
+   "sentence": "Remember me to call my mother.",
+   "error": "Remember",
+   "options": [
+    "Remind",
+    "Recall",
+    "Memorise"
+   ],
+   "answer": "Remind",
+   "explanation": "Нагадати комусь — remind.",
+   "uk": "Нагадай мені подзвонити мамі."
+  },
+  {
+   "id": "e140",
+   "sentence": "Our team won the other team 3-0.",
+   "error": "won",
+   "options": [
+    "beat",
+    "gained",
+    "earned"
+   ],
+   "answer": "beat",
+   "explanation": "Перемогти суперника — beat; win — виграти матч чи приз.",
+   "uk": "Наша команда перемогла іншу з рахунком 3:0."
+  },
+  {
+   "id": "e141",
+   "sentence": "We lost the train and had to wait.",
+   "error": "lost",
+   "options": [
+    "missed",
+    "failed",
+    "skipped"
+   ],
+   "answer": "missed",
+   "explanation": "Запізнитися на потяг — miss.",
+   "uk": "Ми не встигли на потяг і мусили чекати."
+  },
+  {
+   "id": "e142",
+   "sentence": "Prices raise every year.",
+   "error": "raise",
+   "options": [
+    "rise",
+    "arise",
+    "raising"
+   ],
+   "answer": "rise",
+   "explanation": "Rise — зростати (саме); raise — піднімати щось.",
+   "uk": "Ціни щороку зростають."
+  },
+  {
+   "id": "e143",
+   "sentence": "Please rise your hand if you know.",
+   "error": "rise",
+   "options": [
+    "raise",
+    "arise",
+    "rising"
+   ],
+   "answer": "raise",
+   "explanation": "Підняти руку — raise your hand.",
+   "uk": "Підніміть руку, якщо знаєте."
+  },
+  {
+   "id": "e144",
+   "sentence": "I'm going to lay down for an hour.",
+   "error": "lay",
+   "options": [
+    "lie",
+    "laid",
+    "lying"
+   ],
+   "answer": "lie",
+   "explanation": "Лягти — lie down; lay — класти щось.",
+   "uk": "Я піду поляжу годинку."
+  },
+  {
+   "id": "e145",
+   "sentence": "Can I loose weight quickly?",
+   "error": "loose",
+   "options": [
+    "lose",
+    "lost",
+    "loss"
+   ],
+   "answer": "lose",
+   "explanation": "Схуднути — lose weight; loose — вільний, нещільний.",
+   "uk": "Чи можна швидко схуднути?"
+  },
+  {
+   "id": "e146",
+   "sentence": "Please sit your coat on the chair.",
+   "error": "sit",
+   "options": [
+    "put",
+    "seat",
+    "sat"
+   ],
+   "answer": "put",
+   "explanation": "Покласти річ — put.",
+   "uk": "Будь ласка, поклади пальто на стілець."
+  },
+  {
+   "id": "e147",
+   "sentence": "She learned me to play chess.",
+   "error": "learned",
+   "options": [
+    "taught",
+    "studied",
+    "showed"
+   ],
+   "answer": "taught",
+   "explanation": "Навчити когось — teach; learn — вчитися самому.",
+   "uk": "Вона навчила мене грати в шахи."
+  },
+  {
+   "id": "e149",
+   "sentence": "Look this video, it's so funny!",
+   "error": "Look",
+   "options": [
+    "Watch",
+    "Seeing",
+    "Looking"
+   ],
+   "answer": "Watch",
+   "explanation": "Дивитися відео — watch.",
+   "uk": "Подивись це відео, воно таке смішне!"
+  },
+  {
+   "id": "e150",
+   "sentence": "I enjoy walk in the park.",
+   "error": "walk",
+   "options": [
+    "walking",
+    "to walk",
+    "walked"
+   ],
+   "answer": "walking",
+   "explanation": "Після enjoy — -ing: I enjoy walking.",
+   "uk": "Мені подобається гуляти в парку."
+  },
+  {
+   "id": "e151",
+   "sentence": "She avoided answer my question.",
+   "error": "answer",
+   "options": [
+    "answering",
+    "to answer",
+    "answered"
+   ],
+   "answer": "answering",
+   "explanation": "Після avoid — -ing: avoided answering.",
+   "uk": "Вона уникла відповіді на моє запитання."
+  },
+  {
+   "id": "e152",
+   "sentence": "I'm looking forward to meet you.",
+   "error": "meet",
+   "options": [
+    "meeting",
+    "met",
+    "meets"
+   ],
+   "answer": "meeting",
+   "explanation": "Look forward to + -ing.",
+   "uk": "З нетерпінням чекаю зустрічі з вами."
+  },
+  {
+   "id": "e153",
+   "sentence": "He decided buying a new car.",
+   "error": "buying",
+   "options": [
+    "to buy",
+    "buy",
+    "bought"
+   ],
+   "answer": "to buy",
+   "explanation": "Після decide — to + дієслово.",
+   "uk": "Він вирішив купити нову машину."
+  },
+  {
+   "id": "e154",
+   "sentence": "I want going home now.",
+   "error": "going",
+   "options": [
+    "to go",
+    "go",
+    "gone"
+   ],
+   "answer": "to go",
+   "explanation": "Після want — to + дієслово.",
+   "uk": "Я хочу зараз піти додому."
+  },
+  {
+   "id": "e155",
+   "sentence": "They let us to use their pool.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Після let — дієслово без to: let us use.",
+   "uk": "Вони дозволили нам користуватися їхнім басейном."
+  },
+  {
+   "id": "e156",
+   "sentence": "My parents made me to clean my room.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Після make (змусити) — без to: made me clean.",
+   "uk": "Батьки змусили мене прибрати в кімнаті."
+  },
+  {
+   "id": "e157",
+   "sentence": "You'd better to hurry.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "now"
+   ],
+   "answer": "—",
+   "explanation": "Після had better — без to: You'd better hurry.",
+   "uk": "Тобі краще поквапитися."
+  },
+  {
+   "id": "e158",
+   "sentence": "I'm thinking about change my job.",
+   "error": "change",
+   "options": [
+    "changing",
+    "to change",
+    "changed"
+   ],
+   "answer": "changing",
+   "explanation": "Після прийменника — -ing: thinking about changing.",
+   "uk": "Я думаю змінити роботу."
+  },
+  {
+   "id": "e159",
+   "sentence": "Would you mind close the window?",
+   "error": "close",
+   "options": [
+    "closing",
+    "to close",
+    "closed"
+   ],
+   "answer": "closing",
+   "explanation": "Після mind — -ing: mind closing.",
+   "uk": "Не могли б ви зачинити вікно?"
+  },
+  {
+   "id": "e160",
+   "sentence": "She suggested go to the beach.",
+   "error": "go",
+   "options": [
+    "going",
+    "to go",
+    "went"
+   ],
+   "answer": "going",
+   "explanation": "Після suggest — -ing: suggested going.",
+   "uk": "Вона запропонувала піти на пляж."
+  },
+  {
+   "id": "e161",
+   "sentence": "This museum is worth visit.",
+   "error": "visit",
+   "options": [
+    "visiting",
+    "to visit",
+    "visited"
+   ],
+   "answer": "visiting",
+   "explanation": "Після be worth — -ing: worth visiting.",
+   "uk": "Цей музей варто відвідати."
+  },
+  {
+   "id": "e162",
+   "sentence": "I can't afford buying a car.",
+   "error": "buying",
+   "options": [
+    "to buy",
+    "buy",
+    "bought"
+   ],
+   "answer": "to buy",
+   "explanation": "Після afford — to + дієслово.",
+   "uk": "Я не можу дозволити собі купити машину."
+  },
+  {
+   "id": "e163",
+   "sentence": "He's used to get up early.",
+   "error": "get",
+   "options": [
+    "getting",
+    "got",
+    "gets"
+   ],
+   "answer": "getting",
+   "explanation": "Be used to + -ing: used to getting up.",
+   "uk": "Він звик рано вставати."
+  },
+  {
+   "id": "e164",
+   "sentence": "I use to play football when I was young.",
+   "error": "use",
+   "options": [
+    "used",
+    "using",
+    "uses"
+   ],
+   "answer": "used",
+   "explanation": "Звичка в минулому — used to.",
+   "uk": "Замолоду я грав у футбол."
+  },
+  {
+   "id": "e165",
+   "sentence": "She promised calling me back.",
+   "error": "calling",
+   "options": [
+    "to call",
+    "call",
+    "called"
+   ],
+   "answer": "to call",
+   "explanation": "Після promise — to + дієслово.",
+   "uk": "Вона пообіцяла мені передзвонити."
+  },
+  {
+   "id": "e166",
+   "sentence": "Stop talk and listen!",
+   "error": "talk",
+   "options": [
+    "talking",
+    "to talk",
+    "talked"
+   ],
+   "answer": "talking",
+   "explanation": "Stop + -ing — припинити робити: Stop talking.",
+   "uk": "Перестань говорити й слухай!"
+  },
+  {
+   "id": "e167",
+   "sentence": "I managed finishing on time.",
+   "error": "finishing",
+   "options": [
+    "to finish",
+    "finish",
+    "finished"
+   ],
+   "answer": "to finish",
+   "explanation": "Після manage — to + дієслово.",
+   "uk": "Мені вдалося закінчити вчасно."
+  },
+  {
+   "id": "e168",
+   "sentence": "He refused helping us.",
+   "error": "helping",
+   "options": [
+    "to help",
+    "help",
+    "helped"
+   ],
+   "answer": "to help",
+   "explanation": "Після refuse — to + дієслово.",
+   "uk": "Він відмовився нам допомогти."
+  },
+  {
+   "id": "e169",
+   "sentence": "I'm interested in learn Spanish.",
+   "error": "learn",
+   "options": [
+    "learning",
+    "to learn",
+    "learned"
+   ],
+   "answer": "learning",
+   "explanation": "Після прийменника — -ing: interested in learning.",
+   "uk": "Я зацікавлений у вивченні іспанської."
+  },
+  {
+   "id": "e170",
+   "sentence": "I've lived here since ten years.",
+   "error": "since",
+   "options": [
+    "for",
+    "during",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "For + тривалість.",
+   "uk": "Я живу тут десять років."
+  },
+  {
+   "id": "e171",
+   "sentence": "She has worked here for 2019.",
+   "error": "for",
+   "options": [
+    "since",
+    "at",
+    "during"
+   ],
+   "answer": "since",
+   "explanation": "Since + момент початку.",
+   "uk": "Вона працює тут з 2019 року."
+  },
+  {
+   "id": "e172",
+   "sentence": "I fell asleep while the film.",
+   "error": "while",
+   "options": [
+    "during",
+    "for",
+    "since"
+   ],
+   "answer": "during",
+   "explanation": "During + іменник, while + речення.",
+   "uk": "Я заснув під час фільму."
+  },
+  {
+   "id": "e173",
+   "sentence": "He called during I was cooking.",
+   "error": "during",
+   "options": [
+    "while",
+    "for",
+    "since"
+   ],
+   "answer": "while",
+   "explanation": "While + речення (підмет і дієслово).",
+   "uk": "Він подзвонив, поки я готував."
+  },
+  {
+   "id": "e174",
+   "sentence": "I met him two years before.",
+   "error": "before",
+   "options": [
+    "ago",
+    "since",
+    "for"
+   ],
+   "answer": "ago",
+   "explanation": "Тому (від теперішнього моменту) — ago.",
+   "uk": "Я зустрів його два роки тому."
+  },
+  {
+   "id": "e175",
+   "sentence": "We waited during two hours.",
+   "error": "during",
+   "options": [
+    "for",
+    "since",
+    "while"
+   ],
+   "answer": "for",
+   "explanation": "Тривалість — for.",
+   "uk": "Ми чекали дві години."
+  },
+  {
+   "id": "e176",
+   "sentence": "I haven't seen her since a long time.",
+   "error": "since",
+   "options": [
+    "for",
+    "during",
+    "from"
+   ],
+   "answer": "for",
+   "explanation": "For a long time — тривалість.",
+   "uk": "Я давно її не бачив."
+  },
+  {
+   "id": "e177",
+   "sentence": "Have you finished already your work?",
+   "error": "already",
+   "options": [
+    "—",
+    "yet",
+    "still"
+   ],
+   "answer": "—",
+   "explanation": "Already стоїть перед основним дієсловом або в кінці: Have you already finished...?",
+   "uk": "Ти вже закінчив роботу?"
+  },
+  {
+   "id": "e178",
+   "sentence": "I haven't eaten already.",
+   "error": "already",
+   "options": [
+    "yet",
+    "still",
+    "ever"
+   ],
+   "answer": "yet",
+   "explanation": "У запереченнях — yet.",
+   "uk": "Я ще не їв."
+  },
+  {
+   "id": "e179",
+   "sentence": "She is yet at work.",
+   "error": "yet",
+   "options": [
+    "still",
+    "already",
+    "ever"
+   ],
+   "answer": "still",
+   "explanation": "«Досі» у стверджувальних реченнях — still.",
+   "uk": "Вона досі на роботі."
+  },
+  {
+   "id": "e180",
+   "sentence": "There isn't nothing in the box.",
+   "error": "nothing",
+   "options": [
+    "anything",
+    "something",
+    "none"
+   ],
+   "answer": "anything",
+   "explanation": "Подвійне заперечення неможливе: isn't anything.",
+   "uk": "У коробці нічого немає."
+  },
+  {
+   "id": "e181",
+   "sentence": "I didn't see nobody there.",
+   "error": "nobody",
+   "options": [
+    "anybody",
+    "somebody",
+    "none"
+   ],
+   "answer": "anybody",
+   "explanation": "Подвійне заперечення неможливе: didn't see anybody.",
+   "uk": "Я нікого там не бачив."
+  },
+  {
+   "id": "e182",
+   "sentence": "I have any friends in London.",
+   "error": "any",
+   "options": [
+    "some",
+    "no one",
+    "none"
+   ],
+   "answer": "some",
+   "explanation": "У стверджувальних реченнях — some.",
+   "uk": "У мене є кілька друзів у Лондоні."
+  },
+  {
+   "id": "e183",
+   "sentence": "If I will see him, I'll tell him.",
+   "error": "will",
+   "options": [
+    "—",
+    "would",
+    "shall"
+   ],
+   "answer": "—",
+   "explanation": "Після if у першому типі — Present Simple: If I see him.",
+   "uk": "Якщо я його побачу, скажу йому."
+  },
+  {
+   "id": "e184",
+   "sentence": "If it rains, we would stay at home.",
+   "error": "would",
+   "options": [
+    "will",
+    "did",
+    "had"
+   ],
+   "answer": "will",
+   "explanation": "Перший тип: if + Present, will + дієслово.",
+   "uk": "Якщо піде дощ, ми залишимося вдома."
+  },
+  {
+   "id": "e185",
+   "sentence": "I wish I have a bigger flat.",
+   "error": "have",
+   "options": [
+    "had",
+    "will have",
+    "having"
+   ],
+   "answer": "had",
+   "explanation": "Wish про теперішнє — Past Simple: I wish I had.",
+   "uk": "Шкода, що в мене не більша квартира."
+  },
+  {
+   "id": "e186",
+   "sentence": "If I was you, I would apologise.",
+   "error": "was",
+   "options": [
+    "were",
+    "am",
+    "be"
+   ],
+   "answer": "were",
+   "explanation": "У пораді «на твоєму місці» — If I were you.",
+   "uk": "На твоєму місці я б вибачився."
+  },
+  {
+   "id": "e187",
+   "sentence": "If you heat water, it boil.",
+   "error": "boil",
+   "options": [
+    "boils",
+    "boiled",
+    "boiling"
+   ],
+   "answer": "boils",
+   "explanation": "Нульовий тип — Present Simple в обох частинах: it boils.",
+   "uk": "Якщо нагріти воду, вона закипає."
+  },
+  {
+   "id": "e188",
+   "sentence": "Unless you don't hurry, you'll be late.",
+   "error": "don't",
+   "options": [
+    "—",
+    "won't",
+    "do"
+   ],
+   "answer": "—",
+   "explanation": "Unless уже означає «якщо не»: Unless you hurry.",
+   "uk": "Якщо не поквапишся, запізнишся."
+  },
+  {
+   "id": "e189",
+   "sentence": "The man which lives next door is a pilot.",
+   "error": "which",
+   "options": [
+    "who",
+    "whose",
+    "what"
+   ],
+   "answer": "who",
+   "explanation": "Про людей — who.",
+   "uk": "Чоловік, який живе по сусідству, — пілот."
+  },
+  {
+   "id": "e190",
+   "sentence": "This is the book who I told you about.",
+   "error": "who",
+   "options": [
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": "which",
+   "explanation": "Про речі — which або that.",
+   "uk": "Це та книжка, про яку я тобі розповідав."
+  },
+  {
+   "id": "e191",
+   "sentence": "That's the girl who's father is a doctor.",
+   "error": "who's",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": "whose",
+   "explanation": "Чий — whose; who's = who is.",
+   "uk": "Це дівчина, чий батько лікар."
+  },
+  {
+   "id": "e192",
+   "sentence": "I don't understand that you mean.",
+   "error": "that",
+   "options": [
+    "what",
+    "which",
+    "who"
+   ],
+   "answer": "what",
+   "explanation": "«Що саме» — what.",
+   "uk": "Я не розумію, що ти маєш на увазі."
+  },
+  {
+   "id": "e193",
+   "sentence": "The city where I visited was beautiful.",
+   "error": "where",
+   "options": [
+    "which",
+    "what",
+    "who"
+   ],
+   "answer": "which",
+   "explanation": "Visit потребує додатка: the city which (that) I visited.",
+   "uk": "Місто, яке я відвідав, було чудовим."
+  },
+  {
+   "id": "e194",
+   "sentence": "Their going to the cinema tonight.",
+   "error": "Their",
+   "options": [
+    "They're",
+    "There",
+    "Them"
+   ],
+   "answer": "They're",
+   "explanation": "They're = they are; their — їхній.",
+   "uk": "Вони йдуть сьогодні в кіно."
+  },
+  {
+   "id": "e195",
+   "sentence": "Is this you're bag?",
+   "error": "you're",
+   "options": [
+    "your",
+    "yours",
+    "you"
+   ],
+   "answer": "your",
+   "explanation": "Your — твій; you're = you are.",
+   "uk": "Це твоя сумка?"
+  },
+  {
+   "id": "e196",
+   "sentence": "The dog wagged it's tail.",
+   "error": "it's",
+   "options": [
+    "its",
+    "it",
+    "it is"
+   ],
+   "answer": "its",
+   "explanation": "Its — його (присвійне); it's = it is.",
+   "uk": "Пес помахав хвостом."
+  },
+  {
+   "id": "e197",
+   "sentence": "This bag is her.",
+   "error": "her",
+   "options": [
+    "hers",
+    "she",
+    "she's"
+   ],
+   "answer": "hers",
+   "explanation": "Присвійний займенник без іменника — hers.",
+   "uk": "Ця сумка — її."
+  },
+  {
+   "id": "e198",
+   "sentence": "I hurt me while cooking.",
+   "error": "me",
+   "options": [
+    "myself",
+    "mine",
+    "my"
+   ],
+   "answer": "myself",
+   "explanation": "Зворотний займенник — myself.",
+   "uk": "Я порізався (поранився), поки готував."
+  },
+  {
+   "id": "e199",
+   "sentence": "We enjoyed ourself at the party.",
+   "error": "ourself",
+   "options": [
+    "ourselves",
+    "us",
+    "our"
+   ],
+   "answer": "ourselves",
+   "explanation": "Ми — ourselves.",
+   "uk": "Ми добре розважилися на вечірці."
+  },
+  {
+   "id": "e200",
+   "sentence": "Everybody must bring theirs passports.",
+   "error": "theirs",
+   "options": [
+    "their",
+    "there",
+    "they're"
+   ],
+   "answer": "their",
+   "explanation": "Перед іменником — their.",
+   "uk": "Кожен має взяти свій паспорт."
+  },
+  {
+   "id": "e201",
+   "sentence": "I'm taller then my brother.",
+   "error": "then",
+   "options": [
+    "than",
+    "that",
+    "as"
+   ],
+   "answer": "than",
+   "explanation": "У порівняннях — than.",
+   "uk": "Я вищий за свого брата."
+  },
+  {
+   "id": "e202",
+   "sentence": "Everyone came accept Tom.",
+   "error": "accept",
+   "options": [
+    "except",
+    "expect",
+    "excerpt"
+   ],
+   "answer": "except",
+   "explanation": "Крім — except; accept — приймати.",
+   "uk": "Прийшли всі, крім Тома."
+  },
+  {
+   "id": "e203",
+   "sentence": "Can you advice me a good book?",
+   "error": "advice",
+   "options": [
+    "advise",
+    "advices",
+    "advised"
+   ],
+   "answer": "advise",
+   "explanation": "Радити — advise (дієслово); advice — порада.",
+   "uk": "Можеш порадити мені гарну книжку?"
+  },
+  {
+   "id": "e204",
+   "sentence": "The weather affected my mood, but the pills had no affect.",
+   "error": "affect",
+   "options": [
+    "effect",
+    "affects",
+    "effected"
+   ],
+   "answer": "effect",
+   "explanation": "Ефект, дія — effect (іменник).",
+   "uk": "Погода вплинула на мій настрій, але таблетки не подіяли."
+  },
+  {
+   "id": "e205",
+   "sentence": "I don't know weather he's coming.",
+   "error": "weather",
+   "options": [
+    "whether",
+    "wether",
+    "whither"
+   ],
+   "answer": "whether",
+   "explanation": "Чи — whether; weather — погода.",
+   "uk": "Не знаю, чи він прийде."
+  },
+  {
+   "id": "e206",
+   "sentence": "Please be quite in the library.",
+   "error": "quite",
+   "options": [
+    "quiet",
+    "quit",
+    "quietly"
+   ],
+   "answer": "quiet",
+   "explanation": "Тихий — quiet; quite — досить.",
+   "uk": "Будь ласка, тихо в бібліотеці."
+  },
+  {
+   "id": "e207",
+   "sentence": "I past the exam!",
+   "error": "past",
+   "options": [
+    "passed",
+    "pass",
+    "passing"
+   ],
+   "answer": "passed",
+   "explanation": "Склав (минулий час) — passed; past — минулий, повз.",
+   "uk": "Я склав іспит!"
+  },
+  {
+   "id": "e208",
+   "sentence": "We need a peace of paper.",
+   "error": "peace",
+   "options": [
+    "piece",
+    "pies",
+    "place"
+   ],
+   "answer": "piece",
+   "explanation": "Шматок — piece; peace — мир.",
+   "uk": "Нам потрібен аркуш паперу."
+  },
+  {
+   "id": "e209",
+   "sentence": "I'll meet you hear at five.",
+   "error": "hear",
+   "options": [
+    "here",
+    "there",
+    "her"
+   ],
+   "answer": "here",
+   "explanation": "Тут — here; hear — чути.",
+   "uk": "Зустрінемося тут о п'ятій."
+  },
+  {
+   "id": "e210",
+   "sentence": "He through the ball to me.",
+   "error": "through",
+   "options": [
+    "threw",
+    "though",
+    "thrown"
+   ],
+   "answer": "threw",
+   "explanation": "Кинув — threw; through — крізь.",
+   "uk": "Він кинув мені м'яча."
+  },
+  {
+   "id": "e211",
+   "sentence": "I brought a new jacket in the sale.",
+   "error": "brought",
+   "options": [
+    "bought",
+    "buyed",
+    "brings"
+   ],
+   "answer": "bought",
+   "explanation": "Купив — bought; brought — приніс.",
+   "uk": "Я купив нову куртку на розпродажі."
+  },
+  {
+   "id": "e212",
+   "sentence": "She is to young for this job.",
+   "error": "to",
+   "options": [
+    "too",
+    "two",
+    "so"
+   ],
+   "answer": "too",
+   "explanation": "Занадто — too.",
+   "uk": "Вона занадто молода для цієї роботи."
+  },
+  {
+   "id": "e213",
+   "sentence": "Who's car is this?",
+   "error": "Who's",
+   "options": [
+    "Whose",
+    "Who",
+    "Whom"
+   ],
+   "answer": "Whose",
+   "explanation": "Чий — whose.",
+   "uk": "Чия це машина?"
+  },
+  {
+   "id": "e214",
+   "sentence": "There are to many people here.",
+   "error": "to",
+   "options": [
+    "too",
+    "two",
+    "so"
+   ],
+   "answer": "too",
+   "explanation": "Забагато — too many.",
+   "uk": "Тут забагато людей."
+  },
+  {
+   "id": "e215",
+   "sentence": "I bought bread in the magazine next door.",
+   "error": "magazine",
+   "options": [
+    "shop",
+    "shelf",
+    "journal"
+   ],
+   "answer": "shop",
+   "explanation": "Magazine — журнал; магазин — shop.",
+   "uk": "Я купив хліб у сусідньому магазині."
+  },
+  {
+   "id": "e216",
+   "sentence": "My father works at a car fabric.",
+   "error": "fabric",
+   "options": [
+    "factory",
+    "fabricate",
+    "fabrication"
+   ],
+   "answer": "factory",
+   "explanation": "Fabric — тканина; фабрика, завод — factory.",
+   "uk": "Мій батько працює на автомобільному заводі."
+  },
+  {
+   "id": "e217",
+   "sentence": "He is a very sympathetic person — everyone likes him.",
+   "error": "sympathetic",
+   "options": [
+    "nice",
+    "sympathy",
+    "symphonic"
+   ],
+   "answer": "nice",
+   "explanation": "Sympathetic — співчутливий; симпатичний — nice, pleasant.",
+   "uk": "Він дуже симпатична людина — усім подобається."
+  },
+  {
+   "id": "e218",
+   "sentence": "What is the actual time? My watch has stopped.",
+   "error": "actual",
+   "options": [
+    "exact",
+    "actually",
+    "factual"
+   ],
+   "answer": "exact",
+   "explanation": "Actual — справжній, фактичний; актуальний/точний — current, exact.",
+   "uk": "Котра зараз точна година? Мій годинник зупинився."
+  },
+  {
+   "id": "e219",
+   "sentence": "The accurate girl always keeps her room tidy.",
+   "error": "accurate",
+   "options": [
+    "neat",
+    "accuracy",
+    "accurately"
+   ],
+   "answer": "neat",
+   "explanation": "Accurate — точний; охайний — neat, tidy.",
+   "uk": "Охайна дівчина завжди тримає кімнату в порядку."
+  },
+  {
+   "id": "e220",
+   "sentence": "I need to control my email before the meeting.",
+   "error": "control",
+   "options": [
+    "check",
+    "controls",
+    "controlling"
+   ],
+   "answer": "check",
+   "explanation": "Control — керувати; перевірити — check.",
+   "uk": "Мені треба перевірити пошту перед зустріччю."
+  },
+  {
+   "id": "e221",
+   "sentence": "He studies at the Faculty of Economy.",
+   "error": "Economy",
+   "options": [
+    "Economics",
+    "Economical",
+    "Economic"
+   ],
+   "answer": "Economics",
+   "explanation": "Економіка як наука — economics; economy — господарство країни.",
+   "uk": "Він навчається на економічному факультеті."
+  },
+  {
+   "id": "e222",
+   "sentence": "This car is very economic — it uses little fuel.",
+   "error": "economic",
+   "options": [
+    "economical",
+    "economy",
+    "economics"
+   ],
+   "answer": "economical",
+   "explanation": "Ощадливий — economical; economic — економічний (про економіку).",
+   "uk": "Ця машина дуже економна — споживає мало пального."
+  },
+  {
+   "id": "e223",
+   "sentence": "She's very sensible — she cries at every film.",
+   "error": "sensible",
+   "options": [
+    "sensitive",
+    "sensational",
+    "senseless"
+   ],
+   "answer": "sensitive",
+   "explanation": "Чутливий — sensitive; sensible — розсудливий.",
+   "uk": "Вона дуже чутлива — плаче на кожному фільмі."
+  },
+  {
+   "id": "e224",
+   "sentence": "The film was really fun — I laughed a lot.",
+   "error": "fun",
+   "options": [
+    "funny",
+    "funnily",
+    "funnies"
+   ],
+   "answer": "funny",
+   "explanation": "Смішний — funny; fun — веселий, приємний (про заняття).",
+   "uk": "Фільм був дуже смішний — я багато сміявся."
+  },
+  {
+   "id": "e225",
+   "sentence": "I'll call you eventually, maybe in five minutes.",
+   "error": "eventually",
+   "options": [
+    "in a moment",
+    "eventual",
+    "event"
+   ],
+   "answer": "in a moment",
+   "explanation": "Eventually — зрештою; «за хвилинку» — in a moment.",
+   "uk": "Я подзвоню тобі за хвилинку, може, за п'ять хвилин."
+  },
+  {
+   "id": "e226",
+   "sentence": "The conductor showed us around the museum.",
+   "error": "conductor",
+   "options": [
+    "guide",
+    "conducting",
+    "conduct"
+   ],
+   "answer": "guide",
+   "explanation": "Conductor — диригент або кондуктор; екскурсовод — guide.",
+   "uk": "Екскурсовод показав нам музей."
+  },
+  {
+   "id": "e227",
+   "sentence": "I prefer to rest on the sea in summer.",
+   "error": "on",
+   "options": [
+    "by",
+    "at",
+    "in"
+   ],
+   "answer": "by",
+   "explanation": "Відпочивати на морі — by the sea або at the seaside.",
+   "uk": "Улітку я волію відпочивати на морі."
+  },
+  {
+   "id": "e228",
+   "sentence": "I have twenty years old.",
+   "error": "have",
+   "options": [
+    "am",
+    "has",
+    "was having"
+   ],
+   "answer": "am",
+   "explanation": "Вік в англійській — дієслово be: I am twenty (years old).",
+   "uk": "Мені двадцять років."
+  },
+  {
+   "id": "e229",
+   "sentence": "It is a new café near my house.",
+   "error": "It",
+   "options": [
+    "There",
+    "They",
+    "What"
+   ],
+   "answer": "There",
+   "explanation": "Є, існує — there is.",
+   "uk": "Біля мого будинку є нове кафе."
+  },
+  {
+   "id": "e230",
+   "sentence": "There is very cold today.",
+   "error": "There",
+   "options": [
+    "It",
+    "They",
+    "Here"
+   ],
+   "answer": "It",
+   "explanation": "Про погоду — it is: It is very cold.",
+   "uk": "Сьогодні дуже холодно."
+  },
+  {
+   "id": "e231",
+   "sentence": "Is raining again.",
+   "error": "Is",
+   "options": [
+    "It's",
+    "It",
+    "There's"
+   ],
+   "answer": "It's",
+   "explanation": "В англійській підмет обов'язковий: It's raining.",
+   "uk": "Знову йде дощ."
+  },
+  {
+   "id": "e232",
+   "sentence": "There are much cars on the road.",
+   "error": "much",
+   "options": [
+    "many",
+    "lot",
+    "more"
+   ],
+   "answer": "many",
+   "explanation": "Cars — злічуваний: many cars.",
+   "uk": "На дорозі багато машин."
+  },
+  {
+   "id": "e233",
+   "sentence": "This is the more interesting book I've read.",
+   "error": "more",
+   "options": [
+    "most",
+    "much",
+    "many"
+   ],
+   "answer": "most",
+   "explanation": "Найвищий ступінь — the most interesting.",
+   "uk": "Це найцікавіша книжка, яку я читав."
+  },
+  {
+   "id": "e234",
+   "sentence": "He's the goodest player in the team.",
+   "error": "goodest",
+   "options": [
+    "best",
+    "better",
+    "most good"
+   ],
+   "answer": "best",
+   "explanation": "Good — неправильне порівняння: good – better – best.",
+   "uk": "Він найкращий гравець у команді."
+  },
+  {
+   "id": "e235",
+   "sentence": "My cold is badder today.",
+   "error": "badder",
+   "options": [
+    "worse",
+    "worst",
+    "more bad"
+   ],
+   "answer": "worse",
+   "explanation": "Bad — неправильне порівняння: bad – worse – worst.",
+   "uk": "Моя застуда сьогодні гірша."
+  },
+  {
+   "id": "e236",
+   "sentence": "She is as tall than her mother.",
+   "error": "than",
+   "options": [
+    "as",
+    "like",
+    "that"
+   ],
+   "answer": "as",
+   "explanation": "As … as — такий самий, як.",
+   "uk": "Вона такого ж зросту, як її мама."
+  },
+  {
+   "id": "e237",
+   "sentence": "This is the same like mine.",
+   "error": "like",
+   "options": [
+    "as",
+    "than",
+    "that"
+   ],
+   "answer": "as",
+   "explanation": "The same as — такий самий, як.",
+   "uk": "Це таке саме, як моє."
+  },
+  {
+   "id": "e238",
+   "sentence": "It's much more cheaper online.",
+   "error": "more",
+   "options": [
+    "—",
+    "most",
+    "very"
+   ],
+   "answer": "—",
+   "explanation": "Cheaper уже порівняльний ступінь; more зайве.",
+   "uk": "Онлайн набагато дешевше."
+  },
+  {
+   "id": "e239",
+   "sentence": "She can speaks four languages.",
+   "error": "speaks",
+   "options": [
+    "speak",
+    "speaking",
+    "to speak"
+   ],
+   "answer": "speak",
+   "explanation": "Після модальних — початкова форма без -s.",
+   "uk": "Вона вміє розмовляти чотирма мовами."
+  },
+  {
+   "id": "e240",
+   "sentence": "You must to wear a helmet.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "be"
+   ],
+   "answer": "—",
+   "explanation": "Після must — без to.",
+   "uk": "Ти мусиш одягати шолом."
+  },
+  {
+   "id": "e241",
+   "sentence": "He cans play the guitar.",
+   "error": "cans",
+   "options": [
+    "can",
+    "could to",
+    "is able"
+   ],
+   "answer": "can",
+   "explanation": "Модальні дієслова не мають -s.",
+   "uk": "Він уміє грати на гітарі."
+  },
+  {
+   "id": "e242",
+   "sentence": "We should to leave now.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "be"
+   ],
+   "answer": "—",
+   "explanation": "Після should — без to.",
+   "uk": "Нам варто вже йти."
+  },
+  {
+   "id": "e243",
+   "sentence": "Can you to help me?",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "me"
+   ],
+   "answer": "—",
+   "explanation": "Після can — без to.",
+   "uk": "Можеш мені допомогти?"
+  },
+  {
+   "id": "e244",
+   "sentence": "I musted work late yesterday.",
+   "error": "musted",
+   "options": [
+    "had to",
+    "must",
+    "musting"
+   ],
+   "answer": "had to",
+   "explanation": "Must не має минулої форми; у минулому — had to.",
+   "uk": "Учора мені довелося працювати допізна."
+  },
+  {
+   "id": "e245",
+   "sentence": "Might I to ask a question?",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "you"
+   ],
+   "answer": "—",
+   "explanation": "Після might — без to.",
+   "uk": "Можна поставити запитання?"
+  },
+  {
+   "id": "e246",
+   "sentence": "She could sang when she was five.",
+   "error": "sang",
+   "options": [
+    "sing",
+    "sung",
+    "singing"
+   ],
+   "answer": "sing",
+   "explanation": "Після could — початкова форма.",
+   "uk": "Вона вміла співати в п'ять років."
+  },
+  {
+   "id": "e247",
+   "sentence": "He will can drive next year.",
+   "error": "can",
+   "options": [
+    "be able to",
+    "could",
+    "may"
+   ],
+   "answer": "be able to",
+   "explanation": "Can не має майбутньої форми: will be able to.",
+   "uk": "Наступного року він зможе водити."
+  },
+  {
+   "id": "e248",
+   "sentence": "She has been to the shop — she'll be back soon.",
+   "error": "been",
+   "options": [
+    "gone",
+    "go",
+    "going"
+   ],
+   "answer": "gone",
+   "explanation": "Пішла й ще не повернулася — has gone.",
+   "uk": "Вона пішла в магазин — скоро повернеться."
+  },
+  {
+   "id": "e249",
+   "sentence": "I have gone to Paris three times.",
+   "error": "gone",
+   "options": [
+    "been",
+    "go",
+    "went"
+   ],
+   "answer": "been",
+   "explanation": "Досвід відвідування — have been to.",
+   "uk": "Я тричі був у Парижі."
+  },
+  {
+   "id": "e250",
+   "sentence": "Can I have other cup of tea?",
+   "error": "other",
+   "options": [
+    "another",
+    "others",
+    "the others"
+   ],
+   "answer": "another",
+   "explanation": "Ще одна (одна з багатьох) — another.",
+   "uk": "Можна мені ще одну чашку чаю?"
+  },
+  {
+   "id": "e251",
+   "sentence": "Some people like tea, anothers like coffee.",
+   "error": "anothers",
+   "options": [
+    "others",
+    "other",
+    "another"
+   ],
+   "answer": "others",
+   "explanation": "Інші (як займенник у множині) — others.",
+   "uk": "Одні люблять чай, інші — каву."
+  },
+  {
+   "id": "e252",
+   "sentence": "I have two brothers. One is a doctor and another is a teacher.",
+   "error": "another",
+   "options": [
+    "the other",
+    "other",
+    "others"
+   ],
+   "answer": "the other",
+   "explanation": "Другий із двох — the other.",
+   "uk": "У мене два брати. Один лікар, а інший — учитель."
+  },
+  {
+   "id": "e253",
+   "sentence": "I don't like horror films and my brother doesn't too.",
+   "error": "too",
+   "options": [
+    "either",
+    "also",
+    "neither"
+   ],
+   "answer": "either",
+   "explanation": "У запереченнях — either.",
+   "uk": "Я не люблю фільми жахів, і мій брат теж."
+  },
+  {
+   "id": "e254",
+   "sentence": "Every students must bring a pen.",
+   "error": "students",
+   "options": [
+    "student",
+    "student's",
+    "studentes"
+   ],
+   "answer": "student",
+   "explanation": "Після every — іменник в однині.",
+   "uk": "Кожен студент має принести ручку."
+  },
+  {
+   "id": "e255",
+   "sentence": "All student passed the exam.",
+   "error": "student",
+   "options": [
+    "students",
+    "student's",
+    "studentes"
+   ],
+   "answer": "students",
+   "explanation": "Після all — множина: all students.",
+   "uk": "Усі студенти склали іспит."
+  },
+  {
+   "id": "e256",
+   "sentence": "Each of the rooms have a balcony.",
+   "error": "have",
+   "options": [
+    "has",
+    "having",
+    "are having"
+   ],
+   "answer": "has",
+   "explanation": "Each of — однина: has.",
+   "uk": "Кожна з кімнат має балкон."
+  },
+  {
+   "id": "e257",
+   "sentence": "It was so a nice day.",
+   "error": "so",
+   "options": [
+    "such",
+    "too",
+    "very"
+   ],
+   "answer": "such",
+   "explanation": "Such a + прикметник + іменник.",
+   "uk": "Був такий гарний день."
+  },
+  {
+   "id": "e258",
+   "sentence": "She is such kind.",
+   "error": "such",
+   "options": [
+    "so",
+    "such a",
+    "very much"
+   ],
+   "answer": "so",
+   "explanation": "So + прикметник без іменника.",
+   "uk": "Вона така добра."
+  },
+  {
+   "id": "e259",
+   "sentence": "The coffee is too much hot.",
+   "error": "much",
+   "options": [
+    "—",
+    "very",
+    "so"
+   ],
+   "answer": "—",
+   "explanation": "Too + прикметник: too hot.",
+   "uk": "Кава надто гаряча."
+  },
+  {
+   "id": "e260",
+   "sentence": "I have too many work.",
+   "error": "many",
+   "options": [
+    "much",
+    "lot",
+    "more"
+   ],
+   "answer": "much",
+   "explanation": "Work — незлічуваний: too much work.",
+   "uk": "У мене забагато роботи."
+  },
+  {
+   "id": "e261",
+   "sentence": "I very like chocolate.",
+   "error": "very",
+   "options": [
+    "really",
+    "much",
+    "so much"
+   ],
+   "answer": "really",
+   "explanation": "Very не вживається з дієсловами: I really like / I like … very much.",
+   "uk": "Я дуже люблю шоколад."
+  },
+  {
+   "id": "e262",
+   "sentence": "I am agree with you.",
+   "error": "am",
+   "options": [
+    "—",
+    "does",
+    "have"
+   ],
+   "answer": "—",
+   "explanation": "Agree — дієслово, be не потрібне: I agree.",
+   "uk": "Я з тобою згоден."
+  },
+  {
+   "id": "e263",
+   "sentence": "He is married since 2010.",
+   "error": "is",
+   "options": [
+    "has been",
+    "was being",
+    "had"
+   ],
+   "answer": "has been",
+   "explanation": "Since + тривалий стан до тепер — has been married.",
+   "uk": "Він одружений з 2010 року."
+  },
+  {
+   "id": "e265",
+   "sentence": "I'll see you in next Monday.",
+   "error": "in",
+   "options": [
+    "—",
+    "on",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Next Monday — без прийменника.",
+   "uk": "Побачимося наступного понеділка."
+  },
+  {
+   "id": "e266",
+   "sentence": "We went to home after the party.",
+   "error": "to",
+   "options": [
+    "—",
+    "at",
+    "in"
+   ],
+   "answer": "—",
+   "explanation": "Home після go — без to.",
+   "uk": "Після вечірки ми пішли додому."
+  },
+  {
+   "id": "e267",
+   "sentence": "He phoned to me last night.",
+   "error": "to",
+   "options": [
+    "—",
+    "at",
+    "for"
+   ],
+   "answer": "—",
+   "explanation": "Phone someone — без прийменника.",
+   "uk": "Він дзвонив мені вчора ввечері."
+  },
+  {
+   "id": "e268",
+   "sentence": "She married with a Frenchman.",
+   "error": "with",
+   "options": [
+    "—",
+    "to",
+    "on"
+   ],
+   "answer": "—",
+   "explanation": "Marry someone — без прийменника.",
+   "uk": "Вона вийшла заміж за француза."
+  },
+  {
+   "id": "e269",
+   "sentence": "Please answer to my question.",
+   "error": "to",
+   "options": [
+    "—",
+    "on",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Answer something — без прийменника.",
+   "uk": "Будь ласка, дай відповідь на моє запитання."
+  },
+  {
+   "id": "e270",
+   "sentence": "I'll return back in ten minutes.",
+   "error": "back",
+   "options": [
+    "—",
+    "again",
+    "home"
+   ],
+   "answer": "—",
+   "explanation": "Return уже означає «повернутися»; back зайве.",
+   "uk": "Я повернуся за десять хвилин."
+  },
+  {
+   "id": "e271",
+   "sentence": "He entered to the classroom.",
+   "error": "to",
+   "options": [
+    "—",
+    "in",
+    "on"
+   ],
+   "answer": "—",
+   "explanation": "Enter — без прийменника.",
+   "uk": "Він увійшов до класу."
+  },
+  {
+   "id": "e272",
+   "sentence": "Let's discuss about your plans.",
+   "error": "about",
+   "options": [
+    "—",
+    "on",
+    "over"
+   ],
+   "answer": "—",
+   "explanation": "Discuss — без прийменника.",
+   "uk": "Обговорімо твої плани."
+  },
+  {
+   "id": "e273",
+   "sentence": "We reached to the top at noon.",
+   "error": "to",
+   "options": [
+    "—",
+    "at",
+    "in"
+   ],
+   "answer": "—",
+   "explanation": "Reach — без прийменника.",
+   "uk": "Ми дісталися вершини опівдні."
+  },
+  {
+   "id": "e274",
+   "sentence": "She emphasised on the importance of sleep.",
+   "error": "on",
+   "options": [
+    "—",
+    "at",
+    "about"
+   ],
+   "answer": "—",
+   "explanation": "Emphasise — без прийменника (але emphasis on).",
+   "uk": "Вона наголосила на важливості сну."
+  },
+  {
+   "id": "e275",
+   "sentence": "I lack of time these days.",
+   "error": "of",
+   "options": [
+    "—",
+    "in",
+    "for"
+   ],
+   "answer": "—",
+   "explanation": "Дієслово lack — без прийменника (але a lack of).",
+   "uk": "Мені зараз бракує часу."
+  },
+  {
+   "id": "e276",
+   "sentence": "They attended at the meeting.",
+   "error": "at",
+   "options": [
+    "—",
+    "in",
+    "on"
+   ],
+   "answer": "—",
+   "explanation": "Attend — без прийменника.",
+   "uk": "Вони були присутні на зборах."
+  },
+  {
+   "id": "e277",
+   "sentence": "You look like tired.",
+   "error": "like",
+   "options": [
+    "—",
+    "as",
+    "so"
+   ],
+   "answer": "—",
+   "explanation": "Look + прикметник: You look tired; look like + іменник.",
+   "uk": "Ти маєш втомлений вигляд."
+  },
+  {
+   "id": "e278",
+   "sentence": "It sounds as a great idea.",
+   "error": "as",
+   "options": [
+    "like",
+    "so",
+    "for"
+   ],
+   "answer": "like",
+   "explanation": "Sound like + іменник: It sounds like a great idea.",
+   "uk": "Звучить як чудова ідея."
+  },
+  {
+   "id": "e279",
+   "sentence": "He works like a teacher.",
+   "error": "like",
+   "options": [
+    "as",
+    "so",
+    "for"
+   ],
+   "answer": "as",
+   "explanation": "Працювати ким — work as.",
+   "uk": "Він працює вчителем."
+  },
+  {
+   "id": "e280",
+   "sentence": "I am go to the cinema tonight.",
+   "error": "go",
+   "options": [
+    "going",
+    "goes",
+    "gone"
+   ],
+   "answer": "going",
+   "explanation": "Present Continuous: am + -ing.",
+   "uk": "Сьогодні ввечері я йду в кіно."
+  },
+  {
+   "id": "e281",
+   "sentence": "Look! It is snow outside.",
+   "error": "snow",
+   "options": [
+    "snowing",
+    "snows",
+    "snowed"
+   ],
+   "answer": "snowing",
+   "explanation": "Дія зараз — is + -ing: is snowing.",
+   "uk": "Дивись! Надворі йде сніг."
+  },
+  {
+   "id": "e282",
+   "sentence": "She is work at the moment.",
+   "error": "work",
+   "options": [
+    "working",
+    "works",
+    "worked"
+   ],
+   "answer": "working",
+   "explanation": "At the moment — Present Continuous: is working.",
+   "uk": "Вона зараз працює."
+  },
+  {
+   "id": "e283",
+   "sentence": "Yesterday I go to the dentist.",
+   "error": "go",
+   "options": [
+    "went",
+    "gone",
+    "goes"
+   ],
+   "answer": "went",
+   "explanation": "Yesterday — Past Simple: went.",
+   "uk": "Учора я ходив до стоматолога."
+  },
+  {
+   "id": "e284",
+   "sentence": "Last year we visit our grandparents.",
+   "error": "visit",
+   "options": [
+    "visited",
+    "visits",
+    "visiting"
+   ],
+   "answer": "visited",
+   "explanation": "Last year — Past Simple: visited.",
+   "uk": "Минулого року ми відвідали бабусю й дідуся."
+  },
+  {
+   "id": "e285",
+   "sentence": "They was very tired after the trip.",
+   "error": "was",
+   "options": [
+    "were",
+    "are",
+    "is"
+   ],
+   "answer": "were",
+   "explanation": "They — were.",
+   "uk": "Вони дуже втомилися після поїздки."
+  },
+  {
+   "id": "e286",
+   "sentence": "I were at home all evening.",
+   "error": "were",
+   "options": [
+    "was",
+    "be",
+    "is"
+   ],
+   "answer": "was",
+   "explanation": "I — was.",
+   "uk": "Я був удома весь вечір."
+  },
+  {
+   "id": "e287",
+   "sentence": "He has went to work already.",
+   "error": "went",
+   "options": [
+    "gone",
+    "go",
+    "going"
+   ],
+   "answer": "gone",
+   "explanation": "Present Perfect — третя форма: has gone.",
+   "uk": "Він уже пішов на роботу."
+  },
+  {
+   "id": "e288",
+   "sentence": "We have saw this film before.",
+   "error": "saw",
+   "options": [
+    "seen",
+    "see",
+    "seeing"
+   ],
+   "answer": "seen",
+   "explanation": "Present Perfect — третя форма: have seen.",
+   "uk": "Ми вже бачили цей фільм."
+  },
+  {
+   "id": "e289",
+   "sentence": "Tomorrow I will to call you.",
+   "error": "to",
+   "options": [
+    "—",
+    "be",
+    "going"
+   ],
+   "answer": "—",
+   "explanation": "Після will — без to.",
+   "uk": "Завтра я тобі подзвоню."
+  },
+  {
+   "id": "e290",
+   "sentence": "I'm going to visiting my aunt.",
+   "error": "visiting",
+   "options": [
+    "visit",
+    "visited",
+    "visits"
+   ],
+   "answer": "visit",
+   "explanation": "Be going to + початкова форма.",
+   "uk": "Я збираюся провідати тітку."
+  },
+  {
+   "id": "e291",
+   "sentence": "When I arrived, the film already started.",
+   "error": "already",
+   "options": [
+    "had already",
+    "has already",
+    "yet"
+   ],
+   "answer": "had already",
+   "explanation": "Дія до іншої дії в минулому — Past Perfect: had already started.",
+   "uk": "Коли я прийшов, фільм уже почався."
+  },
+  {
+   "id": "e292",
+   "sentence": "While I walked home, it started to rain.",
+   "error": "walked",
+   "options": [
+    "was walking",
+    "walk",
+    "am walking"
+   ],
+   "answer": "was walking",
+   "explanation": "Тривала дія в минулому, перервана іншою, — Past Continuous: was walking.",
+   "uk": "Поки я йшов додому, почався дощ."
+  },
+  {
+   "id": "e293",
+   "sentence": "I didn't knew the answer.",
+   "error": "knew",
+   "options": [
+    "know",
+    "known",
+    "knows"
+   ],
+   "answer": "know",
+   "explanation": "Після didn't — початкова форма.",
+   "uk": "Я не знав відповіді."
+  },
+  {
+   "id": "e294",
+   "sentence": "Does he works on Saturdays?",
+   "error": "works",
+   "options": [
+    "work",
+    "working",
+    "worked"
+   ],
+   "answer": "work",
+   "explanation": "Після does — початкова форма.",
+   "uk": "Він працює по суботах?"
+  },
+  {
+   "id": "e295",
+   "sentence": "They doesn't understand the question.",
+   "error": "doesn't",
+   "options": [
+    "don't",
+    "isn't",
+    "aren't"
+   ],
+   "answer": "don't",
+   "explanation": "They — don't.",
+   "uk": "Вони не розуміють запитання."
+  },
+  {
+   "id": "e296",
+   "sentence": "My parents lives in a village.",
+   "error": "lives",
+   "options": [
+    "live",
+    "living",
+    "livings"
+   ],
+   "answer": "live",
+   "explanation": "Parents — множина, без -s.",
+   "uk": "Мої батьки живуть у селі."
+  },
+  {
+   "id": "e297",
+   "sentence": "The children is playing in the garden.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "Children — множина: are.",
+   "uk": "Діти граються в саду."
+  },
+  {
+   "id": "e298",
+   "sentence": "There is many people waiting outside.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "Many people — множина: there are.",
+   "uk": "Надворі чекає багато людей."
+  },
+  {
+   "id": "e299",
+   "sentence": "There are a book on the table.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "A book — однина: there is.",
+   "uk": "На столі лежить книжка."
+  },
+  {
+   "id": "e300",
+   "sentence": "Everybody are waiting for you.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "Everybody — однина: is.",
+   "uk": "Усі на тебе чекають."
+  },
+  {
+   "id": "e301",
+   "sentence": "The team are playing well this season, and it have a new coach.",
+   "error": "have",
+   "options": [
+    "has",
+    "having",
+    "haves"
+   ],
+   "answer": "has",
+   "explanation": "It — has.",
+   "uk": "Команда цього сезону грає добре, і в неї новий тренер."
+  },
+  {
+   "id": "e302",
+   "sentence": "Mathematics are my favourite subject.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "Mathematics — однина, хоч і з -s.",
+   "uk": "Математика — мій улюблений предмет."
+  },
+  {
+   "id": "e303",
+   "sentence": "The house was build in 1990.",
+   "error": "build",
+   "options": [
+    "built",
+    "building",
+    "builds"
+   ],
+   "answer": "built",
+   "explanation": "Passive — be + третя форма: was built.",
+   "uk": "Будинок збудували в 1990 році."
+  },
+  {
+   "id": "e304",
+   "sentence": "English is speak all over the world.",
+   "error": "speak",
+   "options": [
+    "spoken",
+    "speaking",
+    "spoke"
+   ],
+   "answer": "spoken",
+   "explanation": "Passive — is spoken.",
+   "uk": "Англійською говорять у всьому світі."
+  },
+  {
+   "id": "e305",
+   "sentence": "The letter was wrote yesterday.",
+   "error": "wrote",
+   "options": [
+    "written",
+    "write",
+    "writing"
+   ],
+   "answer": "written",
+   "explanation": "Passive — was written.",
+   "uk": "Лист написали вчора."
+  },
+  {
+   "id": "e306",
+   "sentence": "My bike was steal last night.",
+   "error": "steal",
+   "options": [
+    "stolen",
+    "stole",
+    "stealing"
+   ],
+   "answer": "stolen",
+   "explanation": "Passive — was stolen.",
+   "uk": "Минулої ночі в мене вкрали велосипед."
+  },
+  {
+   "id": "e307",
+   "sentence": "The windows are wash every week.",
+   "error": "wash",
+   "options": [
+    "washed",
+    "washing",
+    "washes"
+   ],
+   "answer": "washed",
+   "explanation": "Passive — are washed.",
+   "uk": "Вікна миють щотижня."
+  },
+  {
+   "id": "e308",
+   "sentence": "The results will announced tomorrow.",
+   "error": "announced",
+   "options": [
+    "be announced",
+    "announce",
+    "announcing"
+   ],
+   "answer": "be announced",
+   "explanation": "Майбутній passive — will be announced.",
+   "uk": "Результати оголосять завтра."
+  },
+  {
+   "id": "e309",
+   "sentence": "The thief was catch by the police.",
+   "error": "catch",
+   "options": [
+    "caught",
+    "catching",
+    "catches"
+   ],
+   "answer": "caught",
+   "explanation": "Passive — was caught.",
+   "uk": "Злодія спіймала поліція."
+  },
+  {
+   "id": "e310",
+   "sentence": "This song was sang by a famous singer.",
+   "error": "sang",
+   "options": [
+    "sung",
+    "sing",
+    "singing"
+   ],
+   "answer": "sung",
+   "explanation": "Третя форма sing — sung.",
+   "uk": "Цю пісню виконувала відома співачка."
+  },
+  {
+   "id": "e311",
+   "sentence": "The bridge is being repair now.",
+   "error": "repair",
+   "options": [
+    "repaired",
+    "repairing",
+    "repairs"
+   ],
+   "answer": "repaired",
+   "explanation": "Passive у Continuous — is being repaired.",
+   "uk": "Міст зараз ремонтують."
+  },
+  {
+   "id": "e312",
+   "sentence": "I was born on Kyiv.",
+   "error": "on",
+   "options": [
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "explanation": "Народитися в місті — born in.",
+   "uk": "Я народився в Києві."
+  },
+  {
+   "id": "e313",
+   "sentence": "A sun rises in the east.",
+   "error": "A",
+   "options": [
+    "The",
+    "An",
+    "One"
+   ],
+   "answer": "The",
+   "explanation": "Єдиний у своєму роді предмет — the sun.",
+   "uk": "Сонце сходить на сході."
+  },
+  {
+   "id": "e314",
+   "sentence": "I play the football every weekend.",
+   "error": "the",
+   "options": [
+    "—",
+    "a",
+    "my"
+   ],
+   "answer": "—",
+   "explanation": "Зі спортивними іграми — без артикля: play football.",
+   "uk": "Я граю у футбол щовихідних."
+  },
+  {
+   "id": "e315",
+   "sentence": "She is the best student in a class.",
+   "error": "a",
+   "options": [
+    "the",
+    "an",
+    "one"
+   ],
+   "answer": "the",
+   "explanation": "Конкретний клас, відомий з контексту, — the class.",
+   "uk": "Вона найкраща учениця в класі."
+  },
+  {
+   "id": "e316",
+   "sentence": "We went to the Italy last summer.",
+   "error": "the",
+   "options": [
+    "—",
+    "a",
+    "an"
+   ],
+   "answer": "—",
+   "explanation": "З більшістю назв країн артикль не вживається.",
+   "uk": "Минулого літа ми їздили в Італію."
+  },
+  {
+   "id": "e317",
+   "sentence": "I'd like an cup of coffee.",
+   "error": "an",
+   "options": [
+    "a",
+    "the",
+    "one of"
+   ],
+   "answer": "a",
+   "explanation": "Перед приголосним звуком — a.",
+   "uk": "Я б хотів чашку кави."
+  },
+  {
+   "id": "e318",
+   "sentence": "What a beautiful weather!",
+   "error": "a",
+   "options": [
+    "—",
+    "the",
+    "an"
+   ],
+   "answer": "—",
+   "explanation": "Weather — незлічуваний, без a: What beautiful weather!",
+   "uk": "Яка чудова погода!"
+  },
+  {
+   "id": "e319",
+   "sentence": "He has a very good news for you.",
+   "error": "a",
+   "options": [
+    "—",
+    "an",
+    "some of"
+   ],
+   "answer": "—",
+   "explanation": "News — незлічуваний, без a.",
+   "uk": "У нього для тебе дуже гарні новини."
+  },
+  {
+   "id": "e320",
+   "sentence": "I go to work by a bus.",
+   "error": "a",
+   "options": [
+    "—",
+    "the",
+    "one"
+   ],
+   "answer": "—",
+   "explanation": "By + транспорт — без артикля: by bus.",
+   "uk": "Я їжджу на роботу автобусом."
+  },
+  {
+   "id": "e321",
+   "sentence": "We came here by foot.",
+   "error": "by",
+   "options": [
+    "on",
+    "in",
+    "with"
+   ],
+   "answer": "on",
+   "explanation": "Пішки — on foot.",
+   "uk": "Ми прийшли сюди пішки."
+  },
+  {
+   "id": "e322",
+   "sentence": "She got out the taxi and paid.",
+   "error": "out",
+   "options": [
+    "out of",
+    "off",
+    "from"
+   ],
+   "answer": "out of",
+   "explanation": "Вийти з таксі — get out of.",
+   "uk": "Вона вийшла з таксі й заплатила."
+  },
+  {
+   "id": "e323",
+   "sentence": "The picture is hanging at the wall.",
+   "error": "at",
+   "options": [
+    "on",
+    "in",
+    "by"
+   ],
+   "answer": "on",
+   "explanation": "На стіні — on the wall.",
+   "uk": "Картина висить на стіні."
+  },
+  {
+   "id": "e324",
+   "sentence": "She arrived in the airport at six.",
+   "error": "in",
+   "options": [
+    "at",
+    "to",
+    "on"
+   ],
+   "answer": "at",
+   "explanation": "До будівлі (аеропорту) — arrive at.",
+   "uk": "Вона приїхала в аеропорт о шостій."
+  },
+  {
+   "id": "e325",
+   "sentence": "We'll finish the project until Friday.",
+   "error": "until",
+   "options": [
+    "by",
+    "till",
+    "to"
+   ],
+   "answer": "by",
+   "explanation": "Не пізніше за — by.",
+   "uk": "Ми закінчимо проєкт до п'ятниці."
+  },
+  {
+   "id": "e326",
+   "sentence": "I'll wait for you by six o'clock.",
+   "error": "by",
+   "options": [
+    "until",
+    "for",
+    "in"
+   ],
+   "answer": "until",
+   "explanation": "Чекати до певного моменту (тривалість) — until.",
+   "uk": "Я чекатиму на тебе до шостої."
+  },
+  {
+   "id": "e327",
+   "sentence": "The shop is closed in Sundays.",
+   "error": "in",
+   "options": [
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "explanation": "З днями тижня — on.",
+   "uk": "Магазин зачинений по неділях."
+  },
+  {
+   "id": "e328",
+   "sentence": "I always feel tired on the evening.",
+   "error": "on",
+   "options": [
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "explanation": "Частини доби — in the evening.",
+   "uk": "Увечері я завжди почуваюся втомленим."
+  },
+  {
+   "id": "e329",
+   "sentence": "They got married on 2015.",
+   "error": "on",
+   "options": [
+    "in",
+    "at",
+    "by"
+   ],
+   "answer": "in",
+   "explanation": "З роком — in.",
+   "uk": "Вони одружилися у 2015 році."
+  },
+  {
+   "id": "e330",
+   "sentence": "We have lunch in noon.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "at",
+   "explanation": "Опівдні — at noon.",
+   "uk": "Ми обідаємо опівдні."
+  },
+  {
+   "id": "e331",
+   "sentence": "I'll be back in the weekend.",
+   "error": "in",
+   "options": [
+    "at",
+    "to",
+    "of"
+   ],
+   "answer": "at",
+   "explanation": "На вихідних (брит.) — at the weekend.",
+   "uk": "Я повернуся на вихідних."
+  },
+  {
+   "id": "e332",
+   "sentence": "The meeting is in 3 p.m.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": "at",
+   "explanation": "З точним часом — at.",
+   "uk": "Зустріч о 15:00."
+  },
+  {
+   "id": "e333",
+   "sentence": "She was born in the 5th of May.",
+   "error": "in",
+   "options": [
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": "on",
+   "explanation": "З датою — on.",
+   "uk": "Вона народилася п'ятого травня."
+  },
+  {
+   "id": "e334",
+   "sentence": "It's cold today, doesn't it?",
+   "error": "doesn't",
+   "options": [
+    "isn't",
+    "wasn't",
+    "aren't"
+   ],
+   "answer": "isn't",
+   "explanation": "Tag повторює допоміжне дієслово: It's …, isn't it?",
+   "uk": "Сьогодні холодно, правда ж?"
+  },
+  {
+   "id": "e335",
+   "sentence": "You live here, aren't you?",
+   "error": "aren't",
+   "options": [
+    "don't",
+    "doesn't",
+    "won't"
+   ],
+   "answer": "don't",
+   "explanation": "Present Simple — tag з do: You live here, don't you?",
+   "uk": "Ти тут живеш, так?"
+  },
+  {
+   "id": "e336",
+   "sentence": "She can swim, doesn't she?",
+   "error": "doesn't",
+   "options": [
+    "can't",
+    "couldn't",
+    "isn't"
+   ],
+   "answer": "can't",
+   "explanation": "Tag з тим самим модальним: can't she?",
+   "uk": "Вона вміє плавати, так?"
+  },
+  {
+   "id": "e337",
+   "sentence": "They went home, weren't they?",
+   "error": "weren't",
+   "options": [
+    "didn't",
+    "haven't",
+    "don't"
+   ],
+   "answer": "didn't",
+   "explanation": "Past Simple — tag з did: didn't they?",
+   "uk": "Вони пішли додому, так?"
+  },
+  {
+   "id": "e338",
+   "sentence": "Can you borrow me your pen?",
+   "error": "borrow",
+   "options": [
+    "lend",
+    "owe",
+    "rent"
+   ],
+   "answer": "lend",
+   "explanation": "Позичити комусь — lend.",
+   "uk": "Можеш позичити мені ручку?"
+  },
+  {
+   "id": "e339",
+   "sentence": "He did a photo of the sunset.",
+   "error": "did",
+   "options": [
+    "took",
+    "made",
+    "had"
+   ],
+   "answer": "took",
+   "explanation": "Сфотографувати — take a photo.",
+   "uk": "Він сфотографував захід сонця."
+  },
+  {
+   "id": "e340",
+   "sentence": "She made an exam yesterday.",
+   "error": "made",
+   "options": [
+    "took",
+    "gave",
+    "held"
+   ],
+   "answer": "took",
+   "explanation": "Складати іспит — take an exam.",
+   "uk": "Учора вона складала іспит."
+  },
+  {
+   "id": "e341",
+   "sentence": "I want to do a party for my birthday.",
+   "error": "do",
+   "options": [
+    "have",
+    "make",
+    "take"
+   ],
+   "answer": "have",
+   "explanation": "Влаштувати вечірку — have a party.",
+   "uk": "Я хочу влаштувати вечірку на день народження."
+  },
+  {
+   "id": "e342",
+   "sentence": "We made a walk in the park.",
+   "error": "made",
+   "options": [
+    "took",
+    "did",
+    "gave"
+   ],
+   "answer": "took",
+   "explanation": "Прогулятися — take (have) a walk.",
+   "uk": "Ми прогулялися в парку."
+  },
+  {
+   "id": "e343",
+   "sentence": "He gave an exam in history.",
+   "error": "gave",
+   "options": [
+    "took",
+    "made",
+    "held"
+   ],
+   "answer": "took",
+   "explanation": "Складати іспит — take an exam (give — приймати).",
+   "uk": "Він складав іспит з історії."
+  },
+  {
+   "id": "e344",
+   "sentence": "Please close the light when you leave.",
+   "error": "close",
+   "options": [
+    "turn off",
+    "shut",
+    "stop"
+   ],
+   "answer": "turn off",
+   "explanation": "Вимкнути світло — turn off.",
+   "uk": "Будь ласка, вимикай світло, коли йдеш."
+  },
+  {
+   "id": "e345",
+   "sentence": "Can you open the TV?",
+   "error": "open",
+   "options": [
+    "turn on",
+    "start",
+    "begin"
+   ],
+   "answer": "turn on",
+   "explanation": "Увімкнути — turn on.",
+   "uk": "Можеш увімкнути телевізор?"
+  },
+  {
+   "id": "e346",
+   "sentence": "I forgot my umbrella at home.",
+   "error": "forgot",
+   "options": [
+    "left",
+    "let",
+    "lent"
+   ],
+   "answer": "left",
+   "explanation": "Залишити десь річ — leave (forget + місце не вживається).",
+   "uk": "Я залишив парасольку вдома."
+  },
+  {
+   "id": "e347",
+   "sentence": "She looks at the children while I'm at work.",
+   "error": "looks",
+   "options": [
+    "looks after",
+    "looks for",
+    "looks up"
+   ],
+   "answer": "looks after",
+   "explanation": "Доглядати — look after.",
+   "uk": "Вона доглядає дітей, поки я на роботі."
+  },
+  {
+   "id": "e348",
+   "sentence": "He dressed his coat and went out.",
+   "error": "dressed",
+   "options": [
+    "put on",
+    "dressed on",
+    "dressed up"
+   ],
+   "answer": "put on",
+   "explanation": "Вдягнути (річ) — put on.",
+   "uk": "Він вдягнув пальто й вийшов."
+  },
+  {
+   "id": "e349",
+   "sentence": "She won me at chess again.",
+   "error": "won",
+   "options": [
+    "beat",
+    "gained",
+    "earned"
+   ],
+   "answer": "beat",
+   "explanation": "Перемогти когось — beat.",
+   "uk": "Вона знову обіграла мене в шахи."
+  },
+  {
+   "id": "e350",
+   "sentence": "The price is too expensive for me.",
+   "error": "expensive",
+   "options": [
+    "high",
+    "highly",
+    "costly"
+   ],
+   "answer": "high",
+   "explanation": "Ціна висока — the price is high (дорогий — про товар).",
+   "uk": "Ціна для мене надто висока."
+  },
+  {
+   "id": "e351",
+   "sentence": "My salary is very small.",
+   "error": "small",
+   "options": [
+    "low",
+    "short",
+    "thin"
+   ],
+   "answer": "low",
+   "explanation": "Зарплата низька — low salary.",
+   "uk": "Моя зарплата дуже низька."
+  },
+  {
+   "id": "e352",
+   "sentence": "There was a big traffic on the road.",
+   "error": "big",
+   "options": [
+    "heavy",
+    "strong",
+    "large"
+   ],
+   "answer": "heavy",
+   "explanation": "Щільний рух — heavy traffic.",
+   "uk": "На дорозі був сильний затор."
+  },
+  {
+   "id": "e353",
+   "sentence": "It was raining strongly all night.",
+   "error": "strongly",
+   "options": [
+    "heavily",
+    "hardly",
+    "strong"
+   ],
+   "answer": "heavily",
+   "explanation": "Сильний дощ — rain heavily.",
+   "uk": "Усю ніч ішов сильний дощ."
+  },
+  {
+   "id": "e354",
+   "sentence": "I have a strong headache.",
+   "error": "strong",
+   "options": [
+    "bad",
+    "heavy",
+    "hard"
+   ],
+   "answer": "bad",
+   "explanation": "Сильний головний біль — a bad headache.",
+   "uk": "У мене сильно болить голова."
+  },
+  {
+   "id": "e355",
+   "sentence": "He made a big career in banking.",
+   "error": "big",
+   "options": [
+    "successful",
+    "large",
+    "tall"
+   ],
+   "answer": "successful",
+   "explanation": "Успішна кар'єра — a successful career.",
+   "uk": "Він зробив успішну кар'єру в банківській справі."
+  },
+  {
+   "id": "e356",
+   "sentence": "My English is not so good like yours.",
+   "error": "like",
+   "options": [
+    "as",
+    "than",
+    "that"
+   ],
+   "answer": "as",
+   "explanation": "Not so/as … as.",
+   "uk": "Моя англійська не така гарна, як твоя."
+  },
+  {
+   "id": "e357",
+   "sentence": "I prefer tea than coffee.",
+   "error": "than",
+   "options": [
+    "to",
+    "from",
+    "as"
+   ],
+   "answer": "to",
+   "explanation": "Prefer A to B.",
+   "uk": "Я віддаю перевагу чаю, а не каві."
+  },
+  {
+   "id": "e358",
+   "sentence": "It's difficult for me understand him.",
+   "error": "understand",
+   "options": [
+    "to understand",
+    "understanding",
+    "understood"
+   ],
+   "answer": "to understand",
+   "explanation": "It's difficult for me to + дієслово.",
+   "uk": "Мені важко його розуміти."
+  },
+  {
+   "id": "e359",
+   "sentence": "He's too tired for go out.",
+   "error": "for",
+   "options": [
+    "to",
+    "—",
+    "of"
+   ],
+   "answer": "to",
+   "explanation": "Too + прикметник + to + дієслово.",
+   "uk": "Він надто втомлений, щоб кудись іти."
+  },
+  {
+   "id": "e360",
+   "sentence": "I came here for learn English.",
+   "error": "for",
+   "options": [
+    "to",
+    "—",
+    "at"
+   ],
+   "answer": "to",
+   "explanation": "Мета — to + дієслово: to learn.",
+   "uk": "Я приїхав сюди вчити англійську."
+  },
+  {
+   "id": "e361",
+   "sentence": "She is a very success businesswoman.",
+   "error": "success",
+   "options": [
+    "successful",
+    "succeed",
+    "successive"
+   ],
+   "answer": "successful",
+   "explanation": "Перед іменником — прикметник: successful.",
+   "uk": "Вона дуже успішна бізнесвумен."
+  },
+  {
+   "id": "e362",
+   "sentence": "It was a very danger situation.",
+   "error": "danger",
+   "options": [
+    "dangerous",
+    "endanger",
+    "dangerously"
+   ],
+   "answer": "dangerous",
+   "explanation": "Перед іменником — прикметник: dangerous.",
+   "uk": "Це була дуже небезпечна ситуація."
+  },
+  {
+   "id": "e363",
+   "sentence": "Thank you for your kindly help.",
+   "error": "kindly",
+   "options": [
+    "kind",
+    "kindness",
+    "kinder"
+   ],
+   "answer": "kind",
+   "explanation": "Перед іменником — прикметник: kind.",
+   "uk": "Дякую за твою люб'язну допомогу."
+  },
+  {
+   "id": "e364",
+   "sentence": "He made a very important decide.",
+   "error": "decide",
+   "options": [
+    "decision",
+    "decisive",
+    "deciding"
+   ],
+   "answer": "decision",
+   "explanation": "Потрібен іменник: decision.",
+   "uk": "Він ухвалив дуже важливе рішення."
+  },
+  {
+   "id": "e365",
+   "sentence": "I need some explain, please.",
+   "error": "explain",
+   "options": [
+    "explanation",
+    "explaining",
+    "explained"
+   ],
+   "answer": "explanation",
+   "explanation": "Потрібен іменник: explanation.",
+   "uk": "Мені потрібне пояснення, будь ласка."
+  },
+  {
+   "id": "e366",
+   "sentence": "Their marriage ended in a divorcement.",
+   "error": "divorcement",
+   "options": [
+    "divorce",
+    "divorced",
+    "divorcing"
+   ],
+   "answer": "divorce",
+   "explanation": "Розлучення — divorce.",
+   "uk": "Їхній шлюб закінчився розлученням."
+  },
+  {
+   "id": "e367",
+   "sentence": "It's impolite to be late — it's very unpolite.",
+   "error": "unpolite",
+   "options": [
+    "impolite",
+    "dispolite",
+    "nonpolite"
+   ],
+   "answer": "impolite",
+   "explanation": "Заперечення polite — impolite.",
+   "uk": "Запізнюватися неввічливо — це дуже неввічливо."
+  },
+  {
+   "id": "e368",
+   "sentence": "That answer is unpossible.",
+   "error": "unpossible",
+   "options": [
+    "impossible",
+    "dispossible",
+    "inpossible"
+   ],
+   "answer": "impossible",
+   "explanation": "Заперечення possible — impossible.",
+   "uk": "Така відповідь неможлива."
+  },
+  {
+   "id": "e369",
+   "sentence": "He is very unhonest.",
+   "error": "unhonest",
+   "options": [
+    "dishonest",
+    "inhonest",
+    "imhonest"
+   ],
+   "answer": "dishonest",
+   "explanation": "Заперечення honest — dishonest.",
+   "uk": "Він дуже нечесний."
+  },
+  {
+   "id": "e370",
+   "sentence": "I disagree — I think you misunderstand me. I unlike this idea.",
+   "error": "unlike",
+   "options": [
+    "dislike",
+    "mislike",
+    "nonlike"
+   ],
+   "answer": "dislike",
+   "explanation": "Не любити — dislike.",
+   "uk": "Я не згоден — ти мене не так зрозумів. Мені не подобається ця ідея."
+  },
+  {
+   "id": "e371",
+   "sentence": "The meal was delicious and very cheapful.",
+   "error": "cheapful",
+   "options": [
+    "cheap",
+    "cheaply",
+    "cheapness"
+   ],
+   "answer": "cheap",
+   "explanation": "Дешевий — cheap (без суфікса).",
+   "uk": "Їжа була смачна й дуже дешева."
+  },
+  {
+   "id": "e372",
+   "sentence": "The children were very noisily at lunch.",
+   "error": "noisily",
+   "options": [
+    "noisy",
+    "noise",
+    "noises"
+   ],
+   "answer": "noisy",
+   "explanation": "Після were — прикметник: noisy.",
+   "uk": "Діти дуже галасували під час обіду."
+  },
+  {
+   "id": "e373",
+   "sentence": "The view from the top was breathtaken.",
+   "error": "breathtaken",
+   "options": [
+    "breathtaking",
+    "breathtake",
+    "breathtook"
+   ],
+   "answer": "breathtaking",
+   "explanation": "Захопливий — breathtaking.",
+   "uk": "Вид з вершини був захопливий."
+  },
+  {
+   "id": "e374",
+   "sentence": "His speech was very bored.",
+   "error": "bored",
+   "options": [
+    "boring",
+    "bore",
+    "boredom"
+   ],
+   "answer": "boring",
+   "explanation": "Про те, що нудне, — boring.",
+   "uk": "Його промова була дуже нудна."
+  },
+  {
+   "id": "e375",
+   "sentence": "I'm very exciting about the trip.",
+   "error": "exciting",
+   "options": [
+    "excited",
+    "excite",
+    "excitement"
+   ],
+   "answer": "excited",
+   "explanation": "Про свої почуття — excited.",
+   "uk": "Я в захваті від поїздки."
+  },
+  {
+   "id": "e376",
+   "sentence": "She felt very frightening in the dark.",
+   "error": "frightening",
+   "options": [
+    "frightened",
+    "fright",
+    "frighten"
+   ],
+   "answer": "frightened",
+   "explanation": "Про свої почуття — frightened.",
+   "uk": "Їй було дуже страшно в темряві."
+  },
+  {
+   "id": "e377",
+   "sentence": "It was an amazed performance.",
+   "error": "amazed",
+   "options": [
+    "amazing",
+    "amaze",
+    "amazement"
+   ],
+   "answer": "amazing",
+   "explanation": "Про те, що вражає, — amazing.",
+   "uk": "Це був дивовижний виступ."
+  },
+  {
+   "id": "e378",
+   "sentence": "He is a very carefully driver.",
+   "error": "carefully",
+   "options": [
+    "careful",
+    "care",
+    "carefulness"
+   ],
+   "answer": "careful",
+   "explanation": "Перед іменником — прикметник: careful.",
+   "uk": "Він дуже обережний водій."
+  },
+  {
+   "id": "e379",
+   "sentence": "She answered the question correct.",
+   "error": "correct",
+   "options": [
+    "correctly",
+    "correction",
+    "corrected"
+   ],
+   "answer": "correctly",
+   "explanation": "Як дія виконується — прислівник: correctly.",
+   "uk": "Вона правильно відповіла на запитання."
+  },
+  {
+   "id": "e380",
+   "sentence": "They lived happy ever after.",
+   "error": "happy",
+   "options": [
+    "happily",
+    "happiness",
+    "happier"
+   ],
+   "answer": "happily",
+   "explanation": "Як жили — прислівник: happily.",
+   "uk": "Вони жили довго й щасливо."
+  },
+  {
+   "id": "e381",
+   "sentence": "He spoke so quiet that nobody heard him.",
+   "error": "quiet",
+   "options": [
+    "quietly",
+    "quite",
+    "quietness"
+   ],
+   "answer": "quietly",
+   "explanation": "Як говорив — прислівник: quietly.",
+   "uk": "Він говорив так тихо, що ніхто його не почув."
+  },
+  {
+   "id": "e382",
+   "sentence": "The weather was terribly yesterday.",
+   "error": "terribly",
+   "options": [
+    "terrible",
+    "terror",
+    "terrified"
+   ],
+   "answer": "terrible",
+   "explanation": "Після was — прикметник: terrible.",
+   "uk": "Учора була жахлива погода."
+  },
+  {
+   "id": "e383",
+   "sentence": "I can easy carry this bag.",
+   "error": "easy",
+   "options": [
+    "easily",
+    "ease",
+    "easiest"
+   ],
+   "answer": "easily",
+   "explanation": "Прислівник: easily.",
+   "uk": "Я легко донесу цю сумку."
+  },
+  {
+   "id": "e384",
+   "sentence": "My sister and me went shopping.",
+   "error": "me",
+   "options": [
+    "I",
+    "myself",
+    "mine"
+   ],
+   "answer": "I",
+   "explanation": "У підметі — I: My sister and I.",
+   "uk": "Ми з сестрою ходили по магазинах."
+  },
+  {
+   "id": "e385",
+   "sentence": "Between you and I, he's wrong.",
+   "error": "I",
+   "options": [
+    "me",
+    "myself",
+    "mine"
+   ],
+   "answer": "me",
+   "explanation": "Після прийменника — me: between you and me.",
+   "uk": "Між нами кажучи, він помиляється."
+  },
+  {
+   "id": "e386",
+   "sentence": "Is this pen your?",
+   "error": "your",
+   "options": [
+    "yours",
+    "you",
+    "you're"
+   ],
+   "answer": "yours",
+   "explanation": "Без іменника — yours.",
+   "uk": "Це твоя ручка?"
+  },
+  {
+   "id": "e387",
+   "sentence": "They built the house theirselves.",
+   "error": "theirselves",
+   "options": [
+    "themselves",
+    "themself",
+    "their own"
+   ],
+   "answer": "themselves",
+   "explanation": "Вони самі — themselves.",
+   "uk": "Вони самі збудували будинок."
+  },
+  {
+   "id": "e388",
+   "sentence": "He cut hisself while shaving.",
+   "error": "hisself",
+   "options": [
+    "himself",
+    "his",
+    "him"
+   ],
+   "answer": "himself",
+   "explanation": "Він сам себе — himself.",
+   "uk": "Він порізався, коли голився."
+  },
+  {
+   "id": "e389",
+   "sentence": "The cat is licking it's paws.",
+   "error": "it's",
+   "options": [
+    "its",
+    "it",
+    "its'"
+   ],
+   "answer": "its",
+   "explanation": "Присвійне its без апострофа.",
+   "uk": "Кіт облизує лапи."
+  },
+  {
+   "id": "e390",
+   "sentence": "Us students need more time.",
+   "error": "Us",
+   "options": [
+    "We",
+    "Our",
+    "Ours"
+   ],
+   "answer": "We",
+   "explanation": "Підмет — we: We students.",
+   "uk": "Нам, студентам, потрібно більше часу."
+  },
+  {
+   "id": "e391",
+   "sentence": "Who's bag is on the floor?",
+   "error": "Who's",
+   "options": [
+    "Whose",
+    "Who",
+    "Whom"
+   ],
+   "answer": "Whose",
+   "explanation": "Чия — whose.",
+   "uk": "Чия сумка лежить на підлозі?"
+  },
+  {
+   "id": "e392",
+   "sentence": "Everyone should do his or her best, don't they?",
+   "error": "don't",
+   "options": [
+    "shouldn't",
+    "won't",
+    "aren't"
+   ],
+   "answer": "shouldn't",
+   "explanation": "Tag з тим самим модальним: shouldn't they?",
+   "uk": "Кожен має зробити все можливе, правда ж?"
+  },
+  {
+   "id": "e393",
+   "sentence": "She and her husband loves travelling.",
+   "error": "loves",
+   "options": [
+    "love",
+    "loving",
+    "lovely"
+   ],
+   "answer": "love",
+   "explanation": "Два підмети (she and her husband) — множина: love.",
+   "uk": "Вона з чоловіком обожнюють подорожувати."
+  },
+  {
+   "id": "e394",
+   "sentence": "One of my friends live in Canada.",
+   "error": "live",
+   "options": [
+    "lives",
+    "living",
+    "livings"
+   ],
+   "answer": "lives",
+   "explanation": "One of … — однина: lives.",
+   "uk": "Один з моїх друзів живе в Канаді."
+  },
+  {
+   "id": "e395",
+   "sentence": "The number of cars are growing.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "The number of — однина: is.",
+   "uk": "Кількість машин зростає."
+  },
+  {
+   "id": "e396",
+   "sentence": "A lot of people is here.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "A lot of people — множина: are.",
+   "uk": "Тут багато людей."
+  },
+  {
+   "id": "e397",
+   "sentence": "He asked me where do I live.",
+   "error": "do",
+   "options": [
+    "—",
+    "did",
+    "does"
+   ],
+   "answer": "—",
+   "explanation": "У непрямому питанні без do: where I live(d).",
+   "uk": "Він запитав мене, де я живу."
+  },
+  {
+   "id": "e398",
+   "sentence": "She said me that she was ill.",
+   "error": "said",
+   "options": [
+    "told",
+    "spoke",
+    "talked"
+   ],
+   "answer": "told",
+   "explanation": "Tell someone (told me).",
+   "uk": "Вона сказала мені, що хворіє."
+  },
+  {
+   "id": "e399",
+   "sentence": "You should to see a doctor.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "be"
+   ],
+   "answer": "—",
+   "explanation": "Після should — без to.",
+   "uk": "Тобі варто звернутися до лікаря."
+  },
+  {
+   "id": "e400",
+   "sentence": "He must has forgotten.",
+   "error": "has",
+   "options": [
+    "have",
+    "had",
+    "having"
+   ],
+   "answer": "have",
+   "explanation": "Після must — have: must have forgotten.",
+   "uk": "Він, мабуть, забув."
+  },
+  {
+   "id": "e401",
+   "sentence": "I could helped you if you'd asked.",
+   "error": "helped",
+   "options": [
+    "have helped",
+    "help",
+    "helping"
+   ],
+   "answer": "have helped",
+   "explanation": "Could have + третя форма.",
+   "uk": "Я міг би тобі допомогти, якби ти попросив."
+  },
+  {
+   "id": "e402",
+   "sentence": "You ought study harder.",
+   "error": "study",
+   "options": [
+    "to study",
+    "studying",
+    "studied"
+   ],
+   "answer": "to study",
+   "explanation": "Ought to + дієслово.",
+   "uk": "Тобі слід старанніше вчитися."
+  },
+  {
+   "id": "e403",
+   "sentence": "I'm very good in languages.",
+   "error": "in",
+   "options": [
+    "at",
+    "on",
+    "with"
+   ],
+   "answer": "at",
+   "explanation": "Good at.",
+   "uk": "Мені добре даються мови."
+  },
+  {
+   "id": "e404",
+   "sentence": "She's scared from spiders.",
+   "error": "from",
+   "options": [
+    "of",
+    "about",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Scared of.",
+   "uk": "Вона боїться павуків."
+  },
+  {
+   "id": "e405",
+   "sentence": "We're proud about our team.",
+   "error": "about",
+   "options": [
+    "of",
+    "for",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Proud of.",
+   "uk": "Ми пишаємося нашою командою."
+  },
+  {
+   "id": "e406",
+   "sentence": "It's typical for him to be late.",
+   "error": "for",
+   "options": [
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Typical of someone.",
+   "uk": "Запізнюватися — це на нього схоже."
+  },
+  {
+   "id": "e407",
+   "sentence": "He's addicted on coffee.",
+   "error": "on",
+   "options": [
+    "to",
+    "at",
+    "with"
+   ],
+   "answer": "to",
+   "explanation": "Addicted to.",
+   "uk": "Він залежний від кави."
+  },
+  {
+   "id": "e408",
+   "sentence": "I'm keen in photography.",
+   "error": "in",
+   "options": [
+    "on",
+    "at",
+    "with"
+   ],
+   "answer": "on",
+   "explanation": "Keen on.",
+   "uk": "Я захоплююся фотографією."
+  },
+  {
+   "id": "e409",
+   "sentence": "She's jealous on her sister.",
+   "error": "on",
+   "options": [
+    "of",
+    "to",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Jealous of.",
+   "uk": "Вона заздрить сестрі."
+  },
+  {
+   "id": "e410",
+   "sentence": "This book is different of the film.",
+   "error": "of",
+   "options": [
+    "from",
+    "with",
+    "at"
+   ],
+   "answer": "from",
+   "explanation": "Different from.",
+   "uk": "Ця книжка відрізняється від фільму."
+  },
+  {
+   "id": "e411",
+   "sentence": "He congratulated me with my birthday.",
+   "error": "with",
+   "options": [
+    "on",
+    "for",
+    "about"
+   ],
+   "answer": "on",
+   "explanation": "Congratulate on.",
+   "uk": "Він привітав мене з днем народження."
+  },
+  {
+   "id": "e412",
+   "sentence": "I'm looking forward for the holidays.",
+   "error": "for",
+   "options": [
+    "to",
+    "on",
+    "at"
+   ],
+   "answer": "to",
+   "explanation": "Look forward to.",
+   "uk": "Я з нетерпінням чекаю на канікули."
+  },
+  {
+   "id": "e413",
+   "sentence": "They accused him in lying.",
+   "error": "in",
+   "options": [
+    "of",
+    "for",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Accuse of.",
+   "uk": "Його звинуватили в брехні."
+  },
+  {
+   "id": "e414",
+   "sentence": "I apologised him for the mistake.",
+   "error": "him",
+   "options": [
+    "to him",
+    "for him",
+    "at him"
+   ],
+   "answer": "to him",
+   "explanation": "Apologise to someone.",
+   "uk": "Я вибачився перед ним за помилку."
+  },
+  {
+   "id": "e415",
+   "sentence": "He's very kind with animals.",
+   "error": "with",
+   "options": [
+    "to",
+    "for",
+    "at"
+   ],
+   "answer": "to",
+   "explanation": "Kind to.",
+   "uk": "Він дуже добрий до тварин."
+  },
+  {
+   "id": "e416",
+   "sentence": "It consists from three parts.",
+   "error": "from",
+   "options": [
+    "of",
+    "in",
+    "with"
+   ],
+   "answer": "of",
+   "explanation": "Consist of.",
+   "uk": "Це складається з трьох частин."
+  },
+  {
+   "id": "e417",
+   "sentence": "She graduated the university in 2020.",
+   "error": "graduated",
+   "options": [
+    "graduated from",
+    "graduating",
+    "graduate"
+   ],
+   "answer": "graduated from",
+   "explanation": "Graduate from.",
+   "uk": "Вона закінчила університет у 2020 році."
+  },
+  {
+   "id": "e418",
+   "sentence": "I'm not used with this weather.",
+   "error": "with",
+   "options": [
+    "to",
+    "at",
+    "for"
+   ],
+   "answer": "to",
+   "explanation": "Be used to.",
+   "uk": "Я не звик до такої погоди."
+  },
+  {
+   "id": "e419",
+   "sentence": "She takes care about her grandmother.",
+   "error": "about",
+   "options": [
+    "of",
+    "for",
+    "on"
+   ],
+   "answer": "of",
+   "explanation": "Take care of.",
+   "uk": "Вона піклується про свою бабусю."
+  },
+  {
+   "id": "e420",
+   "sentence": "I'm sure in his honesty.",
+   "error": "in",
+   "options": [
+    "of",
+    "at",
+    "on"
+   ],
+   "answer": "of",
+   "explanation": "Sure of.",
+   "uk": "Я впевнений у його чесності."
+  },
+  {
+   "id": "e421",
+   "sentence": "He translated the book from English on Ukrainian.",
+   "error": "on",
+   "options": [
+    "into",
+    "at",
+    "by"
+   ],
+   "answer": "into",
+   "explanation": "Translate into.",
+   "uk": "Він переклав книжку з англійської українською."
+  },
+  {
+   "id": "e422",
+   "sentence": "They divided the class on three groups.",
+   "error": "on",
+   "options": [
+    "into",
+    "at",
+    "by"
+   ],
+   "answer": "into",
+   "explanation": "Divide into.",
+   "uk": "Клас поділили на три групи."
+  },
+  {
+   "id": "e423",
+   "sentence": "I spent all my money for clothes.",
+   "error": "for",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "on",
+   "explanation": "Spend on.",
+   "uk": "Я витратив усі гроші на одяг."
+  },
+  {
+   "id": "e424",
+   "sentence": "He was angry on me all day.",
+   "error": "on",
+   "options": [
+    "with",
+    "to",
+    "for"
+   ],
+   "answer": "with",
+   "explanation": "Angry with someone.",
+   "uk": "Він сердився на мене цілий день."
+  },
+  {
+   "id": "e425",
+   "sentence": "She complained on the noise.",
+   "error": "on",
+   "options": [
+    "about",
+    "for",
+    "at"
+   ],
+   "answer": "about",
+   "explanation": "Complain about.",
+   "uk": "Вона скаржилася на шум."
+  },
+  {
+   "id": "e426",
+   "sentence": "My parents gave me a good education and a lot of informations.",
+   "error": "informations",
+   "options": [
+    "information",
+    "informs",
+    "informative"
+   ],
+   "answer": "information",
+   "explanation": "Information — незлічуваний.",
+   "uk": "Батьки дали мені гарну освіту й багато знань."
+  },
+  {
+   "id": "e427",
+   "sentence": "We saw a nice spectacle at the theatre.",
+   "error": "spectacle",
+   "options": [
+    "play",
+    "spectator",
+    "spectacles"
+   ],
+   "answer": "play",
+   "explanation": "Вистава — play, performance; spectacle — видовище.",
+   "uk": "Ми бачили гарну виставу в театрі."
+  },
+  {
+   "id": "e428",
+   "sentence": "The doctor gave me a recipe for antibiotics.",
+   "error": "recipe",
+   "options": [
+    "prescription",
+    "receipt",
+    "description"
+   ],
+   "answer": "prescription",
+   "explanation": "Рецепт від лікаря — prescription; recipe — кулінарний рецепт.",
+   "uk": "Лікар виписав мені рецепт на антибіотики."
+  },
+  {
+   "id": "e429",
+   "sentence": "Keep the recipe in case you want to return the shoes.",
+   "error": "recipe",
+   "options": [
+    "receipt",
+    "prescription",
+    "receiver"
+   ],
+   "answer": "receipt",
+   "explanation": "Чек — receipt.",
+   "uk": "Збережи чек на випадок, якщо захочеш повернути взуття."
+  },
+  {
+   "id": "e430",
+   "sentence": "Sorry, this seat is busy.",
+   "error": "busy",
+   "options": [
+    "taken",
+    "occupation",
+    "busily"
+   ],
+   "answer": "taken",
+   "explanation": "Зайняте місце — taken або occupied.",
+   "uk": "Вибачте, це місце зайняте."
+  },
+  {
+   "id": "e431",
+   "sentence": "He gave me a sympathetic present for my birthday.",
+   "error": "sympathetic",
+   "options": [
+    "nice",
+    "sympathy",
+    "symphony"
+   ],
+   "answer": "nice",
+   "explanation": "Гарний подарунок — nice; sympathetic — співчутливий.",
+   "uk": "Він зробив мені гарний подарунок на день народження."
+  },
+  {
+   "id": "e432",
+   "sentence": "My brother is very ambitious about football — he watches every match.",
+   "error": "ambitious",
+   "options": [
+    "passionate",
+    "ambition",
+    "ambiguous"
+   ],
+   "answer": "passionate",
+   "explanation": "Захоплений — passionate; ambitious — амбітний.",
+   "uk": "Мій брат дуже захоплюється футболом — дивиться кожен матч."
+  },
+  {
+   "id": "e433",
+   "sentence": "I'll bring you my notes tomorrow — they're in my cabinet at work.",
+   "error": "cabinet",
+   "options": [
+    "office",
+    "cabin",
+    "cabinets"
+   ],
+   "answer": "office",
+   "explanation": "Кабінет (робочий) — office; cabinet — шафка або уряд.",
+   "uk": "Завтра принесу тобі нотатки — вони в моєму кабінеті на роботі."
+  },
+  {
+   "id": "e434",
+   "sentence": "I didn't come because I was ill, and the teacher needed a medical reference.",
+   "error": "reference",
+   "options": [
+    "certificate",
+    "referee",
+    "preference"
+   ],
+   "answer": "certificate",
+   "explanation": "Медична довідка — medical certificate.",
+   "uk": "Я не прийшов, бо хворів, і вчителю потрібна була медична довідка."
+  },
+  {
+   "id": "e435",
+   "sentence": "I've been living here since three years.",
+   "error": "since",
+   "options": [
+    "for",
+    "from",
+    "during"
+   ],
+   "answer": "for",
+   "explanation": "For + тривалість.",
+   "uk": "Я живу тут три роки."
+  },
+  {
+   "id": "e436",
+   "sentence": "He's the tallest from all my friends.",
+   "error": "from",
+   "options": [
+    "of",
+    "in",
+    "than"
+   ],
+   "answer": "of",
+   "explanation": "The -est of (group).",
+   "uk": "Він найвищий з усіх моїх друзів."
+  },
+  {
+   "id": "e437",
+   "sentence": "I'm not as tall like my father.",
+   "error": "like",
+   "options": [
+    "as",
+    "than",
+    "so"
+   ],
+   "answer": "as",
+   "explanation": "As … as.",
+   "uk": "Я не такий високий, як мій батько."
+  },
+  {
+   "id": "e438",
+   "sentence": "She is more older than me.",
+   "error": "more",
+   "options": [
+    "—",
+    "much",
+    "most"
+   ],
+   "answer": "—",
+   "explanation": "Older уже порівняльний ступінь; more зайве.",
+   "uk": "Вона старша за мене."
+  },
+  {
+   "id": "e439",
+   "sentence": "This is the most best day ever!",
+   "error": "most",
+   "options": [
+    "—",
+    "more",
+    "very"
+   ],
+   "answer": "—",
+   "explanation": "Best уже найвищий ступінь; most зайве.",
+   "uk": "Це найкращий день у житті!"
+  },
+  {
+   "id": "e440",
+   "sentence": "I'll call you when I will get home.",
+   "error": "will",
+   "options": [
+    "—",
+    "shall",
+    "would"
+   ],
+   "answer": "—",
+   "explanation": "Після when у майбутньому — Present Simple: when I get home.",
+   "uk": "Я подзвоню тобі, коли прийду додому."
+  },
+  {
+   "id": "e441",
+   "sentence": "I haven't seen him since we have left school.",
+   "error": "have",
+   "options": [
+    "—",
+    "was",
+    "has"
+   ],
+   "answer": "—",
+   "explanation": "Після since — Past Simple: since we left.",
+   "uk": "Я не бачив його відтоді, як ми закінчили школу."
+  },
+  {
+   "id": "e442",
+   "sentence": "He works here since last year.",
+   "error": "works",
+   "options": [
+    "has worked",
+    "worked",
+    "is working"
+   ],
+   "answer": "has worked",
+   "explanation": "Since + до тепер — Present Perfect: has worked.",
+   "uk": "Він працює тут з минулого року."
+  },
+  {
+   "id": "e443",
+   "sentence": "It's the first time I see snow.",
+   "error": "see",
+   "options": [
+    "have seen",
+    "saw",
+    "am seeing"
+   ],
+   "answer": "have seen",
+   "explanation": "It's the first time + Present Perfect.",
+   "uk": "Я вперше бачу сніг."
+  },
+  {
+   "id": "e444",
+   "sentence": "If I knew his number, I will call him.",
+   "error": "will",
+   "options": [
+    "would",
+    "shall",
+    "can"
+   ],
+   "answer": "would",
+   "explanation": "Другий тип умовних: would.",
+   "uk": "Якби я знав його номер, я б йому подзвонив."
+  },
+  {
+   "id": "e445",
+   "sentence": "I'd rather you don't smoke here.",
+   "error": "don't",
+   "options": [
+    "didn't",
+    "won't",
+    "not"
+   ],
+   "answer": "didn't",
+   "explanation": "I'd rather you + Past Simple.",
+   "uk": "Я б волів, щоб ти тут не палив."
+  },
+  {
+   "id": "e446",
+   "sentence": "It's time we go home.",
+   "error": "go",
+   "options": [
+    "went",
+    "going",
+    "gone"
+   ],
+   "answer": "went",
+   "explanation": "It's time + Past Simple.",
+   "uk": "Нам уже час іти додому."
+  },
+  {
+   "id": "e447",
+   "sentence": "She let me to borrow her car.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Let + дієслово без to.",
+   "uk": "Вона дозволила мені взяти її машину."
+  },
+  {
+   "id": "e448",
+   "sentence": "I made him to apologise.",
+   "error": "to",
+   "options": [
+    "—",
+    "for",
+    "at"
+   ],
+   "answer": "—",
+   "explanation": "Make (змусити) + дієслово без to.",
+   "uk": "Я змусив його вибачитися."
+  },
+  {
+   "id": "e449",
+   "sentence": "I've already did my homework.",
+   "error": "did",
+   "options": [
+    "done",
+    "do",
+    "doing"
+   ],
+   "answer": "done",
+   "explanation": "Present Perfect — третя форма: done.",
+   "uk": "Я вже зробив домашнє завдання."
+  },
+  {
+   "id": "e450",
+   "sentence": "She hasn't came yet.",
+   "error": "came",
+   "options": [
+    "come",
+    "coming",
+    "comes"
+   ],
+   "answer": "come",
+   "explanation": "Третя форма come — come.",
+   "uk": "Вона ще не прийшла."
+  },
+  {
+   "id": "e451",
+   "sentence": "We have began the project.",
+   "error": "began",
+   "options": [
+    "begun",
+    "begin",
+    "begining"
+   ],
+   "answer": "begun",
+   "explanation": "Третя форма begin — begun.",
+   "uk": "Ми почали проєкт."
+  },
+  {
+   "id": "e452",
+   "sentence": "He has drank all the milk.",
+   "error": "drank",
+   "options": [
+    "drunk",
+    "drink",
+    "drinked"
+   ],
+   "answer": "drunk",
+   "explanation": "Третя форма drink — drunk.",
+   "uk": "Він випив усе молоко."
+  },
+  {
+   "id": "e453",
+   "sentence": "The bell has rang.",
+   "error": "rang",
+   "options": [
+    "rung",
+    "ring",
+    "ringed"
+   ],
+   "answer": "rung",
+   "explanation": "Третя форма ring — rung.",
+   "uk": "Задзвонив дзвоник."
+  },
+  {
+   "id": "e454",
+   "sentence": "I have swam in this lake many times.",
+   "error": "swam",
+   "options": [
+    "swum",
+    "swim",
+    "swimmed"
+   ],
+   "answer": "swum",
+   "explanation": "Третя форма swim — swum.",
+   "uk": "Я багато разів плавав у цьому озері."
+  },
+  {
+   "id": "e455",
+   "sentence": "Have you ever rode a horse?",
+   "error": "rode",
+   "options": [
+    "ridden",
+    "ride",
+    "rided"
+   ],
+   "answer": "ridden",
+   "explanation": "Третя форма ride — ridden.",
+   "uk": "Ти коли-небудь їздив верхи?"
+  },
+  {
+   "id": "e456",
+   "sentence": "She has chose a new dress.",
+   "error": "chose",
+   "options": [
+    "chosen",
+    "choose",
+    "choosed"
+   ],
+   "answer": "chosen",
+   "explanation": "Третя форма choose — chosen.",
+   "uk": "Вона вибрала нову сукню."
+  },
+  {
+   "id": "e457",
+   "sentence": "The river has froze.",
+   "error": "froze",
+   "options": [
+    "frozen",
+    "freeze",
+    "freezed"
+   ],
+   "answer": "frozen",
+   "explanation": "Третя форма freeze — frozen.",
+   "uk": "Річка замерзла."
+  },
+  {
+   "id": "e458",
+   "sentence": "He has flew to Paris.",
+   "error": "flew",
+   "options": [
+    "flown",
+    "fly",
+    "flied"
+   ],
+   "answer": "flown",
+   "explanation": "Третя форма fly — flown.",
+   "uk": "Він полетів до Парижа."
+  },
+  {
+   "id": "e459",
+   "sentence": "I have spoke to the manager.",
+   "error": "spoke",
+   "options": [
+    "spoken",
+    "speak",
+    "speaked"
+   ],
+   "answer": "spoken",
+   "explanation": "Третя форма speak — spoken.",
+   "uk": "Я поговорив з менеджером."
+  },
+  {
+   "id": "e460",
+   "sentence": "They have took the wrong bus.",
+   "error": "took",
+   "options": [
+    "taken",
+    "take",
+    "taked"
+   ],
+   "answer": "taken",
+   "explanation": "Третя форма take — taken.",
+   "uk": "Вони сіли не на той автобус."
+  },
+  {
+   "id": "e461",
+   "sentence": "She has gave me a present.",
+   "error": "gave",
+   "options": [
+    "given",
+    "give",
+    "gived"
+   ],
+   "answer": "given",
+   "explanation": "Третя форма give — given.",
+   "uk": "Вона зробила мені подарунок."
+  },
+  {
+   "id": "e462",
+   "sentence": "We have knew each other for years.",
+   "error": "knew",
+   "options": [
+    "known",
+    "know",
+    "knowed"
+   ],
+   "answer": "known",
+   "explanation": "Третя форма know — known.",
+   "uk": "Ми знаємо одне одного багато років."
+  },
+  {
+   "id": "e463",
+   "sentence": "He has threw the ball over the fence.",
+   "error": "threw",
+   "options": [
+    "thrown",
+    "throw",
+    "throwed"
+   ],
+   "answer": "thrown",
+   "explanation": "Третя форма throw — thrown.",
+   "uk": "Він перекинув м'яч через паркан."
+  },
+  {
+   "id": "e464",
+   "sentence": "The shirt has shrank in the wash.",
+   "error": "shrank",
+   "options": [
+    "shrunk",
+    "shrink",
+    "shrinked"
+   ],
+   "answer": "shrunk",
+   "explanation": "Третя форма shrink — shrunk.",
+   "uk": "Сорочка сіла після прання."
+  },
+  {
+   "id": "e465",
+   "sentence": "My brother goed to the gym.",
+   "error": "goed",
+   "options": [
+    "went",
+    "gone",
+    "goned"
+   ],
+   "answer": "went",
+   "explanation": "Go — неправильне: go – went – gone.",
+   "uk": "Мій брат пішов у спортзал."
+  },
+  {
+   "id": "e466",
+   "sentence": "She runned to catch the bus.",
+   "error": "runned",
+   "options": [
+    "ran",
+    "run",
+    "running"
+   ],
+   "answer": "ran",
+   "explanation": "Run — неправильне: ran.",
+   "uk": "Вона побігла, щоб устигнути на автобус."
+  },
+  {
+   "id": "e467",
+   "sentence": "We sitted in the front row.",
+   "error": "sitted",
+   "options": [
+    "sat",
+    "sit",
+    "seated"
+   ],
+   "answer": "sat",
+   "explanation": "Sit — неправильне: sat.",
+   "uk": "Ми сиділи в першому ряду."
+  },
+  {
+   "id": "e468",
+   "sentence": "He standed up and left.",
+   "error": "standed",
+   "options": [
+    "stood",
+    "stand",
+    "standing"
+   ],
+   "answer": "stood",
+   "explanation": "Stand — неправильне: stood.",
+   "uk": "Він підвівся й пішов."
+  },
+  {
+   "id": "e469",
+   "sentence": "I sended you an email.",
+   "error": "sended",
+   "options": [
+    "sent",
+    "sendt",
+    "sending"
+   ],
+   "answer": "sent",
+   "explanation": "Send — неправильне: sent.",
+   "uk": "Я надіслав тобі листа."
+  },
+  {
+   "id": "e470",
+   "sentence": "She keeped the secret.",
+   "error": "keeped",
+   "options": [
+    "kept",
+    "keep",
+    "keeping"
+   ],
+   "answer": "kept",
+   "explanation": "Keep — неправильне: kept.",
+   "uk": "Вона зберегла таємницю."
+  },
+  {
+   "id": "e471",
+   "sentence": "They leaved early.",
+   "error": "leaved",
+   "options": [
+    "left",
+    "leaft",
+    "leaving"
+   ],
+   "answer": "left",
+   "explanation": "Leave — неправильне: left.",
+   "uk": "Вони пішли рано."
+  },
+  {
+   "id": "e472",
+   "sentence": "I losed my keys.",
+   "error": "losed",
+   "options": [
+    "lost",
+    "lose",
+    "loosed"
+   ],
+   "answer": "lost",
+   "explanation": "Lose — неправильне: lost.",
+   "uk": "Я загубив ключі."
+  },
+  {
+   "id": "e473",
+   "sentence": "He payed for dinner.",
+   "error": "payed",
+   "options": [
+    "paid",
+    "pay",
+    "paying"
+   ],
+   "answer": "paid",
+   "explanation": "Pay — неправильне на письмі: paid.",
+   "uk": "Він заплатив за вечерю."
+  },
+  {
+   "id": "e474",
+   "sentence": "She sayed nothing.",
+   "error": "sayed",
+   "options": [
+    "said",
+    "say",
+    "saying"
+   ],
+   "answer": "said",
+   "explanation": "Say — неправильне на письмі: said.",
+   "uk": "Вона нічого не сказала."
+  },
+  {
+   "id": "e475",
+   "sentence": "We meeted at the station.",
+   "error": "meeted",
+   "options": [
+    "met",
+    "meted",
+    "meeting"
+   ],
+   "answer": "met",
+   "explanation": "Meet — неправильне: met.",
+   "uk": "Ми зустрілися на вокзалі."
+  },
+  {
+   "id": "e476",
+   "sentence": "I understanded everything.",
+   "error": "understanded",
+   "options": [
+    "understood",
+    "understanted",
+    "understands"
+   ],
+   "answer": "understood",
+   "explanation": "Understand — неправильне: understood.",
+   "uk": "Я все зрозумів."
+  },
+  {
+   "id": "e477",
+   "sentence": "He hurted his back.",
+   "error": "hurted",
+   "options": [
+    "hurt",
+    "hurtted",
+    "hurting"
+   ],
+   "answer": "hurt",
+   "explanation": "Hurt — неправильне, форми однакові: hurt.",
+   "uk": "Він пошкодив спину."
+  },
+  {
+   "id": "e478",
+   "sentence": "She putted the keys on the table.",
+   "error": "putted",
+   "options": [
+    "put",
+    "putt",
+    "putting"
+   ],
+   "answer": "put",
+   "explanation": "Put — неправильне: put.",
+   "uk": "Вона поклала ключі на стіл."
+  },
+  {
+   "id": "e479",
+   "sentence": "It costed a lot of money.",
+   "error": "costed",
+   "options": [
+    "cost",
+    "costted",
+    "costing"
+   ],
+   "answer": "cost",
+   "explanation": "Cost — неправильне: cost.",
+   "uk": "Це коштувало багато грошей."
+  },
+  {
+   "id": "e480",
+   "sentence": "This phone isn't yours, it's my.",
+   "error": "my",
+   "options": [
+    "mine",
+    "me",
+    "myself"
+   ],
+   "answer": "mine",
+   "explanation": "Без іменника — mine.",
+   "uk": "Цей телефон не твій, він мій."
+  },
+  {
+   "id": "e481",
+   "sentence": "Let's concentrate to our work.",
+   "error": "to",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "answer": "on",
+   "explanation": "Concentrate on.",
+   "uk": "Зосередьмося на роботі."
+  },
+  {
+   "id": "e482",
+   "sentence": "She is good at cook.",
+   "error": "cook",
+   "options": [
+    "cooking",
+    "cooked",
+    "cooks"
+   ],
+   "answer": "cooking",
+   "explanation": "Після прийменника — -ing: good at cooking.",
+   "uk": "Вона добре готує."
+  },
+  {
+   "id": "e483",
+   "sentence": "I'm afraid of fly.",
+   "error": "fly",
+   "options": [
+    "flying",
+    "flew",
+    "flown"
+   ],
+   "answer": "flying",
+   "explanation": "Після прийменника — -ing: afraid of flying.",
+   "uk": "Я боюся літати."
+  },
+  {
+   "id": "e484",
+   "sentence": "Thank you for help me.",
+   "error": "help",
+   "options": [
+    "helping",
+    "helped",
+    "helps"
+   ],
+   "answer": "helping",
+   "explanation": "Після прийменника — -ing: for helping.",
+   "uk": "Дякую, що допоміг мені."
+  },
+  {
+   "id": "e485",
+   "sentence": "He left without say goodbye.",
+   "error": "say",
+   "options": [
+    "saying",
+    "said",
+    "says"
+   ],
+   "answer": "saying",
+   "explanation": "Після without — -ing.",
+   "uk": "Він пішов, не попрощавшись."
+  },
+  {
+   "id": "e486",
+   "sentence": "Before leave, turn off the lights.",
+   "error": "leave",
+   "options": [
+    "leaving",
+    "left",
+    "leaves"
+   ],
+   "answer": "leaving",
+   "explanation": "Після before (прийменник) — -ing.",
+   "uk": "Перед виходом вимкни світло."
+  },
+  {
+   "id": "e487",
+   "sentence": "After finish work, I went home.",
+   "error": "finish",
+   "options": [
+    "finishing",
+    "finished",
+    "finishes"
+   ],
+   "answer": "finishing",
+   "explanation": "Після after (прийменник) — -ing.",
+   "uk": "Закінчивши роботу, я пішов додому."
+  },
+  {
+   "id": "e488",
+   "sentence": "She's used to live alone.",
+   "error": "live",
+   "options": [
+    "living",
+    "lived",
+    "lives"
+   ],
+   "answer": "living",
+   "explanation": "Be used to + -ing.",
+   "uk": "Вона звикла жити сама."
+  },
+  {
+   "id": "e489",
+   "sentence": "I'm tired of wait.",
+   "error": "wait",
+   "options": [
+    "waiting",
+    "waited",
+    "waits"
+   ],
+   "answer": "waiting",
+   "explanation": "Після прийменника — -ing.",
+   "uk": "Я втомився чекати."
+  },
+  {
+   "id": "e490",
+   "sentence": "Swim is good for your health.",
+   "error": "Swim",
+   "options": [
+    "Swimming",
+    "Swam",
+    "Swims"
+   ],
+   "answer": "Swimming",
+   "explanation": "Дія як підмет — -ing: Swimming is good.",
+   "uk": "Плавання корисне для здоров'я."
+  },
+  {
+   "id": "e491",
+   "sentence": "She drives more careful than her husband.",
+   "error": "careful",
+   "options": [
+    "carefully",
+    "care",
+    "carefulness"
+   ],
+   "answer": "carefully",
+   "explanation": "Порівняння прислівників: more carefully.",
+   "uk": "Вона водить обережніше за чоловіка."
+  },
+  {
+   "id": "e492",
+   "sentence": "This is the worse film I've ever seen.",
+   "error": "worse",
+   "options": [
+    "worst",
+    "bad",
+    "badly"
+   ],
+   "answer": "worst",
+   "explanation": "Найвищий ступінь — the worst.",
+   "uk": "Це найгірший фільм, який я коли-небудь бачив."
+  },
+  {
+   "id": "e493",
+   "sentence": "He is the more intelligent of all the students.",
+   "error": "more",
+   "options": [
+    "most",
+    "much",
+    "many"
+   ],
+   "answer": "most",
+   "explanation": "Порівняння з групою — the most.",
+   "uk": "Він найрозумніший з усіх студентів."
+  },
+  {
+   "id": "e494",
+   "sentence": "My flat is smaller then yours.",
+   "error": "then",
+   "options": [
+    "than",
+    "that",
+    "as"
+   ],
+   "answer": "than",
+   "explanation": "У порівняннях — than.",
+   "uk": "Моя квартира менша за твою."
+  },
+  {
+   "id": "e495",
+   "sentence": "There isn't some bread left.",
+   "error": "some",
+   "options": [
+    "any",
+    "no",
+    "none"
+   ],
+   "answer": "any",
+   "explanation": "У запереченнях — any.",
+   "uk": "Хліба не лишилося."
+  },
+  {
+   "id": "e496",
+   "sentence": "Would you like some more coffee? — No, thanks, I have many.",
+   "error": "many",
+   "options": [
+    "enough",
+    "fewer",
+    "few"
+   ],
+   "answer": "enough",
+   "explanation": "Coffee — незлічуваний; «досить» — enough.",
+   "uk": "Хочеш ще кави? — Ні, дякую, мені досить."
+  },
+  {
+   "id": "e497",
+   "sentence": "I have fewer money than last year.",
+   "error": "fewer",
+   "options": [
+    "less",
+    "little",
+    "few"
+   ],
+   "answer": "less",
+   "explanation": "Money — незлічуваний: less money.",
+   "uk": "У мене менше грошей, ніж минулого року."
+  },
+  {
+   "id": "e498",
+   "sentence": "She gave me three advices.",
+   "error": "advices",
+   "options": [
+    "pieces of advice",
+    "advice's",
+    "advise"
+   ],
+   "answer": "pieces of advice",
+   "explanation": "Advice — незлічуваний: three pieces of advice.",
+   "uk": "Вона дала мені три поради."
+  },
+  {
+   "id": "e499",
+   "sentence": "I need an information about the course.",
+   "error": "an",
+   "options": [
+    "some",
+    "a",
+    "one"
+   ],
+   "answer": "some",
+   "explanation": "Information — незлічуваний: some information.",
+   "uk": "Мені потрібна інформація про курс."
+  },
+  {
+   "id": "e500",
+   "sentence": "The furniture in this room are old.",
+   "error": "are",
+   "options": [
+    "is",
+    "were",
+    "be"
+   ],
+   "answer": "is",
+   "explanation": "Furniture — незлічуваний, однина: is.",
+   "uk": "Меблі в цій кімнаті старі."
+  },
+  {
+   "id": "e501",
+   "sentence": "Your trousers is dirty.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "Trousers — множина: are.",
+   "uk": "Твої штани брудні."
+  },
+  {
+   "id": "e502",
+   "sentence": "My glasses is broken.",
+   "error": "is",
+   "options": [
+    "are",
+    "was",
+    "be"
+   ],
+   "answer": "are",
+   "explanation": "Glasses (окуляри) — множина: are.",
+   "uk": "Мої окуляри зламалися."
+  }
+ ]
+}

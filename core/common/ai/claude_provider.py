@@ -4,7 +4,18 @@ import logging
 import anthropic
 
 import config
-from core.common.ai.provider import AIGenerationError, Exercise, Feedback, RuleExplanation
+from core.common.ai.provider import (
+    WORD_OK,
+    WORD_TYPO,
+    WORD_UNKNOWN,
+    AIGenerationError,
+    Exercise,
+    Feedback,
+    FillBlankSentence,
+    RuleExplanation,
+    WordCheck,
+    WordSuggestion,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -28,6 +39,58 @@ _GRAMMAR_EXERCISE_INSTRUCTIONS = {
         "(наприклад: змінити час, перетворити на пасивний стан, тощо), чітко "
         'вказавши, що саме зробити, і дай вихідне речення. Відповідай JSON: '
         '{"prompt": "інструкція + вихідне речення"}'
+    ),
+}
+
+
+# One line per practice type (core/practice/modes.py): what makes a good task.
+# The exact field format comes from the prepared examples sent with it.
+_PRACTICE_INSTRUCTIONS = {
+    "build": (
+        "«Збери речення». uk — природне українське речення; en — його точний англійський переклад, "
+        "6-11 слів, з цікавою граматикою (часи, модальні, умовні, пасив, порядок слів у питаннях, "
+        "прислівники частоти). Перше слово en не власна назва, без цифр. extra — 1-3 слова-пастки, "
+        "яких немає в реченні, що перевіряють типову помилку (since/for, did/was, a/the, make/do). "
+        "alternatives — інші правильні порядки тих самих слів, лише якщо вони справді можливі."
+    ),
+    "dictation": (
+        "«Диктант»: речення буде озвучене, учень пише його. en — природне речення 6-14 слів "
+        "зі словами, що звучать схоже або часто пишуться з помилками (their/there, weather, "
+        "although, quite/quiet, скорочення), без цифр і власних назв з незвичним написанням; "
+        "uk — переклад."
+    ),
+    "find_error": (
+        "«Знайди помилку»: sentence — речення 6-12 слів з РІВНО однією типовою для українців помилкою, "
+        "яку можна виправити заміною або видаленням одного слова (часи, he/she + -s, прийменники, артиклі, "
+        "much/many, say/tell, герундій/інфінітив, порівняння). error — це слово точно як у реченні "
+        "(трапляється в реченні один раз), answer — правильна заміна, options — 3 варіанти заміни "
+        "з answer, два інших теж неправильні; варіант \"—\" означає «слово зайве, прибрати». explanation — коротке пояснення правила українською, "
+        "uk — переклад виправленого речення."
+    ),
+    "definition": (
+        "«Слово за визначенням»: definition — просте англійське визначення в стилі словника для "
+        "учнів (не містить саме слово), answer — слово рівня B1-B2, options — 4 слова тієї ж "
+        "частини мови з близьких тем, але лише answer підходить. uk — переклад answer, example — "
+        "коротке речення з цим словом."
+    ),
+    "collocation": (
+        "«Колокації»: sentence — природне речення з одним ___ на місці слова стійкого "
+        "словосполучення (make/do/take/have/get/pay/catch, прийменники після прикметників, "
+        "дієслово + іменник, прикметник + іменник); answer — слово у формі, що стоїть у пропуску; "
+        "options — 4 варіанти в тій самій формі, три з них — типові кальки з української; phrase — "
+        "словосполучення в базовій формі, uk — його переклад."
+    ),
+    "dialogue": (
+        "«Заверши діалог»: situation — ситуація українською (кафе, робота, подорож, лікар, "
+        "магазин, дзвінок, small talk), lines — 2-4 репліки \"Ім'я: текст\", остання — "
+        "\"You: ___\". options — 3 репліки англійською, граматично правильні, але лише answer "
+        "доречна за змістом, ввічливістю й регістром; explanation — українською, чому саме вона."
+    ),
+    "blitz": (
+        "«Бліц»: дуже короткі питання на 2-3 секунди — q до 60 символів, options — 4 короткі "
+        "варіанти. Мікс: переклад слова (\"🇺🇦 впевнений\" → confident), прийменники "
+        "(\"interested ___ art\"), неправильні дієслова (\"bring → past\"), антоніми/синоніми, "
+        "форми слів, артиклі."
     ),
 }
 
@@ -129,6 +192,44 @@ class ClaudeProvider:
             max_tokens=60,
         )
 
+    def check_word(self, text: str) -> WordCheck:
+        data = self._complete_json(
+            system=(
+                "Ти — асистент для вивчення англійської. Користувач хоче додати у свій "
+                "словник англійське слово або сталий вираз (phrasal verb, ідіому). "
+                "Визнач, що він написав:\n"
+                '- "ok": існуюче англійське слово чи вираз, написане правильно (регістр і '
+                'зайві пробіли не важливі). "word" — правильне написання (малими літерами, '
+                'крім власних назв і абревіатур), "translation" — короткий український '
+                "переклад, 1-3 основних значення через кому.\n"
+                '- "typo": англійське слово з помилкою, яке можна впізнати. "suggestions" — '
+                "1-4 найімовірніші правильні слова, від найімовірнішого.\n"
+                '- "unknown": беззмістовний набір символів або не англійське слово.\n'
+                'Відповідай JSON: {"status": "ok"|"typo"|"unknown", "word": "...", '
+                '"translation": "...", "suggestions": [{"word": "...", "translation": '
+                '"короткий переклад"}]}. Для "ok" suggestions — [], для "typo" і "unknown" '
+                'word і translation — "".'
+            ),
+            user=text,
+            max_tokens=300,
+        )
+        status = data.get("status")
+        if status == WORD_OK:
+            word, translation = str(data.get("word") or "").strip(), str(data.get("translation") or "").strip()
+            if word and translation:
+                return WordCheck(status=WORD_OK, word=word, translation=translation)
+        elif status == WORD_TYPO:
+            suggestions = [
+                WordSuggestion(word=str(s["word"]).strip(), translation=str(s.get("translation") or "").strip())
+                for s in data.get("suggestions") or []
+                if isinstance(s, dict) and str(s.get("word") or "").strip()
+            ]
+            return WordCheck(status=WORD_TYPO, suggestions=suggestions[:4]) if suggestions else WordCheck(status=WORD_UNKNOWN)
+        elif status == WORD_UNKNOWN:
+            return WordCheck(status=WORD_UNKNOWN)
+        logger.error("Claude API returned an unusable word check: %r", data)
+        raise AIGenerationError("AI returned an unusable word check")
+
     # --- граматика ---------------------------------------------------------
 
     def explain_grammar_rule(self, topic: str) -> RuleExplanation:
@@ -179,28 +280,89 @@ class ClaudeProvider:
         )
         return Feedback(correct=bool(data.get("correct")), message=str(data.get("message", "")))
 
-    # --- тренування (швидкі вправи) -----------------------------------
+    # --- речення з пропуском (слова на день) -------------------------
 
-    def generate_word_clue(self, word: str) -> str:
-        return self._complete(
+    def generate_fill_blank_sentence(self, word: str, translation: str) -> FillBlankSentence:
+        data = self._complete_json(
             system=(
-                "Ти ведеш гру 'вгадай слово'. Даєш одну коротку підказку до "
-                "англійського слова — визначення англійською АБО кілька emoji, які "
-                "натякають на значення, БЕЗ використання самого слова чи його форм. "
-                "Без пояснень, тільки підказка."
+                "Створюєш одне коротке природне речення англійською (рівень A2-B1) "
+                "для вправи 'встав слово'. Речення має використовувати задане слово "
+                "в заданому значенні (форму можна змінювати), але замість самого "
+                'слова постав рівно один пропуск "___". Відповідай JSON: '
+                '{"sentence": "речення з ___", "answer": "слово саме в тій формі, '
+                'що стоїть у пропуску", "translation": "переклад повного речення '
+                'українською"}'
             ),
-            user=f"Слово: {word}",
-            max_tokens=100,
+            user=f"Слово: {word} ({translation})",
+            max_tokens=200,
         )
+        result = _parse_fill_blank(data)
+        if result is None:
+            raise AIGenerationError("AI returned an unusable sentence")
+        return result
 
-    def generate_fill_blank_sentence(self, word: str) -> str:
-        return self._complete(
+    def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]:
+        """`count` sentences in one request (cheaper than `count` separate
+        calls). Unusable items are dropped; fails only if none is usable."""
+        data = self._complete_json(
             system=(
-                "Створюєш одне природне речення англійською для вправи 'встав "
-                "слово'. Речення має використовувати задане слово (форму можна "
-                'змінювати), але замість самого слова постав рівно один пропуск '
-                '"___". Тільки саме речення з пропуском, без перекладу і пояснень.'
+                f"Створюєш {count} різні короткі природні речення англійською (рівень A2-B1) "
+                "для вправи 'встав слово'. Кожне речення використовує задане слово в "
+                "заданому значенні (форму можна змінювати; речення мають відрізнятись "
+                "контекстом і, де можливо, формою слова), але замість самого слова стоїть "
+                'рівно один пропуск "___". Відповідай JSON: {"sentences": [{"sentence": '
+                '"речення з ___", "answer": "слово саме в тій формі, що стоїть у пропуску", '
+                '"translation": "переклад повного речення українською"}]}'
             ),
-            user=f"Слово: {word}",
-            max_tokens=100,
+            user=f"Слово: {word} ({translation})",
+            max_tokens=150 + 150 * count,
         )
+        items = data.get("sentences") if isinstance(data, dict) else None
+        result = [s for s in map(_parse_fill_blank, items or []) if s is not None][:count]
+        if not result:
+            raise AIGenerationError("AI returned no usable sentences")
+        return result
+
+
+    # --- тренування ------------------------------------------------------
+
+    def generate_practice_tasks(self, mode: str, examples: list[dict], avoid: list[str], count: int) -> list[dict]:
+        """`count` new tasks of one practice type in one request. Returns the
+        raw items; core/practice/content.py validates them and drops bad ones."""
+        rules = _PRACTICE_INSTRUCTIONS[mode]
+        sample = "\n".join(json.dumps(e, ensure_ascii=False) for e in examples)
+        taken = "\n".join(f"- {a}" for a in avoid)
+        data = self._complete_json(
+            system=(
+                "Ти — досвідчений автор навчальних матеріалів з англійської для українськомовного "
+                "учня рівня B1-B2. Створюєш завдання для тренування в Telegram-боті. Завдання мають "
+                "бути змістовними, природними (живе сучасне англійське мовлення, без штучних речень) "
+                "і не надто простими, але однозначними: рівно одна правильна відповідь.\n\n"
+                f"Тип завдання: {rules}\n\n"
+                "Зразки (точно той самий формат полів і та сама якість — поле \"id\" не потрібне):\n"
+                f"{sample}\n\n"
+                f'Відповідай JSON: {{"tasks": [ ... ]}} — рівно {count} нових різних завдань, різноманітних '
+                "за темами й граматикою."
+            ),
+            user=f"Ці завдання вже є, не повторюй їх і не роби надто схожих:\n{taken or '(поки немає)'}",
+            max_tokens=400 + (80 if mode == "blitz" else 200) * count,
+        )
+        items = data.get("tasks") if isinstance(data, dict) else None
+        if not isinstance(items, list) or not items:
+            raise AIGenerationError("AI returned no practice tasks")
+        return items
+
+def _parse_fill_blank(data) -> FillBlankSentence | None:
+    try:
+        result = FillBlankSentence(
+            sentence=str(data["sentence"]).strip(),
+            answer=str(data["answer"]).strip(),
+            translation=str(data["translation"]).strip(),
+        )
+    except (KeyError, TypeError):
+        logger.error("Claude API returned an incomplete fill-blank sentence: %r", data)
+        return None
+    if result.sentence.count("___") != 1 or not result.answer or not result.translation:
+        logger.error("Claude API returned an unusable fill-blank sentence: %r", data)
+        return None
+    return result

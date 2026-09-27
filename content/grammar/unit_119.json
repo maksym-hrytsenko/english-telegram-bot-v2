@@ -1,0 +1,314 @@
+{
+  "unit": 119,
+  "title": "during, for, while",
+  "version": 2,
+  "theory": [
+    {
+      "title": "during",
+      "body": "*during* = at a time between the start and end of something:\nI fell asleep during the movie. (= at a time between the start and end of the movie)\nWe met some really nice people during our holiday.\nThe ground is wet. It must have rained during the night.\nWith 'time words' (the morning, the night, the summer etc.), you can usually say *in* or *during*:\nIt rained in the night. / … during the night.\nIt's lovely here during the summer. / … in the summer.",
+      "title_uk": "during",
+      "body_uk": "*during* («під час») = у якийсь момент між початком і кінцем чогось:\nI fell asleep during the movie. (= десь під час фільму)\nWe met some really nice people during our holiday.\nThe ground is wet. It must have rained during the night.\nЗі словами часу (the morning, the night, the summer тощо) зазвичай можна *in* або *during*:\nIt rained in the night. / … during the night.\nIt's lovely here during the summer. / … in the summer."
+    },
+    {
+      "title": "for and during",
+      "body": "We use *for* (+ a period of time) to say *how long* something goes on:\nWe watched TV for two hours last night.\nJess is going away for a week in September.\nHow are you? I haven't seen you for ages.\nAre you going away for the weekend?\nWe do *not* use during to say how long something goes on:\nIt rained for three days without stopping. (not during three days)\nWe use during to say *when* something happens (not how long):\n'When did you fall asleep?' 'During the movie.'\n'How long were you asleep?' 'For half an hour.'",
+      "title_uk": "for і during",
+      "body_uk": "*for* (+ проміжок часу) — *як довго* щось триває:\nWe watched TV for two hours last night.\nJess is going away for a week in September.\nHow are you? I haven't seen you for ages.\nAre you going away for the weekend?\nduring *не* вживаємо, щоб сказати, як довго:\nIt rained for three days without stopping. (не during three days)\nduring — *коли* щось стається (не як довго):\n'When did you fall asleep?' 'During the movie.'\n'How long were you asleep?' 'For half an hour.'"
+    },
+    {
+      "title": "during and while",
+      "body": "We use *during + noun*:\nI fell asleep during the movie.\nWe met a lot of interesting people during our holiday.\nRobert suddenly began to feel ill during the exam.\nWe use *while + subject + verb*:\nI fell asleep while I was watching TV.\nWe met a lot of interesting people while we were on holiday.\nRobert suddenly began to feel ill while he was doing the exam.\nSome more examples of while:\nWe saw Clare while we were waiting for the bus.\nWhile you were out, there was a phone call for you.\nAlex read a book while Amy watched TV.\nWhen we are talking about the future, we use the *present* after while (not will; see Unit 25):\nI'm going to Moscow next week. I hope the weather will be good while I'm there. (not while I will be)\nWhat are you going to do while you're waiting? (not while you'll be waiting)\n\nSee also: for and since — Unit 12A; while + -ing — Unit 68B.",
+      "title_uk": "during і while",
+      "body_uk": "*during + іменник*:\nI fell asleep during the movie.\nWe met a lot of interesting people during our holiday.\nRobert suddenly began to feel ill during the exam.\n*while + підмет + дієслово* («поки, у той час як»):\nI fell asleep while I was watching TV.\nWe met a lot of interesting people while we were on holiday.\nRobert suddenly began to feel ill while he was doing the exam.\nЩе приклади з while:\nWe saw Clare while we were waiting for the bus.\nWhile you were out, there was a phone call for you.\nAlex read a book while Amy watched TV.\nПро майбутнє після while — *теперішній* час (не will; юніт 25):\nI'm going to Moscow next week. I hope the weather will be good while I'm there. (не while I will be)\nWhat are you going to do while you're waiting? (не while you'll be waiting)\n\nДив. також: for і since — юніт 12A; while + -ing — 68B."
+    },
+    {
+      "title": "Structure to remember",
+      "body": "*for + a period = how long*\nI've been here for two hours. · We stayed for a week.\n\n*during + noun = when (at some time within an event / period)*\nI fell asleep during the film. · during the night · during the war\nduring answers WHEN? · for answers HOW LONG?\nIt rained for three days during our holiday.\n\n*while + subject + verb = during the time that*\nI fell asleep while I was watching the film.\nWhile you were out, somebody called.\nwhile + -ing is also possible: while watching TV\n\n*Compare*\nduring + noun: during the lesson\nwhile + clause: while the teacher was talking",
+      "title_uk": "Структура, яку треба запам'ятати",
+      "body_uk": "*for + період = скільки часу*\nI've been here for two hours. · We stayed for a week.\n\n*during + іменник = коли (у якийсь момент протягом події / періоду)*\nI fell asleep during the film. · during the night · during the war\nduring відповідає на КОЛИ? · for — на СКІЛЬКИ?\nIt rained for three days during our holiday.\n\n*while + підмет + дієслово = поки, у той час як*\nI fell asleep while I was watching the film.\nWhile you were out, somebody called.\nМожна й while + -ing: while watching TV\n\n*Порівняйте*\nduring + іменник: during the lesson\nwhile + підрядне: while the teacher was talking"
+    },
+    {
+      "title": "Typical mistakes",
+      "body": "Common mistakes (✗ wrong → ✓ right):\n✗ I waited during two hours. → ✓ I waited for two hours.\n✗ during I was sleeping → ✓ while I was sleeping\n✗ while the film → ✓ during the film\n✗ While I will be away, … → ✓ While I'm away, …",
+      "title_uk": "Типові помилки",
+      "body_uk": "Найпоширеніші помилки (✗ неправильно → ✓ правильно):\n✗ I waited during two hours. → ✓ I waited for two hours.\n✗ during I was sleeping → ✓ while I was sleeping\n✗ while the film → ✓ during the film\n✗ While I will be away, … → ✓ While I'm away, …"
+    }
+  ],
+  "exercises": [
+    {
+      "ref": "119.1.3",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nI went to the theatre last night. I met Sue ___ the interval.",
+      "prompt_uk": "Вставте for або during.\n\nУчора ввечері я був у театрі. Зустрів Сью ___ антракту.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.1.4",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nI felt really ill last week. I could hardly eat anything ___ three days.",
+      "prompt_uk": "Вставте for або during.\n\nМинулого тижня мені було дуже погано. Я майже нічого не їв ___ три дні.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.1.5",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nThe traffic was bad. We were stuck in a traffic jam ___ two hours.",
+      "prompt_uk": "Вставте for або during.\n\nРух був жахливий. Ми простояли в заторі ___ дві години.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.1.6",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nProduction at the factory was seriously affected ___ the strike.",
+      "prompt_uk": "Вставте for або during.\n\nВиробництво на фабриці серйозно постраждало ___ страйку.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.1.7",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nSarah was very angry with me. She didn't speak to me ___ a week.",
+      "prompt_uk": "Вставте for або during.\n\nСара дуже на мене розсердилася. Вона не говорила зі мною ___ тиждень.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.1.8",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nI don't have much free time ___ the week, but I relax at weekends.",
+      "prompt_uk": "Вставте for або during.\n\nУ мене мало вільного часу ___ тижня, але на вихідних відпочиваю.",
+      "answers": [
+        "during",
+        "in"
+      ]
+    },
+    {
+      "ref": "119.1.9",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nI need a break. I think I'll go away ___ a few days.",
+      "prompt_uk": "Вставте for або during.\n\nМені потрібна перерва. Мабуть, поїду кудись ___ кілька днів.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.1.10",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nThe president gave a short speech. She spoke ___ only ten minutes.",
+      "prompt_uk": "Вставте for або during.\n\nПрезидентка виступила з короткою промовою. Вона говорила ___ лише десять хвилин.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.1.11",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nWe were hungry when we arrived. We hadn't eaten anything ___ the journey.",
+      "prompt_uk": "Вставте for або during.\n\nМи приїхали голодні. Ми нічого не їли ___ дороги.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.1.12",
+      "type": "fill_blank",
+      "prompt": "Put in for or during.\n\nWe were hungry when we arrived. We hadn't eaten anything ___ eight hours.",
+      "prompt_uk": "Вставте for або during.\n\nМи приїхали голодні. Ми нічого не їли ___ вісім годин.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.2.3",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nI met Mike ___ I was shopping.",
+      "prompt_uk": "Вставте during або while.\n\nЯ зустрів Майка, ___ ходив по магазинах.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.2.4",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\n___ I was on holiday, I didn't use my phone at all.",
+      "prompt_uk": "Вставте during або while.\n\n___ я був у відпустці, я взагалі не користувався телефоном.",
+      "answers": [
+        "While"
+      ]
+    },
+    {
+      "ref": "119.2.5",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nI learnt a lot ___ the course. The teachers were very good.",
+      "prompt_uk": "Вставте during або while.\n\nЯ багато чого навчився ___ курсу. Викладачі були дуже хороші.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.2.6",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nThere was a lot of noise ___ the night. What was it?",
+      "prompt_uk": "Вставте during або while.\n\n___ ночі було дуже шумно. Що це було?",
+      "answers": [
+        "during",
+        "in"
+      ]
+    },
+    {
+      "ref": "119.2.7",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nI'd been away for many years. Many things had changed ___ that time.",
+      "prompt_uk": "Вставте during або while.\n\nМене не було багато років. ___ цей час багато що змінилося.",
+      "answers": [
+        "during",
+        "in"
+      ]
+    },
+    {
+      "ref": "119.2.8",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nWhat did they say about me ___ I was out of the room?",
+      "prompt_uk": "Вставте during або while.\n\nЩо вони казали про мене, ___ мене не було в кімнаті?",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.2.9",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nWhen I fly anywhere, I never eat anything ___ the flight.",
+      "prompt_uk": "Вставте during або while.\n\nКоли я кудись лечу, я ніколи нічого не їм ___ польоту.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.2.10",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nPlease don't interrupt me ___ I'm speaking.",
+      "prompt_uk": "Вставте during або while.\n\nБудь ласка, не перебивай мене, ___ я говорю.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.2.11",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\n___ the festival, it's almost impossible to find a hotel room here.",
+      "prompt_uk": "Вставте during або while.\n\n___ фестивалю тут майже неможливо знайти номер у готелі.",
+      "answers": [
+        "During"
+      ]
+    },
+    {
+      "ref": "119.2.12",
+      "type": "fill_blank",
+      "prompt": "Put in during or while.\n\nWe were hungry when we arrived. We hadn't eaten anything ___ we were travelling.",
+      "prompt_uk": "Вставте during або while.\n\nМи приїхали голодні. Ми нічого не їли, ___ були в дорозі.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.3.1",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nI used to live in Berlin. I lived there ___ five years.",
+      "prompt_uk": "Вставте during, for або while.\n\nКолись я жив у Берліні. Я прожив там ___ п'ять років.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.3.2",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nOne of the runners fell ___ the race but managed to get up and continue.",
+      "prompt_uk": "Вставте during, for або while.\n\nОдин з бігунів упав ___ забігу, але зумів підвестися й продовжити.",
+      "answers": [
+        "during"
+      ]
+    },
+    {
+      "ref": "119.3.3",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nNobody came to see me ___ I was in hospital.",
+      "prompt_uk": "Вставте during, for або while.\n\nНіхто не провідав мене, ___ я лежав у лікарні.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.3.4",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nTry to avoid travelling ___ the busy periods of the day.",
+      "prompt_uk": "Вставте during, for або while.\n\nНамагайся не їздити ___ години пік.",
+      "answers": [
+        "during",
+        "in"
+      ]
+    },
+    {
+      "ref": "119.3.5",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nI was very tired. I slept ___ ten hours.",
+      "prompt_uk": "Вставте during, for або while.\n\nЯ дуже втомився. Спав ___ десять годин.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.3.6",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nCan you hold my bag ___ I try on this jacket?",
+      "prompt_uk": "Вставте during, for або while.\n\nПотримаєш мою сумку, ___ я міряю цю куртку?",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.3.7",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nI'm not sure when we'll arrive, but it will be sometime ___ the afternoon.",
+      "prompt_uk": "Вставте during, for або while.\n\nНе знаю точно, коли ми приїдемо, але десь ___ другої половини дня.",
+      "answers": [
+        "during",
+        "in"
+      ]
+    },
+    {
+      "ref": "119.3.8",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nI wasn't well last week. I hardly ate anything ___ three days.",
+      "prompt_uk": "Вставте during, for або while.\n\nМинулого тижня мені було погано. Я майже нічого не їв ___ три дні.",
+      "answers": [
+        "for"
+      ]
+    },
+    {
+      "ref": "119.3.9",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nMy phone rang ___ we were having dinner.",
+      "prompt_uk": "Вставте during, for або while.\n\nМій телефон задзвонив, ___ ми вечеряли.",
+      "answers": [
+        "while"
+      ]
+    },
+    {
+      "ref": "119.3.10",
+      "type": "fill_blank",
+      "prompt": "Put in during, for or while.\n\nNobody knows how many people were killed ___ the war.",
+      "prompt_uk": "Вставте during, for або while.\n\nНіхто не знає, скільки людей загинуло ___ війни.",
+      "answers": [
+        "during"
+      ]
+    }
+  ]
+}

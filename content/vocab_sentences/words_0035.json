@@ -1,0 +1,2004 @@
+{
+ "words": [
+  {
+   "english": "prison",
+   "sentences": [
+    {
+     "en": "He spent five years in ___.",
+     "answer": "prison",
+     "uk": "Він провів п'ять років у в'язниці."
+    },
+    {
+     "en": "She was sent to ___.",
+     "answer": "prison",
+     "uk": "Її посадили до в'язниці."
+    },
+    {
+     "en": "The ___ is guarded day and night.",
+     "answer": "prison",
+     "uk": "В'язницю охороняють день і ніч."
+    }
+   ]
+  },
+  {
+   "english": "pristine",
+   "sentences": [
+    {
+     "en": "The beach was ___.",
+     "answer": "pristine",
+     "uk": "Пляж був первозданно чистим."
+    },
+    {
+     "en": "The car is in ___ condition.",
+     "answer": "pristine",
+     "uk": "Машина в ідеальному стані."
+    },
+    {
+     "en": "They walked through ___ forest.",
+     "answer": "pristine",
+     "uk": "Вони йшли незайманим лісом."
+    }
+   ]
+  },
+  {
+   "english": "privacy",
+   "sentences": [
+    {
+     "en": "Please respect my ___.",
+     "answer": "privacy",
+     "uk": "Будь ласка, поважай мою приватність."
+    },
+    {
+     "en": "I need some ___.",
+     "answer": "privacy",
+     "uk": "Мені потрібне усамітнення."
+    },
+    {
+     "en": "The app protects your ___.",
+     "answer": "privacy",
+     "uk": "Застосунок захищає твою конфіденційність."
+    }
+   ]
+  },
+  {
+   "english": "private",
+   "sentences": [
+    {
+     "en": "This is a ___ beach.",
+     "answer": "private",
+     "uk": "Це приватний пляж."
+    },
+    {
+     "en": "Can we talk in ___?",
+     "answer": "private",
+     "uk": "Можемо поговорити наодинці?"
+    },
+    {
+     "en": "That's my ___ life.",
+     "answer": "private",
+     "uk": "Це моє особисте життя."
+    }
+   ]
+  },
+  {
+   "english": "probable",
+   "sentences": [
+    {
+     "en": "It's ___ that he will come.",
+     "answer": "probable",
+     "uk": "Імовірно, він прийде."
+    },
+    {
+     "en": "The most ___ cause is a gas leak.",
+     "answer": "probable",
+     "uk": "Найімовірніша причина — витік газу."
+    },
+    {
+     "en": "Rain is ___ tomorrow.",
+     "answer": "probable",
+     "uk": "Завтра ймовірний дощ."
+    }
+   ]
+  },
+  {
+   "english": "probe",
+   "sentences": [
+    {
+     "en": "The police ___ the crime.",
+     "answer": "probed",
+     "uk": "Поліція розслідувала злочин."
+    },
+    {
+     "en": "They sent a ___ to Mars.",
+     "answer": "probe",
+     "uk": "На Марс відправили зонд."
+    },
+    {
+     "en": "Don't ___ into my private life.",
+     "answer": "probe",
+     "uk": "Не лізь у моє особисте життя."
+    }
+   ]
+  },
+  {
+   "english": "procedure",
+   "sentences": [
+    {
+     "en": "Follow the safety ___.",
+     "answer": "procedure",
+     "uk": "Дотримуйся процедури безпеки."
+    },
+    {
+     "en": "It's a simple ___.",
+     "answer": "procedure",
+     "uk": "Це проста процедура."
+    },
+    {
+     "en": "The ___ takes an hour.",
+     "answer": "procedure",
+     "uk": "Процедура триває годину."
+    }
+   ]
+  },
+  {
+   "english": "proceed",
+   "sentences": [
+    {
+     "en": "Please ___ to gate five.",
+     "answer": "proceed",
+     "uk": "Будь ласка, пройдіть до виходу номер п'ять."
+    },
+    {
+     "en": "Shall we ___?",
+     "answer": "proceed",
+     "uk": "Продовжимо?"
+    },
+    {
+     "en": "She ___ to tell us everything.",
+     "answer": "proceeded",
+     "uk": "Потім вона розповіла нам усе."
+    }
+   ]
+  },
+  {
+   "english": "process",
+   "sentences": [
+    {
+     "en": "It's a long ___.",
+     "answer": "process",
+     "uk": "Це довгий процес."
+    },
+    {
+     "en": "We will ___ your order today.",
+     "answer": "process",
+     "uk": "Ми опрацюємо ваше замовлення сьогодні."
+    },
+    {
+     "en": "I need time to ___ the news.",
+     "answer": "process",
+     "uk": "Мені потрібен час, щоб осмислити новину."
+    }
+   ]
+  },
+  {
+   "english": "proclaim",
+   "sentences": [
+    {
+     "en": "They ___ independence in 1991.",
+     "answer": "proclaimed",
+     "uk": "Вони проголосили незалежність 1991 року."
+    },
+    {
+     "en": "He ___ his innocence.",
+     "answer": "proclaimed",
+     "uk": "Він заявляв про свою невинуватість."
+    },
+    {
+     "en": "The king was ___ emperor.",
+     "answer": "proclaimed",
+     "uk": "Короля проголосили імператором."
+    }
+   ]
+  },
+  {
+   "english": "procure",
+   "sentences": [
+    {
+     "en": "We need to ___ more food.",
+     "answer": "procure",
+     "uk": "Нам треба роздобути більше їжі."
+    },
+    {
+     "en": "She ___ tickets for the show.",
+     "answer": "procured",
+     "uk": "Вона дістала квитки на виставу."
+    },
+    {
+     "en": "The army ___ new weapons.",
+     "answer": "procured",
+     "uk": "Армія закупила нову зброю."
+    }
+   ]
+  },
+  {
+   "english": "prod",
+   "sentences": [
+    {
+     "en": "She ___ him with her elbow.",
+     "answer": "prodded",
+     "uk": "Вона штурхнула його ліктем."
+    },
+    {
+     "en": "He needs a ___ to start working.",
+     "answer": "prod",
+     "uk": "Його треба підштовхнути, щоб він почав працювати."
+    },
+    {
+     "en": "Don't ___ the dog.",
+     "answer": "prod",
+     "uk": "Не штрикай собаку."
+    }
+   ]
+  },
+  {
+   "english": "produce",
+   "sentences": [
+    {
+     "en": "The factory ___ cars.",
+     "answer": "produces",
+     "uk": "Фабрика виробляє автомобілі."
+    },
+    {
+     "en": "Cows ___ milk.",
+     "answer": "produce",
+     "uk": "Корови дають молоко."
+    },
+    {
+     "en": "We buy fresh ___ at the market.",
+     "answer": "produce",
+     "uk": "Ми купуємо свіжі продукти на ринку."
+    }
+   ]
+  },
+  {
+   "english": "proficient",
+   "sentences": [
+    {
+     "en": "She is ___ in three languages.",
+     "answer": "proficient",
+     "uk": "Вона вільно володіє трьома мовами."
+    },
+    {
+     "en": "He is a ___ driver.",
+     "answer": "proficient",
+     "uk": "Він досвідчений водій."
+    },
+    {
+     "en": "You need to be ___ with computers.",
+     "answer": "proficient",
+     "uk": "Треба вправно користуватися комп'ютером."
+    }
+   ]
+  },
+  {
+   "english": "profit",
+   "sentences": [
+    {
+     "en": "The company made a big ___.",
+     "answer": "profit",
+     "uk": "Компанія отримала великий прибуток."
+    },
+    {
+     "en": "They sold the house at a ___.",
+     "answer": "profit",
+     "uk": "Вони вигідно продали будинок."
+    },
+    {
+     "en": "Who will ___ from this?",
+     "answer": "profit",
+     "uk": "Хто на цьому виграє?"
+    }
+   ]
+  },
+  {
+   "english": "profound",
+   "sentences": [
+    {
+     "en": "It had a ___ effect on me.",
+     "answer": "profound",
+     "uk": "Це глибоко на мене вплинуло."
+    },
+    {
+     "en": "He said something ___.",
+     "answer": "profound",
+     "uk": "Він сказав щось глибоке."
+    },
+    {
+     "en": "There was a ___ silence.",
+     "answer": "profound",
+     "uk": "Запала глибока тиша."
+    }
+   ]
+  },
+  {
+   "english": "prohibit",
+   "sentences": [
+    {
+     "en": "Smoking is ___ here.",
+     "answer": "prohibited",
+     "uk": "Тут курити заборонено."
+    },
+    {
+     "en": "The law ___ selling alcohol to children.",
+     "answer": "prohibits",
+     "uk": "Закон забороняє продавати алкоголь дітям."
+    },
+    {
+     "en": "They ___ photos in the museum.",
+     "answer": "prohibit",
+     "uk": "У музеї заборонено фотографувати."
+    }
+   ]
+  },
+  {
+   "english": "prolong",
+   "sentences": [
+    {
+     "en": "Don't ___ the meeting.",
+     "answer": "prolong",
+     "uk": "Не затягуй зустріч."
+    },
+    {
+     "en": "The medicine can ___ life.",
+     "answer": "prolong",
+     "uk": "Ці ліки можуть подовжити життя."
+    },
+    {
+     "en": "They ___ their stay.",
+     "answer": "prolonged",
+     "uk": "Вони продовжили своє перебування."
+    }
+   ]
+  },
+  {
+   "english": "prominent",
+   "sentences": [
+    {
+     "en": "She is a ___ writer.",
+     "answer": "prominent",
+     "uk": "Вона видатна письменниця."
+    },
+    {
+     "en": "He has a ___ nose.",
+     "answer": "prominent",
+     "uk": "У нього великий ніс."
+    },
+    {
+     "en": "Put the sign in a ___ place.",
+     "answer": "prominent",
+     "uk": "Повісь знак на видному місці."
+    }
+   ]
+  },
+  {
+   "english": "promise",
+   "sentences": [
+    {
+     "en": "I ___ to help you.",
+     "answer": "promise",
+     "uk": "Обіцяю тобі допомогти."
+    },
+    {
+     "en": "He broke his ___.",
+     "answer": "promise",
+     "uk": "Він порушив обіцянку."
+    },
+    {
+     "en": "She ___ to call.",
+     "answer": "promised",
+     "uk": "Вона пообіцяла подзвонити."
+    }
+   ]
+  },
+  {
+   "english": "promote",
+   "sentences": [
+    {
+     "en": "She was ___ to manager.",
+     "answer": "promoted",
+     "uk": "Її підвищили до менеджерки."
+    },
+    {
+     "en": "They ___ healthy eating.",
+     "answer": "promote",
+     "uk": "Вони пропагують здорове харчування."
+    },
+    {
+     "en": "The band is ___ their new album.",
+     "answer": "promoting",
+     "uk": "Гурт просуває свій новий альбом."
+    }
+   ]
+  },
+  {
+   "english": "prompt",
+   "sentences": [
+    {
+     "en": "Thank you for your ___ reply.",
+     "answer": "prompt",
+     "uk": "Дякую за швидку відповідь."
+    },
+    {
+     "en": "What ___ you to do that?",
+     "answer": "prompted",
+     "uk": "Що спонукало тебе це зробити?"
+    },
+    {
+     "en": "She is always ___.",
+     "answer": "prompt",
+     "uk": "Вона завжди пунктуальна."
+    }
+   ]
+  },
+  {
+   "english": "prone",
+   "sentences": [
+    {
+     "en": "He is ___ to colds.",
+     "answer": "prone",
+     "uk": "Він схильний до застуд."
+    },
+    {
+     "en": "The area is ___ to floods.",
+     "answer": "prone",
+     "uk": "Ця місцевість схильна до повеней."
+    },
+    {
+     "en": "She lay ___ on the floor.",
+     "answer": "prone",
+     "uk": "Вона лежала ниць на підлозі."
+    }
+   ]
+  },
+  {
+   "english": "pronounce",
+   "sentences": [
+    {
+     "en": "How do you ___ this word?",
+     "answer": "pronounce",
+     "uk": "Як вимовляється це слово?"
+    },
+    {
+     "en": "She can't ___ my name.",
+     "answer": "pronounce",
+     "uk": "Вона не може вимовити моє ім'я."
+    },
+    {
+     "en": "The doctor ___ him dead.",
+     "answer": "pronounced",
+     "uk": "Лікар констатував його смерть."
+    }
+   ]
+  },
+  {
+   "english": "proof",
+   "sentences": [
+    {
+     "en": "Do you have any ___?",
+     "answer": "proof",
+     "uk": "У тебе є докази?"
+    },
+    {
+     "en": "Keep the receipt as ___ of purchase.",
+     "answer": "proof",
+     "uk": "Збережи чек як підтвердження покупки."
+    },
+    {
+     "en": "There's no ___ that he did it.",
+     "answer": "proof",
+     "uk": "Немає доказів, що це зробив він."
+    }
+   ]
+  },
+  {
+   "english": "prop",
+   "sentences": [
+    {
+     "en": "He ___ the door open.",
+     "answer": "propped",
+     "uk": "Він підпер двері, щоб не зачинялися."
+    },
+    {
+     "en": "She ___ her bike against the wall.",
+     "answer": "propped",
+     "uk": "Вона приперла велосипед до стіни."
+    },
+    {
+     "en": "The actors used a gun as a ___.",
+     "answer": "prop",
+     "uk": "Актори використали пістолет як реквізит."
+    }
+   ]
+  },
+  {
+   "english": "propagate",
+   "sentences": [
+    {
+     "en": "Gardeners ___ plants from seeds.",
+     "answer": "propagate",
+     "uk": "Садівники розмножують рослини з насіння."
+    },
+    {
+     "en": "The news ___ quickly online.",
+     "answer": "propagated",
+     "uk": "Новина швидко поширилася в інтернеті."
+    },
+    {
+     "en": "They ___ false ideas.",
+     "answer": "propagate",
+     "uk": "Вони поширюють хибні ідеї."
+    }
+   ]
+  },
+  {
+   "english": "propel",
+   "sentences": [
+    {
+     "en": "The engine ___ the boat.",
+     "answer": "propels",
+     "uk": "Двигун рухає човен."
+    },
+    {
+     "en": "Fear ___ him forward.",
+     "answer": "propelled",
+     "uk": "Страх гнав його вперед."
+    },
+    {
+     "en": "The song ___ her to fame.",
+     "answer": "propelled",
+     "uk": "Пісня принесла їй славу."
+    }
+   ]
+  },
+  {
+   "english": "proper",
+   "sentences": [
+    {
+     "en": "Eat a ___ meal.",
+     "answer": "proper",
+     "uk": "Поїж як слід."
+    },
+    {
+     "en": "That's not the ___ way to do it.",
+     "answer": "proper",
+     "uk": "Так робити не годиться."
+    },
+    {
+     "en": "Put it in its ___ place.",
+     "answer": "proper",
+     "uk": "Поклади на своє місце."
+    }
+   ]
+  },
+  {
+   "english": "property",
+   "sentences": [
+    {
+     "en": "This is private ___.",
+     "answer": "property",
+     "uk": "Це приватна власність."
+    },
+    {
+     "en": "They bought a ___ by the sea.",
+     "answer": "property",
+     "uk": "Вони купили нерухомість біля моря."
+    },
+    {
+     "en": "The police found stolen ___.",
+     "answer": "property",
+     "uk": "Поліція знайшла вкрадене майно."
+    }
+   ]
+  },
+  {
+   "english": "prophet",
+   "sentences": [
+    {
+     "en": "He was a great ___.",
+     "answer": "prophet",
+     "uk": "Він був великим пророком."
+    },
+    {
+     "en": "The ___ warned the people.",
+     "answer": "prophet",
+     "uk": "Пророк попередив людей."
+    },
+    {
+     "en": "Nobody is a ___ in their own land.",
+     "answer": "prophet",
+     "uk": "Немає пророка у своїй вітчизні."
+    }
+   ]
+  },
+  {
+   "english": "proponent",
+   "sentences": [
+    {
+     "en": "She is a ___ of free education.",
+     "answer": "proponent",
+     "uk": "Вона прихильниця безкоштовної освіти."
+    },
+    {
+     "en": "He is a strong ___ of the plan.",
+     "answer": "proponent",
+     "uk": "Він палкий прихильник плану."
+    },
+    {
+     "en": "The ___ of the law spoke first.",
+     "answer": "proponents",
+     "uk": "Першими виступили прихильники закону."
+    }
+   ]
+  },
+  {
+   "english": "propose",
+   "sentences": [
+    {
+     "en": "I ___ we go home.",
+     "answer": "propose",
+     "uk": "Пропоную йти додому."
+    },
+    {
+     "en": "He ___ to her in Paris.",
+     "answer": "proposed",
+     "uk": "Він освідчився їй у Парижі."
+    },
+    {
+     "en": "She ___ a new plan.",
+     "answer": "proposed",
+     "uk": "Вона запропонувала новий план."
+    }
+   ]
+  },
+  {
+   "english": "prosecute",
+   "sentences": [
+    {
+     "en": "Shoplifters will be ___.",
+     "answer": "prosecuted",
+     "uk": "Крадіїв у магазині притягуватимуть до суду."
+    },
+    {
+     "en": "They decided to ___ him.",
+     "answer": "prosecute",
+     "uk": "Вирішили порушити проти нього справу."
+    },
+    {
+     "en": "The state will ___ the case.",
+     "answer": "prosecute",
+     "uk": "Справу вестиме держава."
+    }
+   ]
+  },
+  {
+   "english": "prospect",
+   "sentences": [
+    {
+     "en": "The ___ of war frightened everyone.",
+     "answer": "prospect",
+     "uk": "Перспектива війни всіх налякала."
+    },
+    {
+     "en": "The job has good ___.",
+     "answer": "prospects",
+     "uk": "Ця робота має добрі перспективи."
+    },
+    {
+     "en": "There's little ___ of rain.",
+     "answer": "prospect",
+     "uk": "Дощу навряд чи варто чекати."
+    }
+   ]
+  },
+  {
+   "english": "prosper",
+   "sentences": [
+    {
+     "en": "The town ___ in the 19th century.",
+     "answer": "prospered",
+     "uk": "У XIX столітті місто процвітало."
+    },
+    {
+     "en": "Small businesses ___ here.",
+     "answer": "prosper",
+     "uk": "Тут процвітає малий бізнес."
+    },
+    {
+     "en": "May you ___!",
+     "answer": "prosper",
+     "uk": "Бажаю тобі процвітання!"
+    }
+   ]
+  },
+  {
+   "english": "protect",
+   "sentences": [
+    {
+     "en": "Parents ___ their children.",
+     "answer": "protect",
+     "uk": "Батьки захищають своїх дітей."
+    },
+    {
+     "en": "Wear a hat to ___ your head.",
+     "answer": "protect",
+     "uk": "Вдягни капелюх, щоб захистити голову."
+    },
+    {
+     "en": "We must ___ the environment.",
+     "answer": "protect",
+     "uk": "Ми маємо захищати довкілля."
+    }
+   ]
+  },
+  {
+   "english": "proud",
+   "sentences": [
+    {
+     "en": "I'm ___ of you.",
+     "answer": "proud",
+     "uk": "Я пишаюся тобою."
+    },
+    {
+     "en": "She's too ___ to ask for help.",
+     "answer": "proud",
+     "uk": "Вона надто горда, щоб попросити допомоги."
+    },
+    {
+     "en": "They are ___ parents.",
+     "answer": "proud",
+     "uk": "Вони горді батьки."
+    }
+   ]
+  },
+  {
+   "english": "prove",
+   "sentences": [
+    {
+     "en": "Can you ___ it?",
+     "answer": "prove",
+     "uk": "Ти можеш це довести?"
+    },
+    {
+     "en": "She ___ them wrong.",
+     "answer": "proved",
+     "uk": "Вона довела, що вони помилялися."
+    },
+    {
+     "en": "The test ___ that he was innocent.",
+     "answer": "proved",
+     "uk": "Аналіз довів, що він невинний."
+    }
+   ]
+  },
+  {
+   "english": "proverb",
+   "sentences": [
+    {
+     "en": "There's an old ___ about this.",
+     "answer": "proverb",
+     "uk": "Про це є давнє прислів'я."
+    },
+    {
+     "en": "\"Time is money\" is a ___.",
+     "answer": "proverb",
+     "uk": "«Час — гроші» — це прислів'я."
+    },
+    {
+     "en": "My grandmother knows many ___.",
+     "answer": "proverbs",
+     "uk": "Моя бабуся знає багато прислів'їв."
+    }
+   ]
+  },
+  {
+   "english": "provide",
+   "sentences": [
+    {
+     "en": "The hotel ___ breakfast.",
+     "answer": "provides",
+     "uk": "Готель надає сніданок."
+    },
+    {
+     "en": "We ___ food for the poor.",
+     "answer": "provide",
+     "uk": "Ми забезпечуємо їжею бідних."
+    },
+    {
+     "en": "Parents ___ for their children.",
+     "answer": "provide",
+     "uk": "Батьки утримують своїх дітей."
+    }
+   ]
+  },
+  {
+   "english": "provided",
+   "sentences": [
+    {
+     "en": "You can go, ___ you finish your homework.",
+     "answer": "provided",
+     "uk": "Можеш іти за умови, що закінчиш домашнє завдання."
+    },
+    {
+     "en": "I'll come, ___ it doesn't rain.",
+     "answer": "provided",
+     "uk": "Я прийду, якщо не буде дощу."
+    },
+    {
+     "en": "___ that you pay, you can stay.",
+     "answer": "Provided",
+     "uk": "За умови оплати можеш залишитися."
+    }
+   ]
+  },
+  {
+   "english": "provisional",
+   "sentences": [
+    {
+     "en": "This is a ___ plan.",
+     "answer": "provisional",
+     "uk": "Це попередній план."
+    },
+    {
+     "en": "The ___ government took power.",
+     "answer": "provisional",
+     "uk": "Владу взяв тимчасовий уряд."
+    },
+    {
+     "en": "She has a ___ licence.",
+     "answer": "provisional",
+     "uk": "У неї тимчасові права."
+    }
+   ]
+  },
+  {
+   "english": "proximity",
+   "sentences": [
+    {
+     "en": "The hotel is in close ___ to the beach.",
+     "answer": "proximity",
+     "uk": "Готель розташований поблизу пляжу."
+    },
+    {
+     "en": "The ___ of the school is convenient.",
+     "answer": "proximity",
+     "uk": "Близькість школи зручна."
+    },
+    {
+     "en": "We chose the flat for its ___ to work.",
+     "answer": "proximity",
+     "uk": "Ми обрали квартиру, бо вона близько до роботи."
+    }
+   ]
+  },
+  {
+   "english": "prudent",
+   "sentences": [
+    {
+     "en": "It would be ___ to save money.",
+     "answer": "prudent",
+     "uk": "Було б розважливо відкладати гроші."
+    },
+    {
+     "en": "She is a ___ woman.",
+     "answer": "prudent",
+     "uk": "Вона розважлива жінка."
+    },
+    {
+     "en": "That was a ___ decision.",
+     "answer": "prudent",
+     "uk": "Це було обачне рішення."
+    }
+   ]
+  },
+  {
+   "english": "pry",
+   "sentences": [
+    {
+     "en": "Stop ___ into my life!",
+     "answer": "prying",
+     "uk": "Годі пхати носа в моє життя!"
+    },
+    {
+     "en": "He ___ the box open.",
+     "answer": "pried",
+     "uk": "Він розкрив коробку ломиком."
+    },
+    {
+     "en": "Don't ___.",
+     "answer": "pry",
+     "uk": "Не пхай свого носа."
+    }
+   ]
+  },
+  {
+   "english": "publish",
+   "sentences": [
+    {
+     "en": "They will ___ her book.",
+     "answer": "publish",
+     "uk": "Її книжку видадуть."
+    },
+    {
+     "en": "The newspaper ___ the story.",
+     "answer": "published",
+     "uk": "Газета опублікувала цю історію."
+    },
+    {
+     "en": "He ___ a new article every week.",
+     "answer": "publishes",
+     "uk": "Він щотижня публікує нову статтю."
+    }
+   ]
+  },
+  {
+   "english": "puddle",
+   "sentences": [
+    {
+     "en": "The child jumped into a ___.",
+     "answer": "puddle",
+     "uk": "Дитина стрибнула в калюжу."
+    },
+    {
+     "en": "There are ___ after the rain.",
+     "answer": "puddles",
+     "uk": "Після дощу калюжі."
+    },
+    {
+     "en": "Don't step in the ___.",
+     "answer": "puddle",
+     "uk": "Не наступи в калюжу."
+    }
+   ]
+  },
+  {
+   "english": "puff",
+   "sentences": [
+    {
+     "en": "He took a ___ on his cigarette.",
+     "answer": "puff",
+     "uk": "Він затягнувся цигаркою."
+    },
+    {
+     "en": "A ___ of smoke rose.",
+     "answer": "puff",
+     "uk": "Піднявся клубок диму."
+    },
+    {
+     "en": "She was ___ after running.",
+     "answer": "puffing",
+     "uk": "Після бігу вона захекалася."
+    }
+   ]
+  },
+  {
+   "english": "pull back",
+   "sentences": [
+    {
+     "en": "The army ___ from the city.",
+     "answer": "pulled back",
+     "uk": "Армія відступила з міста."
+    },
+    {
+     "en": "She ___ her hair.",
+     "answer": "pulled back",
+     "uk": "Вона зібрала волосся назад."
+    },
+    {
+     "en": "The investors ___ at the last minute.",
+     "answer": "pulled back",
+     "uk": "Інвестори відмовилися в останню мить."
+    }
+   ]
+  },
+  {
+   "english": "pull off",
+   "sentences": [
+    {
+     "en": "He ___ a great victory.",
+     "answer": "pulled off",
+     "uk": "Він здобув блискучу перемогу."
+    },
+    {
+     "en": "Can we ___ this plan?",
+     "answer": "pull off",
+     "uk": "Чи зможемо ми втілити цей план?"
+    },
+    {
+     "en": "She ___ her boots.",
+     "answer": "pulled off",
+     "uk": "Вона стягнула чоботи."
+    }
+   ]
+  },
+  {
+   "english": "pull over",
+   "sentences": [
+    {
+     "en": "The police told him to ___.",
+     "answer": "pull over",
+     "uk": "Поліція наказала йому зупинитися."
+    },
+    {
+     "en": "Let's ___ and look at the map.",
+     "answer": "pull over",
+     "uk": "Зупинімося й подивимося на мапу."
+    },
+    {
+     "en": "She ___ to answer the phone.",
+     "answer": "pulled over",
+     "uk": "Вона з'їхала на узбіччя, щоб відповісти на дзвінок."
+    }
+   ]
+  },
+  {
+   "english": "pull through",
+   "sentences": [
+    {
+     "en": "The doctors think he'll ___.",
+     "answer": "pull through",
+     "uk": "Лікарі думають, що він виживе."
+    },
+    {
+     "en": "The company ___ the crisis.",
+     "answer": "pulled through",
+     "uk": "Компанія пережила кризу."
+    },
+    {
+     "en": "Don't worry, she'll ___.",
+     "answer": "pull through",
+     "uk": "Не хвилюйся, вона видужає."
+    }
+   ]
+  },
+  {
+   "english": "pump",
+   "sentences": [
+    {
+     "en": "We need a ___ for the bike.",
+     "answer": "pump",
+     "uk": "Нам потрібен насос для велосипеда."
+    },
+    {
+     "en": "The heart ___ blood.",
+     "answer": "pumps",
+     "uk": "Серце качає кров."
+    },
+    {
+     "en": "They ___ water from the well.",
+     "answer": "pump",
+     "uk": "Вони викачують воду з криниці."
+    }
+   ]
+  },
+  {
+   "english": "pumpkin",
+   "sentences": [
+    {
+     "en": "We carved a ___ for Halloween.",
+     "answer": "pumpkin",
+     "uk": "На Гелловін ми вирізали гарбуз."
+    },
+    {
+     "en": "She made ___ soup.",
+     "answer": "pumpkin",
+     "uk": "Вона зварила гарбузовий суп."
+    },
+    {
+     "en": "The ___ is big and orange.",
+     "answer": "pumpkin",
+     "uk": "Гарбуз великий і помаранчевий."
+    }
+   ]
+  },
+  {
+   "english": "punch",
+   "sentences": [
+    {
+     "en": "He ___ the man in the face.",
+     "answer": "punched",
+     "uk": "Він ударив чоловіка кулаком в обличчя."
+    },
+    {
+     "en": "She threw a ___.",
+     "answer": "punch",
+     "uk": "Вона вдарила кулаком."
+    },
+    {
+     "en": "We drank fruit ___.",
+     "answer": "punch",
+     "uk": "Ми пили фруктовий пунш."
+    }
+   ]
+  },
+  {
+   "english": "punish",
+   "sentences": [
+    {
+     "en": "Don't ___ the child for this.",
+     "answer": "punish",
+     "uk": "Не карай дитину за це."
+    },
+    {
+     "en": "He was ___ for lying.",
+     "answer": "punished",
+     "uk": "Його покарали за брехню."
+    },
+    {
+     "en": "The law ___ criminals.",
+     "answer": "punishes",
+     "uk": "Закон карає злочинців."
+    }
+   ]
+  },
+  {
+   "english": "pupil",
+   "sentences": [
+    {
+     "en": "The ___ of the eye gets bigger in the dark.",
+     "answer": "pupil",
+     "uk": "У темряві зіниця ока розширюється."
+    },
+    {
+     "en": "Her ___ are very small.",
+     "answer": "pupils",
+     "uk": "Її зіниці дуже малі."
+    },
+    {
+     "en": "The doctor checked his ___.",
+     "answer": "pupils",
+     "uk": "Лікар перевірив його зіниці."
+    }
+   ]
+  },
+  {
+   "english": "puppet",
+   "sentences": [
+    {
+     "en": "The children watched a ___ show.",
+     "answer": "puppet",
+     "uk": "Діти дивилися лялькову виставу."
+    },
+    {
+     "en": "He is just a ___ of the government.",
+     "answer": "puppet",
+     "uk": "Він лише маріонетка уряду."
+    },
+    {
+     "en": "She made a ___ from a sock.",
+     "answer": "puppet",
+     "uk": "Вона зробила ляльку зі шкарпетки."
+    }
+   ]
+  },
+  {
+   "english": "puppy",
+   "sentences": [
+    {
+     "en": "Our dog had a ___.",
+     "answer": "puppy",
+     "uk": "Наша собака привела цуценя."
+    },
+    {
+     "en": "The ___ is playing with a ball.",
+     "answer": "puppy",
+     "uk": "Цуценя грається з м'ячем."
+    },
+    {
+     "en": "We adopted a ___.",
+     "answer": "puppy",
+     "uk": "Ми взяли цуценя."
+    }
+   ]
+  },
+  {
+   "english": "purchase",
+   "sentences": [
+    {
+     "en": "Keep your receipt after every ___.",
+     "answer": "purchase",
+     "uk": "Зберігай чек після кожної покупки."
+    },
+    {
+     "en": "They ___ a new house.",
+     "answer": "purchased",
+     "uk": "Вони придбали новий будинок."
+    },
+    {
+     "en": "Tickets can be ___ online.",
+     "answer": "purchased",
+     "uk": "Квитки можна придбати онлайн."
+    }
+   ]
+  },
+  {
+   "english": "pure",
+   "sentences": [
+    {
+     "en": "The water is ___.",
+     "answer": "pure",
+     "uk": "Вода чиста."
+    },
+    {
+     "en": "It was ___ luck.",
+     "answer": "pure",
+     "uk": "Це було чисте везіння."
+    },
+    {
+     "en": "The ring is made of ___ gold.",
+     "answer": "pure",
+     "uk": "Каблучка з чистого золота."
+    }
+   ]
+  },
+  {
+   "english": "purge",
+   "sentences": [
+    {
+     "en": "The leader ___ the army.",
+     "answer": "purged",
+     "uk": "Лідер провів чистку в армії."
+    },
+    {
+     "en": "There was a ___ of the party.",
+     "answer": "purge",
+     "uk": "У партії відбулася чистка."
+    },
+    {
+     "en": "She wanted to ___ her mind of bad thoughts.",
+     "answer": "purge",
+     "uk": "Вона хотіла очистити розум від поганих думок."
+    }
+   ]
+  },
+  {
+   "english": "purple",
+   "sentences": [
+    {
+     "en": "She wore a ___ dress.",
+     "answer": "purple",
+     "uk": "Вона була у фіолетовій сукні."
+    },
+    {
+     "en": "___ is my favourite colour.",
+     "answer": "Purple",
+     "uk": "Фіолетовий — мій улюблений колір."
+    },
+    {
+     "en": "His face went ___ with anger.",
+     "answer": "purple",
+     "uk": "Його обличчя побагровіло від гніву."
+    }
+   ]
+  },
+  {
+   "english": "purpose",
+   "sentences": [
+    {
+     "en": "What is the ___ of your visit?",
+     "answer": "purpose",
+     "uk": "Яка мета вашого візиту?"
+    },
+    {
+     "en": "He did it on ___.",
+     "answer": "purpose",
+     "uk": "Він зробив це навмисно."
+    },
+    {
+     "en": "Life needs a ___.",
+     "answer": "purpose",
+     "uk": "Життю потрібна мета."
+    }
+   ]
+  },
+  {
+   "english": "purse",
+   "sentences": [
+    {
+     "en": "She put the money in her ___.",
+     "answer": "purse",
+     "uk": "Вона поклала гроші в гаманець."
+    },
+    {
+     "en": "My ___ was stolen.",
+     "answer": "purse",
+     "uk": "У мене вкрали гаманець."
+    },
+    {
+     "en": "She carries a small ___.",
+     "answer": "purse",
+     "uk": "Вона носить невелику сумочку."
+    }
+   ]
+  },
+  {
+   "english": "pursue",
+   "sentences": [
+    {
+     "en": "She wants to ___ a career in law.",
+     "answer": "pursue",
+     "uk": "Вона хоче зробити кар'єру в юриспруденції."
+    },
+    {
+     "en": "The police ___ the thief.",
+     "answer": "pursued",
+     "uk": "Поліція переслідувала злодія."
+    },
+    {
+     "en": "___ your dreams!",
+     "answer": "Pursue",
+     "uk": "Іди за своєю мрією!"
+    }
+   ]
+  },
+  {
+   "english": "pursuit",
+   "sentences": [
+    {
+     "en": "The police are in ___ of the car.",
+     "answer": "pursuit",
+     "uk": "Поліція переслідує машину."
+    },
+    {
+     "en": "Everyone has the right to the ___ of happiness.",
+     "answer": "pursuit",
+     "uk": "Кожен має право прагнути щастя."
+    },
+    {
+     "en": "Reading is her favourite ___.",
+     "answer": "pursuit",
+     "uk": "Читання — її улюблене заняття."
+    }
+   ]
+  },
+  {
+   "english": "put aside",
+   "sentences": [
+    {
+     "en": "She ___ money for a car.",
+     "answer": "puts aside",
+     "uk": "Вона відкладає гроші на машину."
+    },
+    {
+     "en": "Let's ___ our differences.",
+     "answer": "put aside",
+     "uk": "Відкладімо наші розбіжності."
+    },
+    {
+     "en": "___ your phone and listen.",
+     "answer": "Put aside",
+     "uk": "Відклади телефон і слухай."
+    }
+   ]
+  },
+  {
+   "english": "put away",
+   "sentences": [
+    {
+     "en": "___ your toys.",
+     "answer": "Put away",
+     "uk": "Прибери свої іграшки."
+    },
+    {
+     "en": "The judge ___ him for ten years.",
+     "answer": "put away",
+     "uk": "Суддя посадив його на десять років."
+    },
+    {
+     "en": "She ___ the dishes.",
+     "answer": "put away",
+     "uk": "Вона прибрала посуд."
+    }
+   ]
+  },
+  {
+   "english": "put in",
+   "sentences": [
+    {
+     "en": "We ___ a new kitchen.",
+     "answer": "put in",
+     "uk": "Ми поставили нову кухню."
+    },
+    {
+     "en": "She ___ a lot of work.",
+     "answer": "put in",
+     "uk": "Вона доклала багато праці."
+    },
+    {
+     "en": "He ___ an application.",
+     "answer": "put in",
+     "uk": "Він подав заяву."
+    }
+   ]
+  },
+  {
+   "english": "put off",
+   "sentences": [
+    {
+     "en": "Don't ___ your homework.",
+     "answer": "put off",
+     "uk": "Не відкладай домашнього завдання."
+    },
+    {
+     "en": "The bad reviews ___ going to that restaurant.",
+     "answer": "put me off",
+     "uk": "Погані відгуки відбили в мене бажання йти в той ресторан."
+    },
+    {
+     "en": "They ___ the meeting.",
+     "answer": "put off",
+     "uk": "Вони перенесли зустріч."
+    }
+   ]
+  },
+  {
+   "english": "put on",
+   "sentences": [
+    {
+     "en": "___ your coat.",
+     "answer": "Put on",
+     "uk": "Вдягни пальто."
+    },
+    {
+     "en": "She ___ some music.",
+     "answer": "put on",
+     "uk": "Вона ввімкнула музику."
+    },
+    {
+     "en": "He has ___ weight.",
+     "answer": "put on",
+     "uk": "Він погладшав."
+    }
+   ]
+  },
+  {
+   "english": "put out",
+   "sentences": [
+    {
+     "en": "Firefighters ___ the fire.",
+     "answer": "put out",
+     "uk": "Пожежники загасили вогонь."
+    },
+    {
+     "en": "___ your cigarette.",
+     "answer": "Put out",
+     "uk": "Загаси цигарку."
+    },
+    {
+     "en": "Don't forget to ___ the rubbish.",
+     "answer": "put out",
+     "uk": "Не забудь винести сміття."
+    }
+   ]
+  },
+  {
+   "english": "put smb down",
+   "sentences": [
+    {
+     "en": "He always ___ in front of others.",
+     "answer": "puts her down",
+     "uk": "Він завжди принижує її перед іншими."
+    },
+    {
+     "en": "Don't ___ like that!",
+     "answer": "put me down",
+     "uk": "Не принижуй мене так!"
+    },
+    {
+     "en": "She ___ with a cruel joke.",
+     "answer": "put him down",
+     "uk": "Вона принизила його жорстоким жартом."
+    }
+   ]
+  },
+  {
+   "english": "put smth down to",
+   "sentences": [
+    {
+     "en": "I ___ tiredness.",
+     "answer": "put it down to",
+     "uk": "Я списую це на втому."
+    },
+    {
+     "en": "She ___ bad luck.",
+     "answer": "put it down to",
+     "uk": "Вона пояснила це невезінням."
+    },
+    {
+     "en": "They ___ the weather.",
+     "answer": "put it down to",
+     "uk": "Вони звалили все на погоду."
+    }
+   ]
+  },
+  {
+   "english": "put through",
+   "sentences": [
+    {
+     "en": "Can you ___ to the manager?",
+     "answer": "put me through",
+     "uk": "Можете з'єднати мене з менеджером?"
+    },
+    {
+     "en": "They ___ a lot of pain.",
+     "answer": "put him through",
+     "uk": "Вони завдали йому багато болю."
+    },
+    {
+     "en": "She ___ college by working.",
+     "answer": "put herself through",
+     "uk": "Вона сама оплатила своє навчання, працюючи."
+    }
+   ]
+  },
+  {
+   "english": "put together",
+   "sentences": [
+    {
+     "en": "We ___ the new desk.",
+     "answer": "put together",
+     "uk": "Ми зібрали новий стіл."
+    },
+    {
+     "en": "She ___ a great team.",
+     "answer": "put together",
+     "uk": "Вона зібрала чудову команду."
+    },
+    {
+     "en": "He is smarter than all of us ___.",
+     "answer": "put together",
+     "uk": "Він розумніший за всіх нас разом узятих."
+    }
+   ]
+  },
+  {
+   "english": "put up",
+   "sentences": [
+    {
+     "en": "We ___ a tent.",
+     "answer": "put up",
+     "uk": "Ми поставили намет."
+    },
+    {
+     "en": "Can you ___ us for the night?",
+     "answer": "put up",
+     "uk": "Можеш прихистити нас на ніч?"
+    },
+    {
+     "en": "They ___ the prices.",
+     "answer": "put up",
+     "uk": "Вони підвищили ціни."
+    }
+   ]
+  },
+  {
+   "english": "put up with",
+   "sentences": [
+    {
+     "en": "I can't ___ this noise.",
+     "answer": "put up with",
+     "uk": "Я не можу терпіти цього шуму."
+    },
+    {
+     "en": "She ___ him for years.",
+     "answer": "put up with",
+     "uk": "Вона роками його терпіла."
+    },
+    {
+     "en": "How do you ___ it?",
+     "answer": "put up with",
+     "uk": "Як ти це терпиш?"
+    }
+   ]
+  },
+  {
+   "english": "puzzle",
+   "sentences": [
+    {
+     "en": "The kids did a ___.",
+     "answer": "puzzle",
+     "uk": "Діти склали пазл."
+    },
+    {
+     "en": "His behaviour ___ me.",
+     "answer": "puzzles",
+     "uk": "Його поведінка мене дивує."
+    },
+    {
+     "en": "It's a real ___.",
+     "answer": "puzzle",
+     "uk": "Це справжня загадка."
+    }
+   ]
+  },
+  {
+   "english": "quaint",
+   "sentences": [
+    {
+     "en": "It's a ___ little village.",
+     "answer": "quaint",
+     "uk": "Це чарівне маленьке селище."
+    },
+    {
+     "en": "They live in a ___ old house.",
+     "answer": "quaint",
+     "uk": "Вони живуть у мальовничому старому будинку."
+    },
+    {
+     "en": "What a ___ custom!",
+     "answer": "quaint",
+     "uk": "Який цікавий старовинний звичай!"
+    }
+   ]
+  },
+  {
+   "english": "quality",
+   "sentences": [
+    {
+     "en": "The ___ of the food is good.",
+     "answer": "quality",
+     "uk": "Якість їжі добра."
+    },
+    {
+     "en": "She has many good ___.",
+     "answer": "qualities",
+     "uk": "Вона має багато добрих якостей."
+    },
+    {
+     "en": "We only sell ___ products.",
+     "answer": "quality",
+     "uk": "Ми продаємо лише якісні товари."
+    }
+   ]
+  },
+  {
+   "english": "quantity",
+   "sentences": [
+    {
+     "en": "We need a large ___ of water.",
+     "answer": "quantity",
+     "uk": "Нам потрібна велика кількість води."
+    },
+    {
+     "en": "Quality is more important than ___.",
+     "answer": "quantity",
+     "uk": "Якість важливіша за кількість."
+    },
+    {
+     "en": "Buy food in small ___.",
+     "answer": "quantities",
+     "uk": "Купуй їжу невеликими кількостями."
+    }
+   ]
+  },
+  {
+   "english": "quarrel",
+   "sentences": [
+    {
+     "en": "They had a ___ about money.",
+     "answer": "quarrel",
+     "uk": "Вони посварилися через гроші."
+    },
+    {
+     "en": "Don't ___ with your sister.",
+     "answer": "quarrel",
+     "uk": "Не сварися із сестрою."
+    },
+    {
+     "en": "The neighbours ___ all the time.",
+     "answer": "quarrel",
+     "uk": "Сусіди постійно сваряться."
+    }
+   ]
+  },
+  {
+   "english": "quarry",
+   "sentences": [
+    {
+     "en": "Stone is taken from the ___.",
+     "answer": "quarry",
+     "uk": "Камінь видобувають у кар'єрі."
+    },
+    {
+     "en": "He works in a ___.",
+     "answer": "quarry",
+     "uk": "Він працює в кар'єрі."
+    },
+    {
+     "en": "The hunter followed his ___.",
+     "answer": "quarry",
+     "uk": "Мисливець ішов за своєю здобиччю."
+    }
+   ]
+  },
+  {
+   "english": "quarter",
+   "sentences": [
+    {
+     "en": "It's a ___ past five.",
+     "answer": "quarter",
+     "uk": "Чверть на шосту."
+    },
+    {
+     "en": "She ate a ___ of the pizza.",
+     "answer": "quarter",
+     "uk": "Вона з'їла чверть піци."
+    },
+    {
+     "en": "Profits rose in the first ___.",
+     "answer": "quarter",
+     "uk": "У першому кварталі прибуток зріс."
+    }
+   ]
+  },
+  {
+   "english": "queer",
+   "sentences": [
+    {
+     "en": "That's a ___ thing to say.",
+     "answer": "queer",
+     "uk": "Дивні слова."
+    },
+    {
+     "en": "I feel a bit ___.",
+     "answer": "queer",
+     "uk": "Мені трохи не по собі."
+    },
+    {
+     "en": "There's something ___ about him.",
+     "answer": "queer",
+     "uk": "У ньому є щось дивне."
+    }
+   ]
+  },
+  {
+   "english": "query",
+   "sentences": [
+    {
+     "en": "If you have a ___, call us.",
+     "answer": "query",
+     "uk": "Якщо маєте запитання, телефонуйте нам."
+    },
+    {
+     "en": "She ___ the bill.",
+     "answer": "queried",
+     "uk": "Вона поставила під сумнів рахунок."
+    },
+    {
+     "en": "Type your ___ into the search box.",
+     "answer": "query",
+     "uk": "Введи запит у рядок пошуку."
+    }
+   ]
+  },
+  {
+   "english": "quest",
+   "sentences": [
+    {
+     "en": "The knight set off on a ___.",
+     "answer": "quest",
+     "uk": "Лицар вирушив на пошуки."
+    },
+    {
+     "en": "Her ___ for truth continues.",
+     "answer": "quest",
+     "uk": "Її пошук істини триває."
+    },
+    {
+     "en": "They are on a ___ to find the treasure.",
+     "answer": "quest",
+     "uk": "Вони шукають скарб."
+    }
+   ]
+  },
+  {
+   "english": "question",
+   "sentences": [
+    {
+     "en": "I have a ___.",
+     "answer": "question",
+     "uk": "У мене є запитання."
+    },
+    {
+     "en": "Nobody ___ his decision.",
+     "answer": "questioned",
+     "uk": "Ніхто не ставив під сумнів його рішення."
+    },
+    {
+     "en": "The police ___ the man.",
+     "answer": "questioned",
+     "uk": "Поліція допитала чоловіка."
+    }
+   ]
+  },
+  {
+   "english": "questionnaire",
+   "sentences": [
+    {
+     "en": "Please fill in the ___.",
+     "answer": "questionnaire",
+     "uk": "Будь ласка, заповніть анкету."
+    },
+    {
+     "en": "The ___ has twenty questions.",
+     "answer": "questionnaire",
+     "uk": "Анкета має двадцять запитань."
+    },
+    {
+     "en": "We sent a ___ to customers.",
+     "answer": "questionnaire",
+     "uk": "Ми надіслали клієнтам опитувальник."
+    }
+   ]
+  },
+  {
+   "english": "queue",
+   "sentences": [
+    {
+     "en": "There was a long ___ at the shop.",
+     "answer": "queue",
+     "uk": "У магазині була довга черга."
+    },
+    {
+     "en": "Please ___ here.",
+     "answer": "queue",
+     "uk": "Будь ласка, станьте в чергу тут."
+    },
+    {
+     "en": "Don't jump the ___!",
+     "answer": "queue",
+     "uk": "Не лізь поперед черги!"
+    }
+   ]
+  },
+  {
+   "english": "quiet",
+   "sentences": [
+    {
+     "en": "Be ___, please!",
+     "answer": "quiet",
+     "uk": "Тихіше, будь ласка!"
+    },
+    {
+     "en": "We live in a ___ street.",
+     "answer": "quiet",
+     "uk": "Ми живемо на тихій вулиці."
+    },
+    {
+     "en": "She is a ___ girl.",
+     "answer": "quiet",
+     "uk": "Вона тиха дівчина."
+    }
+   ]
+  },
+  {
+   "english": "quilt",
+   "sentences": [
+    {
+     "en": "Grandma made a patchwork ___.",
+     "answer": "quilt",
+     "uk": "Бабуся пошила клаптикову ковдру."
+    },
+    {
+     "en": "It's cold, take a ___.",
+     "answer": "quilt",
+     "uk": "Холодно, візьми ковдру."
+    },
+    {
+     "en": "The bed has a warm ___.",
+     "answer": "quilt",
+     "uk": "На ліжку тепла ковдра."
+    }
+   ]
+  },
+  {
+   "english": "quit (quit, quit)",
+   "sentences": [
+    {
+     "en": "He ___ his job.",
+     "answer": "quit",
+     "uk": "Він кинув роботу."
+    },
+    {
+     "en": "I ___ smoking last year.",
+     "answer": "quit",
+     "uk": "Торік я кинув курити."
+    },
+    {
+     "en": "Don't ___!",
+     "answer": "quit",
+     "uk": "Не здавайся!"
+    }
+   ]
+  },
+  {
+   "english": "quite",
+   "sentences": [
+    {
+     "en": "It's ___ cold today.",
+     "answer": "quite",
+     "uk": "Сьогодні досить холодно."
+    },
+    {
+     "en": "You're ___ right.",
+     "answer": "quite",
+     "uk": "Ти цілком маєш рацію."
+    },
+    {
+     "en": "I'm not ___ ready.",
+     "answer": "quite",
+     "uk": "Я ще не зовсім готовий."
+    }
+   ]
+  },
+  {
+   "english": "quiz",
+   "sentences": [
+    {
+     "en": "We have a ___ tomorrow.",
+     "answer": "quiz",
+     "uk": "Завтра в нас тест."
+    },
+    {
+     "en": "Let's play a ___.",
+     "answer": "quiz",
+     "uk": "Зіграймо у вікторину."
+    },
+    {
+     "en": "She ___ me about my trip.",
+     "answer": "quizzed",
+     "uk": "Вона розпитувала мене про поїздку."
+    }
+   ]
+  },
+  {
+   "english": "quote",
+   "sentences": [
+    {
+     "en": "She ___ Shakespeare.",
+     "answer": "quoted",
+     "uk": "Вона процитувала Шекспіра."
+    },
+    {
+     "en": "Can you give me a ___ for the repairs?",
+     "answer": "quote",
+     "uk": "Можете назвати ціну ремонту?"
+    },
+    {
+     "en": "This is my favourite ___.",
+     "answer": "quote",
+     "uk": "Це моя улюблена цитата."
+    }
+   ]
+  },
+  {
+   "english": "rabbit",
+   "sentences": [
+    {
+     "en": "The ___ ate the carrot.",
+     "answer": "rabbit",
+     "uk": "Кролик з'їв моркву."
+    },
+    {
+     "en": "She has a pet ___.",
+     "answer": "rabbit",
+     "uk": "У неї є домашній кролик."
+    },
+    {
+     "en": "A ___ ran across the field.",
+     "answer": "rabbit",
+     "uk": "Полем пробіг кріль."
+    }
+   ]
+  }
+ ]
+}
