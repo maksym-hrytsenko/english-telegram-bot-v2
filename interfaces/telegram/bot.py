@@ -20,6 +20,8 @@ from core.notifications.repository import NotificationRepository
 from core.notifications.scheduler import NotificationScheduler
 from core.practice.content import sync_content as sync_practice_content
 from core.practice.repository import PracticeRepository
+from core.terms.content import sync_content as sync_professional_terms
+from core.terms.repository import TermsRepository
 from core.vocab.repository import VocabRepository
 from interfaces.telegram import menu
 from interfaces.telegram.context import BotContext, require_access
@@ -90,6 +92,7 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     sync_vocab_sentences(vocab_repo, user.id)
     practice_repo = PracticeRepository(db)
     sync_practice_content(practice_repo)
+    sync_professional_terms(TermsRepository(db))
 
     return BotContext(
         bot=bot,

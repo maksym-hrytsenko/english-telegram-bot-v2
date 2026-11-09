@@ -191,6 +191,21 @@ CREATE TABLE IF NOT EXISTS game_stats (
     last_played_at DATETIME
 );
 
+-- Professional terms from video transcripts (content/professional_terms/).
+-- Separate from `words` and not used by any mode yet (see ROADMAP.md).
+-- status: learning progress for the future study mode.
+CREATE TABLE IF NOT EXISTS professional_terms (
+    id INTEGER PRIMARY KEY,
+    term_ru TEXT NOT NULL UNIQUE,
+    term_en TEXT NOT NULL,
+    context TEXT,
+    source TEXT NOT NULL,
+    status TEXT NOT NULL DEFAULT 'new',
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_professional_terms_status ON professional_terms(status);
+
 CREATE TABLE IF NOT EXISTS notification_settings (
     user_id INTEGER PRIMARY KEY REFERENCES users(id),
     interval_hours INTEGER NOT NULL DEFAULT 3,
