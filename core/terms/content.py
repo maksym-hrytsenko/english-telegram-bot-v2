@@ -1,7 +1,8 @@
 """Professional terms extracted from video transcripts, kept apart from the
 main `words` vocabulary. `sync_content` loads content/professional_terms/*.json
-into the `professional_terms` table at startup. No study mode, practice or
-notification reads this table yet (see ROADMAP.md).
+into the `professional_terms` table at startup; "💼 Терміни" studies them
+(interfaces/telegram/handlers/terms.py). `term_uk` is the Ukrainian
+translation shown to the user (the source course was in Russian).
 """
 
 import json
@@ -43,7 +44,7 @@ def load_terms(content_dir: Path = CONTENT_DIR) -> list[dict]:
     for path in sorted(content_dir.glob("*.json")):
         terms.extend(json.loads(path.read_text(encoding="utf-8")))
     validate(terms)
-    return [{"context": None, **term} for term in terms]
+    return [{"context": None, "term_uk": None, **term} for term in terms]
 
 
 def sync_content(repo: TermsRepository, content_dir: Path = CONTENT_DIR) -> None:

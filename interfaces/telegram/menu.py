@@ -35,6 +35,7 @@ ADD_WORD_MENU = "add_word"
 PRACTICE_MENU = "practice"
 PRACTICE_RUN_MENU = "practice_run"
 WRITING_MENU = "writing"
+TERMS_MENU = "terms"
 
 BACK_TO_MAIN_LABEL = "🏠 Головне меню"
 BACK_TO_WORDS_LABEL = "⬅️ До режимів слів"
@@ -47,6 +48,9 @@ PACK_LEARNED_ACTION = "pack_learned"
 WRITING_TOPIC_LABEL = "📝 Текст на тему"
 WRITING_PACK_LABEL = "🧱 Текст зі словами пакета"
 WRITING_HISTORY_LABEL = "📈 Мої тексти"
+TERMS_CARDS_LABEL = "🃏 Картки термінів"
+TERMS_TRANSLATE_LABEL = "✍️ Переклад термінів"
+TERMS_PROGRESS_LABEL = "📋 Прогрес термінів"
 WRITING_TOPIC_ACTION = "writing_topic"
 WRITING_PACK_ACTION = "writing_pack"
 WRITING_HISTORY_ACTION = "writing_history"
@@ -83,6 +87,7 @@ _MENUS: dict[str, _Menu] = {
             "📖 Граматика": "grammar",
             "🎯 Тренування": "practice",
             "📝 Письмо": "writing",
+            "💼 Терміни": "terms",
             "🔔 Нагадування": "notify",
             "📊 Статистика": "stats",
         },
@@ -135,6 +140,15 @@ _MENUS: dict[str, _Menu] = {
             WRITING_TOPIC_LABEL: WRITING_TOPIC_ACTION,
             WRITING_PACK_LABEL: WRITING_PACK_ACTION,
             WRITING_HISTORY_LABEL: WRITING_HISTORY_ACTION,
+            BACK_TO_MAIN_LABEL: "menu",
+        },
+        columns=2,
+    ),
+    TERMS_MENU: _Menu(
+        {
+            TERMS_CARDS_LABEL: "terms_cards",
+            TERMS_TRANSLATE_LABEL: "terms_translate",
+            TERMS_PROGRESS_LABEL: "terms_progress",
             BACK_TO_MAIN_LABEL: "menu",
         },
         columns=2,

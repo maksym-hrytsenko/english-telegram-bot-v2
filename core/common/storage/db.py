@@ -195,11 +195,12 @@ CREATE TABLE IF NOT EXISTS game_stats (
 );
 
 -- Professional terms from video transcripts (content/professional_terms/).
--- Separate from `words` and not used by any mode yet (see ROADMAP.md).
--- status: learning progress for the future study mode.
+-- Separate from `words`; studied in "💼 Терміни" (SPEC.md 6.5).
+-- status: 'new' | 'learned' ("✅ Знаю" in the terms cards).
 CREATE TABLE IF NOT EXISTS professional_terms (
     id INTEGER PRIMARY KEY,
     term_ru TEXT NOT NULL UNIQUE,
+    term_uk TEXT,  -- shown to the user (the course was in Russian; v1.1)
     term_en TEXT NOT NULL,
     context TEXT,
     source TEXT NOT NULL,
@@ -262,6 +263,7 @@ _ADDED_COLUMNS = [
     ("words", "frequency", "REAL"),
     ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
     ("word_sentences", "last_shown_at", "DATETIME"),
+    ("professional_terms", "term_uk", "TEXT"),
     ("notification_settings", "streak_reminder_enabled", "INTEGER NOT NULL DEFAULT 1"),
     ("notification_settings", "streak_reminder_hour", "INTEGER NOT NULL DEFAULT 19"),
     ("notification_settings", "streak_reminded_on", "DATE"),

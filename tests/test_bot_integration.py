@@ -2149,3 +2149,67 @@ def test_writing_history_lists_texts(live_bot):
     bot.process_new_updates([make_message_update(menu.WRITING_HISTORY_LABEL)])
 
     assert "Мої тексти: 1" in sent[0]["text"] and "15/20" in sent[0]["text"]
+
+
+# ----------------------------------------------------------------------
+# professional terms (v1.1)
+# ----------------------------------------------------------------------
+
+
+def test_terms_section_is_in_the_main_menu_with_its_own_menu(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/menu")])
+    assert "💼 Терміни" in _reply_labels(sent[-1])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("💼 Терміни")])
+
+    assert "Вивчено: 0 з 397" in sent[-1]["text"]
+    assert _reply_labels(sent[-1]) == list(menu._MENUS[menu.TERMS_MENU].labels)
+
+
+def _term_card_id(message) -> int:
+    return int(_callbacks(message)[-1].rsplit(":", 1)[-1])
+
+
+def test_term_cards_know_marks_learned_and_stale_taps_are_ignored(live_bot):
+    from core.terms.repository import TermsRepository
+
+    bot, ctx, sent, edits, answered = live_bot
+    repo = TermsRepository(ctx.db)
+    bot.process_new_updates([make_message_update(menu.TERMS_CARDS_LABEL)])
+    first = _term_card_id(sent[-1])
+    assert repo.get(first).term_en in sent[-1]["text"]
+
+    bot.process_new_updates([make_callback_update(f"t:show:{first}")])
+    assert repo.get(first).term_uk in edits[-1]["text"]
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"t:know:{first}")])
+    bot.process_new_updates([make_callback_update(f"t:know:{first}")])  # double tap
+
+    assert repo.get(first).status == "learned"
+    assert len([m for m in sent if "▓" in m["text"] or "░" in m["text"]]) == 1  # only one next card
+    assert repo.counts()[0] == 1
+
+
+def test_term_translate_grades_spelling(live_bot):
+    from core.terms.repository import TermsRepository
+
+    bot, ctx, sent, edits, answered = live_bot
+    repo = TermsRepository(ctx.db)
+    bot.process_new_updates([make_message_update(menu.TERMS_TRANSLATE_LABEL)])
+    from interfaces.telegram.handlers import terms as terms_handler
+
+    current = repo.get(terms_handler._runtime[ctx.user.id]["queue"][0])
+    assert current.native in sent[-1]["text"]
+
+    sent.clear()
+    bot.process_new_updates([make_message_update(current.term_en)])
+    assert sent[0]["text"].startswith("✅")
+
+    nxt = repo.get(terms_handler._runtime[ctx.user.id]["queue"][0])
+    sent.clear()
+    bot.process_new_updates([make_message_update(nxt.term_en[:-1] + "x")])
+    assert sent[0]["text"].startswith(("🟡", "❌"))
+    assert terms_handler._runtime[ctx.user.id]["queue"][-1] == nxt.id

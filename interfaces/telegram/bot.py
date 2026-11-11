@@ -27,7 +27,7 @@ from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
 from interfaces.telegram.context import BotContext, require_access
-from interfaces.telegram.handlers import grammar, notifications, practice, vocab, writing
+from interfaces.telegram.handlers import grammar, notifications, practice, terms, vocab, writing
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -39,6 +39,7 @@ HELP_TEXT = (
     "/grammar — граматика: по програмі, список тем, повторення\n"
     "/practice — тренування: 8 типів завдань окремо або міксом\n"
     "/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n"
+    "/terms — професійні IT-терміни з курсу Python: картки й переклад\n"
     "/notify — налаштування фонових нагадувань\n"
     "/stats — статистика по всіх модулях\n"
     "/menu — показати меню внизу екрана\n"
@@ -212,6 +213,7 @@ def register_all_handlers(ctx: BotContext) -> None:
     actions.update(practice.register(ctx))
     actions.update(notifications.register(ctx))
     actions.update(writing.register(ctx))
+    actions.update(terms.register(ctx))
     menu.register_actions(actions)
     register_navigation_fallback(ctx)
 

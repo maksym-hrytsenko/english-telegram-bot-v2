@@ -84,3 +84,41 @@ def test_existing_database_gets_the_table_and_keeps_words(tmp_path):
     with database.connect() as check:
         assert check.execute("SELECT COUNT(*) FROM professional_terms").fetchone()[0] == 0
         assert check.execute("SELECT COUNT(*) FROM words").fetchone()[0] == 1
+
+
+def test_every_shipped_term_has_a_ukrainian_translation():
+    terms = load_terms()
+    assert all(isinstance(t["term_uk"], str) and t["term_uk"].strip() for t in terms)
+    assert not any("ы" in t["term_uk"] or "ё" in t["term_uk"] or "э" in t["term_uk"] for t in terms)
+
+
+def test_old_database_gets_term_uk_and_sync_fills_it(tmp_path):
+    path = str(tmp_path / "legacy.db")
+    conn = sqlite3.connect(path)
+    conn.executescript(
+        "CREATE TABLE professional_terms (id INTEGER PRIMARY KEY, term_ru TEXT NOT NULL UNIQUE, "
+        "term_en TEXT NOT NULL, context TEXT, source TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'new', "
+        "created_at DATETIME DEFAULT CURRENT_TIMESTAMP);"
+        "INSERT INTO professional_terms (term_ru, term_en, source, status) VALUES ('функция', 'function', 's', 'learned');"
+    )
+    conn.commit()
+    conn.close()
+    db = Database(path)
+    db.init_schema()
+    repo = TermsRepository(db)
+
+    sync_content(repo, _write(tmp_path, [{**_term(), "term_uk": "функція"}]))
+
+    term = repo.get_all()[0]
+    assert term.term_uk == "функція" and term.native == "функція"
+    assert term.status == "learned"  # progress kept
+
+
+def test_study_set_takes_unlearned_terms_in_course_order(db, tmp_path):
+    repo = TermsRepository(db)
+    sync_content(repo, _write(tmp_path, [_term("а", "a"), _term("б", "b"), _term("в", "c")]))
+    first = repo.get_all()[0]
+    repo.set_status(first.id, "learned")
+
+    assert [t.term_en for t in repo.study_set(10)] == ["b", "c"]
+    assert repo.counts() == (1, 3)

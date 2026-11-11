@@ -1,2382 +1,2779 @@
 [
   {
     "term_ru": "функция",
+    "term_uk": "функція",
     "term_en": "function",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "вызов функции",
+    "term_uk": "виклик функції",
     "term_en": "function call",
     "context": "Запуск функції: f()",
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "тело функции",
+    "term_uk": "тіло функції",
     "term_en": "function body",
     "context": "Блок коду всередині функції",
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "объявление функции",
+    "term_uk": "оголошення функції",
     "term_en": "function declaration",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 19. Отступы в Python"
   },
   {
     "term_ru": "имя функции",
+    "term_uk": "ім'я функції",
     "term_en": "function name",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "встроенная функция",
+    "term_uk": "вбудована функція",
     "term_en": "built-in function",
     "context": "Напр. len, print",
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "обычная функция",
+    "term_uk": "звичайна функція",
     "term_en": "regular function",
     "context": "На противагу lambda",
     "source": "32 - Лямбда функции / 128. Лямбда функции"
   },
   {
     "term_ru": "лямбда-функция",
+    "term_uk": "лямбда-функція",
     "term_en": "lambda function",
     "context": "Анонімна функція в один вираз",
     "source": "22 - Функции / 87. Самая короткая функция и pass"
   },
   {
     "term_ru": "рекурсивная функция",
+    "term_uk": "рекурсивна функція",
     "term_en": "recursive function",
     "context": "Функція, що викликає сама себе",
     "source": "49 - Модули для работы с числами / 218. Модуль math"
   },
   {
     "term_ru": "функция обратного вызова",
+    "term_uk": "функція зворотного виклику",
     "term_en": "callback",
     "context": "Функція, яку передають для пізнішого виклику",
     "source": "25 - Колбэк функции / 101. Колбэк функции"
   },
   {
     "term_ru": "чистая функция",
+    "term_uk": "чиста функція",
     "term_en": "pure function",
     "context": "Без побічних ефектів",
     "source": "26 - Как работать с функциями / 103. Правила работы с функциями"
   },
   {
     "term_ru": "декоратор",
+    "term_uk": "декоратор",
     "term_en": "decorator",
     "context": "Обгортає функцію, додаючи поведінку",
     "source": "40 - Объекты и классы / 178. Статические методы классов"
   },
   {
     "term_ru": "замыкание",
+    "term_uk": "замикання",
     "term_en": "closure",
     "context": "Функція, що пам'ятає змінні зовнішньої області",
     "source": "26 - Как работать с функциями / 106. Жизненный цикл переменных"
   },
   {
     "term_ru": "метод",
+    "term_uk": "метод",
     "term_en": "method",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "вызов метода",
+    "term_uk": "виклик методу",
     "term_en": "method call",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "магический метод",
+    "term_uk": "магічний метод",
     "term_en": "magic method",
     "context": "Він же dunder method: __init__, __str__",
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "статический метод",
+    "term_uk": "статичний метод",
     "term_en": "static method",
     "context": null,
     "source": "40 - Объекты и классы / 178. Статические методы классов"
   },
   {
     "term_ru": "метод класса",
+    "term_uk": "метод класу",
     "term_en": "class method",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "конструктор",
+    "term_uk": "конструктор",
     "term_en": "constructor",
     "context": "У Python — __init__",
     "source": "14 - Магические методы / 46. Магические методы"
   },
   {
     "term_ru": "аргумент",
+    "term_uk": "аргумент",
     "term_en": "argument",
     "context": "Значення, передане під час виклику",
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "позиционный аргумент",
+    "term_uk": "позиційний аргумент",
     "term_en": "positional argument",
     "context": null,
     "source": "22 - Функции / 92. РЕШЕНИЕ - Функции"
   },
   {
     "term_ru": "именованный аргумент",
+    "term_uk": "іменований аргумент",
     "term_en": "keyword argument",
     "context": "Передається як name=value",
     "source": "15 - Списки / 48. Методы списков"
   },
   {
     "term_ru": "параметр",
+    "term_uk": "параметр",
     "term_en": "parameter",
     "context": "Ім'я у визначенні функції",
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "параметр функции",
+    "term_uk": "параметр функції",
     "term_en": "function parameter",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "значение по умолчанию",
+    "term_uk": "значення за замовчуванням",
     "term_en": "default value",
     "context": null,
     "source": "16 - Словари / 58. Несуществующие ключи и метод get"
   },
   {
     "term_ru": "возвращаемое значение",
+    "term_uk": "значення, що повертається",
     "term_en": "return value",
     "context": null,
     "source": "7 - Введение в функции / 23. Практика - Ключевое слово return в функциях"
   },
   {
     "term_ru": "переменная",
+    "term_uk": "змінна",
     "term_en": "variable",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "имя переменной",
+    "term_uk": "ім'я змінної",
     "term_en": "variable name",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "глобальная переменная",
+    "term_uk": "глобальна змінна",
     "term_en": "global variable",
     "context": null,
     "source": "26 - Как работать с функциями / 105. Области видимости"
   },
   {
     "term_ru": "локальная переменная",
+    "term_uk": "локальна змінна",
     "term_en": "local variable",
     "context": null,
     "source": "26 - Как работать с функциями / 104. Документация функции docstring"
   },
   {
     "term_ru": "значение",
+    "term_uk": "значення",
     "term_en": "value",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "присваивание",
+    "term_uk": "присвоєння",
     "term_en": "assignment",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "знак присваивания",
+    "term_uk": "оператор присвоєння",
     "term_en": "assignment operator",
     "context": "Знак =",
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "область видимости",
+    "term_uk": "область видимості",
     "term_en": "scope",
     "context": "Де доступна змінна",
     "source": "26 - Как работать с функциями / 104. Документация функции docstring"
   },
   {
     "term_ru": "глобальная область видимости",
+    "term_uk": "глобальна область видимості",
     "term_en": "global scope",
     "context": null,
     "source": "26 - Как работать с функциями / 105. Области видимости"
   },
   {
     "term_ru": "локальная область видимости",
+    "term_uk": "локальна область видимості",
     "term_en": "local scope",
     "context": null,
     "source": "26 - Как работать с функциями / 105. Области видимости"
   },
   {
     "term_ru": "ключевое слово",
+    "term_uk": "ключове слово",
     "term_en": "keyword",
     "context": "Зарезервоване слово мови: def, class",
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "зарезервированное слово",
+    "term_uk": "зарезервоване слово",
     "term_en": "reserved word",
     "context": null,
     "source": "35 - Условные инструкции if / 142. Инструкция if"
   },
   {
     "term_ru": "выражение",
+    "term_uk": "вираз",
     "term_en": "expression",
     "context": "Код, що обчислюється до значення",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 9. Знакомство с интерпретатором Python"
   },
   {
     "term_ru": "регулярное выражение",
+    "term_uk": "регулярний вираз",
     "term_en": "regular expression",
     "context": "Скорочено regex",
     "source": "43 - Модули / 193. Встроенные модули"
   },
   {
     "term_ru": "инструкция",
+    "term_uk": "інструкція",
     "term_en": "statement",
     "context": "Завершена дія в коді",
     "source": "6 - Форматирование кода и PEP8 / 19. Отступы в Python"
   },
   {
     "term_ru": "условная инструкция",
+    "term_uk": "умовна інструкція",
     "term_en": "conditional statement",
     "context": "if / elif / else",
     "source": "6 - Форматирование кода и PEP8 / 19. Отступы в Python"
   },
   {
     "term_ru": "условие",
+    "term_uk": "умова",
     "term_en": "condition",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "оператор",
+    "term_uk": "оператор",
     "term_en": "operator",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "операнд",
+    "term_uk": "операнд",
     "term_en": "operand",
     "context": "Значення, над яким діє оператор",
     "source": "14 - Магические методы / 44. Конвертация типов"
   },
   {
     "term_ru": "оператор сравнения",
+    "term_uk": "оператор порівняння",
     "term_en": "comparison operator",
     "context": "==, !=, <, >",
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "логический оператор",
+    "term_uk": "логічний оператор",
     "term_en": "logical operator",
     "context": "and, or, not",
     "source": "27 - Операторы / 109. Операторы"
   },
   {
     "term_ru": "тернарный оператор",
+    "term_uk": "тернарний оператор",
     "term_en": "ternary operator",
     "context": "a if cond else b",
     "source": "35 - Условные инструкции if / 141. Условные инструкции"
   },
   {
     "term_ru": "бинарный оператор",
+    "term_uk": "бінарний оператор",
     "term_en": "binary operator",
     "context": "Має два операнди",
     "source": "27 - Операторы / 109. Операторы"
   },
   {
     "term_ru": "унарный оператор",
+    "term_uk": "унарний оператор",
     "term_en": "unary operator",
     "context": "Має один операнд",
     "source": "27 - Операторы / 112. Бинарные и унарные операторы"
   },
   {
     "term_ru": "оператор распаковки",
+    "term_uk": "оператор розпакування",
     "term_en": "unpacking operator",
     "context": "* та **",
     "source": "28 - Логические операторы / 120. Практика - Логические операторы"
   },
   {
     "term_ru": "цикл",
+    "term_uk": "цикл",
     "term_en": "loop",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 19. Отступы в Python"
   },
   {
     "term_ru": "итерация",
+    "term_uk": "ітерація",
     "term_en": "iteration",
     "context": "Один прохід циклу",
     "source": "15 - Списки / 48. Методы списков"
   },
   {
     "term_ru": "бесконечный цикл",
+    "term_uk": "нескінченний цикл",
     "term_en": "infinite loop",
     "context": null,
     "source": "38 - Цикл while / 160. Цикл while"
   },
   {
     "term_ru": "сокращенный цикл",
+    "term_uk": "спискове включення",
     "term_en": "list comprehension",
     "context": "Компактний запис циклу, що будує список",
     "source": "39 - Сокращенныи цикл for in / 164. Сокращенный цикл for in"
   },
   {
     "term_ru": "вложенность",
+    "term_uk": "вкладеність",
     "term_en": "nesting",
     "context": null,
     "source": "16 - Словари / 56. Использование переменных в словарях"
   },
   {
     "term_ru": "блок кода",
+    "term_uk": "блок коду",
     "term_en": "code block",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "строка кода",
+    "term_uk": "рядок коду",
     "term_en": "line of code",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "код",
+    "term_uk": "код",
     "term_en": "code",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "выполнимый код",
+    "term_uk": "виконуваний код",
     "term_en": "executable code",
     "context": null,
     "source": "5 - Встроенные функции в Python / 17. Практика - Встроенные функции print и dir"
   },
   {
     "term_ru": "редактор кода",
+    "term_uk": "редактор коду",
     "term_en": "code editor",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "отступ",
+    "term_uk": "відступ",
     "term_en": "indentation",
     "context": "Визначає блоки в Python",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "комментарий",
+    "term_uk": "коментар",
     "term_en": "comment",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "синтаксис",
+    "term_uk": "синтаксис",
     "term_en": "syntax",
     "context": null,
     "source": "11 - Строки / 34. Строки - str"
   },
   {
     "term_ru": "синтаксическая ошибка",
+    "term_uk": "синтаксична помилка",
     "term_en": "syntax error",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "строка",
+    "term_uk": "рядок (тип str)",
     "term_en": "string",
     "context": "Тип str; рядок таблиці — row",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "пустая строка",
+    "term_uk": "порожній рядок",
     "term_en": "empty string",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "многострочная строка",
+    "term_uk": "багаторядковий рядок",
     "term_en": "multiline string",
     "context": null,
     "source": "11 - Строки / 34. Строки - str"
   },
   {
     "term_ru": "форматирование строк",
+    "term_uk": "форматування рядків",
     "term_en": "string formatting",
     "context": null,
     "source": "31 - Соединение строк / 125. Форматирование строк с f-strings"
   },
   {
     "term_ru": "конкатенация",
+    "term_uk": "конкатенація",
     "term_en": "concatenation",
     "context": "Об'єднання рядків",
     "source": "14 - Магические методы / 44. Конвертация типов"
   },
   {
     "term_ru": "символ",
+    "term_uk": "символ",
     "term_en": "character",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "специальный символ",
+    "term_uk": "спеціальний символ",
     "term_en": "special character",
     "context": null,
     "source": "49 - Модули для работы с числами / 217. Модуль secrets для генерации паролей"
   },
   {
     "term_ru": "регистр",
+    "term_uk": "регістр літер",
     "term_en": "letter case",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "верхний регистр",
+    "term_uk": "верхній регістр",
     "term_en": "uppercase",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "нижний регистр",
+    "term_uk": "нижній регістр",
     "term_en": "lowercase",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "заглавная буква",
+    "term_uk": "велика літера",
     "term_en": "capital letter",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "кодировка",
+    "term_uk": "кодування символів",
     "term_en": "character encoding",
     "context": "Напр. UTF-8",
     "source": "73 - Scikitlearn Машинное обучение / 398. Планирование шагов по построению модели"
   },
   {
     "term_ru": "кодирование",
+    "term_uk": "кодування",
     "term_en": "encoding",
     "context": "Перетворення даних, зокрема категорій у числа",
     "source": "73 - Scikitlearn Машинное обучение / 398. Планирование шагов по построению модели"
   },
   {
     "term_ru": "число",
+    "term_uk": "число",
     "term_en": "number",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 9. Знакомство с интерпретатором Python"
   },
   {
     "term_ru": "целое число",
+    "term_uk": "ціле число",
     "term_en": "integer",
     "context": "Тип int",
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "число с плавающей точкой",
+    "term_uk": "число з плаваючою комою",
     "term_en": "floating-point number",
     "context": "Тип float",
     "source": "7 - Введение в функции / 23. Практика - Ключевое слово return в функциях"
   },
   {
     "term_ru": "комплексное число",
+    "term_uk": "комплексне число",
     "term_en": "complex number",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 40. Числа с десятичной точкой - float"
   },
   {
     "term_ru": "случайное число",
+    "term_uk": "випадкове число",
     "term_en": "random number",
     "context": null,
     "source": "38 - Цикл while / 161. Использование continue в циклах"
   },
   {
     "term_ru": "псевдослучайное число",
+    "term_uk": "псевдовипадкове число",
     "term_en": "pseudorandom number",
     "context": null,
     "source": "49 - Модули для работы с числами / 216. Модуль random"
   },
   {
     "term_ru": "десятичная точка",
+    "term_uk": "десяткова кома",
     "term_en": "decimal point",
     "context": null,
     "source": "10 - Типы и структуры данных / 30. Типы и структуры данных"
   },
   {
     "term_ru": "логический тип",
+    "term_uk": "логічний тип",
     "term_en": "Boolean type",
     "context": null,
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "логическое значение",
+    "term_uk": "логічне значення",
     "term_en": "Boolean value",
     "context": "True або False",
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "истина",
+    "term_uk": "істина",
     "term_en": "true",
     "context": null,
     "source": "28 - Логические операторы / 119. Операторы короткого замыкания or и and"
   },
   {
     "term_ru": "ложь",
+    "term_uk": "хиба",
     "term_en": "false",
     "context": null,
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "ложное значение",
+    "term_uk": "хибне значення",
     "term_en": "falsy value",
     "context": "Значення, що в умові дає False",
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "правдивое значение",
+    "term_uk": "істинне значення",
     "term_en": "truthy value",
     "context": "Значення, що в умові дає True",
     "source": "13 - Логическии тип / 42. Логический тип - bool"
   },
   {
     "term_ru": "тип данных",
+    "term_uk": "тип даних",
     "term_en": "data type",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 38. Целые числа - int"
   },
   {
     "term_ru": "контейнерный тип",
+    "term_uk": "контейнерний тип",
     "term_en": "container type",
     "context": "list, dict, tuple, set",
     "source": "11 - Строки / 37. Практика - Методы строк"
   },
   {
     "term_ru": "конвертация",
+    "term_uk": "перетворення",
     "term_en": "conversion",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 38. Целые числа - int"
   },
   {
     "term_ru": "конвертация типов",
+    "term_uk": "перетворення типів",
     "term_en": "type conversion",
     "context": null,
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "динамическая типизация",
+    "term_uk": "динамічна типізація",
     "term_en": "dynamic typing",
     "context": null,
     "source": "9 - Переменные / 28. Объявление переменных и присвоение им значений"
   },
   {
     "term_ru": "типизация",
+    "term_uk": "типізація",
     "term_en": "typing",
     "context": null,
     "source": "9 - Переменные / 28. Объявление переменных и присвоение им значений"
   },
   {
     "term_ru": "аннотация",
+    "term_uk": "анотація",
     "term_en": "annotation",
     "context": null,
     "source": "72 - Matplotlib Создание диаграмм / 390. Пример диаграммы heatmap"
   },
   {
     "term_ru": "список",
+    "term_uk": "список",
     "term_en": "list",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "пустой список",
+    "term_uk": "порожній список",
     "term_en": "empty list",
     "context": null,
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "элемент",
+    "term_uk": "елемент",
     "term_en": "element",
     "context": "Також item",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "кортеж",
+    "term_uk": "кортеж",
     "term_en": "tuple",
     "context": "Незмінна послідовність",
     "source": "10 - Типы и структуры данных / 29. Динамическая типизация"
   },
   {
     "term_ru": "словарь",
+    "term_uk": "словник",
     "term_en": "dictionary",
     "context": "Тип dict",
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "ключ",
+    "term_uk": "ключ",
     "term_en": "key",
     "context": null,
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "пара ключ-значение",
+    "term_uk": "пара ключ-значення",
     "term_en": "key-value pair",
     "context": null,
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "набор",
+    "term_uk": "множина",
     "term_en": "set",
     "context": "Колекція унікальних елементів",
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "подмножество",
+    "term_uk": "підмножина",
     "term_en": "subset",
     "context": null,
     "source": "18 - Наборы / 72. Методы наборов"
   },
   {
     "term_ru": "пересечение",
+    "term_uk": "перетин",
     "term_en": "intersection",
     "context": "Операція над множинами",
     "source": "18 - Наборы / 68. Наборы - set"
   },
   {
     "term_ru": "объединение",
+    "term_uk": "об'єднання",
     "term_en": "union",
     "context": null,
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "последовательность",
+    "term_uk": "послідовність",
     "term_en": "sequence",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "коллекция",
+    "term_uk": "колекція",
     "term_en": "collection",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "диапазон",
+    "term_uk": "діапазон",
     "term_en": "range",
     "context": null,
     "source": "11 - Строки / 36. Встроенные функции и методы строк"
   },
   {
     "term_ru": "индекс",
+    "term_uk": "індекс",
     "term_en": "index",
     "context": null,
     "source": "11 - Строки / 36. Встроенные функции и методы строк"
   },
   {
     "term_ru": "индексация",
+    "term_uk": "індексація",
     "term_en": "indexing",
     "context": null,
     "source": "19 - Диапазоны / 77. Диапазоны - range"
   },
   {
     "term_ru": "срез",
+    "term_uk": "зріз",
     "term_en": "slice",
     "context": "Частина послідовності: a[1:3]",
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "распаковка",
+    "term_uk": "розпакування",
     "term_en": "unpacking",
     "context": "a, b = pair",
     "source": "28 - Логические операторы / 120. Практика - Логические операторы"
   },
   {
     "term_ru": "ссылка на объект",
+    "term_uk": "посилання на об'єкт",
     "term_en": "object reference",
     "context": null,
     "source": "10 - Типы и структуры данных / 31. Переменные и объекты"
   },
   {
     "term_ru": "ссылка",
+    "term_uk": "посилання",
     "term_en": "link",
     "context": "Гіперпосилання",
     "source": "1 - Введение в Python / 5. Установка Python"
   },
   {
     "term_ru": "идентификатор",
+    "term_uk": "ідентифікатор",
     "term_en": "identifier",
     "context": null,
     "source": "10 - Типы и структуры данных / 31. Переменные и объекты"
   },
   {
     "term_ru": "идентификатор объекта",
+    "term_uk": "ідентифікатор об'єкта",
     "term_en": "object ID",
     "context": "Результат id()",
     "source": "10 - Типы и структуры данных / 32. Встроенная функция id"
   },
   {
     "term_ru": "изменяемый объект",
+    "term_uk": "змінюваний об'єкт",
     "term_en": "mutable object",
     "context": null,
     "source": "10 - Типы и структуры данных / 30. Типы и структуры данных"
   },
   {
     "term_ru": "неизменяемый объект",
+    "term_uk": "незмінюваний об'єкт",
     "term_en": "immutable object",
     "context": null,
     "source": "10 - Типы и структуры данных / 30. Типы и структуры данных"
   },
   {
     "term_ru": "класс",
+    "term_uk": "клас",
     "term_en": "class",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "объект",
+    "term_uk": "об'єкт",
     "term_en": "object",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "экземпляр",
+    "term_uk": "екземпляр",
     "term_en": "instance",
     "context": "Об'єкт, створений із класу",
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "экземпляр класса",
+    "term_uk": "екземпляр класу",
     "term_en": "class instance",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "атрибут",
+    "term_uk": "атрибут",
     "term_en": "attribute",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "атрибут класса",
+    "term_uk": "атрибут класу",
     "term_en": "class attribute",
     "context": null,
     "source": "40 - Объекты и классы / 171. Объекты и классы"
   },
   {
     "term_ru": "собственный атрибут",
+    "term_uk": "атрибут екземпляра",
     "term_en": "instance attribute",
     "context": "Належить конкретному екземпляру",
     "source": "19 - Диапазоны / 78. Практика - Диапазоны"
   },
   {
     "term_ru": "магический атрибут",
+    "term_uk": "магічний атрибут",
     "term_en": "magic attribute",
     "context": "Напр. __dict__",
     "source": "14 - Магические методы / 46. Магические методы"
   },
   {
     "term_ru": "свойство",
+    "term_uk": "властивість",
     "term_en": "property",
     "context": null,
     "source": "29 - Распаковка словареи / 121. Оператор распаковки словаря"
   },
   {
     "term_ru": "наследование",
+    "term_uk": "успадкування",
     "term_en": "inheritance",
     "context": null,
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "родительский класс",
+    "term_uk": "батьківський клас",
     "term_en": "parent class",
     "context": null,
     "source": "33 - Обработка ошибок / 134. Отсутствие типа ошибки и класс Exception"
   },
   {
     "term_ru": "подкласс",
+    "term_uk": "підклас",
     "term_en": "subclass",
     "context": null,
     "source": "40 - Объекты и классы / 177. Методы экземпляров и классов"
   },
   {
     "term_ru": "абстракция",
+    "term_uk": "абстракція",
     "term_en": "abstraction",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "инкапсуляция",
+    "term_uk": "інкапсуляція",
     "term_en": "encapsulation",
     "context": null,
     "source": "57 - Django Создание приложения / 254. Создание приложения Django"
   },
   {
     "term_ru": "объектно-ориентированное программирование",
+    "term_uk": "об'єктно-орієнтоване програмування",
     "term_en": "object-oriented programming",
     "context": "Скорочено OOP",
     "source": "45 - Работа с фаилами / 200. Работа с файлами"
   },
   {
     "term_ru": "программирование",
+    "term_uk": "програмування",
     "term_en": "programming",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "язык программирования",
+    "term_uk": "мова програмування",
     "term_en": "programming language",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "паттерн",
+    "term_uk": "патерн проєктування",
     "term_en": "design pattern",
     "context": "Типове рішення задачі",
     "source": "50 - Работа с регулярными выражениями / 220. Модуль для регулярных выражений re"
   },
   {
     "term_ru": "паттерн программирования",
+    "term_uk": "патерн програмування",
     "term_en": "programming pattern",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "алгоритм",
+    "term_uk": "алгоритм",
     "term_en": "algorithm",
     "context": null,
     "source": "70 - NumPy Создание массивов / 350. Псевдо случайные числа"
   },
   {
     "term_ru": "реализация",
+    "term_uk": "реалізація",
     "term_en": "implementation",
     "context": null,
     "source": "18 - Наборы / 72. Методы наборов"
   },
   {
     "term_ru": "функционал",
+    "term_uk": "функціональність",
     "term_en": "functionality",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "модуль",
+    "term_uk": "модуль",
     "term_en": "module",
     "context": "Файл .py",
     "source": "6 - Форматирование кода и PEP8 / 20. Форматирование кода Python и PEP8"
   },
   {
     "term_ru": "встроенный модуль",
+    "term_uk": "вбудований модуль",
     "term_en": "built-in module",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 20. Форматирование кода Python и PEP8"
   },
   {
     "term_ru": "пакет",
+    "term_uk": "пакет",
     "term_en": "package",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "внешний пакет",
+    "term_uk": "сторонній пакет",
     "term_en": "third-party package",
     "context": null,
     "source": "54 - Виртуальные среды PIP и Pipenv / 235. Менеджер пакетов PIP"
   },
   {
     "term_ru": "библиотека",
+    "term_uk": "бібліотека",
     "term_en": "library",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "зависимость",
+    "term_uk": "залежність",
     "term_en": "dependency",
     "context": null,
     "source": "54 - Виртуальные среды PIP и Pipenv / 236. Виртуальные среды и Pipenv"
   },
   {
     "term_ru": "установка",
+    "term_uk": "встановлення",
     "term_en": "installation",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "виртуальная среда",
+    "term_uk": "віртуальне середовище",
     "term_en": "virtual environment",
     "context": "venv",
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "среда",
+    "term_uk": "середовище",
     "term_en": "environment",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "интерпретатор",
+    "term_uk": "інтерпретатор",
     "term_en": "interpreter",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "интерактивная оболочка",
+    "term_uk": "інтерактивна оболонка",
     "term_en": "interactive shell",
     "context": null,
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "оболочка",
+    "term_uk": "оболонка",
     "term_en": "shell",
     "context": null,
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "терминал",
+    "term_uk": "термінал",
     "term_en": "terminal",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "консоль",
+    "term_uk": "консоль",
     "term_en": "console",
     "context": null,
     "source": "69 - Jupyter Lab / 336. Знакомство с Jupyter Lab"
   },
   {
     "term_ru": "командная строка",
+    "term_uk": "командний рядок",
     "term_en": "command line",
     "context": null,
     "source": "58 - Django База данных и миграции / 267. Изменение моделей"
   },
   {
     "term_ru": "команда",
+    "term_uk": "команда",
     "term_en": "command",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "командный режим",
+    "term_uk": "командний режим",
     "term_en": "command mode",
     "context": null,
     "source": "68 - Jupyter Notebook / 330. Знакомство с Jupyter Notebook"
   },
   {
     "term_ru": "скрипт",
+    "term_uk": "скрипт",
     "term_en": "script",
     "context": null,
     "source": "18 - Наборы / 68. Наборы - set"
   },
   {
     "term_ru": "файл",
+    "term_uk": "файл",
     "term_en": "file",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "текстовый файл",
+    "term_uk": "текстовий файл",
     "term_en": "text file",
     "context": null,
     "source": "69 - Jupyter Lab / 335. Установка Jupyter Lab"
   },
   {
     "term_ru": "исполняемый файл",
+    "term_uk": "виконуваний файл",
     "term_en": "executable file",
     "context": null,
     "source": "1 - Введение в Python / 5. Установка Python"
   },
   {
     "term_ru": "имя файла",
+    "term_uk": "ім'я файлу",
     "term_en": "filename",
     "context": null,
     "source": "43 - Модули / 190. Модули"
   },
   {
     "term_ru": "расширение",
+    "term_uk": "розширення файлу",
     "term_en": "file extension",
     "context": "Напр. .py",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "файл настроек",
+    "term_uk": "файл налаштувань",
     "term_en": "settings file",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 10. Выполнения кода в Visual Studio Code"
   },
   {
     "term_ru": "конфигурация",
+    "term_uk": "конфігурація",
     "term_en": "configuration",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "конфигурационный файл",
+    "term_uk": "конфігураційний файл",
     "term_en": "configuration file",
     "context": null,
     "source": "44 - JSON / 195. JSON"
   },
   {
     "term_ru": "папка",
+    "term_uk": "папка",
     "term_en": "folder",
     "context": null,
     "source": "1 - Введение в Python / 5. Установка Python"
   },
   {
     "term_ru": "подпапка",
+    "term_uk": "підпапка",
     "term_en": "subfolder",
     "context": null,
     "source": "60 - Django Роутинг между страницами / 287. Перенос шаблонов в общую папку"
   },
   {
     "term_ru": "директория",
+    "term_uk": "директорія",
     "term_en": "directory",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "поддиректория",
+    "term_uk": "піддиректорія",
     "term_en": "subdirectory",
     "context": null,
     "source": "45 - Работа с фаилами / 201. Методы класса Path"
   },
   {
     "term_ru": "текущая директория",
+    "term_uk": "поточна директорія",
     "term_en": "current directory",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "путь",
+    "term_uk": "шлях",
     "term_en": "path",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 10. Выполнения кода в Visual Studio Code"
   },
   {
     "term_ru": "абсолютный путь",
+    "term_uk": "абсолютний шлях",
     "term_en": "absolute path",
     "context": null,
     "source": "45 - Работа с фаилами / 200. Работа с файлами"
   },
   {
     "term_ru": "относительный путь",
+    "term_uk": "відносний шлях",
     "term_en": "relative path",
     "context": null,
     "source": "45 - Работа с фаилами / 200. Работа с файлами"
   },
   {
     "term_ru": "режим записи",
+    "term_uk": "режим запису",
     "term_en": "write mode",
     "context": "Файл відкрито для запису",
     "source": "45 - Работа с фаилами / 203. Чтение и запись файлов"
   },
   {
     "term_ru": "режим чтения",
+    "term_uk": "режим читання",
     "term_en": "read mode",
     "context": null,
     "source": "45 - Работа с фаилами / 207. РЕШЕНИЕ - Запись и чтение файлов"
   },
   {
     "term_ru": "режим",
+    "term_uk": "режим",
     "term_en": "mode",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "архив",
+    "term_uk": "архів",
     "term_en": "archive",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "ошибка",
+    "term_uk": "помилка",
     "term_en": "error",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "тип ошибки",
+    "term_uk": "тип помилки",
     "term_en": "error type",
     "context": null,
     "source": "14 - Магические методы / 44. Конвертация типов"
   },
   {
     "term_ru": "обработка ошибок",
+    "term_uk": "обробка помилок",
     "term_en": "error handling",
     "context": null,
     "source": "16 - Словари / 58. Несуществующие ключи и метод get"
   },
   {
     "term_ru": "исключение",
+    "term_uk": "виняток",
     "term_en": "exception",
     "context": "try / except",
     "source": "56 - Django Создание проекта / 246. Создание нового проекта Django"
   },
   {
     "term_ru": "трассировка",
+    "term_uk": "трасування",
     "term_en": "traceback",
     "context": "Стек викликів у тексті помилки",
     "source": "23 - Аргументы функции / 94. Объединение всех аргументов в кортеж в функции"
   },
   {
     "term_ru": "предупреждение",
+    "term_uk": "попередження",
     "term_en": "warning",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "отладка",
+    "term_uk": "налагодження",
     "term_en": "debugging",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "отладчик",
+    "term_uk": "налагоджувач",
     "term_en": "debugger",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "тест",
+    "term_uk": "тест",
     "term_en": "test",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "тестирование",
+    "term_uk": "тестування",
     "term_en": "testing",
     "context": null,
     "source": "57 - Django Создание приложения / 256. Обзор файлов приложения"
   },
   {
     "term_ru": "рефакторинг",
+    "term_uk": "рефакторинг",
     "term_en": "refactoring",
     "context": "Покращення коду без зміни поведінки",
     "source": "50 - Работа с регулярными выражениями / 224. РЕШЕНИЕ - Проверка пароля"
   },
   {
     "term_ru": "линтинг",
+    "term_uk": "лінтинг",
     "term_en": "linting",
     "context": "Автоперевірка стилю коду",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "форматирование",
+    "term_uk": "форматування",
     "term_en": "formatting",
     "context": null,
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "форматировщик",
+    "term_uk": "форматувальник",
     "term_en": "formatter",
     "context": "Інструмент автоформатування коду",
     "source": "6 - Форматирование кода и PEP8 / 20. Форматирование кода Python и PEP8"
   },
   {
     "term_ru": "автодополнение",
+    "term_uk": "автодоповнення",
     "term_en": "autocompletion",
     "context": null,
     "source": "65 - Pygame Создание игры типа shooter / 316. Добавление корабля на экран"
   },
   {
     "term_ru": "сниппет",
+    "term_uk": "фрагмент коду",
     "term_en": "code snippet",
     "context": "Готовий шаблон фрагмента коду",
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "плагин",
+    "term_uk": "плагін",
     "term_en": "plugin",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "настройка",
+    "term_uk": "налаштування",
     "term_en": "setting",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "комбинация клавиш",
+    "term_uk": "комбінація клавіш",
     "term_en": "keyboard shortcut",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "клавиша",
+    "term_uk": "клавіша",
     "term_en": "keyboard key",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "курсор",
+    "term_uk": "курсор",
     "term_en": "cursor",
     "context": null,
     "source": "3 - Установка PyCharm / 11. Установка и использование PyCharm"
   },
   {
     "term_ru": "вкладка",
+    "term_uk": "вкладка",
     "term_en": "tab",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "кнопка",
+    "term_uk": "кнопка",
     "term_en": "button",
     "context": null,
     "source": "1 - Введение в Python / 5. Установка Python"
   },
   {
     "term_ru": "панель",
+    "term_uk": "панель",
     "term_en": "panel",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "пробел",
+    "term_uk": "пробіл",
     "term_en": "space",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 9. Знакомство с интерпретатором Python"
   },
   {
     "term_ru": "табуляция",
+    "term_uk": "символ табуляції",
     "term_en": "tab character",
     "context": null,
     "source": "23 - Аргументы функции / 94. Объединение всех аргументов в кортеж в функции"
   },
   {
     "term_ru": "двоеточие",
+    "term_uk": "двокрапка",
     "term_en": "colon",
     "context": null,
     "source": "4 - Основные концепции в Python / 14. Практика в интерактивном интерпретаторе Python"
   },
   {
     "term_ru": "запятая",
+    "term_uk": "кома",
     "term_en": "comma",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "точка",
+    "term_uk": "крапка",
     "term_en": "dot",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "слэш",
+    "term_uk": "скісна риска",
     "term_en": "slash",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 20. Форматирование кода Python и PEP8"
   },
   {
     "term_ru": "обратный слэш",
+    "term_uk": "зворотна скісна риска",
     "term_en": "backslash",
     "context": null,
     "source": "31 - Соединение строк / 126. Практика - Соединение строк с помощью +"
   },
   {
     "term_ru": "кавычка",
+    "term_uk": "лапка",
     "term_en": "quotation mark",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 9. Знакомство с интерпретатором Python"
   },
   {
     "term_ru": "двойные кавычки",
+    "term_uk": "подвійні лапки",
     "term_en": "double quotes",
     "context": null,
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "одинарные кавычки",
+    "term_uk": "одинарні лапки",
     "term_en": "single quotes",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 9. Знакомство с интерпретатором Python"
   },
   {
     "term_ru": "квадратные скобки",
+    "term_uk": "квадратні дужки",
     "term_en": "square brackets",
     "context": "[ ]",
     "source": "4 - Основные концепции в Python / 13. Основные типы в Python"
   },
   {
     "term_ru": "круглые скобки",
+    "term_uk": "круглі дужки",
     "term_en": "parentheses",
     "context": "( )",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "фигурные скобки",
+    "term_uk": "фігурні дужки",
     "term_en": "curly braces",
     "context": "{ }",
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "скобка",
+    "term_uk": "дужка",
     "term_en": "bracket",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 7. Начало работы в VS Code"
   },
   {
     "term_ru": "знак подчеркивания",
+    "term_uk": "знак підкреслення",
     "term_en": "underscore",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "звездочка",
+    "term_uk": "зірочка",
     "term_en": "asterisk",
     "context": null,
     "source": "23 - Аргументы функции / 94. Объединение всех аргументов в кортеж в функции"
   },
   {
     "term_ru": "решетка",
+    "term_uk": "решітка",
     "term_en": "hash sign",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "знак доллара",
+    "term_uk": "знак долара",
     "term_en": "dollar sign",
     "context": null,
     "source": "50 - Работа с регулярными выражениями / 220. Модуль для регулярных выражений re"
   },
   {
     "term_ru": "знак вопроса",
+    "term_uk": "знак питання",
     "term_en": "question mark",
     "context": null,
     "source": "38 - Цикл while / 163. РЕШЕНИЕ - Цикл while"
   },
   {
     "term_ru": "восклицательный знак",
+    "term_uk": "знак оклику",
     "term_en": "exclamation mark",
     "context": null,
     "source": "7 - Введение в функции / 22. Практика - Объявление функции, параметры и аргументы"
   },
   {
     "term_ru": "амперсанд",
+    "term_uk": "амперсанд",
     "term_en": "ampersand",
     "context": null,
     "source": "61 - Django Создание сервиса API / 292. Проверка работы сервиса API"
   },
   {
     "term_ru": "дефис",
+    "term_uk": "дефіс",
     "term_en": "hyphen",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "точечная запись",
+    "term_uk": "запис через крапку",
     "term_en": "dot notation",
     "context": "obj.attr",
     "source": "5 - Встроенные функции в Python / 16. Функция dir и атрибуты объектов"
   },
   {
     "term_ru": "нотация",
+    "term_uk": "нотація",
     "term_en": "notation",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "сложение",
+    "term_uk": "додавання",
     "term_en": "addition",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "вычитание",
+    "term_uk": "віднімання",
     "term_en": "subtraction",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 41. Комплексные числа - complex"
   },
   {
     "term_ru": "умножение",
+    "term_uk": "множення",
     "term_en": "multiplication",
     "context": null,
     "source": "8 - Выражения и инструкции / 25. Выражения"
   },
   {
     "term_ru": "деление",
+    "term_uk": "ділення",
     "term_en": "division",
     "context": null,
     "source": "26 - Как работать с функциями / 104. Документация функции docstring"
   },
   {
     "term_ru": "остаток от деления",
+    "term_uk": "остача від ділення",
     "term_en": "remainder",
     "context": "Оператор %",
     "source": "27 - Операторы / 109. Операторы"
   },
   {
     "term_ru": "возведение в степень",
+    "term_uk": "піднесення до степеня",
     "term_en": "exponentiation",
     "context": "Оператор **",
     "source": "12 - Целые и другие числа в Python / 38. Целые числа - int"
   },
   {
     "term_ru": "степень",
+    "term_uk": "степінь",
     "term_en": "power",
     "context": "Математичний степінь",
     "source": "12 - Целые и другие числа в Python / 38. Целые числа - int"
   },
   {
     "term_ru": "сумма",
+    "term_uk": "сума",
     "term_en": "sum",
     "context": null,
     "source": "7 - Введение в функции / 23. Практика - Ключевое слово return в функциях"
   },
   {
     "term_ru": "логарифм",
+    "term_uk": "логарифм",
     "term_en": "logarithm",
     "context": null,
     "source": "49 - Модули для работы с числами / 218. Модуль math"
   },
   {
     "term_ru": "факториал",
+    "term_uk": "факторіал",
     "term_en": "factorial",
     "context": null,
     "source": "49 - Модули для работы с числами / 218. Модуль math"
   },
   {
     "term_ru": "округление",
+    "term_uk": "округлення",
     "term_en": "rounding",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 40. Числа с десятичной точкой - float"
   },
   {
     "term_ru": "вероятность",
+    "term_uk": "ймовірність",
     "term_en": "probability",
     "context": null,
     "source": "70 - NumPy Создание массивов / 351. Методы randint, uniform и choice"
   },
   {
     "term_ru": "матрица",
+    "term_uk": "матриця",
     "term_en": "matrix",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 405. Разбиение данных на части для обучения и тестирования модели"
   },
   {
     "term_ru": "массив",
+    "term_uk": "масив",
     "term_en": "array",
     "context": null,
     "source": "39 - Сокращенныи цикл for in / 169. Генераторы в сокращенном for in"
   },
   {
     "term_ru": "одномерный массив",
+    "term_uk": "одновимірний масив",
     "term_en": "one-dimensional array",
     "context": null,
     "source": "70 - NumPy Создание массивов / 343. Форма, размерность и тип данных в NumPy"
   },
   {
     "term_ru": "двумерный массив",
+    "term_uk": "двовимірний масив",
     "term_en": "two-dimensional array",
     "context": null,
     "source": "70 - NumPy Создание массивов / 343. Форма, размерность и тип данных в NumPy"
   },
   {
     "term_ru": "трехмерный массив",
+    "term_uk": "тривимірний масив",
     "term_en": "three-dimensional array",
     "context": null,
     "source": "67 - Data Science и Machine Learning / 327. Введение в Data Science и Machine Learning"
   },
   {
     "term_ru": "многомерный массив",
+    "term_uk": "багатовимірний масив",
     "term_en": "multidimensional array",
     "context": null,
     "source": "70 - NumPy Создание массивов / 342. Создание одномерных массивов в NumPy"
   },
   {
     "term_ru": "размерность",
+    "term_uk": "вимірність",
     "term_en": "dimension",
     "context": null,
     "source": "70 - NumPy Создание массивов / 342. Создание одномерных массивов в NumPy"
   },
   {
     "term_ru": "форма массива",
+    "term_uk": "форма масиву",
     "term_en": "array shape",
     "context": null,
     "source": "70 - NumPy Создание массивов / 343. Форма, размерность и тип данных в NumPy"
   },
   {
     "term_ru": "ось",
+    "term_uk": "вісь",
     "term_en": "axis",
     "context": null,
     "source": "64 - Pygame Добавление и перемещение объектов / 311. РЕШЕНИЕ - Поместить прямоугольник по центру экрана"
   },
   {
     "term_ru": "вертикальная ось",
+    "term_uk": "вертикальна вісь",
     "term_en": "vertical axis",
     "context": null,
     "source": "70 - NumPy Создание массивов / 345. Оси в массивах NumPy"
   },
   {
     "term_ru": "горизонтальная ось",
+    "term_uk": "горизонтальна вісь",
     "term_en": "horizontal axis",
     "context": null,
     "source": "70 - NumPy Создание массивов / 345. Оси в массивах NumPy"
   },
   {
     "term_ru": "координата",
+    "term_uk": "координата",
     "term_en": "coordinate",
     "context": null,
     "source": "63 - Pygame Создание игр / 307. Запуск игры и события в Pygame"
   },
   {
     "term_ru": "таблица",
+    "term_uk": "таблиця",
     "term_en": "table",
     "context": null,
     "source": "19 - Диапазоны / 79. Сравнение типов последовательностей"
   },
   {
     "term_ru": "колонка",
+    "term_uk": "стовпець",
     "term_en": "column",
     "context": null,
     "source": "47 - Работа с CSV фаилами / 210. Работа с CSV файлами"
   },
   {
     "term_ru": "ячейка",
+    "term_uk": "комірка",
     "term_en": "cell",
     "context": null,
     "source": "59 - Django Создание шаблонов / 273. Создание HTML шаблона"
   },
   {
     "term_ru": "ряд",
+    "term_uk": "рядок (таблиці)",
     "term_en": "row",
     "context": null,
     "source": "5 - Встроенные функции в Python / 15. Встроенные функции"
   },
   {
     "term_ru": "запись",
+    "term_uk": "запис",
     "term_en": "record",
     "context": "Рядок таблиці бази даних",
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "поле",
+    "term_uk": "поле",
     "term_en": "field",
     "context": null,
     "source": "51 - Отправка email / 228. Отправка вложений в email"
   },
   {
     "term_ru": "база данных",
+    "term_uk": "база даних",
     "term_en": "database",
     "context": null,
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "реляционная база данных",
+    "term_uk": "реляційна база даних",
     "term_en": "relational database",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "первичный ключ",
+    "term_uk": "первинний ключ",
     "term_en": "primary key",
     "context": null,
     "source": "75 - ДОПОЛНЕНИЕ Краткии курс по Python ОПЦИОНАЛЬНО / 437. Словари"
   },
   {
     "term_ru": "миграция",
+    "term_uk": "міграція",
     "term_en": "migration",
     "context": "Зміна схеми бази через файл міграції",
     "source": "56 - Django Создание проекта / 247. Запуск сервера Django"
   },
   {
     "term_ru": "запрос",
+    "term_uk": "запит",
     "term_en": "request",
     "context": null,
     "source": "10 - Типы и структуры данных / 29. Динамическая типизация"
   },
   {
     "term_ru": "ответ сервера",
+    "term_uk": "відповідь сервера",
     "term_en": "server response",
     "context": null,
     "source": "58 - Django База данных и миграции / 261. Применение миграций для базы данных"
   },
   {
     "term_ru": "пост-запрос",
+    "term_uk": "POST-запит",
     "term_en": "POST request",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 242. Обзор проекта Django"
   },
   {
     "term_ru": "статус-код",
+    "term_uk": "код статусу",
     "term_en": "status code",
     "context": null,
     "source": "61 - Django Создание сервиса API / 297. Удаление курса через API"
   },
   {
     "term_ru": "сервер",
+    "term_uk": "сервер",
     "term_en": "server",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "удаленный сервер",
+    "term_uk": "віддалений сервер",
     "term_en": "remote server",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "веб-сервер",
+    "term_uk": "вебсервер",
     "term_en": "web server",
     "context": null,
     "source": "43 - Модули / 192. Что такое __main__ и __name__"
   },
   {
     "term_ru": "клиент",
+    "term_uk": "клієнт",
     "term_en": "client",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "хостинг",
+    "term_uk": "хостинг",
     "term_en": "hosting",
     "context": null,
     "source": "43 - Модули / 194. Создание пакетов"
   },
   {
     "term_ru": "хост",
+    "term_uk": "хост",
     "term_en": "host",
     "context": null,
     "source": "51 - Отправка email / 225. Отправка email с помощью модуля smtplib"
   },
   {
     "term_ru": "домен",
+    "term_uk": "домен",
     "term_en": "domain",
     "context": null,
     "source": "50 - Работа с регулярными выражениями / 222. Проверка email с помощью регулярного выражения"
   },
   {
     "term_ru": "порт",
+    "term_uk": "порт",
     "term_en": "port",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "протокол",
+    "term_uk": "протокол",
     "term_en": "protocol",
     "context": null,
     "source": "51 - Отправка email / 225. Отправка email с помощью модуля smtplib"
   },
   {
     "term_ru": "сокет",
+    "term_uk": "сокет",
     "term_en": "socket",
     "context": null,
     "source": "43 - Модули / 193. Встроенные модули"
   },
   {
     "term_ru": "адрес",
+    "term_uk": "адреса",
     "term_en": "address",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "браузер",
+    "term_uk": "браузер",
     "term_en": "browser",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "веб-сайт",
+    "term_uk": "вебсайт",
     "term_en": "website",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "веб-страница",
+    "term_uk": "вебсторінка",
     "term_en": "web page",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "веб-приложение",
+    "term_uk": "вебзастосунок",
     "term_en": "web application",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "веб-интерфейс",
+    "term_uk": "вебінтерфейс",
     "term_en": "web interface",
     "context": null,
     "source": "48 - Работа с датами и временем / 213. Практика - Форматирование дат"
   },
   {
     "term_ru": "интерфейс",
+    "term_uk": "інтерфейс",
     "term_en": "interface",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "приложение",
+    "term_uk": "застосунок",
     "term_en": "application",
     "context": null,
     "source": "13 - Логическии тип / 43. Практика - Логический тип"
   },
   {
     "term_ru": "фреймворк",
+    "term_uk": "фреймворк",
     "term_en": "framework",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "веб-фреймворк",
+    "term_uk": "вебфреймворк",
     "term_en": "web framework",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 242. Обзор проекта Django"
   },
   {
     "term_ru": "микросервис",
+    "term_uk": "мікросервіс",
     "term_en": "microservice",
     "context": null,
     "source": "33 - Обработка ошибок / 134. Отсутствие типа ошибки и класс Exception"
   },
   {
     "term_ru": "шаблон",
+    "term_uk": "шаблон",
     "term_en": "template",
     "context": null,
     "source": "4 - Основные концепции в Python / 12. Самое важное в Python"
   },
   {
     "term_ru": "базовый шаблон",
+    "term_uk": "базовий шаблон",
     "term_en": "base template",
     "context": null,
     "source": "59 - Django Создание шаблонов / 277. Создание базового HTML шаблона"
   },
   {
     "term_ru": "разметка",
+    "term_uk": "розмітка",
     "term_en": "markup",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "маршрут",
+    "term_uk": "маршрут",
     "term_en": "route",
     "context": null,
     "source": "23 - Аргументы функции / 96. Объединение именованых аргументов в словарь"
   },
   {
     "term_ru": "маршрутизация",
+    "term_uk": "маршрутизація",
     "term_en": "routing",
     "context": null,
     "source": "57 - Django Создание приложения / 258. Привязка функции вида к маршруту"
   },
   {
     "term_ru": "контроллер",
+    "term_uk": "контролер",
     "term_en": "controller",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "админ-панель",
+    "term_uk": "адмінпанель",
     "term_en": "admin panel",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 242. Обзор проекта Django"
   },
   {
     "term_ru": "администратор",
+    "term_uk": "адміністратор",
     "term_en": "administrator",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 242. Обзор проекта Django"
   },
   {
     "term_ru": "суперпользователь",
+    "term_uk": "суперкористувач",
     "term_en": "superuser",
     "context": null,
     "source": "58 - Django База данных и миграции / 261. Применение миграций для базы данных"
   },
   {
     "term_ru": "пользователь",
+    "term_uk": "користувач",
     "term_en": "user",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "имя пользователя",
+    "term_uk": "ім'я користувача",
     "term_en": "username",
     "context": null,
     "source": "5 - Встроенные функции в Python / 18. Практика - Встроенная функция input и методы строк"
   },
   {
     "term_ru": "пароль",
+    "term_uk": "пароль",
     "term_en": "password",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "логин",
+    "term_uk": "логін",
     "term_en": "login",
     "context": null,
     "source": "6 - Форматирование кода и PEP8 / 21. Комментарии в Python"
   },
   {
     "term_ru": "регистрация",
+    "term_uk": "реєстрація",
     "term_en": "registration",
     "context": null,
     "source": "62 - Django Итоги по проекту / 303. Изменение панели администратора"
   },
   {
     "term_ru": "аутентификация",
+    "term_uk": "автентифікація",
     "term_en": "authentication",
     "context": "Перевірка, хто ви",
     "source": "56 - Django Создание проекта / 250. Обзор настроек проекта Django"
   },
   {
     "term_ru": "авторизация",
+    "term_uk": "авторизація",
     "term_en": "authorization",
     "context": "Перевірка, що вам дозволено",
     "source": "51 - Отправка email / 226. Компоновка и отправка email"
   },
   {
     "term_ru": "сессия",
+    "term_uk": "сесія",
     "term_en": "session",
     "context": null,
     "source": "58 - Django База данных и миграции / 262. Создание аккаунта администратора"
   },
   {
     "term_ru": "токен",
+    "term_uk": "токен",
     "term_en": "token",
     "context": null,
     "source": "49 - Модули для работы с числами / 217. Модуль secrets для генерации паролей"
   },
   {
     "term_ru": "безопасность",
+    "term_uk": "безпека",
     "term_en": "security",
     "context": null,
     "source": "56 - Django Создание проекта / 250. Обзор настроек проекта Django"
   },
   {
     "term_ru": "валидация",
+    "term_uk": "валідація",
     "term_en": "validation",
     "context": null,
     "source": "42 - Декораторы / 187. Пример декоратора - Проверка аргументов"
   },
   {
     "term_ru": "кэш",
+    "term_uk": "кеш",
     "term_en": "cache",
     "context": null,
     "source": "43 - Модули / 194. Создание пакетов"
   },
   {
     "term_ru": "кеширование",
+    "term_uk": "кешування",
     "term_en": "caching",
     "context": null,
     "source": "43 - Модули / 194. Создание пакетов"
   },
   {
     "term_ru": "хеш",
+    "term_uk": "хеш",
     "term_en": "hash",
     "context": "Результат хеш-функції",
     "source": "18 - Наборы / 70. Изменяемые объекты в наборах"
   },
   {
     "term_ru": "хеширование",
+    "term_uk": "хешування",
     "term_en": "hashing",
     "context": null,
     "source": "58 - Django База данных и миграции / 262. Создание аккаунта администратора"
   },
   {
     "term_ru": "буфер",
+    "term_uk": "буфер",
     "term_en": "buffer",
     "context": null,
     "source": "23 - Аргументы функции / 95. Аргументы с ключевыми словами"
   },
   {
     "term_ru": "память",
+    "term_uk": "пам'ять",
     "term_en": "memory",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "контейнер",
+    "term_uk": "контейнер",
     "term_en": "container",
     "context": null,
     "source": "11 - Строки / 37. Практика - Методы строк"
   },
   {
     "term_ru": "жизненный цикл",
+    "term_uk": "життєвий цикл",
     "term_en": "lifecycle",
     "context": null,
     "source": "9 - Переменные / 27. Переменные"
   },
   {
     "term_ru": "событие",
+    "term_uk": "подія",
     "term_en": "event",
     "context": null,
     "source": "63 - Pygame Создание игр / 307. Запуск игры и события в Pygame"
   },
   {
     "term_ru": "процесс",
+    "term_uk": "процес",
     "term_en": "process",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "асинхронный",
+    "term_uk": "асинхронний",
     "term_en": "asynchronous",
     "context": null,
     "source": "56 - Django Создание проекта / 251. Настройки WSGI и ASGI"
   },
   {
     "term_ru": "флаг",
+    "term_uk": "прапорець",
     "term_en": "flag",
     "context": null,
     "source": "65 - Pygame Создание игры типа shooter / 318. Непрерывное перемещение корабля при нажатой клавише"
   },
   {
     "term_ru": "задержка",
+    "term_uk": "затримка",
     "term_en": "delay",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "интеграция",
+    "term_uk": "інтеграція",
     "term_en": "integration",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "автоматизация",
+    "term_uk": "автоматизація",
     "term_en": "automation",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "документация",
+    "term_uk": "документація",
     "term_en": "documentation",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "версия",
+    "term_uk": "версія",
     "term_en": "version",
     "context": null,
     "source": "1 - Введение в Python / 4. Где выполнять и писать код Python"
   },
   {
     "term_ru": "релиз",
+    "term_uk": "реліз",
     "term_en": "release",
     "context": null,
     "source": "54 - Виртуальные среды PIP и Pipenv / 235. Менеджер пакетов PIP"
   },
   {
     "term_ru": "репозиторий",
+    "term_uk": "репозиторій",
     "term_en": "repository",
     "context": null,
     "source": "72 - Matplotlib Создание диаграмм / 392. Загрузка данных из CSV файла для визуализации"
   },
   {
     "term_ru": "продакшен",
+    "term_uk": "продакшн",
     "term_en": "production",
     "context": "Бойове середовище",
     "source": "73 - Scikitlearn Машинное обучение / 404. Предсказание целевых значений с помощью модели"
   },
   {
     "term_ru": "разработчик",
+    "term_uk": "розробник",
     "term_en": "developer",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "данные",
+    "term_uk": "дані",
     "term_en": "data",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "анализ данных",
+    "term_uk": "аналіз даних",
     "term_en": "data analysis",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "очистка данных",
+    "term_uk": "очищення даних",
     "term_en": "data cleaning",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 398. Планирование шагов по построению модели"
   },
   {
     "term_ru": "визуализация",
+    "term_uk": "візуалізація",
     "term_en": "visualization",
     "context": null,
     "source": "56 - Django Создание проекта / 250. Обзор настроек проекта Django"
   },
   {
     "term_ru": "датафрейм",
+    "term_uk": "датафрейм",
     "term_en": "DataFrame",
     "context": "Таблиця в pandas",
     "source": "71 - Pandas Работа с данными / 360. Обзор Pandas и создание DataFrame"
   },
   {
     "term_ru": "датасет",
+    "term_uk": "датасет",
     "term_en": "dataset",
     "context": null,
     "source": "74 - Модель Машинного Обучения для реальных данных / 410. Загрузка большого реального набора данных для построения модели"
   },
   {
     "term_ru": "ноутбук",
+    "term_uk": "ноутбук (Jupyter)",
     "term_en": "notebook",
     "context": "Jupyter Notebook",
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "группировка",
+    "term_uk": "групування",
     "term_en": "grouping",
     "context": null,
     "source": "71 - Pandas Работа с данными / 370. Фильтрация в DataFrame"
   },
   {
     "term_ru": "сортировка",
+    "term_uk": "сортування",
     "term_en": "sorting",
     "context": null,
     "source": "15 - Списки / 48. Методы списков"
   },
   {
     "term_ru": "фильтрация",
+    "term_uk": "фільтрація",
     "term_en": "filtering",
     "context": null,
     "source": "37 - Цикл for in / 158. РЕШЕНИЯ - Цикл for in"
   },
   {
     "term_ru": "фильтр",
+    "term_uk": "фільтр",
     "term_en": "filter",
     "context": null,
     "source": "37 - Цикл for in / 157. ЗАДАЧИ - Цикл for in"
   },
   {
     "term_ru": "слияние",
+    "term_uk": "злиття",
     "term_en": "merge",
     "context": null,
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "дубликат",
+    "term_uk": "дублікат",
     "term_en": "duplicate",
     "context": null,
     "source": "18 - Наборы / 68. Наборы - set"
   },
   {
     "term_ru": "отсутствующее значение",
+    "term_uk": "відсутнє значення",
     "term_en": "missing value",
     "context": "NaN",
     "source": "71 - Pandas Работа с данными / 364. Отсутствующие значения и метод isna"
   },
   {
     "term_ru": "уникальное значение",
+    "term_uk": "унікальне значення",
     "term_en": "unique value",
     "context": null,
     "source": "18 - Наборы / 68. Наборы - set"
   },
   {
     "term_ru": "среднее значение",
+    "term_uk": "середнє значення",
     "term_en": "mean",
     "context": "Середнє арифметичне",
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "максимальное значение",
+    "term_uk": "максимальне значення",
     "term_en": "maximum value",
     "context": null,
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "минимальное значение",
+    "term_uk": "мінімальне значення",
     "term_en": "minimum value",
     "context": null,
     "source": "15 - Списки / 49. Разные операции со списками"
   },
   {
     "term_ru": "стандартное отклонение",
+    "term_uk": "стандартне відхилення",
     "term_en": "standard deviation",
     "context": null,
     "source": "71 - Pandas Работа с данными / 362. Метод describe для DataFrame в Pandas"
   },
   {
     "term_ru": "процентиль",
+    "term_uk": "процентиль",
     "term_en": "percentile",
     "context": null,
     "source": "71 - Pandas Работа с данными / 362. Метод describe для DataFrame в Pandas"
   },
   {
     "term_ru": "корреляция",
+    "term_uk": "кореляція",
     "term_en": "correlation",
     "context": null,
     "source": "74 - Модель Машинного Обучения для реальных данных / 415. Отображение дополнительных диаграмм"
   },
   {
     "term_ru": "распределение",
+    "term_uk": "розподіл",
     "term_en": "distribution",
     "context": null,
     "source": "70 - NumPy Создание массивов / 351. Методы randint, uniform и choice"
   },
   {
     "term_ru": "выборка",
+    "term_uk": "вибірка",
     "term_en": "sample",
     "context": null,
     "source": "49 - Модули для работы с числами / 216. Модуль random"
   },
   {
     "term_ru": "диаграмма",
+    "term_uk": "діаграма",
     "term_en": "chart",
     "context": null,
     "source": "18 - Наборы / 72. Методы наборов"
   },
   {
     "term_ru": "гистограмма",
+    "term_uk": "гістограма",
     "term_en": "histogram",
     "context": null,
     "source": "72 - Matplotlib Создание диаграмм / 388. Пример гистограммы"
   },
   {
     "term_ru": "круговая диаграмма",
+    "term_uk": "кругова діаграма",
     "term_en": "pie chart",
     "context": null,
     "source": "72 - Matplotlib Создание диаграмм / 387. Примеры plot диаграмм - line, bar, area, pie"
   },
   {
     "term_ru": "график",
+    "term_uk": "графік",
     "term_en": "graph",
     "context": null,
     "source": "67 - Data Science и Machine Learning / 327. Введение в Data Science и Machine Learning"
   },
   {
     "term_ru": "машинное обучение",
+    "term_uk": "машинне навчання",
     "term_en": "machine learning",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "модель",
+    "term_uk": "модель",
     "term_en": "model",
     "context": null,
     "source": "12 - Целые и другие числа в Python / 40. Числа с десятичной точкой - float"
   },
   {
     "term_ru": "обучение модели",
+    "term_uk": "навчання моделі",
     "term_en": "model training",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 401. Этап кодирования с помощью метода replace"
   },
   {
     "term_ru": "точность модели",
+    "term_uk": "точність моделі",
     "term_en": "model accuracy",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 398. Планирование шагов по построению модели"
   },
   {
     "term_ru": "предсказание",
+    "term_uk": "передбачення",
     "term_en": "prediction",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 400. Попытка создания модели"
   },
   {
     "term_ru": "классификатор",
+    "term_uk": "класифікатор",
     "term_en": "classifier",
     "context": null,
     "source": "67 - Data Science и Machine Learning / 327. Введение в Data Science и Machine Learning"
   },
   {
     "term_ru": "классификация",
+    "term_uk": "класифікація",
     "term_en": "classification",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 397. Введение в Scikit-learn и обзор данных для создания модели"
   },
   {
     "term_ru": "кластеризация",
+    "term_uk": "кластеризація",
     "term_en": "clustering",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 397. Введение в Scikit-learn и обзор данных для создания модели"
   },
   {
     "term_ru": "регрессия",
+    "term_uk": "регресія",
     "term_en": "regression",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 397. Введение в Scikit-learn и обзор данных для создания модели"
   },
   {
     "term_ru": "целевая колонка",
+    "term_uk": "цільовий стовпець",
     "term_en": "target column",
     "context": null,
     "source": "67 - Data Science и Machine Learning / 327. Введение в Data Science и Machine Learning"
   },
   {
     "term_ru": "лейбл-энкодер",
+    "term_uk": "кодувальник міток",
     "term_en": "label encoder",
     "context": null,
     "source": "73 - Scikitlearn Машинное обучение / 402. Замена значений на цифровые с помощью LabelEncoder"
   },
   {
     "term_ru": "искусственный интеллект",
+    "term_uk": "штучний інтелект",
     "term_en": "artificial intelligence",
     "context": null,
     "source": "65 - Pygame Создание игры типа shooter / 315. Демонстрация игры типа shooter"
   },
   {
     "term_ru": "изображение",
+    "term_uk": "зображення",
     "term_en": "image",
     "context": null,
     "source": "33 - Обработка ошибок / 137. РЕШЕНИЕ - Обработка ошибок"
   },
   {
     "term_ru": "разрешение изображения",
+    "term_uk": "роздільна здатність зображення",
     "term_en": "image resolution",
     "context": null,
     "source": "40 - Объекты и классы / 175. ЗАДАЧА - Классы и экземпляры"
   },
   {
     "term_ru": "метка",
+    "term_uk": "мітка",
     "term_en": "label",
     "context": null,
     "source": "71 - Pandas Работа с данными / 360. Обзор Pandas и создание DataFrame"
   },
   {
     "term_ru": "заголовок",
+    "term_uk": "заголовок",
     "term_en": "heading",
     "context": null,
     "source": "33 - Обработка ошибок / 137. РЕШЕНИЕ - Обработка ошибок"
   },
   {
     "term_ru": "шрифт",
+    "term_uk": "шрифт",
     "term_en": "font",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "размер шрифта",
+    "term_uk": "розмір шрифту",
     "term_en": "font size",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 6. Установка редактора кода VS Code"
   },
   {
     "term_ru": "цвет",
+    "term_uk": "колір",
     "term_en": "color",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "ширина",
+    "term_uk": "ширина",
     "term_en": "width",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 10. Выполнения кода в Visual Studio Code"
   },
   {
     "term_ru": "высота",
+    "term_uk": "висота",
     "term_en": "height",
     "context": null,
     "source": "29 - Распаковка словареи / 122. Объединение словарей"
   },
   {
     "term_ru": "пиксель",
+    "term_uk": "піксель",
     "term_en": "pixel",
     "context": null,
     "source": "65 - Pygame Создание игры типа shooter / 316. Добавление корабля на экран"
   },
   {
     "term_ru": "прямоугольник",
+    "term_uk": "прямокутник",
     "term_en": "rectangle",
     "context": null,
     "source": "64 - Pygame Добавление и перемещение объектов / 309. Добавление прямоугольника в игре"
   },
   {
     "term_ru": "поверхность",
+    "term_uk": "поверхня",
     "term_en": "surface",
     "context": "Pygame Surface",
     "source": "64 - Pygame Добавление и перемещение объектов / 309. Добавление прямоугольника в игре"
   },
   {
     "term_ru": "экран",
+    "term_uk": "екран",
     "term_en": "screen",
     "context": null,
     "source": "1 - Введение в Python / 3. Как проходить курс"
   },
   {
     "term_ru": "парсинг",
+    "term_uk": "парсинг",
     "term_en": "parsing",
     "context": null,
     "source": "44 - JSON / 197. Практика - JSON"
   },
   {
     "term_ru": "парсер",
+    "term_uk": "парсер",
     "term_en": "parser",
     "context": null,
     "source": "71 - Pandas Работа с данными / 380. Создание DataFrame из CSV файла"
   },
   {
     "term_ru": "компонент",
+    "term_uk": "компонент",
     "term_en": "component",
     "context": null,
     "source": "55 - Django Введение в веб фреимворк / 244. Введение в Django и паттерн MVC"
   },
   {
     "term_ru": "контекст",
+    "term_uk": "контекст",
     "term_en": "context",
     "context": null,
     "source": "1 - Введение в Python / 1. Введение в курс Python"
   },
   {
     "term_ru": "контент",
+    "term_uk": "контент",
     "term_en": "content",
     "context": null,
     "source": "47 - Работа с CSV фаилами / 211. Практика - Чтение из CSV файлов"
   },
   {
     "term_ru": "содержимое",
+    "term_uk": "вміст",
     "term_en": "contents",
     "context": null,
     "source": "2 - Установка и настроика редактора Visual Studio Code / 8. Изменение настроек редактора VS Code"
   },
   {
     "term_ru": "навигация",
+    "term_uk": "навігація",
     "term_en": "navigation",
     "context": null,
     "source": "10 - Типы и структуры данных / 33. Практика - Встроенная функция id и объекты"
   },
   {
     "term_ru": "иерархия",
+    "term_uk": "ієрархія",
     "term_en": "hierarchy",
     "context": null,
     "source": "41 - Магические методы в классах / 182. Практика - Создание подклассов"
   },
   {
     "term_ru": "спецификация",
+    "term_uk": "специфікація",
     "term_en": "specification",
     "context": null,
     "source": "56 - Django Создание проекта / 251. Настройки WSGI и ASGI"
   },
   {
     "term_ru": "метрика",
+    "term_uk": "метрика",
     "term_en": "metric",
     "context": null,
     "source": "18 - Наборы / 74. Практика - Симметричная разница в наборах"
   },
   {
     "term_ru": "инициализация",
+    "term_uk": "ініціалізація",
     "term_en": "initialization",
     "context": null,
     "source": "54 - Виртуальные среды PIP и Pipenv / 235. Менеджер пакетов PIP"
   },
   {
     "term_ru": "интерполяция",
+    "term_uk": "інтерполяція",
     "term_en": "interpolation",
     "context": null,
     "source": "75 - ДОПОЛНЕНИЕ Краткии курс по Python ОПЦИОНАЛЬНО / 456. Форматирование строк"
   },
   {
     "term_ru": "байт",
+    "term_uk": "байт",
     "term_en": "byte",
     "context": null,
     "source": "39 - Сокращенныи цикл for in / 170. Практика - генераторы"
   },
   {
     "term_ru": "мегабайт",
+    "term_uk": "мегабайт",
     "term_en": "megabyte",
     "context": null,
     "source": "39 - Сокращенныи цикл for in / 170. Практика - генераторы"
   },
   {
     "term_ru": "ядро",
+    "term_uk": "ядро",
     "term_en": "kernel",
     "context": "Процес виконання коду в Jupyter Notebook",
     "source": "68 - Jupyter Notebook / 331. Использование переменных в Jupyter"
