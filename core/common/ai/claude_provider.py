@@ -100,13 +100,15 @@ class ClaudeProvider:
         self._client = anthropic.Anthropic(api_key=api_key or config.ANTHROPIC_API_KEY)
         self._model = model or config.LLM_MODEL
 
-    def _complete(self, system: str, user: str, max_tokens: int = 1024) -> str:
+    def _complete(self, system: str, user: str, max_tokens: int = 1024, temperature: float | None = None) -> str:
+        extra = {} if temperature is None else {"temperature": temperature}
         try:
             response = self._client.messages.create(
                 model=self._model,
                 max_tokens=max_tokens,
                 system=system,
                 messages=[{"role": "user", "content": user}],
+                **extra,
             )
         except Exception:
             logger.exception("Claude API call failed")
@@ -120,11 +122,12 @@ class ClaudeProvider:
             raise AIGenerationError("AI returned an empty response")
         return text
 
-    def _complete_json(self, system: str, user: str, max_tokens: int = 1024) -> dict:
+    def _complete_json(self, system: str, user: str, max_tokens: int = 1024, temperature: float | None = None) -> dict:
         text = self._complete(
             system + "\n\nВідповідай ЛИШЕ JSON-об'єктом, без markdown-огорожі, без пояснень навколо.",
             user,
             max_tokens=max_tokens,
+            temperature=temperature,
         )
         cleaned = text.strip()
         if cleaned.startswith("```"):
@@ -282,19 +285,37 @@ class ClaudeProvider:
 
     # --- речення з пропуском (слова на день) -------------------------
 
-    def generate_fill_blank_sentence(self, word: str, translation: str) -> FillBlankSentence:
+    def generate_fill_blank_sentence(
+        self, word: str, translation: str, avoid: list[str] | None = None
+    ) -> FillBlankSentence:
+        """`avoid` - the word's sentences that already exist: the new one must
+        be clearly different from them (user feedback: AI sentences used to
+        repeat an existing one with a single word changed)."""
+        existing = "\n".join(f"- {a}" for a in (avoid or []))
+        user = f"Слово: {word} ({translation})"
+        if existing:
+            user += (
+                "\n\nУже є такі речення з цим словом — НЕ повторюй їх і не перефразовуй, "
+                f"придумай зовсім іншу ситуацію:\n{existing}"
+            )
         data = self._complete_json(
             system=(
                 "Створюєш одне коротке природне речення англійською (рівень A2-B1) "
                 "для вправи 'встав слово'. Речення має використовувати задане слово "
                 "в заданому значенні (форму можна змінювати), але замість самого "
-                'слова постав рівно один пропуск "___". Відповідай JSON: '
+                'слова постав рівно один пропуск "___". Покажи одне з популярних, '
+                "живих уживань слова: типову колокацію, фразу чи ситуацію з реального "
+                "мовлення. Якщо вже є речення з цим словом, нове має відрізнятися від "
+                "усіх: інша тема й ситуація, інша колокація, по можливості інша "
+                "граматична форма слова (час, число, частина мови) і інша будова "
+                "речення — а не заміна одного-двох слів. Відповідай JSON: "
                 '{"sentence": "речення з ___", "answer": "слово саме в тій формі, '
                 'що стоїть у пропуску", "translation": "переклад повного речення '
                 'українською"}'
             ),
-            user=f"Слово: {word} ({translation})",
+            user=user,
             max_tokens=200,
+            temperature=1.0,
         )
         result = _parse_fill_blank(data)
         if result is None:

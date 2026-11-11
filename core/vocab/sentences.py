@@ -14,6 +14,7 @@ so it is paid for only once) when this run has used up all stored ones, or
 when every stored one has already been shown ROTATE_LIMIT times.
 """
 
+import difflib
 import json
 import logging
 from dataclasses import dataclass
@@ -113,6 +114,28 @@ def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTEN
 
 
 ROTATE_LIMIT = 2
+TOO_SIMILAR = 0.7  # difflib ratio above which a new sentence counts as a near-copy
+
+
+def similarity(a: str, b: str) -> float:
+    return difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio()
+
+
+def _generate_distinct(provider: LLMProvider, word: Word, stored: list[WordSentence]) -> FillBlankSentence:
+    """A new AI sentence that isn't a near-copy of a stored one: one retry
+    if the first is too similar; then the less similar of the two is kept
+    (better than nothing). Raises AIGenerationError if the AI fails."""
+    avoid = [s.sentence for s in stored]
+    best, best_score = None, 2.0
+    for _ in range(2):
+        candidate = provider.generate_fill_blank_sentence(word.english, word.translation, avoid=avoid)
+        score = max((similarity(candidate.sentence, a) for a in avoid), default=0.0)
+        if score < best_score:
+            best, best_score = candidate, score
+        if score <= TOO_SIMILAR:
+            break
+        avoid = avoid + [candidate.sentence]
+    return best
 
 
 def _least_shown(candidates: list[WordSentence]) -> WordSentence:
@@ -136,7 +159,7 @@ def next_sentence(
         chosen = _least_shown(fresh)
     else:
         try:
-            generated = provider.generate_fill_blank_sentence(word.english, word.translation)
+            generated = _generate_distinct(provider, word, stored)
         except AIGenerationError:
             logger.warning("Could not generate a fill-blank sentence for %r", word.english)
             if not stored:

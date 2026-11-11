@@ -48,3 +48,20 @@ def test_generate_fill_blank_sentences_drops_unusable_items(monkeypatch):
 def test_generate_fill_blank_sentences_raises_when_none_usable(monkeypatch):
     with pytest.raises(AIGenerationError):
         _provider(monkeypatch, {"sentences": []}).generate_fill_blank_sentences("apple", "яблуко", 3)
+
+
+def test_generate_fill_blank_sentence_sends_existing_sentences_and_high_temperature(monkeypatch):
+    provider = ClaudeProvider(api_key="test-key-never-used", model="test-model")
+    calls = []
+
+    def fake_complete_json(system, user, max_tokens=1024, temperature=None):
+        calls.append({"system": system, "user": user, "temperature": temperature})
+        return {"sentence": "Let's ___ out.", "answer": "go", "translation": "Ходімо."}
+
+    monkeypatch.setattr(provider, "_complete_json", fake_complete_json)
+
+    provider.generate_fill_blank_sentence("go", "йти", avoid=["We ___ home."])
+
+    assert "We ___ home." in calls[0]["user"]
+    assert "НЕ повторюй" in calls[0]["user"]
+    assert calls[0]["temperature"] == 1.0

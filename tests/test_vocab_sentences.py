@@ -174,8 +174,57 @@ def test_real_ai_sentences_are_kept_fake_ones_are_dropped_on_sync(repo, tmp_path
 
 
 class _FailingProvider(FakeProvider):
-    def generate_fill_blank_sentence(self, word, translation):
+    def generate_fill_blank_sentence(self, word, translation, avoid=None):
         raise AIGenerationError("down")
+
+
+class _ScriptedProvider(FakeProvider):
+    """Returns the given sentences in turn and records each `avoid` list."""
+
+    is_fake = False
+
+    def __init__(self, replies):
+        self.replies = list(replies)
+        self.avoid_calls = []
+
+    def generate_fill_blank_sentence(self, word, translation, avoid=None):
+        from core.common.ai.provider import FillBlankSentence
+
+        self.avoid_calls.append(list(avoid or []))
+        return FillBlankSentence(sentence=self.replies.pop(0), answer=word, translation="x")
+
+
+def test_new_ai_sentence_is_asked_to_differ_from_the_existing_ones(repo):
+    word = repo.add_word(1, "go", "йти")
+    s = repo.add_sentence(word.id, "We ___ home after school.", "went", "x", "prepared")
+    provider = _ScriptedProvider(["Let's ___ to the mountains next summer."])
+
+    new = sentences.next_sentence(repo, provider, word, {s.id})
+
+    assert provider.avoid_calls == [["We ___ home after school."]]
+    assert new.sentence == "Let's ___ to the mountains next summer."
+
+
+def test_a_near_copy_of_an_existing_sentence_is_retried_once(repo):
+    word = repo.add_word(1, "go", "йти")
+    s = repo.add_sentence(word.id, "We ___ home after school.", "went", "x", "prepared")
+    provider = _ScriptedProvider(["We ___ home after work.", "Let's ___ to the mountains next summer."])
+
+    new = sentences.next_sentence(repo, provider, word, {s.id})
+
+    assert len(provider.avoid_calls) == 2
+    assert "We ___ home after work." in provider.avoid_calls[1]  # told not to repeat that one either
+    assert new.sentence == "Let's ___ to the mountains next summer."
+
+
+def test_when_both_tries_are_near_copies_the_less_similar_is_kept(repo):
+    word = repo.add_word(1, "go", "йти")
+    s = repo.add_sentence(word.id, "We ___ home after school.", "went", "x", "prepared")
+    provider = _ScriptedProvider(["We ___ home after school!", "We ___ home after the long day."])
+
+    new = sentences.next_sentence(repo, provider, word, {s.id})
+
+    assert new.sentence == "We ___ home after the long day."
 
 
 def test_ai_failure_falls_back_to_a_stored_sentence_or_none(repo, tmp_path):

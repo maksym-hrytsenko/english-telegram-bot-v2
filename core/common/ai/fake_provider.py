@@ -66,7 +66,9 @@ class FakeProvider:
         ok = bool(answer.strip())
         return Feedback(correct=ok, message="OK" if ok else "Порожня відповідь.")
 
-    def generate_fill_blank_sentence(self, word: str, translation: str) -> FillBlankSentence:
+    def generate_fill_blank_sentence(
+        self, word: str, translation: str, avoid: list[str] | None = None
+    ) -> FillBlankSentence:
         return FillBlankSentence(
             sentence="[test mode] This is a ___ sentence.",
             answer=word,
