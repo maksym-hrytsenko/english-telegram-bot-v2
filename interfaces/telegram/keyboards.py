@@ -62,6 +62,18 @@ def cards_keyboard(word_id: int, revealed: bool, show_audio: bool) -> types.Inli
     return markup
 
 
+def match_keyboard(cells: list[tuple[tuple[str, str], tuple[str, str]]]) -> types.InlineKeyboardMarkup:
+    """"Пари": one row per slot, (left button, right button), each given as
+    (text, callback_data)."""
+    markup = types.InlineKeyboardMarkup()
+    for (left_text, left_data), (right_text, right_data) in cells:
+        markup.row(
+            types.InlineKeyboardButton(left_text, callback_data=left_data),
+            types.InlineKeyboardButton(right_text, callback_data=right_data),
+        )
+    return markup
+
+
 def cards_undo_keyboard(word_id: int, learned: bool) -> types.InlineKeyboardMarkup:
     """The one button left on the last answered card: flips its answer."""
     label = "↩️ Змінити на «Ще ні»" if learned else "↩️ Змінити на «Вивчив»"

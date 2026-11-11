@@ -375,6 +375,179 @@ def register(ctx: BotContext) -> dict:
         bot.send_message(chat_id, "Гарна робота! 👍")
 
     # ------------------------------------------------------------------
+    # study mode 2: match pairs (SPEC.md 6.2 #2)
+    #
+    # The WHOLE pack, shuffled, dealt in rounds of MATCH_ROUND_SIZE; a short
+    # last round is topped up with random learned words (then any words) so
+    # it still has something to choose between. One message per round: a
+    # grid of buttons, English on the left, the translations shuffled on the
+    # right; the user taps one in each column (either order). A right pair
+    # turns ✅ and stops reacting, a wrong one flashes ❌ in the text and
+    # counts a mistake. Callback data carries only slot numbers. Nothing is
+    # written to the DB (SPEC.md 6.1).
+    # ------------------------------------------------------------------
+
+    MATCH_MODE = study_modes.MATCH
+    MATCH_ROUND_SIZE = 5
+    MATCH_TITLE = "🔗 Пари — з'єднай слово з перекладом"
+
+    def _start_match(chat_id: int) -> None:
+        pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
+        if not pack.word_ids:
+            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            return
+        queue = list(pack.word_ids)
+        random.shuffle(queue)
+        rounds = [queue[i : i + MATCH_ROUND_SIZE] for i in range(0, len(queue), MATCH_ROUND_SIZE)]
+        state = rt()
+        state.clear()
+        state.update(mode=MATCH_MODE, rounds=rounds, round_no=0, total_mistakes=0, words_done=0)
+        _deal_match_round(chat_id)
+
+    def _top_up_round(word_ids: list[int]) -> list[int]:
+        """A short round gets random learned words (else any words) added,
+        so there is still a real choice to make."""
+        missing = MATCH_ROUND_SIZE - len(word_ids)
+        if missing <= 0:
+            return word_ids
+        taken = set(word_ids)
+        translations = {repo.get_word(i).translation.lower() for i in word_ids}
+        extra = []
+        for pool in (repo.get_random_learned_words(ctx.user.id, 20), repo.get_random_words(ctx.user.id, 20)):
+            for w in pool:
+                if len(extra) == missing:
+                    break
+                if w.id not in taken and w.translation.lower() not in translations:
+                    extra.append(w.id)
+                    taken.add(w.id)
+                    translations.add(w.translation.lower())
+        return word_ids + extra
+
+    def _deal_match_round(chat_id: int) -> None:
+        state = rt()
+        own = state["rounds"][state["round_no"]]
+        word_ids = _top_up_round(list(own))
+        random.shuffle(word_ids)
+        right = list(range(len(word_ids)))
+        random.shuffle(right)
+        state.update(
+            words=word_ids,
+            own_count=len(own),
+            right=right,  # right[j] = index (into words) of the translation in right slot j
+            done_left=set(),  # indexes into words whose English button is matched
+            done_right=set(),  # indexes into words whose translation button is matched
+            sel_left=None,
+            sel_right=None,
+            mistakes=0,
+        )
+        sent = bot.send_message(chat_id, _match_text(), reply_markup=_match_markup())
+        state["msg_id"] = sent.message_id
+
+    def _match_text(note: str = "") -> str:
+        state = rt()
+        rounds = len(state["rounds"])
+        text = f"{MATCH_TITLE}\nРаунд {state['round_no'] + 1} з {rounds}"
+        if state["mistakes"]:
+            text += f" · помилок: {state['mistakes']}"
+        return text + (f"\n\n{note}" if note else "")
+
+    def _match_markup():
+        state = rt()
+        words = [repo.get_word(i) for i in state["words"]]
+        cells = []
+        for row in range(len(words)):
+            left_word = words[row]
+            if row in state["done_left"]:
+                left = (f"✅ {left_word.english}", "v:mt:x")
+            else:
+                mark = "👉 " if state["sel_left"] == row else ""
+                left = (f"{mark}{left_word.english}", f"v:mt:l:{row}")
+            idx = state["right"][row]
+            if idx in state["done_right"]:
+                right = (f"✅ {words[idx].translation}", "v:mt:x")
+            else:
+                mark = "👉 " if state["sel_right"] == row else ""
+                right = (f"{mark}{words[idx].translation}", f"v:mt:r:{row}")
+            cells.append((left, right))
+        return keyboards.match_keyboard(cells)
+
+    def _match_pick(call, side: str, slot: int) -> None:
+        state = rt()
+        if state.get("mode") != MATCH_MODE or "words" not in state or slot >= len(state["words"]):
+            return
+        if (side == "l" and slot in state["done_left"]) or (side == "r" and state["right"][slot] in state["done_right"]):
+            return
+        state["sel_left" if side == "l" else "sel_right"] = slot
+        if state["sel_left"] is None or state["sel_right"] is None:
+            _edit_match(call.message.chat.id, _match_text())
+            return
+        words = [repo.get_word(i) for i in state["words"]]
+        li, ri = state["sel_left"], state["right"][state["sel_right"]]
+        left_word, right_word = words[li], words[ri]
+        state["sel_left"] = state["sel_right"] = None
+        if left_word.translation.strip().lower() == right_word.translation.strip().lower():
+            # same translation = a right pair, even if it's the other synonym's slot
+            state["done_left"].add(li)
+            state["done_right"].add(ri)
+            if len(state["done_left"]) >= len(words):
+                _finish_match_round(call.message.chat.id)
+                return
+            _edit_match(call.message.chat.id, _match_text(f"✅ {left_word.english} — {left_word.translation}"))
+        else:
+            state["mistakes"] += 1
+            _edit_match(call.message.chat.id, _match_text(f"❌ {left_word.english} ≠ {right_word.translation}"))
+
+    def _edit_match(chat_id: int, text: str, with_buttons: bool = True) -> None:
+        try:
+            bot.edit_message_text(
+                text, chat_id=chat_id, message_id=rt()["msg_id"],
+                reply_markup=_match_markup() if with_buttons else None,
+            )
+        except Exception:  # "message is not modified" etc.
+            logger.debug("Could not update the match message", exc_info=True)
+
+    def _finish_match_round(chat_id: int) -> None:
+        state = rt()
+        state["total_mistakes"] += state["mistakes"]
+        state["words_done"] += state["own_count"]
+        lines = [f"{MATCH_TITLE}\nРаунд {state['round_no'] + 1} з {len(state['rounds'])} — усі пари знайдено ✅"]
+        lines.extend(f"{repo.get_word(i).english} — {repo.get_word(i).translation}" for i in state["words"])
+        _edit_match(chat_id, "\n".join(lines), with_buttons=False)
+        has_next = state["round_no"] + 1 < len(state["rounds"])
+        result = f"Помилок у раунді: {state['mistakes']}" if state["mistakes"] else "Без жодної помилки! 🎯"
+        if has_next:
+            bot.send_message(
+                chat_id,
+                result,
+                reply_markup=keyboards.buttons_row([("Наступний раунд", "v:mt:next"), ("Завершити", "v:mt:done")]),
+            )
+        else:
+            _match_summary(chat_id, prefix=result + "\n\n")
+
+    def _next_match_round(chat_id: int) -> None:
+        state = rt()
+        if state.get("mode") != MATCH_MODE or state["round_no"] + 1 >= len(state["rounds"]):
+            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            return
+        if len(state["done_left"]) < len(state["words"]):
+            return  # the current round is still going (a stray old button)
+        state["round_no"] += 1
+        _deal_match_round(chat_id)
+
+    def _match_summary(chat_id: int, prefix: str = "") -> None:
+        state = rt()
+        if state.get("mode") != MATCH_MODE:
+            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            return
+        total = state["total_mistakes"]
+        text = (
+            f"{prefix}🔗 Пари завершено! Слів пакета пройдено: {state['words_done']}\n"
+            + (f"Помилок усього: {total}" if total else "Без жодної помилки!")
+        )
+        vocab_session.clear_runtime(ctx.user.id)
+        bot.send_message(chat_id, text)
+
+    # ------------------------------------------------------------------
     # study mode 3: translate uk -> en (SPEC.md 6.2 #3)
     #
     # `queue` starts as the WHOLE pack shuffled, every time this mode is
@@ -722,6 +895,7 @@ def register(ctx: BotContext) -> dict:
         ("cards", CARDS_EN_UK): lambda chat_id: _start_cards(chat_id, CARDS_EN_UK),
         ("cards", CARDS_UK_EN): lambda chat_id: _start_cards(chat_id, CARDS_UK_EN),
         ("translate", None): _start_translate,
+        (MATCH_MODE, None): _start_match,
         (FILL_BLANK, FILL_BLANK_CHOICE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_CHOICE),
         (FILL_BLANK, FILL_BLANK_WRITE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_WRITE),
     }
@@ -1152,6 +1326,14 @@ def register(ctx: BotContext) -> dict:
                     _mark_card(chat_id, word_id, False)
                 elif sub == "undo":
                     _undo_card(chat_id, word_id)
+        elif action == "mt":
+            sub = parts[2]
+            if sub in ("l", "r"):
+                _match_pick(call, sub, int(parts[3]))
+            elif sub == "next":
+                _next_match_round(chat_id)
+            elif sub == "done":
+                _match_summary(chat_id)
         elif action == "add":
             if parts[2] == "pick":
                 _pick_add_suggestion(chat_id, int(parts[3]))

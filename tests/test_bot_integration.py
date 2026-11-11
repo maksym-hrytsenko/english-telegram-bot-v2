@@ -715,7 +715,7 @@ def test_tapping_a_mode_in_the_words_menu_opens_it(live_bot):
 
     sent.clear()
     bot.process_new_updates([make_message_update("🔗 Пари")])
-    assert "ще в розробці" in sent[0]["text"]
+    assert sent[0]["text"].startswith("🔗 Пари")  # the mode itself (was "в розробці" before v1.1)
 
 
 def test_words_menu_back_button_restores_the_main_menu(live_bot):
@@ -792,15 +792,18 @@ def test_variant_menu_back_button_restores_the_words_menu(live_bot):
     assert _reply_labels(sent[0]) == list(menu._MENUS[menu.WORDS_MENU].labels)
 
 
-def test_modes_and_variants_without_a_runner_say_in_development(live_bot):
+def test_modes_and_variants_without_a_runner_say_in_development(live_bot, monkeypatch):
+    # Every real mode has a runner now ("Пари" got one in v1.1), so a
+    # catalogue entry without one is simulated.
     bot, ctx, sent, edits, answered = live_bot
     ctx.vocab_repo.add_word(ctx.user.id, "word", "слово")
+    future = study_modes.StudyMode("future", "🧪", "Майбутній", "ще не готовий")
+    monkeypatch.setattr(study_modes, "STUDY_MODES", study_modes.STUDY_MODES + (future,))
 
-    for data in ("v:mode:match",):
-        sent.clear()
-        bot.process_new_updates([make_callback_update(data)])
-        assert len(sent) == 1, data
-        assert "ще в розробці" in sent[0]["text"], data
+    sent.clear()
+    bot.process_new_updates([make_callback_update("v:mode:future")])
+    assert len(sent) == 1
+    assert "ще в розробці" in sent[0]["text"]
 
 
 # ----------------------------------------------------------------------
@@ -1849,3 +1852,106 @@ def test_fill_blank_rerun_starts_with_a_different_sentence(live_bot):
         bot.process_new_updates([make_message_update("went")])
 
     assert "(1)" in firsts[0] and "(2)" in firsts[1] and "(3)" in firsts[2]
+
+
+# ----------------------------------------------------------------------
+# study mode 2: match pairs
+# ----------------------------------------------------------------------
+
+
+def _match_buttons(markup) -> list[tuple[str, str, str, str]]:
+    return [(r[0].text, r[0].callback_data, r[1].text, r[1].callback_data) for r in markup.keyboard]
+
+
+def _solve_match_round(bot, ctx):
+    """Taps every right pair of the current round; returns the edits' texts."""
+    state = vocab_session.get_runtime(ctx.user.id)
+    for row in range(len(state["words"])):
+        if row in state["done_left"]:
+            continue
+        slot = state["right"].index(row)
+        bot.process_new_updates([make_callback_update(f"v:mt:l:{row}")])
+        bot.process_new_updates([make_callback_update(f"v:mt:r:{slot}")])
+
+
+def test_match_shows_english_left_and_translations_right(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(5):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("🔗 Пари")])
+
+    grid = _match_buttons(sent[-1]["kwargs"]["reply_markup"])
+    assert len(grid) == 5
+    assert {g[0] for g in grid} == {f"word{i}" for i in range(5)}
+    assert {g[2] for g in grid} == {f"переклад{i}" for i in range(5)}
+    assert all(g[1].startswith("v:mt:l:") and g[3].startswith("v:mt:r:") for g in grid)
+
+
+def test_match_right_pair_is_marked_and_wrong_pair_counts_a_mistake(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(5):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+    bot.process_new_updates([make_callback_update("v:mode:match")])
+    state = vocab_session.get_runtime(ctx.user.id)
+    right_slot = state["right"].index(0)
+    wrong_slot = state["right"].index(1)
+
+    bot.process_new_updates([make_callback_update("v:mt:l:0")])
+    bot.process_new_updates([make_callback_update(f"v:mt:r:{wrong_slot}")])
+    assert "❌" in edits[-1]["text"] and state["mistakes"] == 1
+
+    bot.process_new_updates([make_callback_update(f"v:mt:r:{right_slot}")])  # right side first works too
+    bot.process_new_updates([make_callback_update("v:mt:l:0")])
+    assert "✅" in edits[-1]["text"]
+    grid = _match_buttons(edits[-1]["kwargs"]["reply_markup"])
+    assert grid[0][0].startswith("✅") and grid[0][1] == "v:mt:x"
+    assert not ctx.vocab_repo.get_word(state["words"][0]).is_learned
+
+
+def test_match_plays_the_whole_pack_in_rounds_then_summarises(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(7):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+    bot.process_new_updates([make_callback_update("v:mode:match")])
+
+    _solve_match_round(bot, ctx)
+    assert _callbacks(sent[-1]) == ["v:mt:next", "v:mt:done"]
+
+    bot.process_new_updates([make_callback_update("v:mt:next")])
+    state = vocab_session.get_runtime(ctx.user.id)
+    assert state["own_count"] == 2 and len(state["words"]) == 5  # short round topped up
+    _solve_match_round(bot, ctx)
+
+    assert "Пари завершено" in sent[-1]["text"]
+    assert "Слів пакета пройдено: 7" in sent[-1]["text"]
+
+
+def test_match_synonyms_with_the_same_translation_match_either_way(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    ctx.vocab_repo.add_word(ctx.user.id, "answer", "відповідь")
+    ctx.vocab_repo.add_word(ctx.user.id, "response", "відповідь")
+    bot.process_new_updates([make_callback_update("v:mode:match")])
+    state = vocab_session.get_runtime(ctx.user.id)
+    words = [ctx.vocab_repo.get_word(i) for i in state["words"]]
+    a = next(i for i, w in enumerate(words) if w.english == "answer")
+    r = next(i for i, w in enumerate(words) if w.english == "response")
+
+    bot.process_new_updates([make_callback_update(f"v:mt:l:{a}")])
+    bot.process_new_updates([make_callback_update(f"v:mt:r:{state['right'].index(r)}")])
+
+    assert state["mistakes"] == 0 and a in state["done_left"] and r in state["done_right"]
+
+
+def test_match_done_button_ends_early_with_a_summary(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(7):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+    bot.process_new_updates([make_callback_update("v:mode:match")])
+    _solve_match_round(bot, ctx)
+
+    bot.process_new_updates([make_callback_update("v:mt:done")])
+
+    assert "Пари завершено" in sent[-1]["text"] and "пройдено: 5" in sent[-1]["text"]
+    assert vocab_session.get_runtime(ctx.user.id) == {}
