@@ -230,6 +230,22 @@ CREATE TABLE IF NOT EXISTS daily_activity (
     PRIMARY KEY (user_id, date)
 );
 
+-- "📝 Письмо" (SPEC.md 8.1): every text the user wrote, with the AI review
+-- (JSON) and the total score; NULL score when the review failed.
+CREATE TABLE IF NOT EXISTS writing_submissions (
+    id INTEGER PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    kind TEXT NOT NULL,
+    topic TEXT NOT NULL,
+    target_words TEXT NOT NULL,
+    text TEXT NOT NULL,
+    word_count INTEGER NOT NULL,
+    score_total INTEGER,
+    level TEXT,
+    review TEXT,
+    created_at DATETIME NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS achievements (
     user_id INTEGER NOT NULL REFERENCES users(id),
     code TEXT NOT NULL,

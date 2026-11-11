@@ -2,7 +2,8 @@ from core.vocab.study_modes import STUDY_MODES, get_mode
 
 
 def test_final_mode_set():
-    assert [m.key for m in STUDY_MODES] == ["cards", "match", "translate", "fill_blank"]
+    # v1.1: "write_text" added - a link to the writing section with the pack's words
+    assert [m.key for m in STUDY_MODES] == ["cards", "match", "translate", "fill_blank", "write_text"]
 
 
 def test_keys_are_unique_and_callback_safe():

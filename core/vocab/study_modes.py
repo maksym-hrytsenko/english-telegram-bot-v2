@@ -40,6 +40,7 @@ CARDS = "cards"
 MATCH = "match"
 TRANSLATE = "translate"
 FILL_BLANK = "fill_blank"
+WRITE_TEXT = "write_text"
 
 CARDS_EN_UK = "en_uk"
 CARDS_UK_EN = "uk_en"
@@ -73,6 +74,12 @@ STUDY_MODES: tuple[StudyMode, ...] = (
             StudyVariant(FILL_BLANK_CHOICE, "🔘 Вибрати з 3 варіантів", "правильне слово серед трьох запропонованих"),
             StudyVariant(FILL_BLANK_WRITE, "⌨️ Написати самому", "без варіантів, слово пишеш сам"),
         ),
+    ),
+    StudyMode(
+        WRITE_TEXT,
+        "🧱",
+        "Текст зі словами",
+        "пишеш коротку розповідь зі словами пакета, AI перевіряє й оцінює (розділ «📝 Письмо»)",
     ),
 )
 

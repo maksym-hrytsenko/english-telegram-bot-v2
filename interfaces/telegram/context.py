@@ -13,6 +13,7 @@ from core.motivation.repository import MotivationRepository
 from core.motivation.streak import compute_streak, medals_due
 from core.notifications.repository import NotificationRepository
 from core.practice.repository import PracticeRepository
+from core.writing.repository import WritingRepository
 from core.vocab.repository import VocabRepository
 
 logger = logging.getLogger(__name__)
@@ -40,6 +41,7 @@ class BotContext:
         self.practice_repo = practice_repo
         self.notif_repo = notif_repo
         self.motivation_repo = motivation_repo or MotivationRepository(db)
+        self.writing_repo = WritingRepository(db)
 
     def record_activity(self, chat_id: int) -> None:
         """Call on every answered task (any mode). The first answer of a day

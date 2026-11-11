@@ -900,6 +900,8 @@ def register(ctx: BotContext) -> dict:
         ("cards", CARDS_UK_EN): lambda chat_id: _start_cards(chat_id, CARDS_UK_EN),
         ("translate", None): _start_translate,
         (MATCH_MODE, None): _start_match,
+        # lives in the writing section; the words menu just links to it
+        (study_modes.WRITE_TEXT, None): lambda chat_id: menu.dispatch(menu.WRITING_PACK_ACTION, chat_id),
         (FILL_BLANK, FILL_BLANK_CHOICE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_CHOICE),
         (FILL_BLANK, FILL_BLANK_WRITE): lambda chat_id: _start_fill_blank(chat_id, FILL_BLANK_WRITE),
     }

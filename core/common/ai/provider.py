@@ -79,6 +79,9 @@ class LLMProvider(Protocol):
     ) -> FillBlankSentence: ...
     def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]: ...
 
+    # письмо: оцінка тексту користувача (core/writing/models.py)
+    def review_writing(self, text: str, task: "WritingTask") -> "WritingReview": ...
+
     # тренування: `count` нових завдань типу `mode` у форматі content/practice/README.md;
     # `examples` - зразки з файлу (формат і якість), `avoid` - що вже є (не повторювати).
     # Сирі dict-и: перевіряє їх core/practice/content.py.

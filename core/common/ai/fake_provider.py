@@ -17,6 +17,19 @@ class FakeProvider:
     def generate_example(self, word: str, translation: str) -> str:
         return f"This is an example sentence with the word '{word}'."
 
+    def review_writing(self, text, task):
+        from core.writing.analysis import is_used
+        from core.writing.models import WordUsage, WritingError, WritingReview
+
+        return WritingReview(
+            scores={"task": 4, "grammar": 3, "vocabulary": 4, "coherence": 4},
+            level="B1",
+            summary="[test mode] Непоганий текст.",
+            errors=[WritingError("[test mode] fragment", "[test mode] correction", "[test mode] пояснення")],
+            word_usage=[WordUsage(w, is_used(w, text), is_used(w, text)) for w in task.target_words],
+            corrected_text="[test mode] " + text,
+        )
+
     def generate_reading_text(self, words: list[str]) -> str:
         return "A short test story that uses: " + ", ".join(words) + "."
 

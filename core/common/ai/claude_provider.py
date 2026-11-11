@@ -17,6 +17,8 @@ from core.common.ai.provider import (
     WordSuggestion,
 )
 
+from core.writing.models import WritingReview, WritingTask, review_from_dict
+
 logger = logging.getLogger(__name__)
 
 _GRAMMAR_EXERCISE_INSTRUCTIONS = {
@@ -372,6 +374,46 @@ class ClaudeProvider:
         if not isinstance(items, list) or not items:
             raise AIGenerationError("AI returned no practice tasks")
         return items
+
+    # --- письмо ----------------------------------------------------------
+
+    def review_writing(self, text: str, task: WritingTask) -> WritingReview:
+        """One request: scores, CEFR level, every error with a fix and a
+        Ukrainian explanation, per-word usage, the corrected text. ~1.5k
+        input + ~1-1.5k output tokens with Haiku 4.5 = about $0.005-0.008."""
+        limits = f"{task.min_words}-{task.max_words}" if task.max_words else f"від {task.min_words}"
+        user = (
+            f"Завдання: {task.topic_en}\n"
+            f"Обсяг: {limits} слів.\n"
+            f"Обов'язкові слова: {', '.join(task.target_words)}\n\n"
+            f"Текст учня:\n{text}"
+        )
+        data = self._complete_json(system=_WRITING_SYSTEM, user=user, max_tokens=2500)
+        review = review_from_dict(data, task.target_words)
+        if review is None:
+            raise AIGenerationError("AI returned an unusable writing review")
+        return review
+
+_WRITING_SYSTEM = (
+    "Ти — уважний і доброзичливий викладач англійської для українськомовного учня рівня B1. "
+    "Перевіряєш його письмовий текст. Оціни за 4 критеріями цілими балами 0-5: "
+    "task (наскільки розкрито тему/завдання й дотримано обсягу), grammar (граматика), "
+    "vocabulary (лексика: різноманітність і доречність), coherence (зв'язність і логіка). "
+    "Визнач орієнтовний рівень CEFR тексту (A1-C2). "
+    "Випиши ВСІ помилки (граматика, лексика, правопис, артиклі, прийменники, неприродні вирази): "
+    "fragment — точний фрагмент з тексту учня, correction — як правильно, explanation — коротке "
+    "пояснення українською, чому так. "
+    "Для кожного обов'язкового слова: used — чи вжите воно в тексті (у будь-якій формі), "
+    "correct — чи вжите правильно за змістом і граматикою, comment — коротко українською, "
+    "якщо вжито неточно або не вжито. "
+    "summary — 1-2 речення українською: загальне враження й головна порада. "
+    "corrected_text — увесь текст учня з виправленими помилками, зберігаючи його стиль і зміст. "
+    'Відповідай JSON: {"scores": {"task": 0, "grammar": 0, "vocabulary": 0, "coherence": 0}, '
+    '"level": "B1", "summary": "...", "errors": [{"fragment": "...", "correction": "...", '
+    '"explanation": "..."}], "word_usage": [{"word": "...", "used": true, "correct": true, '
+    '"comment": ""}], "corrected_text": "..."}'
+)
+
 
 def _parse_fill_blank(data) -> FillBlankSentence | None:
     try:

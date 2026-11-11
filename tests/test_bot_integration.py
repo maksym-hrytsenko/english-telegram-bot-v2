@@ -685,7 +685,7 @@ def _current_translate_word(ctx, sent):
     return ctx.vocab_repo.get_words_by_translation(ctx.user.id, translation)[0]
 
 
-def test_words_menu_offers_exactly_the_four_final_modes(live_bot):
+def test_words_menu_offers_exactly_the_final_modes(live_bot):
     bot, ctx, sent, edits, answered = live_bot
     ctx.vocab_repo.add_word(ctx.user.id, "word", "слово")
 
@@ -696,6 +696,7 @@ def test_words_menu_offers_exactly_the_four_final_modes(live_bot):
         "🔗 Пари",
         "✍️ Переклад укр → англ",
         "🧩 Речення з пропуском",
+        "🧱 Текст зі словами",  # v1.1
         "✅ Пакет вивчено",
         "🏠 Головне меню",
     ]
@@ -2020,3 +2021,131 @@ def test_notify_can_toggle_and_move_the_streak_reminder(live_bot):
 
     bot.process_new_updates([make_callback_update("n:sh:21")])
     assert ctx.notif_repo.get_settings(ctx.user.id).streak_reminder_hour == 21
+
+
+# ----------------------------------------------------------------------
+# writing (v1.1)
+# ----------------------------------------------------------------------
+
+LONG_TEXT = (
+    "Last summer I went to the mountains with my friends. We walked a lot, cooked dinner on a fire "
+    "and talked about our plans. The weather was great and the views were amazing every single day. "
+    "I want to go there again next year because it was really fun and relaxing for everyone."
+)
+
+
+def test_main_menu_has_writing_and_it_opens_its_own_menu(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/menu")])
+    assert "📝 Письмо" in _reply_labels(sent[-1])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("📝 Письмо")])
+
+    assert _reply_labels(sent[-1]) == list(menu._MENUS[menu.WRITING_MENU].labels)
+
+
+def test_topic_task_review_flow(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"слово{i}")
+
+    sent.clear()
+    bot.process_new_updates([make_message_update(menu.WRITING_TOPIC_LABEL)])
+    task_msg = next(m for m in sent if "Тема:" in m["text"])
+    assert task_msg["text"].count("• word") == 5
+    assert "80–150" in task_msg["text"]
+
+    sent.clear()
+    bot.process_new_updates([make_message_update(LONG_TEXT)])
+
+    texts = [m["text"] for m in sent]
+    assert any(t.startswith("📝 Оцінка: 15/20 · рівень ≈ B1") for t in texts)
+    assert any("❌ word" in t and "не вжито" in t for t in texts)
+    assert any(t.startswith("🔍 Помилки (1)") for t in texts)
+    assert any(t.startswith("✍️ Виправлений текст") for t in texts)
+    assert ctx.motivation_repo.active_days(ctx.user.id)  # writing counts as activity
+    count, average, best = ctx.writing_repo.stats(ctx.user.id)
+    assert (count, best) == (1, 15)
+
+
+def test_too_short_text_is_not_sent_to_the_ai(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    calls = []
+    real = ctx.provider.review_writing
+
+    def recording(*args):
+        calls.append(args)
+        return real(*args)
+
+    monkeypatch.setattr(ctx.provider, "review_writing", recording)
+    bot.process_new_updates([make_message_update(menu.WRITING_TOPIC_LABEL)])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("I like it.")])
+
+    assert calls == []
+    assert "замало" in sent[0]["text"]
+    sent.clear()
+    bot.process_new_updates([make_message_update(LONG_TEXT)])  # still waiting for the text
+    assert calls
+
+
+def test_pack_text_uses_pack_words_and_is_linked_from_the_words_menu(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    words = [ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"слово{i}") for i in range(10)]
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("🧱 Текст зі словами")])
+
+    task_msg = next(m for m in sent if "Текст зі словами пакета" in m["text"])
+    assert task_msg["text"].count("• word") == 8
+    text = "This is my story. " + " ".join(w.english for w in words[:8]) + " " + LONG_TEXT
+    sent.clear()
+    bot.process_new_updates([make_message_update(text)])
+    assert any(m["text"].startswith("📝 Оцінка") for m in sent)
+
+
+def test_ai_failure_keeps_waiting_for_the_text(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+
+    real = ctx.provider.review_writing
+    down = [True]
+
+    def flaky(*args):
+        if down[0]:
+            raise AIGenerationError("down")
+        return real(*args)
+
+    monkeypatch.setattr(ctx.provider, "review_writing", flaky)
+    bot.process_new_updates([make_message_update(menu.WRITING_TOPIC_LABEL)])
+    sent.clear()
+    bot.process_new_updates([make_message_update(LONG_TEXT)])
+    assert "Не вдалося перевірити" in sent[-1]["text"]
+
+    down[0] = False
+    sent.clear()
+    bot.process_new_updates([make_message_update(LONG_TEXT)])
+    assert any(m["text"].startswith("📝 Оцінка") for m in sent)
+
+
+def test_menu_tap_while_waiting_for_a_text_leaves_writing(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update(menu.WRITING_TOPIC_LABEL)])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("🏠 Головне меню")])
+
+    assert not any(m["text"].startswith("📝 Оцінка") for m in sent)
+    assert _reply_labels(sent[-1]) == list(menu._MENUS[menu.MAIN_MENU].labels)
+
+
+def test_writing_history_lists_texts(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update(menu.WRITING_TOPIC_LABEL)])
+    bot.process_new_updates([make_message_update(LONG_TEXT)])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update(menu.WRITING_HISTORY_LABEL)])
+
+    assert "Мої тексти: 1" in sent[0]["text"] and "15/20" in sent[0]["text"]

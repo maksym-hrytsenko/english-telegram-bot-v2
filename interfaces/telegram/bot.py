@@ -27,7 +27,7 @@ from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
 from interfaces.telegram.context import BotContext, require_access
-from interfaces.telegram.handlers import grammar, notifications, practice, vocab
+from interfaces.telegram.handlers import grammar, notifications, practice, vocab, writing
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -38,6 +38,7 @@ HELP_TEXT = (
     "/add — додати нове слово вручну\n"
     "/grammar — граматика: по програмі, список тем, повторення\n"
     "/practice — тренування: 8 типів завдань окремо або міксом\n"
+    "/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n"
     "/notify — налаштування фонових нагадувань\n"
     "/stats — статистика по всіх модулях\n"
     "/menu — показати меню внизу екрана\n"
@@ -122,6 +123,14 @@ def _motivation_text(ctx: BotContext, streak) -> str:
     return "\n".join(lines)
 
 
+def _writing_stats_text(ctx: BotContext) -> str:
+    count, average, best = ctx.writing_repo.stats(ctx.user.id)
+    text = f"*Письмо:*\nнаписано текстів: {count}"
+    if average is not None:
+        text += f", середня оцінка (останні 5): {average:.1f}/20, найкраща: {best}/20"
+    return text
+
+
 def _build_stats_text(ctx: BotContext) -> str:
     today = clock.today()
     vocab_counts = ctx.vocab_repo.counts_by_status(ctx.user.id)
@@ -148,7 +157,8 @@ def _build_stats_text(ctx: BotContext) -> str:
         f"не почато: {grammar_counts.get('not_started', 0)}\n\n"
         "*Тренування:*\n"
         f"зіграно раундів: {practice_stats.rounds_played}, рекорд бліцу: {practice_stats.blitz_best}\n"
-        f"завдань у роботі над помилками: {practice_stats.mistakes}"
+        f"завдань у роботі над помилками: {practice_stats.mistakes}\n\n"
+        f"{_writing_stats_text(ctx)}"
     )
 
 
@@ -201,6 +211,7 @@ def register_all_handlers(ctx: BotContext) -> None:
     actions.update(grammar.register(ctx))
     actions.update(practice.register(ctx))
     actions.update(notifications.register(ctx))
+    actions.update(writing.register(ctx))
     menu.register_actions(actions)
     register_navigation_fallback(ctx)
 

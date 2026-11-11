@@ -1,0 +1,497 @@
+[
+ {
+  "id": 1,
+  "en": "Describe your perfect weekend.",
+  "uk": "Опиши свої ідеальні вихідні."
+ },
+ {
+  "id": 2,
+  "en": "Tell about a trip you will never forget.",
+  "uk": "Розкажи про подорож, яку ніколи не забудеш."
+ },
+ {
+  "id": 3,
+  "en": "What would you change in your city if you were the mayor?",
+  "uk": "Що б ти змінив у своєму місті, якби був мером?"
+ },
+ {
+  "id": 4,
+  "en": "Describe a person who has influenced you a lot.",
+  "uk": "Опиши людину, яка сильно на тебе вплинула."
+ },
+ {
+  "id": 5,
+  "en": "Is it better to work from home or from an office? Why?",
+  "uk": "Що краще: працювати з дому чи з офісу? Чому?"
+ },
+ {
+  "id": 6,
+  "en": "Tell about a skill you learned recently and how you learned it.",
+  "uk": "Розкажи про навичку, якої ти нещодавно навчився, і як саме."
+ },
+ {
+  "id": 7,
+  "en": "Describe your typical working day.",
+  "uk": "Опиши свій типовий робочий день."
+ },
+ {
+  "id": 8,
+  "en": "What are the pros and cons of social media?",
+  "uk": "Які плюси й мінуси соцмереж?"
+ },
+ {
+  "id": 9,
+  "en": "Write a short review of a film or series you watched recently.",
+  "uk": "Напиши короткий відгук про фільм чи серіал, який ти нещодавно дивився."
+ },
+ {
+  "id": 10,
+  "en": "Describe your favourite place in your home town.",
+  "uk": "Опиши своє улюблене місце в рідному місті."
+ },
+ {
+  "id": 11,
+  "en": "What does a healthy lifestyle mean to you?",
+  "uk": "Що для тебе означає здоровий спосіб життя?"
+ },
+ {
+  "id": 12,
+  "en": "Tell about a mistake that taught you something important.",
+  "uk": "Розкажи про помилку, яка навчила тебе чогось важливого."
+ },
+ {
+  "id": 13,
+  "en": "Should children learn programming at school? Why or why not?",
+  "uk": "Чи мають діти вчити програмування в школі? Чому?"
+ },
+ {
+  "id": 14,
+  "en": "Describe a book that changed the way you think.",
+  "uk": "Опиши книжку, яка змінила твоє мислення."
+ },
+ {
+  "id": 15,
+  "en": "What would you do if you won a lot of money?",
+  "uk": "Що б ти зробив, якби виграв багато грошей?"
+ },
+ {
+  "id": 16,
+  "en": "Write an email to a friend inviting them to visit you.",
+  "uk": "Напиши листа другові із запрошенням приїхати в гості."
+ },
+ {
+  "id": 17,
+  "en": "Describe the best gift you have ever received.",
+  "uk": "Опиши найкращий подарунок, який ти отримував."
+ },
+ {
+  "id": 18,
+  "en": "How has technology changed the way people communicate?",
+  "uk": "Як технології змінили спілкування людей?"
+ },
+ {
+  "id": 19,
+  "en": "Tell about your plans for the next five years.",
+  "uk": "Розкажи про свої плани на найближчі п'ять років."
+ },
+ {
+  "id": 20,
+  "en": "Describe a difficult decision you had to make.",
+  "uk": "Опиши складне рішення, яке тобі довелося ухвалити."
+ },
+ {
+  "id": 21,
+  "en": "Why do you want to improve your English?",
+  "uk": "Навіщо ти хочеш покращити свою англійську?"
+ },
+ {
+  "id": 22,
+  "en": "Describe your dream job.",
+  "uk": "Опиши роботу своєї мрії."
+ },
+ {
+  "id": 23,
+  "en": "What makes a good team? Give examples from your experience.",
+  "uk": "Що робить команду хорошою? Наведи приклади з досвіду."
+ },
+ {
+  "id": 24,
+  "en": "Tell about a holiday or tradition that is important in your family.",
+  "uk": "Розкажи про свято чи традицію, важливу для твоєї родини."
+ },
+ {
+  "id": 25,
+  "en": "Is it important to travel? Why?",
+  "uk": "Чи важливо подорожувати? Чому?"
+ },
+ {
+  "id": 26,
+  "en": "Describe a day when everything went wrong.",
+  "uk": "Опиши день, коли все пішло не так."
+ },
+ {
+  "id": 27,
+  "en": "Write a complaint to a company about a product that broke.",
+  "uk": "Напиши скаргу компанії про товар, що зламався."
+ },
+ {
+  "id": 28,
+  "en": "What is the best way to learn a foreign language?",
+  "uk": "Який найкращий спосіб вивчити іноземну мову?"
+ },
+ {
+  "id": 29,
+  "en": "Describe your favourite season and explain why you like it.",
+  "uk": "Опиши свою улюблену пору року й поясни, чому вона тобі подобається."
+ },
+ {
+  "id": 30,
+  "en": "Tell about a time you helped someone.",
+  "uk": "Розкажи про випадок, коли ти комусь допоміг."
+ },
+ {
+  "id": 31,
+  "en": "Should people pay more attention to the environment? What can one person do?",
+  "uk": "Чи варто більше дбати про довкілля? Що може зробити одна людина?"
+ },
+ {
+  "id": 32,
+  "en": "Describe a meal you love cooking or eating.",
+  "uk": "Опиши страву, яку любиш готувати чи їсти."
+ },
+ {
+  "id": 33,
+  "en": "What are the advantages of living in a big city compared to a village?",
+  "uk": "Які переваги життя у великому місті порівняно із селом?"
+ },
+ {
+  "id": 34,
+  "en": "Tell about your first day at a new job or school.",
+  "uk": "Розкажи про свій перший день на новій роботі чи в школі."
+ },
+ {
+  "id": 35,
+  "en": "Write a message to a colleague explaining why a project is late.",
+  "uk": "Напиши повідомлення колезі з поясненням, чому проєкт запізнюється."
+ },
+ {
+  "id": 36,
+  "en": "Describe a hobby you would like to try.",
+  "uk": "Опиши хобі, яке хотів би спробувати."
+ },
+ {
+  "id": 37,
+  "en": "How do you deal with stress?",
+  "uk": "Як ти справляєшся зі стресом?"
+ },
+ {
+  "id": 38,
+  "en": "Describe the house or flat you would like to live in.",
+  "uk": "Опиши дім чи квартиру, у якій хотів би жити."
+ },
+ {
+  "id": 39,
+  "en": "Is artificial intelligence more helpful or dangerous? Explain your opinion.",
+  "uk": "Штучний інтелект більше корисний чи небезпечний? Поясни свою думку."
+ },
+ {
+  "id": 40,
+  "en": "Tell about a friend you have known for a long time.",
+  "uk": "Розкажи про друга, якого знаєш дуже давно."
+ },
+ {
+  "id": 41,
+  "en": "What does success mean to you?",
+  "uk": "Що для тебе означає успіх?"
+ },
+ {
+  "id": 42,
+  "en": "Describe your morning routine and how you would improve it.",
+  "uk": "Опиши свій ранковий розпорядок і як би ти його покращив."
+ },
+ {
+  "id": 43,
+  "en": "Write a short story that begins with: 'The phone rang at three in the morning.'",
+  "uk": "Напиши коротку історію, що починається словами: «Телефон задзвонив о третій ночі»."
+ },
+ {
+  "id": 44,
+  "en": "Tell about a sport or physical activity you enjoy.",
+  "uk": "Розкажи про спорт чи фізичну активність, яка тобі подобається."
+ },
+ {
+  "id": 45,
+  "en": "Should people have a four-day working week?",
+  "uk": "Чи варто людям працювати чотири дні на тиждень?"
+ },
+ {
+  "id": 46,
+  "en": "Describe a museum, concert or event you visited.",
+  "uk": "Опиши музей, концерт чи подію, яку ти відвідав."
+ },
+ {
+  "id": 47,
+  "en": "What advice would you give to your younger self?",
+  "uk": "Яку пораду ти дав би собі молодшому?"
+ },
+ {
+  "id": 48,
+  "en": "Tell about something you are proud of.",
+  "uk": "Розкажи про те, чим ти пишаєшся."
+ },
+ {
+  "id": 49,
+  "en": "Describe how you usually plan a trip.",
+  "uk": "Опиши, як ти зазвичай плануєш подорож."
+ },
+ {
+  "id": 50,
+  "en": "Why do people like pets? Do you have one or want one?",
+  "uk": "Чому люди люблять домашніх тварин? Чи маєш ти або хочеш мати?"
+ },
+ {
+  "id": 51,
+  "en": "Write a review of a café or restaurant you know.",
+  "uk": "Напиши відгук про кафе чи ресторан, який знаєш."
+ },
+ {
+  "id": 52,
+  "en": "What qualities make a good leader?",
+  "uk": "Які якості роблять людину хорошим лідером?"
+ },
+ {
+  "id": 53,
+  "en": "Describe a time when you had to learn something very quickly.",
+  "uk": "Опиши випадок, коли тобі довелося дуже швидко чогось навчитися."
+ },
+ {
+  "id": 54,
+  "en": "Is it better to save money or to spend it on experiences?",
+  "uk": "Що краще: заощаджувати гроші чи витрачати їх на враження?"
+ },
+ {
+  "id": 55,
+  "en": "Describe your favourite app and how you use it.",
+  "uk": "Опиши свій улюблений застосунок і як ти ним користуєшся."
+ },
+ {
+  "id": 56,
+  "en": "Tell about a problem in your neighbourhood and how to solve it.",
+  "uk": "Розкажи про проблему у твоєму районі й як її розв'язати."
+ },
+ {
+  "id": 57,
+  "en": "Write a letter to yourself in ten years.",
+  "uk": "Напиши листа собі через десять років."
+ },
+ {
+  "id": 58,
+  "en": "How do you choose what to read or watch?",
+  "uk": "Як ти обираєш, що читати чи дивитися?"
+ },
+ {
+  "id": 59,
+  "en": "Describe a time you were really surprised.",
+  "uk": "Опиши випадок, коли ти був дуже здивований."
+ },
+ {
+  "id": 60,
+  "en": "What are the benefits of learning to code?",
+  "uk": "Які переваги вміння програмувати?"
+ },
+ {
+  "id": 61,
+  "en": "Tell about a teacher you remember well.",
+  "uk": "Розкажи про вчителя, якого добре пам'ятаєш."
+ },
+ {
+  "id": 62,
+  "en": "Describe what you usually do on a rainy day.",
+  "uk": "Опиши, що ти зазвичай робиш у дощовий день."
+ },
+ {
+  "id": 63,
+  "en": "Should shops be open on Sundays?",
+  "uk": "Чи мають магазини працювати в неділю?"
+ },
+ {
+  "id": 64,
+  "en": "Describe an interesting conversation you had recently.",
+  "uk": "Опиши цікаву розмову, яка в тебе нещодавно була."
+ },
+ {
+  "id": 65,
+  "en": "What is your favourite way to relax after work?",
+  "uk": "Як ти найбільше любиш відпочивати після роботи?"
+ },
+ {
+  "id": 66,
+  "en": "Tell about a goal you achieved and how you did it.",
+  "uk": "Розкажи про мету, якої ти досяг, і як."
+ },
+ {
+  "id": 67,
+  "en": "Write instructions for a beginner on how to do something you are good at.",
+  "uk": "Напиши інструкцію для новачка, як робити те, у чому ти добре розбираєшся."
+ },
+ {
+  "id": 68,
+  "en": "Describe a country you would love to visit and why.",
+  "uk": "Опиши країну, яку дуже хотів би відвідати, і чому."
+ },
+ {
+  "id": 69,
+  "en": "What are the most important things to take on a long trip?",
+  "uk": "Які речі найважливіше взяти в довгу подорож?"
+ },
+ {
+  "id": 70,
+  "en": "How has your life changed in the last year?",
+  "uk": "Як змінилося твоє життя за останній рік?"
+ },
+ {
+  "id": 71,
+  "en": "Describe your ideal team at work.",
+  "uk": "Опиши свою ідеальну робочу команду."
+ },
+ {
+  "id": 72,
+  "en": "Is online learning as good as learning in a classroom?",
+  "uk": "Чи онлайн-навчання таке ж добре, як навчання в класі?"
+ },
+ {
+  "id": 73,
+  "en": "Tell about a habit you want to build and how you will do it.",
+  "uk": "Розкажи про звичку, яку хочеш виробити, і як це зробиш."
+ },
+ {
+  "id": 74,
+  "en": "Describe a moment when you felt really happy.",
+  "uk": "Опиши момент, коли ти був по-справжньому щасливий."
+ },
+ {
+  "id": 75,
+  "en": "Write a short dialogue between a customer and a shop assistant.",
+  "uk": "Напиши короткий діалог між покупцем і продавцем."
+ },
+ {
+  "id": 76,
+  "en": "What problems do young people face today?",
+  "uk": "З якими проблемами стикається молодь сьогодні?"
+ },
+ {
+  "id": 77,
+  "en": "Describe the job of someone in your family.",
+  "uk": "Опиши роботу когось із твоєї родини."
+ },
+ {
+  "id": 78,
+  "en": "Should everyone learn to cook? Why?",
+  "uk": "Чи має кожен уміти готувати? Чому?"
+ },
+ {
+  "id": 79,
+  "en": "Tell about the last time you tried something new.",
+  "uk": "Розкажи, коли ти востаннє пробував щось нове."
+ },
+ {
+  "id": 80,
+  "en": "Describe the perfect birthday party.",
+  "uk": "Опиши ідеальну вечірку на день народження."
+ },
+ {
+  "id": 81,
+  "en": "What do you think cities will look like in 50 years?",
+  "uk": "Як, на твою думку, виглядатимуть міста через 50 років?"
+ },
+ {
+  "id": 82,
+  "en": "Tell about a time you disagreed with someone and what happened.",
+  "uk": "Розкажи про випадок, коли ти з кимось не погодився, і що сталося."
+ },
+ {
+  "id": 83,
+  "en": "Describe a useful thing you bought recently.",
+  "uk": "Опиши корисну річ, яку ти нещодавно купив."
+ },
+ {
+  "id": 84,
+  "en": "How important is sleep, and do you get enough of it?",
+  "uk": "Наскільки важливий сон і чи висипаєшся ти?"
+ },
+ {
+  "id": 85,
+  "en": "Write a post for social media about a place you recommend.",
+  "uk": "Напиши допис у соцмережу про місце, яке радиш відвідати."
+ },
+ {
+  "id": 86,
+  "en": "Describe how you prepare for an important meeting or exam.",
+  "uk": "Опиши, як ти готуєшся до важливої зустрічі чи іспиту."
+ },
+ {
+  "id": 87,
+  "en": "Is it a good idea to change jobs often?",
+  "uk": "Чи добре часто змінювати роботу?"
+ },
+ {
+  "id": 88,
+  "en": "Tell about a famous person you admire.",
+  "uk": "Розкажи про відому людину, якою ти захоплюєшся."
+ },
+ {
+  "id": 89,
+  "en": "Describe a challenge you faced while learning English.",
+  "uk": "Опиши труднощі, з якими ти стикнувся, вивчаючи англійську."
+ },
+ {
+  "id": 90,
+  "en": "What would a perfect city for cyclists look like?",
+  "uk": "Яким було б ідеальне місто для велосипедистів?"
+ },
+ {
+  "id": 91,
+  "en": "Tell about something that made you laugh recently.",
+  "uk": "Розкажи про те, що нещодавно тебе розсмішило."
+ },
+ {
+  "id": 92,
+  "en": "Describe your favourite piece of music and how it makes you feel.",
+  "uk": "Опиши свою улюблену музику й які почуття вона в тебе викликає."
+ },
+ {
+  "id": 93,
+  "en": "Should homework be banned?",
+  "uk": "Чи варто заборонити домашні завдання?"
+ },
+ {
+  "id": 94,
+  "en": "Write a thank-you note to someone who helped you.",
+  "uk": "Напиши подяку людині, яка тобі допомогла."
+ },
+ {
+  "id": 95,
+  "en": "Describe what you would do during a week without the internet.",
+  "uk": "Опиши, що б ти робив тиждень без інтернету."
+ },
+ {
+  "id": 96,
+  "en": "What makes a place feel like home?",
+  "uk": "Що робить місце домом?"
+ },
+ {
+  "id": 97,
+  "en": "Tell about a time you were late and what happened.",
+  "uk": "Розкажи про випадок, коли ти запізнився, і що сталося."
+ },
+ {
+  "id": 98,
+  "en": "Describe the best and worst parts of your job or studies.",
+  "uk": "Опиши найкраще й найгірше у твоїй роботі чи навчанні."
+ },
+ {
+  "id": 99,
+  "en": "How do you imagine your perfect retirement?",
+  "uk": "Як ти уявляєш свою ідеальну пенсію?"
+ }
+]

@@ -34,6 +34,7 @@ GRAMMAR_UNIT_MENU = "grammar_unit"
 ADD_WORD_MENU = "add_word"
 PRACTICE_MENU = "practice"
 PRACTICE_RUN_MENU = "practice_run"
+WRITING_MENU = "writing"
 
 BACK_TO_MAIN_LABEL = "🏠 Головне меню"
 BACK_TO_WORDS_LABEL = "⬅️ До режимів слів"
@@ -43,6 +44,12 @@ PRACTICE_MIX_LABEL = "🎲 Грати мікс"
 PRACTICE_MIX_ACTION = "practice_mix"
 PACK_LEARNED_LABEL = "✅ Пакет вивчено"
 PACK_LEARNED_ACTION = "pack_learned"
+WRITING_TOPIC_LABEL = "📝 Текст на тему"
+WRITING_PACK_LABEL = "🧱 Текст зі словами пакета"
+WRITING_HISTORY_LABEL = "📈 Мої тексти"
+WRITING_TOPIC_ACTION = "writing_topic"
+WRITING_PACK_ACTION = "writing_pack"
+WRITING_HISTORY_ACTION = "writing_history"
 
 
 def mode_action(mode_key: str, variant_key: str | None = None) -> str:
@@ -75,6 +82,7 @@ _MENUS: dict[str, _Menu] = {
             "✍️ Додати слово": "add",
             "📖 Граматика": "grammar",
             "🎯 Тренування": "practice",
+            "📝 Письмо": "writing",
             "🔔 Нагадування": "notify",
             "📊 Статистика": "stats",
         },
@@ -121,6 +129,15 @@ _MENUS: dict[str, _Menu] = {
         },
         columns=2,
         full_width=(PRACTICE_MIX_LABEL, BACK_TO_MAIN_LABEL),
+    ),
+    WRITING_MENU: _Menu(
+        {
+            WRITING_TOPIC_LABEL: WRITING_TOPIC_ACTION,
+            WRITING_PACK_LABEL: WRITING_PACK_ACTION,
+            WRITING_HISTORY_LABEL: WRITING_HISTORY_ACTION,
+            BACK_TO_MAIN_LABEL: "menu",
+        },
+        columns=2,
     ),
     PRACTICE_RUN_MENU: _Menu(
         {
