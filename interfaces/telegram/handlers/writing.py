@@ -18,6 +18,7 @@ from core.common.i18n import t
 import logging
 import random
 
+from core.common import i18n
 from core.common.ai.provider import AIGenerationError
 from core.vocab import session as vocab_session
 from core.writing import analysis
@@ -120,7 +121,8 @@ def register(ctx: BotContext) -> dict:
         if kind == KIND_TOPIC:
             topic = repo.pick_topic(ctx.user.id)
             words = _pick_words(TOPIC_WORDS, TOPIC_WORDS)
-            task = WritingTask(KIND_TOPIC, topic["en"], topic["uk"], [w for w, _ in words], 80, 150)
+            native = i18n.pick({"uk": topic["uk"], ctx.lang: topic.get(ctx.lang)}, ctx.lang, "writing topic", topic["en"])
+            task = WritingTask(KIND_TOPIC, topic["en"], native, [w for w, _ in words], 80, 150)
             head = t('📝 Текст на тему\n\nТема: {topic_en}\n🇺🇦 {topic_uk}\n\nОбсяг: 80–150 слів.', topic_en=task.topic_en, topic_uk=task.topic_uk)
         else:
             words = _pick_words(PACK_WORDS_MIN, PACK_WORDS_MAX)

@@ -61,7 +61,7 @@ def test_shipped_topics_are_valid():
     topics = load_topics()
     assert len(topics) >= 90
     assert len({t["en"] for t in topics}) == len(topics)
-    assert all(t["en"] and t["uk"] for t in topics)
+    assert all(t["en"] and t["uk"] and t["ru"] for t in topics)
 
 
 def test_pick_topic_prefers_unwritten_ones(db):
