@@ -9,6 +9,7 @@ the bot works end-to-end before a real TELEGRAM_BOT_TOKEN exists ("test mode").
 
 import itertools
 import json
+from datetime import timedelta
 
 import pytest
 import telebot
@@ -1955,3 +1956,67 @@ def test_match_done_button_ends_early_with_a_summary(live_bot):
 
     assert "Пари завершено" in sent[-1]["text"] and "пройдено: 5" in sent[-1]["text"]
     assert vocab_session.get_runtime(ctx.user.id) == {}
+
+
+# ----------------------------------------------------------------------
+# motivation (v1.1): active days, medals, /stats, /notify
+# ----------------------------------------------------------------------
+
+
+def test_answering_a_card_marks_the_day_active(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    w = ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{w.id}")])
+
+    assert ctx.motivation_repo.active_days(ctx.user.id) == {clock.today()}
+
+
+def test_reaching_a_streak_milestone_sends_a_medal_once(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    today = clock.today()
+    for back in (1, 2):
+        ctx.motivation_repo.record_activity(ctx.user.id, today - timedelta(days=back))
+    w = ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{w.id}")])
+
+    medal_msgs = [m for m in sent if "Нова медаль" in m["text"]]
+    assert len(medal_msgs) == 1 and "Перші кроки" in medal_msgs[0]["text"]
+
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{w.id}")])
+    assert not any("Нова медаль" in m["text"] for m in sent)
+
+
+def test_stats_shows_streak_and_medals(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    today = clock.today()
+    for back in range(3):
+        ctx.motivation_repo.record_activity(ctx.user.id, today - timedelta(days=back))
+    ctx.motivation_repo.award(ctx.user.id, "streak_3")
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("/stats")])
+
+    text = sent[0]["text"]
+    assert "Серія:* 3 дн." in text
+    assert "Перші кроки" in text
+    assert "До медалі 🔥 «Тиждень»: ще 4 дн." in text
+
+
+def test_notify_can_toggle_and_move_the_streak_reminder(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    bot.process_new_updates([make_message_update("/notify")])
+    assert "v:" not in str(_callbacks(sent[-1]))
+    assert "n:st" in _callbacks(sent[-1]) and "n:sh" in _callbacks(sent[-1])
+
+    bot.process_new_updates([make_callback_update("n:st")])
+    assert not ctx.notif_repo.get_settings(ctx.user.id).streak_reminder_enabled
+
+    bot.process_new_updates([make_callback_update("n:sh:21")])
+    assert ctx.notif_repo.get_settings(ctx.user.id).streak_reminder_hour == 21

@@ -215,7 +215,26 @@ CREATE TABLE IF NOT EXISTS notification_settings (
     quiet_hours_start INTEGER NOT NULL DEFAULT 22,
     quiet_hours_end INTEGER NOT NULL DEFAULT 9,
     enabled INTEGER NOT NULL DEFAULT 1,
-    last_sent_at DATETIME
+    last_sent_at DATETIME,
+    streak_reminder_enabled INTEGER NOT NULL DEFAULT 1,
+    streak_reminder_hour INTEGER NOT NULL DEFAULT 19,
+    streak_reminded_on DATE
+);
+
+-- Motivation (SPEC.md 11.1): a day with at least one answered task, and
+-- medals for streak milestones (awarded once, ever).
+CREATE TABLE IF NOT EXISTS daily_activity (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    date DATE NOT NULL,
+    answers INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (user_id, date)
+);
+
+CREATE TABLE IF NOT EXISTS achievements (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    code TEXT NOT NULL,
+    achieved_at DATETIME NOT NULL,
+    PRIMARY KEY (user_id, code)
 );
 """
 
@@ -227,6 +246,9 @@ _ADDED_COLUMNS = [
     ("words", "frequency", "REAL"),
     ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
     ("word_sentences", "last_shown_at", "DATETIME"),
+    ("notification_settings", "streak_reminder_enabled", "INTEGER NOT NULL DEFAULT 1"),
+    ("notification_settings", "streak_reminder_hour", "INTEGER NOT NULL DEFAULT 19"),
+    ("notification_settings", "streak_reminded_on", "DATE"),
     ("grammar_topics", "content_version", "INTEGER"),
     ("grammar_topics", "completed_at", "DATETIME"),
     ("grammar_theory", "title_uk", "TEXT"),

@@ -6,6 +6,8 @@ import telebot
 
 from core.common import clock
 from core.common.models import User
+from core.motivation.repository import MotivationRepository
+from core.motivation.streak import compute_streak
 from core.notifications.repository import NotificationRepository, NotificationSettings
 from core.vocab.repository import VocabRepository
 
@@ -33,6 +35,27 @@ def is_due(settings: NotificationSettings, now: datetime) -> bool:
     return elapsed_hours >= settings.interval_hours
 
 
+def streak_reminder_due(settings: NotificationSettings, now: datetime, active_today: bool) -> bool:
+    """Once a day, from `streak_reminder_hour`, if nothing was studied today
+    yet - and not during quiet hours."""
+    if not settings.streak_reminder_enabled or active_today:
+        return False
+    if now.hour < settings.streak_reminder_hour:
+        return False
+    if settings.streak_reminded_on == now.date():
+        return False
+    return not is_quiet_hour(now.hour, settings.quiet_hours_start, settings.quiet_hours_end)
+
+
+def streak_reminder_text(streak_days: int) -> str:
+    if streak_days > 0:
+        return (
+            f"🔥 Серія: {streak_days} дн. поспіль — не перервай її!\n"
+            "Сьогодні ще не було жодної вправи. Кілька карток або одне тренування — і день зараховано."
+        )
+    return "📚 Сьогодні ще не було занять. 5 хвилин карток чи тренування — і почнеться нова серія 🔥"
+
+
 class NotificationScheduler:
     """Runs in a background daemon thread inside the same bot process (no
     separate service), checking once a minute per SPEC.md section 9."""
@@ -43,11 +66,13 @@ class NotificationScheduler:
         user: User,
         notif_repo: NotificationRepository,
         vocab_repo: VocabRepository,
+        motivation_repo: MotivationRepository | None = None,
     ):
         self._bot = bot
         self._user = user
         self._notif_repo = notif_repo
         self._vocab_repo = vocab_repo
+        self._motivation_repo = motivation_repo
         self._stop_event = threading.Event()
         self._thread: threading.Thread | None = None
 
@@ -69,6 +94,7 @@ class NotificationScheduler:
     def _tick(self) -> None:
         settings = self._notif_repo.get_settings(self._user.id)
         now = clock.now()
+        self._maybe_remind_streak(settings, now)
         if not is_due(settings, now):
             return
 
@@ -94,3 +120,19 @@ class NotificationScheduler:
             logger.warning("Could not send notification (has the user messaged the bot yet?): %s", exc)
             return
         self._notif_repo.mark_sent(self._user.id, now)
+
+    def _maybe_remind_streak(self, settings: NotificationSettings, now: datetime) -> None:
+        if self._motivation_repo is None:
+            return
+        active_days = self._motivation_repo.active_days(self._user.id)
+        if not streak_reminder_due(settings, now, now.date() in active_days):
+            return
+        streak = compute_streak(active_days, now.date())
+        try:
+            self._bot.send_message(
+                self._user.telegram_id, streak_reminder_text(streak.days), disable_notification=False
+            )
+        except telebot.apihelper.ApiTelegramException as exc:
+            logger.warning("Could not send the streak reminder: %s", exc)
+            return
+        self._notif_repo.mark_streak_reminded(self._user.id, now.date())

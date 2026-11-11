@@ -282,6 +282,7 @@ def register(ctx: BotContext) -> dict:
     def _mark_card(chat_id: int, word_id: int, learned: bool) -> None:
         if _current_card_id() != word_id:
             return  # double tap or a tap on an older card: never advance twice
+        ctx.record_activity(chat_id)
         state = rt()
         if not learned:
             state["retry_ids"].append(word_id)  # "ще ні" - back in the next round
@@ -483,6 +484,7 @@ def register(ctx: BotContext) -> dict:
             return
         words = [repo.get_word(i) for i in state["words"]]
         li, ri = state["sel_left"], state["right"][state["sel_right"]]
+        ctx.record_activity(call.message.chat.id)
         left_word, right_word = words[li], words[ri]
         state["sel_left"] = state["sel_right"] = None
         if left_word.translation.strip().lower() == right_word.translation.strip().lower():
@@ -616,6 +618,7 @@ def register(ctx: BotContext) -> dict:
         word = repo.get_word(word_id)
         candidates = repo.get_words_by_translation(ctx.user.id, word.translation) or [word]
         answer = (message.text or "").strip()
+        ctx.record_activity(chat_id)
         grade, closest = exercises.grade_write_answer(answer, [c.english for c in candidates])
         if grade == text_match.CORRECT:
             bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}")
@@ -807,6 +810,7 @@ def register(ctx: BotContext) -> dict:
         sentence = repo.get_sentence(current["sentence_id"])
         full = sentence.sentence.replace(fb_sentences.BLANK, sentence.answer.upper())
         grade, closest = (text_match.WRONG, None) if is_skip else fb_sentences.grade(answer, word, sentence)
+        ctx.record_activity(chat_id)
         if grade == text_match.CORRECT:
             bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}\n\n{full}")
         else:

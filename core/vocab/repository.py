@@ -299,7 +299,9 @@ class VocabRepository:
         return correct / len(rows)
 
     def current_streak_days(self, user_id: int, today: date) -> int:
-        """Consecutive completed daily sessions, ending today or yesterday
+        """Superseded by core/motivation (v1.1) - /stats no longer uses it:
+        it only counted sessions of the old "full cycle", which is no longer
+        offered, so it stayed 0. Consecutive completed daily sessions, ending today or yesterday
         (so a streak survives until today's session is actually missed)."""
         with self.db.connect() as conn:
             rows = conn.execute(

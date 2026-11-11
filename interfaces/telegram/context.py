@@ -9,6 +9,8 @@ from core.common.ai.provider import LLMProvider
 from core.common.models import User
 from core.common.storage.db import Database
 from core.grammar.repository import GrammarRepository
+from core.motivation.repository import MotivationRepository
+from core.motivation.streak import compute_streak, medals_due
 from core.notifications.repository import NotificationRepository
 from core.practice.repository import PracticeRepository
 from core.vocab.repository import VocabRepository
@@ -27,6 +29,7 @@ class BotContext:
         grammar_repo: GrammarRepository,
         practice_repo: PracticeRepository,
         notif_repo: NotificationRepository,
+        motivation_repo: MotivationRepository | None = None,
     ):
         self.bot = bot
         self.user = user
@@ -36,6 +39,32 @@ class BotContext:
         self.grammar_repo = grammar_repo
         self.practice_repo = practice_repo
         self.notif_repo = notif_repo
+        self.motivation_repo = motivation_repo or MotivationRepository(db)
+
+    def record_activity(self, chat_id: int) -> None:
+        """Call on every answered task (any mode). The first answer of a day
+        extends the streak; a streak milestone reached by it is congratulated
+        right away. Never lets a problem here break the answer itself."""
+        try:
+            if not self.motivation_repo.record_activity(self.user.id):
+                return
+            streak = compute_streak(self.motivation_repo.active_days(self.user.id), _today())
+            already = set(self.motivation_repo.awarded(self.user.id))
+            for medal in medals_due(streak.days, already):
+                if self.motivation_repo.award(self.user.id, medal.code):
+                    self.bot.send_message(
+                        chat_id,
+                        f"🏅 Нова медаль: {medal.emoji} «{medal.title}»!\n"
+                        f"Ти займаєшся {streak.days} дн. поспіль 🔥 Так тримати!",
+                    )
+        except Exception:
+            logger.exception("Could not record activity")
+
+
+def _today():
+    from core.common import clock
+
+    return clock.today()
 
 
 def _extract_ids(update: types.Message | types.CallbackQuery) -> tuple[int, int]:

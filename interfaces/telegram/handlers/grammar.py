@@ -486,6 +486,7 @@ def register(ctx: BotContext) -> dict:
         repo.record_attempt(
             topic.id, exercise.exercise_type, correct, clock.now(), exercise_ref=exercise.ref, given_answer=given_answer
         )
+        ctx.record_activity(chat_id)
         rt()["ref"] = None
         icon = "✅ " if correct else "❌ "
         markup = None

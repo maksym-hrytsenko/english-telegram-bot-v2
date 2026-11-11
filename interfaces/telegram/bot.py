@@ -24,6 +24,7 @@ from core.practice.repository import PracticeRepository
 from core.terms.content import sync_content as sync_professional_terms
 from core.terms.repository import TermsRepository
 from core.vocab.repository import VocabRepository
+from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
 from interfaces.telegram.context import BotContext, require_access
 from interfaces.telegram.handlers import grammar, notifications, practice, vocab
@@ -108,10 +109,23 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     )
 
 
+def _motivation_text(ctx: BotContext, streak) -> str:
+    lines = [f"🔥 *Серія:* {streak.days} дн. поспіль" + ("" if streak.active_today or not streak.days else " (сьогодні ще не займався)")]
+    if streak.frozen:
+        lines.append("🧊 Заморожено днів (1 пропуск на тиждень не рве серію): " + ", ".join(d.strftime("%d.%m") for d in streak.frozen))
+    upcoming = next_medal(streak.days)
+    if upcoming:
+        lines.append(f"До медалі {upcoming.emoji} «{upcoming.title}»: ще {upcoming.days - streak.days} дн.")
+    awarded = ctx.motivation_repo.awarded(ctx.user.id)
+    medals = [m for m in MEDALS if m.code in awarded]
+    lines.append("🏅 *Досягнення:* " + (", ".join(f"{m.emoji} {m.title}" for m in medals) if medals else "ще немає"))
+    return "\n".join(lines)
+
+
 def _build_stats_text(ctx: BotContext) -> str:
     today = clock.today()
     vocab_counts = ctx.vocab_repo.counts_by_status(ctx.user.id)
-    streak = ctx.vocab_repo.current_streak_days(ctx.user.id, today)
+    streak = compute_streak(ctx.motivation_repo.active_days(ctx.user.id), today)
     accuracy = ctx.vocab_repo.recent_accuracy(ctx.user.id, 50)
     due_today = ctx.vocab_repo.count_due(ctx.user.id, today)
     due_tomorrow = ctx.vocab_repo.count_due(ctx.user.id, today + timedelta(days=1))
@@ -122,11 +136,11 @@ def _build_stats_text(ctx: BotContext) -> str:
 
     return (
         "📊 *Статистика*\n\n"
+        f"{_motivation_text(ctx, streak)}\n\n"
         "*Слова:*\n"
         f"вивчено: {ctx.vocab_repo.count_learned(ctx.user.id)} з {ctx.vocab_repo.count_words(ctx.user.id)}\n"
         f"нових: {vocab_counts.get('new', 0)}, вивчається: {vocab_counts.get('learning', 0)}, "
         f"повторення: {vocab_counts.get('review', 0)}\n"
-        f"стрік: {streak} дн.\n"
         f"точність (останні 50 повторень): {accuracy_text}\n"
         f"due сьогодні/завтра: {due_today}/{due_tomorrow}\n\n"
         "*Граматика:*\n"
@@ -204,7 +218,7 @@ def main() -> None:
     ctx = build_context(bot, db_path=resolve_db_path())
     register_all_handlers(ctx)
 
-    scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo)
+    scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo)
     scheduler.start()
 
     logger.info("Bot started (user_id=%s, telegram_id=%s)", ctx.user.id, ctx.user.telegram_id)

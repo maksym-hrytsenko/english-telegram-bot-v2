@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from datetime import datetime
+from datetime import date, datetime
 
 from core.common.storage.db import Database
 
@@ -12,6 +12,9 @@ class NotificationSettings:
     quiet_hours_end: int
     enabled: bool
     last_sent_at: datetime | None
+    streak_reminder_enabled: bool = True
+    streak_reminder_hour: int = 19
+    streak_reminded_on: date | None = None
 
 
 def _parse_datetime(value: str | None) -> datetime | None:
@@ -26,6 +29,9 @@ def _row_to_settings(row) -> NotificationSettings:
         quiet_hours_end=row["quiet_hours_end"],
         enabled=bool(row["enabled"]),
         last_sent_at=_parse_datetime(row["last_sent_at"]),
+        streak_reminder_enabled=bool(row["streak_reminder_enabled"]),
+        streak_reminder_hour=row["streak_reminder_hour"],
+        streak_reminded_on=date.fromisoformat(row["streak_reminded_on"]) if row["streak_reminded_on"] else None,
     )
 
 
@@ -93,3 +99,22 @@ class NotificationRepository:
                 (sent_at.isoformat(), user_id),
             )
             conn.commit()
+
+    def _update(self, user_id: int, **fields) -> NotificationSettings:
+        self.get_settings(user_id)
+        assignments = ", ".join(f"{name} = ?" for name in fields)
+        with self.db.connect() as conn:
+            conn.execute(
+                f"UPDATE notification_settings SET {assignments} WHERE user_id = ?", (*fields.values(), user_id)
+            )
+            conn.commit()
+        return self.get_settings(user_id)
+
+    def set_streak_reminder(self, user_id: int, enabled: bool) -> NotificationSettings:
+        return self._update(user_id, streak_reminder_enabled=int(enabled))
+
+    def set_streak_reminder_hour(self, user_id: int, hour: int) -> NotificationSettings:
+        return self._update(user_id, streak_reminder_hour=hour % 24)
+
+    def mark_streak_reminded(self, user_id: int, day: date) -> None:
+        self._update(user_id, streak_reminded_on=day.isoformat())

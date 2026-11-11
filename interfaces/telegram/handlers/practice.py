@@ -288,6 +288,7 @@ def register(ctx: BotContext) -> dict:
         task = run["current"]["task"]
         run["current"] = None
         was_in_mistakes = repo.record_answer(user_id, task.id, correct, clock.now())
+        ctx.record_activity(chat_id)
         _last_answers.setdefault(user_id, {})[task.id] = was_in_mistakes
         if correct:
             run["correct"] += 1
@@ -623,6 +624,7 @@ def register(ctx: BotContext) -> dict:
             task = current["task"]
             correct = current["options"][index] == task.payload["answer"]
             repo.record_answer(user_id, task.id, correct, clock.now())
+            ctx.record_activity(chat_id)
             run["answered"] += 1
             if correct:
                 run["streak"] += 1

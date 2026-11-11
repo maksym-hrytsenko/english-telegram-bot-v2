@@ -19,12 +19,19 @@ def _quiet_hours_text(settings) -> str:
     )
 
 
+def _streak_text(settings) -> str:
+    if not settings.streak_reminder_enabled:
+        return "🔥 Нагадування про серію: вимкнено"
+    return f"🔥 Нагадування про серію: о {settings.streak_reminder_hour:02d}:00, якщо за день ще не було вправ"
+
+
 def _settings_text(settings) -> str:
     status = "увімкнено ✅" if settings.enabled else "вимкнено ❌"
     return (
         f"🔔 Нотифікації: {status}\n"
         f"⏱ Нагадування: раз на {settings.interval_hours} год.\n"
-        f"{_quiet_hours_text(settings)}"
+        f"{_quiet_hours_text(settings)}\n"
+        f"{_streak_text(settings)}"
     )
 
 
@@ -44,6 +51,11 @@ def _settings_keyboard(settings) -> types.InlineKeyboardMarkup:
         types.InlineKeyboardButton(
             f"☀️ до {settings.quiet_hours_end:02d}:00", callback_data="n:qe"
         ),
+    )
+    streak_toggle = "🔥 Серія: вимкнути" if settings.streak_reminder_enabled else "🔥 Серія: увімкнути"
+    markup.row(
+        types.InlineKeyboardButton(streak_toggle, callback_data="n:st"),
+        types.InlineKeyboardButton(f"🕖 о {settings.streak_reminder_hour:02d}:00", callback_data="n:sh"),
     )
     return markup
 
@@ -85,6 +97,12 @@ def _picker_view(kind: str, settings) -> tuple[str, types.InlineKeyboardMarkup]:
         return (
             f"⏱ Як часто надсилати нагадування?\nЗараз: раз на {settings.interval_hours} год.",
             _interval_keyboard(settings),
+        )
+    if kind == "sh":
+        return (
+            "🔥 О котрій нагадувати, якщо за день ще не було жодної вправи?\n"
+            f"Зараз: о {settings.streak_reminder_hour:02d}:00 (✅ — поточне значення)",
+            _hour_keyboard("sh", settings.streak_reminder_hour),
         )
     if kind == "qs":
         return (
@@ -135,7 +153,9 @@ def register(ctx: BotContext) -> dict:
             settings = repo.set_enabled(ctx.user.id, not current.enabled)
         elif action == "back":
             settings = current
-        elif action in ("iv", "qs", "qe") and value is None:
+        elif action == "st":
+            settings = repo.set_streak_reminder(ctx.user.id, not current.streak_reminder_enabled)
+        elif action in ("iv", "qs", "qe", "sh") and value is None:
             bot.answer_callback_query(call.id)
             _edit(call, *_picker_view(action, current))
             return
@@ -143,6 +163,8 @@ def register(ctx: BotContext) -> dict:
             settings = repo.set_interval(ctx.user.id, value)
         elif action == "qs" and 0 <= value < 24:
             settings = repo.set_quiet_hours(ctx.user.id, value, current.quiet_hours_end)
+        elif action == "sh" and 0 <= value < 24:
+            settings = repo.set_streak_reminder_hour(ctx.user.id, value)
         elif action == "qe" and 0 <= value < 24:
             settings = repo.set_quiet_hours(ctx.user.id, current.quiet_hours_start, value)
         else:
