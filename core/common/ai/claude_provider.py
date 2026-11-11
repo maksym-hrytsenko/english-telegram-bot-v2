@@ -18,9 +18,41 @@ from core.common.ai.provider import (
     WordSuggestion,
 )
 
+from core.common.i18n import DEFAULT_LANGUAGE, LANGUAGES, PROMPT_NAMES
 from core.writing.models import WritingReview, WritingTask, review_from_dict
 
 logger = logging.getLogger(__name__)
+
+# Languages besides Ukrainian the bot teaches from (SPEC.md 5.1). Content the
+# AI creates (sentence translations, word translations, practice tasks) comes
+# back in all of them at once, so switching the language never leaves holes.
+_OTHER_LANGUAGES = [code for code in LANGUAGES if code != DEFAULT_LANGUAGE]
+_OTHER_EXAMPLE = ", ".join(f'"{code}": "..."' for code in _OTHER_LANGUAGES)
+
+
+def _also_in_other_languages(what: str) -> str:
+    names = ", ".join(f"{code} — {PROMPT_NAMES[code]}" for code in _OTHER_LANGUAGES)
+    return (
+        f' Додай поле "translations" — {what} іншими мовами ({names}): об\'єкт {{{_OTHER_EXAMPLE}}}. '
+        "Перекладай природно, як сказав би носій мови, а не дослівно з української."
+    )
+
+
+def _translations(raw) -> dict[str, str]:
+    if not isinstance(raw, dict):
+        return {}
+    return {code: str(raw[code]).strip() for code in _OTHER_LANGUAGES if str(raw.get(code) or "").strip()}
+
+
+def _answer_language(lang: str) -> str:
+    """Prompts are written in Ukrainian; for another language the texts meant
+    for the learner must come back in it."""
+    if lang not in LANGUAGES or lang == DEFAULT_LANGUAGE:
+        return ""
+    return (
+        f"\n\nВАЖЛИВО: учень вивчає англійську з {PROMPT_NAMES[lang].replace('ою', 'ої')} мови. Усі тексти для "
+        f"учня (пояснення, коментарі, підсумок, фідбек) пиши {PROMPT_NAMES[lang]}, а не українською."
+    )
 
 _GRAMMAR_EXERCISE_INSTRUCTIONS = {
     "fill_blank": (
@@ -171,7 +203,7 @@ class ClaudeProvider:
             max_tokens=600,
         )
 
-    def check_sentence(self, sentence: str, target_words: list[str]) -> Feedback:
+    def check_sentence(self, sentence: str, target_words: list[str], lang: str = DEFAULT_LANGUAGE) -> Feedback:
         word_list = ", ".join(target_words)
         data = self._complete_json(
             system=(
@@ -179,7 +211,7 @@ class ClaudeProvider:
                 "граматично коректне і чи доречно використовує задані слова (форми "
                 'слів можуть відрізнятись від початкових — це нормально). Відповідай '
                 'JSON: {"correct": true|false, "message": "короткий фідбек '
-                'українською по суті, 1-2 речення"}'
+                'українською по суті, 1-2 речення"}' + _answer_language(lang)
             ),
             user=f"Слова, які мають бути використані: {word_list}\nРечення учня: {sentence}",
             max_tokens=300,
@@ -198,6 +230,23 @@ class ClaudeProvider:
             max_tokens=60,
         )
 
+    def translate_all(self, word: str) -> dict[str, str]:
+        """The word in every supported language in one request."""
+        names = ", ".join(f'"{code}" — {PROMPT_NAMES[code]}' for code in LANGUAGES)
+        data = self._complete_json(
+            system=(
+                "Ти — перекладач. Дай короткий переклад англійського слова чи фрази кожною з мов: "
+                f"{names}. Якщо є кілька важливих значень — до 2-3 через кому, без пояснень. "
+                "Відповідай JSON: {" + ", ".join(f'"{c}": "..."' for c in LANGUAGES) + "}"
+            ),
+            user=word,
+            max_tokens=150,
+        )
+        result = {code: str(data.get(code) or "").strip() for code in LANGUAGES} if isinstance(data, dict) else {}
+        if not result.get(DEFAULT_LANGUAGE):
+            raise AIGenerationError("AI returned no translation")
+        return {k: v for k, v in result.items() if v}
+
     def check_word(self, text: str) -> WordCheck:
         data = self._complete_json(
             system=(
@@ -212,9 +261,10 @@ class ClaudeProvider:
                 "1-4 найімовірніші правильні слова, від найімовірнішого.\n"
                 '- "unknown": беззмістовний набір символів або не англійське слово.\n'
                 'Відповідай JSON: {"status": "ok"|"typo"|"unknown", "word": "...", '
-                '"translation": "...", "suggestions": [{"word": "...", "translation": '
-                '"короткий переклад"}]}. Для "ok" suggestions — [], для "typo" і "unknown" '
-                'word і translation — "".'
+                '"translation": "...", "translations": {' + _OTHER_EXAMPLE + '}, "suggestions": [{"word": "...", "translation": '
+                '"короткий переклад", "translations": {' + _OTHER_EXAMPLE + '}}]}. Для "ok" suggestions — [], для "typo" і "unknown" '
+                'word і translation — "". "translations" — той самий короткий переклад іншими мовами '
+                "(природно, не дослівно з української)."
             ),
             user=text,
             max_tokens=300,
@@ -223,10 +273,17 @@ class ClaudeProvider:
         if status == WORD_OK:
             word, translation = str(data.get("word") or "").strip(), str(data.get("translation") or "").strip()
             if word and translation:
-                return WordCheck(status=WORD_OK, word=word, translation=translation)
+                return WordCheck(
+                    status=WORD_OK, word=word, translation=translation,
+                    translations=_translations(data.get("translations")),
+                )
         elif status == WORD_TYPO:
             suggestions = [
-                WordSuggestion(word=str(s["word"]).strip(), translation=str(s.get("translation") or "").strip())
+                WordSuggestion(
+                    word=str(s["word"]).strip(),
+                    translation=str(s.get("translation") or "").strip(),
+                    translations=_translations(s.get("translations")),
+                )
                 for s in data.get("suggestions") or []
                 if isinstance(s, dict) and str(s.get("word") or "").strip()
             ]
@@ -314,7 +371,8 @@ class ClaudeProvider:
                 "речення — а не заміна одного-двох слів. Відповідай JSON: "
                 '{"sentence": "речення з ___", "answer": "слово саме в тій формі, '
                 'що стоїть у пропуску", "translation": "переклад повного речення '
-                'українською"}'
+                'українською", "translations": {' + _OTHER_EXAMPLE + '}}.'
+                + _also_in_other_languages("переклад повного речення")
             ),
             user=user,
             max_tokens=200,
@@ -347,7 +405,10 @@ class ClaudeProvider:
                 "схожого, з міні-прикладом англійською. Якщо плутанини немає — usage_note: \"\". "
                 'Відповідай JSON: {"sentences": [{"sentence": '
                 '"речення з ___", "answer": "слово саме в тій формі, що стоїть у пропуску", '
-                '"translation": "переклад повного речення українською"}], "usage_note": ""}'
+                '"translation": "переклад повного речення українською", "translations": {' + _OTHER_EXAMPLE + '}}], '
+                '"usage_note": "", "usage_note_translations": {' + _OTHER_EXAMPLE + '}}. '
+                "translations кожного речення — його переклад іншими мовами; usage_note_translations — "
+                "та сама примітка іншими мовами (порожні, якщо usage_note порожня). Перекладай природно, не дослівно."
             ),
             user=f"Слово: {word} ({translation})",
             max_tokens=250 + 150 * count,
@@ -357,7 +418,8 @@ class ClaudeProvider:
         if not result:
             raise AIGenerationError("AI returned no usable sentences")
         note = str(data.get("usage_note") or "").strip() if isinstance(data, dict) else ""
-        return WordMaterial(sentences=result, usage_note=note or None)
+        note_translations = _translations(data.get("usage_note_translations")) if note else {}
+        return WordMaterial(sentences=result, usage_note=note or None, usage_note_translations=note_translations)
 
 
     # --- тренування ------------------------------------------------------
@@ -378,10 +440,15 @@ class ClaudeProvider:
                 "Зразки (точно той самий формат полів і та сама якість — поле \"id\" не потрібне):\n"
                 f"{sample}\n\n"
                 f'Відповідай JSON: {{"tasks": [ ... ]}} — рівно {count} нових різних завдань, різноманітних '
-                "за темами й граматикою."
+                "за темами й граматикою.\n\n"
+                "Поля завдання українською (uk, explanation, situation, а q — якщо воно українською) потрібні "
+                "й іншими мовами: додай у кожне завдання \"translations\": {"
+                + ", ".join(f'"{code}": {{ті самі поля {PROMPT_NAMES[code]}}}' for code in _OTHER_LANGUAGES)
+                + "}. Перекладай природно, не дослівно; у q зберігай прапорець-позначку на початку (для "
+                "не української мови заміни 🇺🇦 на 🌐)."
             ),
             user=f"Ці завдання вже є, не повторюй їх і не роби надто схожих:\n{taken or '(поки немає)'}",
-            max_tokens=400 + (80 if mode == "blitz" else 200) * count,
+            max_tokens=400 + (120 if mode == "blitz" else 320) * count,
         )
         items = data.get("tasks") if isinstance(data, dict) else None
         if not isinstance(items, list) or not items:
@@ -390,7 +457,7 @@ class ClaudeProvider:
 
     # --- письмо ----------------------------------------------------------
 
-    def review_writing(self, text: str, task: WritingTask) -> WritingReview:
+    def review_writing(self, text: str, task: WritingTask, lang: str = DEFAULT_LANGUAGE) -> WritingReview:
         """One request: scores, CEFR level, every error with a fix and a
         Ukrainian explanation, per-word usage, the corrected text. ~1.5k
         input + ~1-1.5k output tokens with Haiku 4.5 = about $0.005-0.008."""
@@ -401,7 +468,7 @@ class ClaudeProvider:
             f"Обов'язкові слова: {', '.join(task.target_words)}\n\n"
             f"Текст учня:\n{text}"
         )
-        data = self._complete_json(system=_WRITING_SYSTEM, user=user, max_tokens=2500)
+        data = self._complete_json(system=_WRITING_SYSTEM + _answer_language(lang), user=user, max_tokens=2500)
         review = review_from_dict(data, task.target_words)
         if review is None:
             raise AIGenerationError("AI returned an unusable writing review")
@@ -434,6 +501,7 @@ def _parse_fill_blank(data) -> FillBlankSentence | None:
             sentence=str(data["sentence"]).strip(),
             answer=str(data["answer"]).strip(),
             translation=str(data["translation"]).strip(),
+            translations=_translations(data.get("translations")),
         )
     except (KeyError, TypeError):
         logger.error("Claude API returned an incomplete fill-blank sentence: %r", data)

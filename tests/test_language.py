@@ -149,3 +149,32 @@ def test_russian_user_sees_russian_bot_texts(new_user_bot):
 
     assert "0 новых + 0 выученных" in sent[0]["text"]
     assert "Выбери режим изучения:" in sent[1]["text"]
+
+
+def test_russian_user_adds_a_word_and_sees_and_keeps_russian(new_user_bot):
+    bot, ctx, sent, edits = new_user_bot
+    ctx.set_language("ru")
+    bot.process_new_updates([make_message_update(i18n.tr("✍️ Додати слово", "ru"))])
+    sent.clear()
+
+    bot.process_new_updates([make_message_update("apple")])
+
+    added = next(m["text"] for m in sent if m["text"].startswith("✅ Добавлено"))
+    assert "перевод: apple" in added and "Предложение 1 со словом" in added
+    word = ctx.vocab_repo.find_word(ctx.user.id, "apple")
+    assert word.translation == "перевод: apple"
+    ctx.set_language("uk")
+    assert ctx.vocab_repo.find_word(ctx.user.id, "apple").translation == "переклад: apple"
+
+
+def test_generated_practice_tasks_are_stored_with_their_russian_fields(db):
+    from core.common.ai.fake_provider import FakeProvider
+    from core.practice import pool
+    from core.practice.repository import PracticeRepository
+
+    repo = PracticeRepository(db, lang="ru")
+    task = pool.generate(repo, FakeProvider(), "dictation")[0]
+
+    assert task.payload["uk"].startswith("[ru] ")
+    repo.lang = "uk"
+    assert not repo.get_task(task.id).payload["uk"].startswith("[ru]")

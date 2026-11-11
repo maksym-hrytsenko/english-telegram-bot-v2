@@ -65,3 +65,45 @@ def test_generate_fill_blank_sentence_sends_existing_sentences_and_high_temperat
     assert "We ___ home." in calls[0]["user"]
     assert "НЕ повторюй" in calls[0]["user"]
     assert calls[0]["temperature"] == 1.0
+
+
+# --- other languages (SPEC.md 5.1) ----------------------------------------
+
+
+def test_check_word_keeps_translations_into_other_languages(monkeypatch):
+    data = {"status": "ok", "word": "apple", "translation": "яблуко", "translations": {"ru": "яблоко", "xx": "?"}}
+    check = _provider(monkeypatch, data).check_word("apple")
+    assert check.translations == {"ru": "яблоко"}
+
+
+def test_fill_blank_sentences_keep_translations(monkeypatch):
+    item = {"sentence": "I ate an ___.", "answer": "apple", "translation": "Я з'їв яблуко.",
+            "translations": {"ru": "Я съел яблоко."}}
+    material = _provider(monkeypatch, {"sentences": [item], "usage_note": "x note",
+                                       "usage_note_translations": {"ru": "x заметка"}}).generate_word_material("apple", "яблуко", 1)
+    assert material.sentences[0].translations == {"ru": "Я съел яблоко."}
+    assert material.usage_note_translations == {"ru": "x заметка"}
+
+
+def test_translate_all_needs_ukrainian(monkeypatch):
+    assert _provider(monkeypatch, {"uk": "яблуко", "ru": "яблоко"}).translate_all("apple") == {"uk": "яблуко", "ru": "яблоко"}
+    with pytest.raises(AIGenerationError):
+        _provider(monkeypatch, {"ru": "яблоко"}).translate_all("apple")
+
+
+def test_feedback_prompts_ask_for_the_learners_language(monkeypatch):
+    from core.writing.models import WritingTask
+
+    provider = ClaudeProvider(api_key="test-key-never-used", model="test-model")
+    systems = []
+
+    def fake(system, user, max_tokens=1024, temperature=None):
+        systems.append(system)
+        return {"correct": True, "message": "ok", "scores": {"task": 1, "grammar": 1, "vocabulary": 1, "coherence": 1}}
+
+    monkeypatch.setattr(provider, "_complete_json", fake)
+    provider.check_sentence("I go.", ["go"], "ru")
+    provider.review_writing("Text.", WritingTask("topic", "T", "T", [], 80, 150), "ru")
+    provider.check_sentence("I go.", ["go"])
+    assert all("російською, а не українською" in s for s in systems[:2])
+    assert "російською, а не українською" not in systems[2]

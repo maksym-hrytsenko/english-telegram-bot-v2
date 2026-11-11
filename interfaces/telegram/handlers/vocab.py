@@ -3,7 +3,7 @@ import io
 import logging
 import random
 
-from core.common import clock, text_match, tts
+from core.common import clock, i18n, text_match, tts
 from core.common.ai.provider import WORD_OK, WORD_TYPO, AIGenerationError
 from core.vocab import exercises
 from core.vocab import sentences as fb_sentences
@@ -966,12 +966,17 @@ def register(ctx: BotContext) -> dict:
             _ask_add_word(chat_id, t('Не вдалося перевірити слово, спробуй ще раз за хвилину.'))
             return
         if check.status == WORD_OK:
-            _add_checked_word(chat_id, check.word, check.translation)
+            _add_checked_word(chat_id, check.word, {"uk": check.translation, **check.translations})
             _ask_add_word(chat_id, t('Наступне слово:'))
         elif check.status == WORD_TYPO:
-            rt()["suggestions"] = [(s.word, s.translation) for s in check.suggestions]
+            suggestions = [
+                (s.word, {"uk": s.translation, **s.translations} if s.translation else {}) for s in check.suggestions
+            ]
+            rt()["suggestions"] = suggestions
             lines = [t('🤔 Слова «{text}» не знайшов. Можливо, ви мали на увазі:', text=text)]
-            lines.extend(f"• {s.word} — {s.translation}" if s.translation else f"• {s.word}" for s in check.suggestions)
+            for english, translations in suggestions:
+                shown = _in_user_language(translations, english)
+                lines.append(f"• {english} — {shown}" if shown else f"• {english}")
             bot.send_message(
                 chat_id,
                 "\n".join(lines),
@@ -989,13 +994,13 @@ def register(ctx: BotContext) -> dict:
             bot.send_message(chat_id, t('Ці варіанти вже неактуальні.'))
             return
         state["suggestions"] = []
-        english, translation = suggestions[index]
+        english, translations = suggestions[index]
         if not _report_existing(chat_id, english):
-            if translation:
-                _add_checked_word(chat_id, english, translation)
+            if translations.get("uk"):
+                _add_checked_word(chat_id, english, translations)
             else:
                 try:
-                    _add_checked_word(chat_id, english, provider.translate(english))
+                    _add_checked_word(chat_id, english, provider.translate_all(english))
                 except AIGenerationError:
                     bot.send_message(chat_id, t('Не вдалося отримати переклад, спробуй ще раз за хвилину.'))
         _ask_add_word(chat_id, t('Наступне слово:'))
@@ -1014,32 +1019,48 @@ def register(ctx: BotContext) -> dict:
         )
         return True
 
-    def _add_checked_word(chat_id: int, english: str, translation: str) -> None:
-        """`english` is known to be a correctly spelled word. Shows its
-        translation, then - unless it is a duplicate - stores it with its
-        fill-the-blank sentences. If the sentences fail, the word is still
-        added: the fill-blank mode generates them when it gets there."""
+    def _in_user_language(translations: dict, english: str) -> str | None:
+        return i18n.pick(translations, ctx.lang, "new word", english) if translations else None
+
+    def _add_checked_word(chat_id: int, english: str, translations: dict[str, str]) -> None:
+        """`english` is known to be a correctly spelled word; `translations`
+        - its translation per language ({"uk": ..., "ru": ...}, Ukrainian
+        always there). Shows it in the user's language, then - unless it is a
+        duplicate - stores it (every language) with its fill-the-blank
+        sentences. If the sentences fail, the word is still added: the
+        fill-blank mode generates them when it gets there."""
         if _report_existing(chat_id, english):
             return
-        note = None
+        translation = translations["uk"]
+        note, note_translations = None, {}
         try:
             material = provider.generate_word_material(english, translation, fb_sentences.PREPARED_PER_WORD)
-            generated, note = material.sentences, material.usage_note
+            generated, note, note_translations = material.sentences, material.usage_note, material.usage_note_translations
         except AIGenerationError:
             generated = []
         example = None
         if generated and not getattr(provider, "is_fake", False):
             example = generated[0].sentence.replace(fb_sentences.BLANK, generated[0].answer)
         word = repo.add_word(ctx.user.id, english, translation, example)
+        for lang, text in translations.items():
+            if lang != i18n.DEFAULT_LANGUAGE:
+                repo.set_word_translation(word.id, lang, translation=text)
         fb_sentences.save_generated(repo, provider, word.id, generated)
         if note:
             repo.set_usage_note(word.id, note)
+            for lang, text in note_translations.items():
+                repo.set_word_translation(word.id, lang, usage_note=text)
+        word = repo.get_word(word.id)  # in the user's language now
         lines = [t('✅ Додано: {english} — {translation}', english=word.english, translation=word.translation)]
-        if note:
-            lines.append(f"\n💡 {note}")
+        if word.usage_note:
+            lines.append(f"\n💡 {word.usage_note}")
         if generated:
             lines.append(t('\nРечення для вправи «Речення з пропуском» ({len}):', len=len(generated)))
-            lines.extend(f"• {s.sentence.replace(fb_sentences.BLANK, s.answer)}\n  {s.translation}" for s in generated)
+            lines.extend(
+                f"• {s.sentence.replace(fb_sentences.BLANK, s.answer)}\n  "
+                f"{_in_user_language({'uk': s.translation, **s.translations}, english)}"
+                for s in generated
+            )
         else:
             lines.append(t("\nРечення зараз не вдалося згенерувати — вони з'являться, коли слово дійде до вправи."))
         bot.send_message(
@@ -1232,7 +1253,7 @@ def register(ctx: BotContext) -> dict:
         groups = state["groups"]
         group = groups[group_index]
         try:
-            feedback = provider.check_sentence(message.text, [w.english for w in group])
+            feedback = provider.check_sentence(message.text, [w.english for w in group], ctx.lang)
         except AIGenerationError:
             bot.send_message(message.chat.id, t('Не вдалося перевірити, спробуй ще раз за хвилину.'))
             sent = bot.send_message(message.chat.id, t('Напиши речення ще раз:'))

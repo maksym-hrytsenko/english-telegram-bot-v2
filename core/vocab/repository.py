@@ -585,6 +585,11 @@ class VocabRepository:
 
     def delete_sentences_by_source(self, source: str) -> None:
         with self.db.connect() as conn:
+            conn.execute(
+                "DELETE FROM sentence_translations WHERE sentence_id IN "
+                "(SELECT id FROM word_sentences WHERE source = ?)",
+                (source,),
+            )
             conn.execute("DELETE FROM word_sentences WHERE source = ?", (source,))
             conn.commit()
 

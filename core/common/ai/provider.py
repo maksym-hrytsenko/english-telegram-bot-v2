@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from typing import Protocol
 
 
@@ -27,6 +27,7 @@ class FillBlankSentence:
     sentence: str  # exactly one "___"
     answer: str  # the word in the form the blank needs ("went" for "go")
     translation: str  # the whole sentence in Ukrainian
+    translations: dict[str, str] = field(default_factory=dict)  # other languages: {"ru": "..."}
 
 
 @dataclass
@@ -36,7 +37,8 @@ class WordMaterial:
     a short note on when to use it (else None)."""
 
     sentences: list[FillBlankSentence]
-    usage_note: str | None = None
+    usage_note: str | None = None  # Ukrainian
+    usage_note_translations: dict[str, str] = field(default_factory=dict)  # other languages
 
 
 WORD_OK = "ok"  # a real English word/phrase, spelled correctly
@@ -47,7 +49,8 @@ WORD_UNKNOWN = "unknown"  # gibberish / not an English word
 @dataclass
 class WordSuggestion:
     word: str
-    translation: str
+    translation: str  # Ukrainian
+    translations: dict[str, str] = field(default_factory=dict)  # other languages
 
 
 @dataclass
@@ -56,7 +59,8 @@ class WordCheck:
 
     status: str  # WORD_OK | WORD_TYPO | WORD_UNKNOWN
     word: str = ""  # WORD_OK: the correct spelling to store
-    translation: str = ""  # WORD_OK
+    translation: str = ""  # WORD_OK, Ukrainian
+    translations: dict[str, str] = field(default_factory=dict)  # WORD_OK, other languages: {"ru": "..."}
     suggestions: list[WordSuggestion] | None = None  # WORD_TYPO: likely intended words
 
 
@@ -73,8 +77,10 @@ class LLMProvider(Protocol):
     # слова
     def generate_example(self, word: str, translation: str) -> str: ...
     def generate_reading_text(self, words: list[str]) -> str: ...
-    def check_sentence(self, sentence: str, target_words: list[str]) -> Feedback: ...
+    def check_sentence(self, sentence: str, target_words: list[str], lang: str = "uk") -> Feedback: ...
     def translate(self, word: str) -> str: ...
+    # {"uk": ..., "ru": ...} - the word in every supported language (core/common/i18n.py)
+    def translate_all(self, word: str) -> dict[str, str]: ...
     def check_word(self, text: str) -> WordCheck: ...
 
     # граматика
@@ -91,7 +97,7 @@ class LLMProvider(Protocol):
     def generate_word_material(self, word: str, translation: str, count: int) -> WordMaterial: ...
 
     # письмо: оцінка тексту користувача (core/writing/models.py)
-    def review_writing(self, text: str, task: "WritingTask") -> "WritingReview": ...
+    def review_writing(self, text: str, task: "WritingTask", lang: str = "uk") -> "WritingReview": ...
 
     # тренування: `count` нових завдань типу `mode` у форматі content/practice/README.md;
     # `examples` - зразки з файлу (формат і якість), `avoid` - що вже є (не повторювати).

@@ -171,7 +171,7 @@ def register(ctx: BotContext) -> dict:
             return
         bot.send_message(chat_id, t('⏳ Перевіряю текст, це займе кілька секунд…'))
         try:
-            review = ctx.provider.review_writing(text, task)
+            review = ctx.provider.review_writing(text, task, ctx.lang)
         except AIGenerationError:
             bot.send_message(chat_id, t('Не вдалося перевірити текст. Спробуй надіслати його ще раз за хвилину.'))
             _wait_for_text(chat_id)

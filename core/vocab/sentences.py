@@ -168,6 +168,9 @@ def next_sentence(
         else:
             source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
             chosen = repo.add_sentence(word.id, generated.sentence, generated.answer, generated.translation, source)
+            if generated.translations:
+                _store_translations(repo, chosen.id, generated)
+                chosen = repo.get_sentence(chosen.id)
     repo.mark_sentence_shown(chosen.id)
     return chosen
 
@@ -177,7 +180,14 @@ def save_generated(repo: VocabRepository, provider: LLMProvider, word_id: int, g
     `generate_fill_blank_sentences`), so the fill-blank mode finds them ready."""
     source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
     for s in generated:
-        repo.add_sentence(word_id, s.sentence, s.answer, s.translation, source)
+        stored = repo.add_sentence(word_id, s.sentence, s.answer, s.translation, source)
+        _store_translations(repo, stored.id, s)
+
+
+def _store_translations(repo: VocabRepository, sentence_id: int, generated: FillBlankSentence) -> None:
+    """The AI returns a sentence's translation into every language at once."""
+    for lang, text in generated.translations.items():
+        repo.set_sentence_translation(sentence_id, lang, text)
 
 
 def check_answer(given: str, word: Word, sentence: WordSentence) -> bool:

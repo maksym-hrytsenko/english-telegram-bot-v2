@@ -42,8 +42,9 @@ def generate(repo: PracticeRepository, provider: LLMProvider, mode: str) -> list
         logger.warning("Could not generate practice tasks for %s", mode)
         return []
     known = {s.lower() for s in avoid}
-    payloads = []
+    payloads, translations = [], []
     for i, raw in enumerate(raw_items):
+        extra = raw.pop("translations", None) if isinstance(raw, dict) else None
         try:
             payload = content.parse_payload(mode, raw, f"AI {mode} #{i + 1}")
         except content.ContentError as e:
@@ -54,8 +55,9 @@ def generate(repo: PracticeRepository, provider: LLMProvider, mode: str) -> list
             continue
         known.add(line)
         payloads.append(payload)
+        translations.append(_clean_translations(extra))
     source = SOURCE_FAKE if getattr(provider, "is_fake", False) else SOURCE_AI
-    added = repo.add_generated(mode, payloads, source)
+    added = repo.add_generated(mode, payloads, source, translations=translations)
     logger.info("Generated %d new practice tasks for %s", len(added), mode)
     return added
 
@@ -83,3 +85,19 @@ def next_tasks(
         exclude |= {t.id for t in tasks}
         tasks += repo.least_recent_tasks(user_id, mode, count - len(tasks), exclude)
     return tasks
+
+
+def _clean_translations(raw) -> dict:
+    """{lang: {field: text}} limited to known languages and translatable fields."""
+    from core.common.i18n import DEFAULT_LANGUAGE, LANGUAGES
+    from core.practice.repository import TRANSLATABLE_FIELDS
+
+    if not isinstance(raw, dict):
+        return {}
+    result = {}
+    for lang, fields in raw.items():
+        if lang in LANGUAGES and lang != DEFAULT_LANGUAGE and isinstance(fields, dict):
+            clean = {f: str(v).strip() for f, v in fields.items() if f in TRANSLATABLE_FIELDS and str(v or "").strip()}
+            if clean:
+                result[lang] = clean
+    return result
