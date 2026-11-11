@@ -17,6 +17,7 @@ from core.common.storage.users import get_or_create_singleton_user
 from core.grammar.content import sync_content as sync_grammar_content
 from core.vocab.frequency import sync_content as sync_word_frequency
 from core.vocab.notes import sync_content as sync_usage_notes
+from core.vocab.translations import sync_content as sync_word_base_translations
 from core.vocab.sentences import sync_content as sync_vocab_sentences
 from core.grammar.repository import GrammarRepository
 from core.grammar.topics import CURATED_TOPICS
@@ -92,6 +93,7 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     sync_vocab_sentences(vocab_repo, user.id)
     sync_word_frequency(vocab_repo, user.id)
     sync_usage_notes(vocab_repo, user.id)
+    sync_word_base_translations(vocab_repo, user.id)
     practice_repo = PracticeRepository(db)
     sync_practice_content(practice_repo)
     sync_professional_terms(TermsRepository(db))
