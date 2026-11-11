@@ -15,7 +15,9 @@ def _write(tmp_path, items, name="a.json"):
 
 def test_shipped_notes_are_valid():
     loaded = notes.load_all()
+    assert len(loaded) > 300
     assert all(len(n) > 20 for n in loaded.values())
+    assert "borrow" in loaded and "lend" in loaded["borrow"]
 
 
 def test_sync_sets_notes_case_insensitively_and_is_idempotent(db, tmp_path):

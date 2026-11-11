@@ -1,1 +1,2134 @@
-[]
+[
+ {
+  "word": "accept",
+  "note": "accept — приймати (пропозицію, подарунок): accept an invitation. Не плутай з except — крім: everyone except me."
+ },
+ {
+  "word": "accident",
+  "note": "accident — аварія; нещасний випадок; by accident — випадково. incident — інцидент (подія, часто неприємна). crash — зіткнення."
+ },
+ {
+  "word": "accurate",
+  "note": "accurate — точний (без помилок): accurate data. Акуратний (охайний) = neat/tidy."
+ },
+ {
+  "word": "ache",
+  "note": "ache — тривалий тупий біль; у складних словах: headache, backache. pain — біль загалом (сильний/гострий теж)."
+ },
+ {
+  "word": "achieve",
+  "note": "achieve — досягти (мети, успіху, зусиллями): achieve a goal. reach — дістатися, дотягнутися (місця, рівня, згоди)."
+ },
+ {
+  "word": "across",
+  "note": "across — через, з одного боку на інший (поверхнею): walk across the street. through — крізь (всередині): through the forest."
+ },
+ {
+  "word": "actually",
+  "note": "actually — насправді, взагалі-то (не «актуально»!): Actually, I'm from Lviv. Зараз = currently / at the moment."
+ },
+ {
+  "word": "advice",
+  "note": "advice — порада, незлічуване: some advice, a piece of advice (не «an advice», не «advices»). Дієслово — advise [ədˈvaɪz]: I advise you to rest."
+ },
+ {
+  "word": "advise",
+  "note": "advise — радити (дієслово, читається з «з»): I advise you to wait. Іменник — advice (порада, незлічуване): Thanks for the advice."
+ },
+ {
+  "word": "affect",
+  "note": "affect — впливати (дієслово): Stress affects sleep. effect — вплив, результат (іменник): Stress has an effect on sleep."
+ },
+ {
+  "word": "afraid",
+  "note": "afraid — тільки після дієслова: I'm afraid of dogs (не «an afraid man»). Перед іменником — frightened/scared: a frightened child. I'm afraid… — ще й «на жаль»: I'm afraid I can't come."
+ },
+ {
+  "word": "age",
+  "note": "age — вік; епоха. Кажуть I'm 30 (years old), а не «I have 30 years». at the age of 30 — у віці 30."
+ },
+ {
+  "word": "agree",
+  "note": "agree with someone — погоджуватися з кимось; agree to something — погодитися на (пропозицію); agree on — домовитися про. Не «I am agree»!"
+ },
+ {
+  "word": "aid",
+  "note": "aid — допомога (офіційна, гуманітарна): first aid, financial aid. help — допомога (загалом). assist — допомагати (формально)."
+ },
+ {
+  "word": "aim",
+  "note": "aim — ціль, намір: The aim of the meeting is… goal — мета, якої прагнеш довго. purpose — призначення."
+ },
+ {
+  "word": "alike",
+  "note": "alike — схожі один на одного (після дієслова): The twins look alike. like — схожий на (+ об'єкт): She looks like her mother."
+ },
+ {
+  "word": "allow",
+  "note": "allow — дозволяти (+ to): They allow us to smoke. let — дозволити (без to): Let us smoke. permit — офіційно дозволяти."
+ },
+ {
+  "word": "almost",
+  "note": "almost — майже (= nearly), але almost можна з no/never/nothing: almost nobody. nearly — частіше в брит., не вживається з no-словами."
+ },
+ {
+  "word": "alone",
+  "note": "alone — сам, без інших (факт): I live alone. lonely — самотній (сумне почуття): I feel lonely. Можна бути alone і не бути lonely."
+ },
+ {
+  "word": "although",
+  "note": "although/though — хоча (+ речення): Although it was late, we stayed. even though — сильніше «хоча». despite — + іменник: despite the rain."
+ },
+ {
+  "word": "amount",
+  "note": "amount — кількість незлічуваного: an amount of money/time. number — кількість злічуваного: a number of people/cars."
+ },
+ {
+  "word": "angry",
+  "note": "angry with/at someone — сердитий на когось: I'm angry with you. angry about something — через щось. mad (амер. розм.) — теж «злий»."
+ },
+ {
+  "word": "announce",
+  "note": "announce — оголошувати (публічно): announce the results. declare — заявляти офіційно. advertise — рекламувати."
+ },
+ {
+  "word": "annoyed",
+  "note": "annoyed — роздратований (легше за angry): I'm annoyed with the noise. annoying — дратівливий (той, що дратує): an annoying noise."
+ },
+ {
+  "word": "annoying",
+  "note": "annoying — дратівливий (те, що дратує): annoying noise. annoyed — роздратований (той, кого дратує): I'm annoyed."
+ },
+ {
+  "word": "anxious",
+  "note": "anxious — стурбований, тривожний: anxious about the exam; anxious to do — дуже хоче. nervous — нервує перед подією."
+ },
+ {
+  "word": "apartment",
+  "note": "apartment (амер.) = flat (брит.) — квартира. Дім = house."
+ },
+ {
+  "word": "apparent",
+  "note": "apparent — видимий, очевидний; або удаваний (на вигляд). apparently — мабуть, як виявилося (судячи з усього)."
+ },
+ {
+  "word": "apparently",
+  "note": "apparently — мабуть, судячи з усього, як кажуть: Apparently, he left. obviously — очевидно (не має сумнівів)."
+ },
+ {
+  "word": "appear",
+  "note": "appear — з'являтися: He appeared at the door; здаватися (формально): It appears that… seem — здаватися (розмовно)."
+ },
+ {
+  "word": "appreciate",
+  "note": "appreciate — цінувати; бути вдячним: I appreciate your help. value — цінувати (високо ставити). thank — дякувати."
+ },
+ {
+  "word": "argue",
+  "note": "argue — сперечатися (сваритися): argue with someone; доводити. discuss — обговорювати (спокійно). quarrel — сваритися."
+ },
+ {
+  "word": "arise (arose, arisen)",
+  "note": "arise — виникати (проблема, питання): A problem arose. rise — підніматися. arouse — викликати (почуття, інтерес)."
+ },
+ {
+  "word": "arouse",
+  "note": "arouse — викликати (почуття, підозру, інтерес): arouse suspicion. arise — виникати (саме собою)."
+ },
+ {
+  "word": "arrive",
+  "note": "arrive in — у місто/країну: arrive in Kyiv. arrive at — у конкретне місце/будівлю: arrive at the airport. Ніколи не «arrive to»."
+ },
+ {
+  "word": "ashamed",
+  "note": "ashamed — соромно за погане, що зробив: I'm ashamed of what I said. embarrassed — ніяково в незручній ситуації: I was embarrassed when I fell."
+ },
+ {
+  "word": "assume",
+  "note": "assume — припускати без доказів: I assume you're tired. suppose — схоже, але частіше в розмові: I suppose so. presume — офіційніше, з певною підставою."
+ },
+ {
+  "word": "at first",
+  "note": "at first — спочатку (на противагу пізніше): At first I hated it. first/firstly — по-перше (перелік). at last — нарешті."
+ },
+ {
+  "word": "at last",
+  "note": "at last — нарешті (після довгого очікування, з полегшенням). finally — нарешті; наостанок. in the end — зрештою."
+ },
+ {
+  "word": "at once",
+  "note": "at once — одразу, негайно; одночасно: all at once. immediately — негайно."
+ },
+ {
+  "word": "at the moment",
+  "note": "at the moment — зараз (у цей момент): I'm busy at the moment. now — зараз. currently — нині (на цьому етапі)."
+ },
+ {
+  "word": "attend",
+  "note": "attend — відвідувати (захід, школу), без прийменника: attend a meeting (не «attend to a meeting»). attend to — займатися чимось, доглядати: attend to a patient."
+ },
+ {
+  "word": "audience",
+  "note": "audience — глядачі/слухачі (концерт, лекція, ТБ). spectators — глядачі спортивної події. viewers — телеглядачі."
+ },
+ {
+  "word": "avoid",
+  "note": "avoid — уникати (+ ‑ing): avoid eating sugar. prevent — запобігати (щоб не сталося). escape — втекти, уникнути небезпеки."
+ },
+ {
+  "word": "award",
+  "note": "award — нагорода за досягнення (офіційна, часто з церемонією): an Oscar award. reward — винагорода за допомогу/зусилля: a reward for finding the dog."
+ },
+ {
+  "word": "awesome",
+  "note": "awesome — чудовий, класний (позитивно!). awful — жахливий. Від одного кореня awe, але протилежні за змістом."
+ },
+ {
+  "word": "awful",
+  "note": "awful — жахливий (дуже поганий): awful weather. awesome — чудовий, приголомшливий (позитивно!)."
+ },
+ {
+  "word": "bag",
+  "note": "bag — сумка, пакет. purse — гаманець (брит.), жіноча сумочка (амер.). wallet — гаманець (чоловічий, для купюр)."
+ },
+ {
+  "word": "band",
+  "note": "band — гурт (музичний): a rock band; стрічка. group — група (загалом). orchestra — оркестр."
+ },
+ {
+  "word": "bank",
+  "note": "bank — банк; берег (річки): the river bank. shore — берег моря/озера. coast — узбережжя."
+ },
+ {
+  "word": "bare",
+  "note": "bare — голий, неприкритий: bare feet. naked — голий (про людину повністю). bear — ведмідь; терпіти (звучить так само)."
+ },
+ {
+  "word": "barely",
+  "note": "barely — ледь, ледве (майже не): I can barely see. hardly — майже не (= barely). rarely — рідко."
+ },
+ {
+  "word": "bargain",
+  "note": "bargain — вигідна покупка: It's a bargain!; торгуватися. discount — знижка. deal — угода."
+ },
+ {
+  "word": "bath",
+  "note": "bath [bɑːθ] — ванна; take a bath — прийняти ванну. bathe [beɪð] — купатися (у морі), купати (дитину)."
+ },
+ {
+  "word": "bathe",
+  "note": "bathe [beɪð] — купатися (у морі, річці), купати дитину. bath [bɑːθ] — ванна; брит. також «купати в ванні»: bath the baby."
+ },
+ {
+  "word": "beat (beat, beaten)",
+  "note": "beat — перемогти суперника: We beat them 3-0. win — виграти саму гру/приз: We won the match. Також beat — бити."
+ },
+ {
+  "word": "beg",
+  "note": "beg — благати, жебракувати: beg for money. ask — просити (нейтрально). plead — благати (у суді, наполегливо)."
+ },
+ {
+  "word": "behave",
+  "note": "behave — поводитися: behave well; Behave yourself! — Поводься чемно! act — діяти; поводитися певним чином."
+ },
+ {
+  "word": "belief",
+  "note": "belief — переконання, віра (іменник): religious beliefs. believe — вірити (дієслово)."
+ },
+ {
+  "word": "belong to",
+  "note": "belong to — належати (кому): It belongs to me; бути членом: belong to a club. Не «belong me»."
+ },
+ {
+  "word": "below",
+  "note": "below — нижче (рівня, не обов'язково прямо під): below zero, below the window. under — прямо під, накрите: under the table. beneath — книжне «під»."
+ },
+ {
+  "word": "beneath",
+  "note": "beneath — книжне, поетичне «під»: beneath the surface. У побуті частіше under (під предметом) або below (нижче рівня)."
+ },
+ {
+  "word": "benefit",
+  "note": "benefit — користь, вигода: the benefits of exercise; соціальна виплата. profit — грошовий прибуток."
+ },
+ {
+  "word": "beside",
+  "note": "beside — поруч із: She sat beside me. besides (з s) — крім того, до того ж: Besides, it's too late."
+ },
+ {
+  "word": "besides",
+  "note": "besides — крім того, на додачу (включаючи): Besides English, I speak Polish. beside (без s) — поруч: sit beside me. except — за винятком."
+ },
+ {
+  "word": "beyond",
+  "note": "beyond — за межами, далі: beyond the mountains; понад: beyond my understanding. behind — позаду."
+ },
+ {
+  "word": "bill",
+  "note": "bill — рахунок (у ресторані, брит.); законопроєкт; купюра (амер.). check (амер.) — рахунок у ресторані. invoice — рахунок-фактура."
+ },
+ {
+  "word": "bin",
+  "note": "bin (брит.) — смітник, відро для сміття. trash can/garbage can (амер.). basket — кошик."
+ },
+ {
+  "word": "board",
+  "note": "board — дошка; рада директорів; сідати на борт: board a plane. desk — письмовий стіл."
+ },
+ {
+  "word": "boil",
+  "note": "boil — кипіти, кип'ятити: boil water; варити (яйця, картоплю). cook — готувати їжу (загалом). fry — смажити. bake — пекти."
+ },
+ {
+  "word": "bold",
+  "note": "bold — сміливий, рішучий (ризикує): a bold decision; жирний шрифт. brave — хоробрий (перед небезпекою)."
+ },
+ {
+  "word": "bore",
+  "note": "bore — набридати; нудна людина (зануда). bored — якому нудно. boring — нудний."
+ },
+ {
+  "word": "boring",
+  "note": "boring — нудний (той, що викликає нудьгу): a boring lesson. bored — якому нудно: The students were bored."
+ },
+ {
+  "word": "borrow",
+  "note": "borrow — брати в борг У КОГОСЬ: Can I borrow your pen? lend — давати в борг КОМУСЬ: Can you lend me your pen? Українське «позичати» означає обидва."
+ },
+ {
+  "word": "bother",
+  "note": "bother — турбувати, заважати: Sorry to bother you; не завдавати собі клопоту: Don't bother. disturb — заважати (переривати). annoy — дратувати."
+ },
+ {
+  "word": "bottom",
+  "note": "bottom — дно, низ: the bottom of the sea. ground — земля. floor — підлога. bottom — також (розм.) сідниці."
+ },
+ {
+  "word": "brake",
+  "note": "brake — гальмо; гальмувати. break — ламати; перерва. Звучать однаково [breɪk]."
+ },
+ {
+  "word": "brave",
+  "note": "brave — хоробрий (не боїться). bold — сміливий, зухвалий (впевнений, ризикує). courageous — мужній (книжне)."
+ },
+ {
+  "word": "break",
+  "note": "break — ламати, розбивати: break a glass; порушити (правило, обіцянку); перерва: take a break. brake — гальмо (звучить так само!)."
+ },
+ {
+  "word": "breath",
+  "note": "breath [breθ] — іменник «подих»: take a deep breath. breathe [briːð] — дієслово «дихати»: breathe deeply."
+ },
+ {
+  "word": "breathe",
+  "note": "breathe [briːð] — дихати (дієслово): Breathe slowly. breath [breθ] — подих (іменник): out of breath — задиханий."
+ },
+ {
+  "word": "bride",
+  "note": "bride — наречена (у день весілля). fiancée — наречена (до весілля, заручена). groom — наречений."
+ },
+ {
+  "word": "bring (brought, brought)",
+  "note": "bring — принести СЮДИ (до мовця): Bring me water. take — віднести ТУДИ (від мовця): Take this to Anna. fetch — сходити й принести."
+ },
+ {
+  "word": "bring up",
+  "note": "bring up — виховувати (дітей): She brought up three kids; або порушити тему: bring up a question. grow up — дорослішати (сам)."
+ },
+ {
+  "word": "broad",
+  "note": "broad — широкий (переносно, книжно). wide — широкий (фізично)."
+ },
+ {
+  "word": "burn",
+  "note": "burn — горіти, палити; обпекти(ся): burn your finger. fire — вогонь, пожежа. light — запалити (свічку, вогонь)."
+ },
+ {
+  "word": "buy",
+  "note": "buy — купувати; (розм.) повірити: I don't buy it. purchase — купівля (формально). pay — платити (за: pay for)."
+ },
+ {
+  "word": "by chance",
+  "note": "by chance — випадково (несподівано). by accident — випадково (ненавмисно, часто з поганим наслідком). on purpose — навмисно."
+ },
+ {
+  "word": "by oneself",
+  "note": "by myself/yourself — сам (без допомоги, на самоті). on my own — те саме. alone — один, без компанії."
+ },
+ {
+  "word": "can",
+  "note": "can — могти/вміти зараз: I can swim. could — минуле або ввічливо: Could you help me? be able to — для інших часів: I will be able to come."
+ },
+ {
+  "word": "cancel",
+  "note": "cancel — скасувати (не відбудеться): cancel a flight. postpone — перенести на пізніше."
+ },
+ {
+  "word": "care",
+  "note": "care about — турбуватися, не бути байдужим: I care about you. care for/take care of — доглядати. worry — хвилюватися."
+ },
+ {
+  "word": "career",
+  "note": "career [kəˈrɪə] — кар'єра, професійний шлях за все життя. job — конкретна робота/посада. work — праця загалом (незлічуване)."
+ },
+ {
+  "word": "carry",
+  "note": "carry — нести (в руках, на собі): carry a bag. wear — носити (одяг). bring/take — принести/віднести (напрямок)."
+ },
+ {
+  "word": "cash",
+  "note": "cash — готівка: pay in cash. money — гроші загалом. change — решта, дрібні гроші."
+ },
+ {
+  "word": "cause",
+  "note": "cause — причина (що спричинило): the cause of the accident; спричиняти. reason — пояснення, мотив (чому)."
+ },
+ {
+  "word": "celebrate",
+  "note": "celebrate — святкувати (подію): celebrate a birthday. congratulate — вітати людину (з чимось)."
+ },
+ {
+  "word": "certain",
+  "note": "certain — впевнений: I'm certain; певний: a certain person. sure — впевнений (розмовно)."
+ },
+ {
+  "word": "change",
+  "note": "change — зміна; змінювати; решта (гроші): keep the change. exchange — обмінювати. replace — замінити."
+ },
+ {
+  "word": "charge",
+  "note": "charge — брати плату (charge $5); заряджати; звинувачувати; in charge — відповідальний. price — ціна. fee — плата."
+ },
+ {
+  "word": "cheat",
+  "note": "cheat — шахраювати, списувати: cheat on a test; cheat on someone — зраджувати. deceive — обманювати (вводити в оману). lie — брехати."
+ },
+ {
+  "word": "check",
+  "note": "check — перевірити (на правильність): check the answer; (амер.) рахунок; чек. control — контролювати, керувати (не «перевіряти»!)."
+ },
+ {
+  "word": "chief",
+  "note": "chief — голова, керівник; головний: chief editor. boss — бос (розмовно). head — голова (відділу): head of department."
+ },
+ {
+  "word": "choice",
+  "note": "choice — вибір (іменник): make a choice. choose (chose, chosen) — вибирати (дієслово). option — варіант."
+ },
+ {
+  "word": "clever",
+  "note": "clever — розумний, кмітливий (брит.): a clever idea. smart — розумний (амер.); також елегантний (брит.). intelligent — інтелектуальний."
+ },
+ {
+  "word": "client",
+  "note": "client — клієнт професійних послуг (адвокат, дизайнер). customer — покупець у магазині. patient — пацієнт."
+ },
+ {
+  "word": "cloth",
+  "note": "cloth — тканина, ганчірка (незлічуване/шматок): a piece of cloth. clothes — одяг (тільки множина): new clothes. clothing — одяг формально."
+ },
+ {
+  "word": "clothe",
+  "note": "clothe — одягати, забезпечувати одягом (рідко, книжне). У розмові: dress (одягати когось), wear (бути вдягненим), put on (вдягати)."
+ },
+ {
+  "word": "coach",
+  "note": "coach — тренер (спорт, бізнес); міжміський автобус (брит.). trainer — тренер (фітнес); кросівки (брит.). bus — міський автобус."
+ },
+ {
+  "word": "coast",
+  "note": "coast — узбережжя (регіон біля моря): the east coast. shore — берег (лінія біля води). beach — пляж."
+ },
+ {
+  "word": "collect",
+  "note": "collect — збирати (колекцію, речі): collect stamps; забирати: collect a parcel. gather — збирати(ся) (люди, інформація)."
+ },
+ {
+  "word": "comfort",
+  "note": "comfort — комфорт, розрада; утішати: comfort a crying child. convenience — зручність (практична): for your convenience. Прикметники: comfortable (зручно тілу) vs convenient (зручно за часом/місцем)."
+ },
+ {
+  "word": "comfortable",
+  "note": "comfortable — зручний для тіла, затишний: comfortable shoes. convenient — зручний практично: a convenient location. Про людей: I'm comfortable (мені зручно), не «I'm convenient»."
+ },
+ {
+  "word": "common",
+  "note": "common — поширений; спільний: common interests. ordinary — звичайний. general — загальний."
+ },
+ {
+  "word": "compare",
+  "note": "compare to — порівнювати з метою показати схожість: He compared her to a rose. compare with — зіставляти, шукати відмінності: Compare this year with last year."
+ },
+ {
+  "word": "complain",
+  "note": "complain about — скаржитися на (щось): complain about noise; complain to — скаржитися кому. complaint — скарга."
+ },
+ {
+  "word": "complement",
+  "note": "complement — доповнювати (робити повним): The wine complements the fish. compliment (через i) — комплімент: pay someone a compliment."
+ },
+ {
+  "word": "complete",
+  "note": "complete — завершений, повний; завершити: complete a form. finish — закінчити (розмовно). full — повний (ємність)."
+ },
+ {
+  "word": "concern",
+  "note": "concern — турбота, занепокоєння; стосуватися: As far as I'm concerned… worry — хвилювання (розмовно)."
+ },
+ {
+  "word": "condition",
+  "note": "condition — стан (in good condition); умова (on condition that). state — стан (загальніше)."
+ },
+ {
+  "word": "conduct",
+  "note": "conduct — проводити (дослідження), диригувати; поведінка. behaviour — поведінка (повсякденно)."
+ },
+ {
+  "word": "confident",
+  "note": "confident — впевнений (у собі): a confident speaker. confidential — конфіденційний, таємний."
+ },
+ {
+  "word": "confuse",
+  "note": "confuse — плутати, збивати з пантелику: confuse A with B. mix up — переплутати (розмовно)."
+ },
+ {
+  "word": "confused",
+  "note": "confused — розгублений (тому, кому незрозуміло): I'm confused. confusing — заплутаний (те, що збиває): confusing instructions."
+ },
+ {
+  "word": "congratulate",
+  "note": "congratulate on — привітати з (досягненням, подією): congratulate you on your success. greet — привітатися при зустрічі."
+ },
+ {
+  "word": "connect",
+  "note": "connect — з'єднувати, підключати: connect to Wi-Fi. join — приєднатися (до групи). link — пов'язувати (посиланням)."
+ },
+ {
+  "word": "conscience",
+  "note": "conscience [ˈkɒnʃəns] — совість: a clear conscience. conscious [ˈkɒnʃəs] — свідомий, при тямі: He's conscious. consciousness — свідомість."
+ },
+ {
+  "word": "conscious",
+  "note": "conscious — при свідомості; усвідомлюючий: be conscious of the risk. conscience — совість (іменник). aware — обізнаний, у курсі."
+ },
+ {
+  "word": "consider",
+  "note": "consider — розглядати (варіант), вважати: consider moving; I consider him a friend. Після consider — дієслово з -ing: consider buying (не «to buy»)."
+ },
+ {
+  "word": "content",
+  "note": "content [ˈkɒntent] — вміст, контент. content [kənˈtent] — задоволений: content with life. contents — зміст (книги), вміст (сумки)."
+ },
+ {
+  "word": "convenient",
+  "note": "convenient — зручний за часом/місцем/використанням: Is 5 pm convenient? comfortable — зручний для тіла, затишний: a comfortable chair."
+ },
+ {
+  "word": "cope with",
+  "note": "cope with — справлятися з труднощами (емоційно, практично): cope with stress. deal with — вирішувати, займатися (проблемою)."
+ },
+ {
+  "word": "cost (cost, cost)",
+  "note": "cost — коштувати: It costs $5. price — ціна (на ярлику). Минуле теж cost: It cost a lot yesterday."
+ },
+ {
+  "word": "council",
+  "note": "council — рада (орган): city council. counsel — порада (юридична); адвокат. consul — консул."
+ },
+ {
+  "word": "counsel",
+  "note": "counsel — порада (формально), юридичний радник. council — рада (орган влади). advice — порада (розмовно)."
+ },
+ {
+  "word": "couple",
+  "note": "couple — пара (люди): a married couple; кілька: a couple of minutes. pair — пара речей: a pair of socks."
+ },
+ {
+  "word": "cure",
+  "note": "cure — вилікувати (повністю); ліки від: a cure for cancer. treat — лікувати (процес, без гарантії). heal — гоїтися (рана)."
+ },
+ {
+  "word": "current",
+  "note": "current — поточний, теперішній: current job, current situation. actual — справжній (не «актуальний»). Також current — течія, струм."
+ },
+ {
+  "word": "currently",
+  "note": "currently — зараз, на даний момент: I'm currently working. actually — насправді (а не «актуально»)."
+ },
+ {
+  "word": "custom",
+  "note": "custom — звичай, традиція: a local custom. customs — митниця: go through customs. habit — особиста звичка."
+ },
+ {
+  "word": "customer",
+  "note": "customer — покупець, клієнт магазину/компанії. client — клієнт професійних послуг (юрист, банк, агенція). guest — гість (готель)."
+ },
+ {
+  "word": "customs",
+  "note": "customs — митниця (завжди з s): customs control. custom — звичай, традиція."
+ },
+ {
+  "word": "damage",
+  "note": "damage — пошкодження речей (незлічуване): The storm caused damage. harm — шкода (людям, здоров'ю): Smoking does harm. injury — травма людини."
+ },
+ {
+  "word": "data",
+  "note": "data — дані (часто як незлічуване: The data is ready; формально множина: these data). information — інформація (незлічуване, без «an»)."
+ },
+ {
+  "word": "deal with",
+  "note": "deal with — мати справу з, впоратися з: deal with a problem. cope with — впоратися з (труднощами)."
+ },
+ {
+  "word": "deceive",
+  "note": "deceive — обманювати (вводити в оману, вчинками): He deceived me. cheat — шахраювати. lie — говорити неправду."
+ },
+ {
+  "word": "decline",
+  "note": "decline — ввічливо відхилити: decline an invitation; або зменшуватися: Sales declined. refuse — відмовитися (різкіше)."
+ },
+ {
+  "word": "decrease",
+  "note": "decrease — зменшуватися (кількість): The number decreased. reduce — свідомо зменшити щось: reduce prices."
+ },
+ {
+  "word": "delay",
+  "note": "delay — затримка (несподівано, проти волі): The flight was delayed. postpone — відкласти свідомо на пізніше: We postponed the meeting."
+ },
+ {
+  "word": "demand",
+  "note": "demand — вимагати (наполегливо, право): demand an apology; попит. require — потребувати (умова). ask — просити."
+ },
+ {
+  "word": "deny",
+  "note": "deny — заперечувати (факт): He denied stealing. refuse — відмовитися (щось робити): He refused to help. reject — відхилити (пропозицію, заявку)."
+ },
+ {
+  "word": "desert",
+  "note": "desert [ˈdezət] — пустеля; [dɪˈzɜːt] — покинути. dessert [dɪˈzɜːt] (два s) — десерт."
+ },
+ {
+  "word": "desk",
+  "note": "desk — письмовий/робочий стіл (з шухлядами, для роботи). table — стіл (обідній, кухонний)."
+ },
+ {
+  "word": "despite",
+  "note": "despite — незважаючи на (+ іменник/‑ing, без of): despite the rain. in spite of — те саме з of. although — хоча (+ речення): although it rained."
+ },
+ {
+  "word": "different",
+  "note": "different from — відмінний від: different from mine. various — різноманітні (багато)."
+ },
+ {
+  "word": "disappointed",
+  "note": "disappointed — розчарований: I'm disappointed with the result. disappointing — що розчаровує: a disappointing film."
+ },
+ {
+  "word": "discount",
+  "note": "discount — знижка: 20% discount. sale — розпродаж. bargain — вигідна покупка."
+ },
+ {
+  "word": "discover",
+  "note": "discover — відкрити те, що вже існувало: discover America. invent — винайти нове: invent the telephone. find out — дізнатися інформацію."
+ },
+ {
+  "word": "discuss",
+  "note": "discuss — обговорювати (без about!): discuss the plan. argue — сперечатися, сваритися."
+ },
+ {
+  "word": "disease",
+  "note": "disease — хвороба (конкретна, медична, часто заразна): heart disease. illness — стан хвороби, період: a long illness. sickness — нездужання, нудота."
+ },
+ {
+  "word": "disturb",
+  "note": "disturb — заважати, переривати: Do not disturb. bother — турбувати (розмовно). annoy — дратувати."
+ },
+ {
+  "word": "divide",
+  "note": "divide — ділити на частини: divide into groups; математичне ділення. share — ділитися з кимось."
+ },
+ {
+  "word": "divorce",
+  "note": "divorce — розлучення (офіційне, шлюб): get divorced. break up — розійтися (пара без шлюбу або взагалі). separate — жити окремо."
+ },
+ {
+  "word": "dress",
+  "note": "dress — одягати когось або одягатися: get dressed. wear — носити (стан): wear a dress. put on — вдягнути (момент дії)."
+ },
+ {
+  "word": "drive (drove, driven)",
+  "note": "drive — керувати авто/везти: drive a car. ride — їхати верхи/на велосипеді, мотоциклі; а також пасажиром: ride a bike, ride the bus."
+ },
+ {
+  "word": "during",
+  "note": "during — під час (+ іменник): during the film. for — протягом (+ тривалість): for two hours. while — поки (+ речення): while I was sleeping."
+ },
+ {
+  "word": "earn",
+  "note": "earn — заробляти (працею). win — вигравати. gain — набувати."
+ },
+ {
+  "word": "earth",
+  "note": "earth — Земля (планета, з the/Earth); ґрунт. ground — земля під ногами (поверхня). land — суходіл, ділянка."
+ },
+ {
+  "word": "either",
+  "note": "either — будь-який з двох; теж (у запереченні): I don't like it either. neither — жоден з двох; теж ні: Neither of them came. Me neither."
+ },
+ {
+  "word": "elder",
+  "note": "elder — старший (лише про членів родини, перед іменником): my elder brother. older — старший (загалом, з than): He is older than me."
+ },
+ {
+  "word": "embarrass",
+  "note": "embarrass — ставити в незручне становище (ніяковість): Don't embarrass me in front of my friends. ashamed — коли соромно за власний поганий вчинок."
+ },
+ {
+  "word": "embarrassed",
+  "note": "embarrassed — ніяково (незручна ситуація): I was embarrassed. ashamed — соромно за свій поганий вчинок. «I'm embarrassing» = «я ставлю всіх у незручне становище»."
+ },
+ {
+  "word": "end up",
+  "note": "end up — зрештою опинитися/зробити (часто несподівано): We ended up staying home. finally — нарешті (після очікування)."
+ },
+ {
+  "word": "enter",
+  "note": "enter — заходити, входити (без into!): enter the room. go into — зайти в (розмовно). Також enter — вводити дані."
+ },
+ {
+  "word": "envy",
+  "note": "envy — заздрити (чужому): I envy your talent. jealous — ревнивий; також заздрісний: jealous of her success. Ревнощі в стосунках — тільки jealousy."
+ },
+ {
+  "word": "error",
+  "note": "error — помилка (формально, у техніці, обчисленнях): system error. mistake — звичайна помилка людини. fault — провина."
+ },
+ {
+  "word": "especially",
+  "note": "especially — особливо (найбільше): especially in summer. specially — спеціально, з певною метою: designed specially for kids."
+ },
+ {
+  "word": "estimate",
+  "note": "estimate — приблизно оцінити (числа, вартість): estimate the cost. evaluate/assess — оцінити якість чи значення."
+ },
+ {
+  "word": "eventual",
+  "note": "eventual — кінцевий, остаточний (який станеться врешті): the eventual winner. Не «можливий» (possible)."
+ },
+ {
+  "word": "eventually",
+  "note": "eventually — зрештою, врешті-решт (після довгого часу): Eventually he agreed. Не «евентуально/можливо» — це possibly."
+ },
+ {
+  "word": "evidence",
+  "note": "evidence — докази (незлічуване, без «an»): There is no evidence. proof — переконливий доказ, що доводить: proof of identity."
+ },
+ {
+  "word": "evident",
+  "note": "evident — очевидний (з доказів). obvious — очевидний (одразу видно, без зусиль). apparent — очевидний, але може бути лише на вигляд."
+ },
+ {
+  "word": "exam",
+  "note": "exam — іспит: take an exam (складати), pass (скласти), fail (провалити). test — тест (коротший). quiz — опитування."
+ },
+ {
+  "word": "except",
+  "note": "except — крім (виключаючи): Everyone came except Tom (Тома не було). besides — крім того, на додачу: Besides Tom, Ann came too (обидва були)."
+ },
+ {
+  "word": "exchange",
+  "note": "exchange — обмінювати (одне на інше): exchange money. change — змінювати; розміняти. swap — обмінятися (розмовно)."
+ },
+ {
+  "word": "exciting",
+  "note": "exciting — захопливий (те, що хвилює): exciting news. excited — схвильований (людина): I'm excited."
+ },
+ {
+  "word": "exhausted",
+  "note": "exhausted — дуже втомлений, виснажений (сильніше за tired). Не кажуть «very exhausted» — кажуть completely/absolutely exhausted."
+ },
+ {
+  "word": "expect",
+  "note": "expect — очікувати (що станеться): I expect him to call. wait for — чекати (фізично): I'm waiting for the bus. hope — сподіватися (на хороше)."
+ },
+ {
+  "word": "experience",
+  "note": "experience — досвід (незлічуване): work experience; враження/подія (злічуване): an amazing experience. experiment — дослід, експеримент."
+ },
+ {
+  "word": "extent",
+  "note": "extent — міра, ступінь: to some extent — певною мірою. extend — подовжувати (дієслово). extension — продовження."
+ },
+ {
+  "word": "fabric",
+  "note": "fabric — тканина (не фабрика!): cotton fabric. Фабрика = factory."
+ },
+ {
+  "word": "factory",
+  "note": "factory — фабрика, завод. fabric — тканина (хибний друг перекладача)."
+ },
+ {
+  "word": "fair",
+  "note": "fair — справедливий (It's not fair!); ярмарок: a book fair; світлий (волосся, шкіра). fare — плата за проїзд (інше слово!)."
+ },
+ {
+  "word": "false",
+  "note": "false — хибний, неправдивий: false information; фальшивий. wrong — неправильний (вибір, відповідь)."
+ },
+ {
+  "word": "famous",
+  "note": "famous — відомий (позитивно, широко): a famous actor. well-known — відомий (нейтрально, у певному колі). infamous/notorious — сумнозвісний (поганою славою)."
+ },
+ {
+  "word": "fare",
+  "note": "fare — плата за проїзд: bus fare. fee — плата за послугу. price — ціна товару."
+ },
+ {
+  "word": "fault",
+  "note": "fault — провина (It's my fault) або недолік механізму. mistake — помилка (зробити): make a mistake. error — помилка (офіційно, техн.)."
+ },
+ {
+  "word": "fee",
+  "note": "fee — плата за послугу (лікар, адвокат, навчання, вхід): tuition fee. fare — плата за проїзд. fine — штраф. salary — зарплата."
+ },
+ {
+  "word": "female",
+  "note": "female — жіночої статі (біологічно): a female doctor. feminine — жіночний (якості, стиль): a feminine dress."
+ },
+ {
+  "word": "feminine",
+  "note": "feminine — жіночний (риси, стиль), а також жіночий рід у граматиці. female — жіночої статі."
+ },
+ {
+  "word": "fiction",
+  "note": "fiction — художня література (вигадані історії): science fiction. non-fiction — документальна. Не «фікція» у значенні «обман» (хіба що переносно)."
+ },
+ {
+  "word": "find out",
+  "note": "find out — дізнатися (інформацію): Find out when the train leaves. find — знайти (предмет). discover — відкрити (вперше)."
+ },
+ {
+  "word": "fine",
+  "note": "fine — добре (I'm fine); штраф: pay a fine. fee — плата за послугу. fare — за проїзд."
+ },
+ {
+  "word": "fit (fit, fit)",
+  "note": "fit — підходити за розміром: These jeans fit me. suit — пасувати (на вигляд, стиль): Red suits you. match — поєднуватися з іншою річчю."
+ },
+ {
+  "word": "fix",
+  "note": "fix — полагодити (розмовно): fix the bike; також налаштувати, домовитися: fix a date. repair — ремонтувати (офіційніше)."
+ },
+ {
+  "word": "flat",
+  "note": "flat (брит.) = apartment (амер.) — квартира. Також flat — плоский; спущене колесо: a flat tyre."
+ },
+ {
+  "word": "floor",
+  "note": "floor — поверх (на якому ти): on the 3rd floor; підлога. storey — поверх як частина будівлі: a five-storey building."
+ },
+ {
+  "word": "forbid (forbade, forbidden)",
+  "note": "forbid — забороняти (особисто, батьки): I forbid you to go. prohibit — офіційно, законом. ban — офіційна заборона."
+ },
+ {
+  "word": "foreign",
+  "note": "foreign — іноземний (прикметник): a foreign language. foreigner — іноземець. stranger — незнайома людина (не «іноземець»!)."
+ },
+ {
+  "word": "former",
+  "note": "former — колишній: my former boss; the former … the latter — перший … останній (із двох названих)."
+ },
+ {
+  "word": "further",
+  "note": "further — далі, додатковий (і про відстань, і переносно): further information. farther — далі тільки про відстань (амер.)."
+ },
+ {
+  "word": "gain",
+  "note": "gain — набувати поступово: gain experience, gain weight. earn — заробляти. win — вигравати."
+ },
+ {
+  "word": "garbage",
+  "note": "garbage/trash (амер.) = rubbish (брит.) — сміття. litter — сміття, кинуте на вулиці."
+ },
+ {
+  "word": "gather",
+  "note": "gather — збиратися (люди): gather around; збирати (інформацію, ягоди). collect — збирати колекцію; забирати."
+ },
+ {
+  "word": "gaze",
+  "note": "gaze — довго, мрійливо дивитися: gaze at the stars. stare — витріщатися (часто неввічливо). glance — кинути швидкий погляд."
+ },
+ {
+  "word": "gender",
+  "note": "gender — гендер, соціальна стать; рід у граматиці. sex — біологічна стать; секс."
+ },
+ {
+  "word": "get",
+  "note": "get має багато значень: отримати (get a letter), стати (get tired), дістатися (get home), зрозуміти (I get it). become — стати (формальніше, про тривалу зміну)."
+ },
+ {
+  "word": "gift",
+  "note": "gift — подарунок (формальніше); талант (a gift for music). present — подарунок (розмовно)."
+ },
+ {
+  "word": "give up",
+  "note": "give up — кинути (звичку), здатися: give up smoking. quit — покинути (роботу, гру, звичку), різкіше. stop — припинити."
+ },
+ {
+  "word": "glance",
+  "note": "glance — кинути швидкий погляд: glance at the clock. glimpse — побачити мигцем (часто ненавмисно): catch a glimpse."
+ },
+ {
+  "word": "glimpse",
+  "note": "glimpse — побачити мигцем, частково: I caught a glimpse of her. glance — швидко подивитися (навмисно)."
+ },
+ {
+  "word": "goal",
+  "note": "goal — мета (довгострокова): my goal is to… aim — ціль, намір (конкретніше). purpose — призначення, причина (навіщо)."
+ },
+ {
+  "word": "goods",
+  "note": "goods — товари (тільки множина): imported goods. product — продукт (злічуване). merchandise — товар (формально, незлічуване)."
+ },
+ {
+  "word": "grateful",
+  "note": "grateful — вдячний (почуття): I'm grateful for your help. thankful — вдячний (часто за удачу, що щось не сталося). Не кажуть «I'm grateful to you for» помилково — правильно: grateful TO someone FOR something."
+ },
+ {
+  "word": "greet",
+  "note": "greet — вітати (при зустрічі): greet guests. congratulate — вітати з досягненням/святом: congratulate on your birthday."
+ },
+ {
+  "word": "grow up",
+  "note": "grow up — дорослішати (людина): I grew up in Kyiv. grow — рости (рослина, дитина), вирощувати: grow tomatoes. bring up/raise — виховувати."
+ },
+ {
+  "word": "guess",
+  "note": "guess — вгадувати; (амер. розм.) мабуть, думаю: I guess you're right. suppose — припускати. assume — вважати без доказів."
+ },
+ {
+  "word": "guest",
+  "note": "guest — гість (у домі, готелі). visitor — відвідувач (музею, міста). customer — покупець."
+ },
+ {
+  "word": "habit",
+  "note": "habit — особиста звичка: a bad habit. custom/tradition — звичай суспільства."
+ },
+ {
+  "word": "hang (hung, hung)",
+  "note": "hang (hung, hung) — вішати/висіти: hang a picture. hang (hanged, hanged) — повісити (страта). Різні форми для різних значень!"
+ },
+ {
+  "word": "happen",
+  "note": "happen — траплятися (розмовно): What happened? occur — формальніше. take place — відбуватися (заплановано): The meeting takes place on Monday."
+ },
+ {
+  "word": "hardly",
+  "note": "hardly — ледве, майже не (not «важко»!): I can hardly hear you. hard — важко, сильно: work hard."
+ },
+ {
+  "word": "harm",
+  "note": "harm — шкода (людині, здоров'ю, репутації): It won't do any harm. damage — пошкодження речей."
+ },
+ {
+  "word": "heal",
+  "note": "heal — гоїтися, загоювати (рана, людина): The wound healed. cure — вилікувати хворобу. treat — лікувати (процес)."
+ },
+ {
+  "word": "hire",
+  "note": "hire — наймати працівника; (брит.) брати напрокат на короткий час: hire a car. rent — орендувати житло (довше). employ — офіційно наймати на роботу."
+ },
+ {
+  "word": "however",
+  "note": "however — однак (на початку з комою або в середині): However, it was too late. but — але (простіше, з'єднує дві частини)."
+ },
+ {
+  "word": "huge",
+  "note": "huge — величезний (розмір, кількість). enormous — величезний (ще сильніше). vast — неосяжний (простір). giant — гігантський."
+ },
+ {
+  "word": "hurry",
+  "note": "hurry — поспішати (Hurry up!). rush — мчати, діяти поспіхом (часто без обдумування). in a hurry — поспіхом."
+ },
+ {
+  "word": "hurt",
+  "note": "hurt — боліти: My leg hurts; завдати болю (і почуттям): You hurt me. injure — травмувати (аварія). wound — поранити зброєю."
+ },
+ {
+  "word": "ill",
+  "note": "ill (брит.) — хворий, тільки після дієслова: He is ill. sick — хворий (перед іменником теж: a sick child); be sick (брит.) — блювати."
+ },
+ {
+  "word": "image",
+  "note": "image — образ, зображення, імідж. picture — картинка, фото. photo — фотографія."
+ },
+ {
+  "word": "imply",
+  "note": "imply — натякати, мати на увазі (мовець): What are you implying? infer — робити висновок (слухач)."
+ },
+ {
+  "word": "in spite of",
+  "note": "in spite of — незважаючи на (+ іменник): in spite of the rain. despite — те саме без of. although — + ціле речення."
+ },
+ {
+  "word": "income",
+  "note": "income — дохід (усі гроші, що надходять). salary — зарплата. revenue — виручка компанії. profit — прибуток (після витрат)."
+ },
+ {
+  "word": "increase",
+  "note": "increase — збільшувати(ся): increase prices. rise — зростати (сам, без об'єкта). raise — підвищувати (щось)."
+ },
+ {
+  "word": "industry",
+  "note": "industry — галузь, промисловість: the film industry. Не «індустрія» в сенсі «завод» — завод = factory/plant."
+ },
+ {
+  "word": "infamous",
+  "note": "infamous — сумнозвісний (відомий поганим): an infamous criminal. Не означає «невідомий»! Невідомий = unknown."
+ },
+ {
+  "word": "injure",
+  "note": "injure — травмувати (у нещасному випадку, спорті). wound — поранити (зброєю). hurt — завдати болю (і фізично, і почуття). damage — пошкодити річ."
+ },
+ {
+  "word": "injury",
+  "note": "injury — травма (аварія, спорт): a knee injury. wound — рана (від зброї). damage — пошкодження речей."
+ },
+ {
+  "word": "inside",
+  "note": "inside — всередині, всередину: go inside. in — у (місце): in the box. within — у межах (часу, простору, правил)."
+ },
+ {
+  "word": "instead",
+  "note": "instead — замість цього (у кінці речення, без of): Let's walk instead. instead of — замість чогось (+ іменник/‑ing): instead of driving."
+ },
+ {
+  "word": "instead of",
+  "note": "instead of — замість (+ іменник/‑ing): tea instead of coffee. instead (без of) — замість цього, окремим словом у кінці."
+ },
+ {
+  "word": "intend",
+  "note": "intend — мати намір: I intend to stay. mean — мати на увазі; також «мати намір» розмовно: I didn't mean to hurt you."
+ },
+ {
+  "word": "interfere",
+  "note": "interfere — втручатися (заважаючи): Don't interfere in my life. intervene — втрутитися, щоб допомогти/зупинити (часто офіційно)."
+ },
+ {
+  "word": "invent",
+  "note": "invent — винайти нове: Edison invented the light bulb. discover — відкрити існуюче. Також invent — вигадати (історію)."
+ },
+ {
+  "word": "invoice",
+  "note": "invoice — рахунок-фактура (від постачальника за товар/послугу). bill — рахунок (ресторан, комунальні). receipt — чек (підтвердження оплати)."
+ },
+ {
+  "word": "issue",
+  "note": "issue — питання, проблема (для обговорення): a political issue; випуск журналу. problem — проблема (щось погане). question — запитання."
+ },
+ {
+  "word": "jealous",
+  "note": "jealous — ревнивий (у стосунках) і заздрісний: He's jealous of his brother. envy — заздрість, заздрити (без ревнощів)."
+ },
+ {
+  "word": "join",
+  "note": "join — приєднатися (без to!): join us, join a club. connect — з'єднати (технічно). unite — об'єднати."
+ },
+ {
+  "word": "journey",
+  "note": "journey — подорож/переїзд із пункту в пункт (часто довгий): a long journey. trip — поїздка з поверненням: a business trip. travel — подорожі загалом (дієслово й незлічуване)."
+ },
+ {
+  "word": "just",
+  "note": "just — щойно (I've just arrived), лише (just a minute), просто (just do it). justly — справедливо."
+ },
+ {
+  "word": "kind",
+  "note": "kind — добрий (прикметник): a kind man; вид, сорт (іменник): what kind of music. kind of — трохи, ніби (розм.)."
+ },
+ {
+  "word": "labour",
+  "note": "labour/labor — праця (фізична, робоча сила), а також пологи. work — робота загалом. job — посада."
+ },
+ {
+  "word": "lack",
+  "note": "lack — нестача, бракувати (без of як дієслово): He lacks experience. lack of — як іменник: a lack of time."
+ },
+ {
+  "word": "land",
+  "note": "land — земля (суходіл, ділянка): buy land; приземлятися. earth — Земля (планета), ґрунт. ground — поверхня під ногами."
+ },
+ {
+  "word": "last",
+  "note": "last — останній (у часі, найсвіжіший): last week; тривати: The film lasts 2 hours. latest — найновіший: the latest news. least — найменший."
+ },
+ {
+  "word": "late",
+  "note": "late — пізно, пізній: I'm late. lately — останнім часом (не «пізно»!): I haven't seen him lately. later — пізніше."
+ },
+ {
+  "word": "lately",
+  "note": "lately — останнім часом (Present Perfect): I've been busy lately. recently — нещодавно (може бути й Past Simple). late — пізно."
+ },
+ {
+  "word": "latter",
+  "note": "latter — останній із двох названих (протилежне former): Tea or coffee? I prefer the latter (каву). later — пізніше (інше слово)."
+ },
+ {
+  "word": "lay (laid, laid)",
+  "note": "lay — класти ЩОСЬ (потрібен об'єкт): lay the table. lie — лежати (без об'єкта): lie down. Минуле від lie — lay, тому легко сплутати."
+ },
+ {
+  "word": "lead",
+  "note": "lead [liːd] (led, led) — вести, очолювати. lead [led] — свинець. Минулий час — led, не «leaded»."
+ },
+ {
+  "word": "leave (left, left)",
+  "note": "leave — піти, поїхати (звідкись): leave the office; залишити щось десь: I left my keys at home. forget — забути (у пам'яті)."
+ },
+ {
+  "word": "lend (lent, lent)",
+  "note": "lend — давати в борг комусь: I lent him 100 dollars. Протилежне — borrow (брати в борг): I borrowed 100 dollars from him."
+ },
+ {
+  "word": "lie",
+  "note": "lie (lied, lied) — брехати. lie (lay, lain) — лежати. lay (laid, laid) — класти щось. Пастка: lay — це і «класти», і минулий час від «лежати»."
+ },
+ {
+  "word": "lie (lay, lain)",
+  "note": "lie (lay, lain) — лежати: I lay in bed all day. lay (laid, laid) — класти: She laid the book on the table. lie (lied) — брехати."
+ },
+ {
+  "word": "like",
+  "note": "like — подобатися: I like tea; як, схожий на: It looks like rain. as — як (у ролі, функції): work as a teacher. alike — схожі (після дієслова)."
+ },
+ {
+  "word": "look",
+  "note": "look at — дивитися на (свідомо): Look at me. see — бачити (сприймати): I see a bird. watch — дивитися (за рухом, довго): watch TV."
+ },
+ {
+  "word": "look for",
+  "note": "look for — шукати: I'm looking for my keys. find — знайти (результат). search — обшукувати (місце): search the room for keys."
+ },
+ {
+  "word": "look forward",
+  "note": "look forward to + іменник/‑ing: I look forward to seeing you (не «to see»). Це прийменник to, а не частка інфінітива!"
+ },
+ {
+  "word": "loose",
+  "note": "loose [luːs] — вільний, не тугий: a loose shirt. lose [luːz] — губити: Don't lose it. Пишуться схоже, читаються по-різному."
+ },
+ {
+  "word": "loss",
+  "note": "loss — втрата (іменник від lose): weight loss. lost — загублений (форма lose): I'm lost — я заблукав."
+ },
+ {
+  "word": "magazine",
+  "note": "magazine — журнал (не магазин!). Магазин = shop/store."
+ },
+ {
+  "word": "male",
+  "note": "male — чоловічої статі: a male nurse. masculine — мужній (риси, стиль)."
+ },
+ {
+  "word": "manage",
+  "note": "manage — впоратися (з труднощами): I managed to finish. be able to — бути здатним. Також manage — керувати: manage a team."
+ },
+ {
+  "word": "marry",
+  "note": "marry someone — одружитися з кимось (без with!): She married Tom. get married (to) — одружитися: They got married in May."
+ },
+ {
+  "word": "match",
+  "note": "match — поєднуватися (колір/стиль з іншою річчю): The bag matches your shoes. fit — за розміром. suit — пасує людині."
+ },
+ {
+  "word": "matter",
+  "note": "matter — мати значення: It doesn't matter; справа: What's the matter? (Що сталося?). subject/question — тема."
+ },
+ {
+  "word": "may",
+  "note": "may — можливо (40-50%): It may rain; формальний дозвіл: May I come in? might — ще менш ймовірно. can — можливість/вміння."
+ },
+ {
+  "word": "mean",
+  "note": "mean (meant) — означати; мати на увазі: What do you mean? Прикметник mean — злий, жадібний: Don't be mean. average — середній."
+ },
+ {
+  "word": "meet (met, met)",
+  "note": "meet — зустріти; познайомитися вперше: I met her in 2020. know — бути знайомим. get to know — пізнавати ближче."
+ },
+ {
+  "word": "memory",
+  "note": "memory — пам'ять: a good memory; спогад: childhood memories. souvenir — сувенір (не «пам'ять» про поїздку у сенсі предмета, хоча схоже)."
+ },
+ {
+  "word": "mind",
+  "note": "mind — розум; заперечувати: Do you mind if I sit here? (Ви не проти?) Відповідь «No, not at all» = можна!"
+ },
+ {
+  "word": "miss",
+  "note": "miss — сумувати за: I miss you; пропустити: miss the bus; не влучити. lose — загубити, програти."
+ },
+ {
+  "word": "mistake",
+  "note": "mistake — помилка (у вчинку, виборі, розмові): make a mistake. error — помилка в системі, розрахунку (офіційніше). fault — провина."
+ },
+ {
+  "word": "mood",
+  "note": "mood — настрій: in a good mood. temper — вдача, схильність гніватися. humour — гумор (не настрій)."
+ },
+ {
+  "word": "move",
+  "note": "move — рухати(ся), переїжджати: move to Kyiv. move house (брит.) — переїхати в інше житло. move in/out — в'їхати/виїхати."
+ },
+ {
+  "word": "nearly",
+  "note": "nearly — майже (= almost): nearly finished. З no/never/nobody — тільки almost: almost never."
+ },
+ {
+  "word": "neat",
+  "note": "neat — охайний, акуратний: a neat room; розм. «класно»: That's neat! accurate — точний (дані, вимірювання)."
+ },
+ {
+  "word": "neither",
+  "note": "neither — жоден з двох; neither…nor — ні…ні. У відповідь: Me neither (я теж ні). either вживають з not: I don't either."
+ },
+ {
+  "word": "nervous",
+  "note": "nervous — схвильований перед подією: nervous before an exam (не «нервовий» у сенсі злий). Злий/дратівливий = irritable, bad-tempered."
+ },
+ {
+  "word": "noise",
+  "note": "noise — шум (часто неприємний, гучний). sound — будь-який звук. voice — голос людини."
+ },
+ {
+  "word": "note",
+  "note": "note — записка, нотатка; зазначити: take notes. notice — помітити; оголошення (на дошці)."
+ },
+ {
+  "word": "notice",
+  "note": "notice — помітити: I noticed a mistake. note — записати; зазначити. remark — зауважити (сказати)."
+ },
+ {
+  "word": "notorious",
+  "note": "notorious — сумнозвісний, відомий чимось поганим: notorious for corruption. famous — відомий добрим."
+ },
+ {
+  "word": "obvious",
+  "note": "obvious — очевидний (видно одразу): an obvious mistake. evident — очевидний (з фактів). clear — ясний."
+ },
+ {
+  "word": "occur",
+  "note": "occur — траплятися (формально): The accident occurred at 5. happen — траплятися (розмовно). occur to — спасти на думку."
+ },
+ {
+  "word": "offer",
+  "note": "offer — пропонувати (дати щось/допомогу): offer help, offer a job. suggest — пропонувати ідею: I suggest going home. propose — офіційно пропонувати; освідчитися."
+ },
+ {
+  "word": "once",
+  "note": "once — один раз; колись (давно): Once upon a time. at once — негайно; одночасно."
+ },
+ {
+  "word": "opinion",
+  "note": "opinion — думка, погляд: In my opinion… view — погляд (ширший). Не кажуть «according to my opinion» — правильно in my opinion."
+ },
+ {
+  "word": "opportunity",
+  "note": "opportunity — можливість, нагода (сприятливий шанс): a job opportunity. possibility — ймовірність (може статися). chance — шанс (і випадковість)."
+ },
+ {
+  "word": "opposite",
+  "note": "opposite — навпроти: the house opposite ours; протилежний: the opposite direction. contrary — протилежний (думка), on the contrary — навпаки."
+ },
+ {
+  "word": "ordinary",
+  "note": "ordinary — звичайний, нічим не особливий: an ordinary day. usual — звичний (як завжди): my usual coffee. common — поширений."
+ },
+ {
+  "word": "original",
+  "note": "original — оригінальний (не копія); первісний: the original plan. Креативний — original/creative; «оригінальна людина» може бути й eccentric."
+ },
+ {
+  "word": "otherwise",
+  "note": "otherwise — інакше, а то: Hurry, otherwise we'll be late. or else — те саме розмовно."
+ },
+ {
+  "word": "over",
+  "note": "over — над (без дотику): a lamp over the table; понад (кількість): over 100; закінчився: It's over. above — вище рівня. across — через (поверхню)."
+ },
+ {
+  "word": "owe",
+  "note": "owe — бути винним (гроші, послугу): I owe you $10. own — володіти; власний."
+ },
+ {
+  "word": "own",
+  "note": "own — власний (після присвійного): my own room; on my own — сам. owe — бути винним (гроші)."
+ },
+ {
+  "word": "pain",
+  "note": "pain — біль (фізичний, загалом). ache — тривалий тупий біль: headache, toothache. hurt — боліти (дієслово): It hurts."
+ },
+ {
+  "word": "pair",
+  "note": "pair — пара однакових речей, що вживаються разом: a pair of shoes/jeans. couple — двоє (люди в стосунках) або «кілька»: a couple of days."
+ },
+ {
+  "word": "pants",
+  "note": "pants (амер.) — штани; (брит.) — труси. trousers (брит.) — штани. Обережно в Британії!"
+ },
+ {
+  "word": "pass",
+  "note": "pass — скласти іспит (успішно): I passed! take an exam — складати (процес). fail — провалити. Також pass — проходити повз, передавати."
+ },
+ {
+  "word": "past",
+  "note": "past — минуле; повз (прийменник): walk past the shop. passed — минулий час від pass: Time passed quickly."
+ },
+ {
+  "word": "path",
+  "note": "path — стежка, доріжка (для пішоходів); шлях (переносно). road — дорога (для машин). way — шлях, спосіб, напрямок."
+ },
+ {
+  "word": "patient",
+  "note": "patient — терплячий (прикметник); пацієнт (іменник). impatient — нетерплячий."
+ },
+ {
+  "word": "pity",
+  "note": "pity — жаль: What a pity! (Як шкода!) sympathy — співчуття. shame — сором; також «шкода»: It's a shame."
+ },
+ {
+  "word": "plain",
+  "note": "plain — простий, без прикрас: plain yogurt; рівнина. plane — літак; площина (звучить так само!)."
+ },
+ {
+  "word": "plane",
+  "note": "plane — літак; площина. plain — простий; рівнина. Звучать однаково [pleɪn]."
+ },
+ {
+  "word": "plant",
+  "note": "plant — рослина; завод (електростанція): power plant; садити. factory — фабрика."
+ },
+ {
+  "word": "please",
+  "note": "please — будь ласка (прохання); подобатися/радувати: Nothing pleases him. You're welcome — будь ласка (у відповідь на дякую), не «please»!"
+ },
+ {
+  "word": "pleasure",
+  "note": "pleasure — задоволення: It's a pleasure / My pleasure (у відповідь на дякую). fun — розвага, весело."
+ },
+ {
+  "word": "plenty",
+  "note": "plenty of — багато, більш ніж достатньо: plenty of time. a lot of — багато (нейтрально). enough — достатньо."
+ },
+ {
+  "word": "point",
+  "note": "point — суть (What's the point?), пункт, крапка в числах (2.5 = two point five), вказувати. dot — крапка (в адресі, графічна)."
+ },
+ {
+  "word": "policy",
+  "note": "policy — політика (правила, курс організації): company policy. politics — політика (державна, партійна діяльність)."
+ },
+ {
+  "word": "polite",
+  "note": "polite — ввічливий (manners): a polite reply. kind — добрий (душевно). gentle — лагідний."
+ },
+ {
+  "word": "poor",
+  "note": "poor — бідний; поганий за якістю: poor quality; бідолашний: poor thing! cheap — дешевий."
+ },
+ {
+  "word": "possible",
+  "note": "possible — можливий. probable/likely — імовірний (досить вірогідний). possibly — можливо; probably — мабуть (вища ймовірність)."
+ },
+ {
+  "word": "postpone",
+  "note": "postpone — відкласти на інший час (свідомо): postpone a meeting. cancel — скасувати зовсім. delay — затримка."
+ },
+ {
+  "word": "pour",
+  "note": "pour — наливати (навмисно): pour water; лити (дощ): It's pouring. spill — розлити ненавмисно."
+ },
+ {
+  "word": "practice",
+  "note": "practice (амер. — і іменник, і дієслово; брит. — іменник) — практика. practise (брит.) — дієслово «практикувати». Також practice — приватна практика лікаря."
+ },
+ {
+  "word": "praise",
+  "note": "praise — хвалити, похвала: praise a child. admire — захоплюватися. compliment — зробити комплімент."
+ },
+ {
+  "word": "pray",
+  "note": "pray — молитися. prey — здобич (тварини). Звучать однаково [preɪ]."
+ },
+ {
+  "word": "precise",
+  "note": "precise — точний (деталі, вимірювання): precise instructions. accurate — правильний, без помилок. exact — точний (саме той)."
+ },
+ {
+  "word": "prefer",
+  "note": "prefer A to B: I prefer tea to coffee (не «than»). would rather: I'd rather have tea than coffee."
+ },
+ {
+  "word": "prepare",
+  "note": "prepare — готувати (щось), готуватися: prepare for an exam. cook — готувати їжу."
+ },
+ {
+  "word": "prescription",
+  "note": "prescription — рецепт від лікаря. recipe — кулінарний рецепт."
+ },
+ {
+  "word": "present",
+  "note": "present [ˈpreznt] — подарунок; теперішній; присутній. present [prɪˈzent] — представляти. gift — подарунок (формальніше)."
+ },
+ {
+  "word": "pretend",
+  "note": "pretend — удавати, прикидатися (не «претендувати»!): He pretended to be asleep. Претендувати = claim, apply for."
+ },
+ {
+  "word": "prevent",
+  "note": "prevent — запобігати, не дати статися: prevent an accident. prevent someone from doing — не дати комусь зробити. avoid — уникати (самому)."
+ },
+ {
+  "word": "previous",
+  "note": "previous — попередній (раніше в часі): my previous job. former — колишній (статус): the former president."
+ },
+ {
+  "word": "principal",
+  "note": "principal — головний; директор школи. principle — принцип. Звучать однаково."
+ },
+ {
+  "word": "private",
+  "note": "private — приватний, особистий: private life. personal — особистий (стосується саме тебе): personal opinion."
+ },
+ {
+  "word": "produce",
+  "note": "produce [prəˈdjuːs] — виробляти; [ˈprɒdjuːs] — продукція (овочі, фрукти). product — товар, продукт."
+ },
+ {
+  "word": "profit",
+  "note": "profit — прибуток (після витрат): make a profit. income — дохід. benefit — користь, вигода."
+ },
+ {
+  "word": "prohibit",
+  "note": "prohibit — забороняти (офіційно, законом): Smoking is prohibited. forbid — забороняти (особисто): I forbid you to go. ban — заборона (офіційна)."
+ },
+ {
+  "word": "promise",
+  "note": "promise — обіцяти, обіцянка: keep/break a promise. vow — урочиста клятва. swear — клястися."
+ },
+ {
+  "word": "proof",
+  "note": "proof — доказ, що остаточно доводить: proof of payment. evidence — докази/свідчення (на користь, незлічуване)."
+ },
+ {
+  "word": "proper",
+  "note": "proper — належний, правильний: a proper meal. properly — як слід. appropriate — доречний (для ситуації)."
+ },
+ {
+  "word": "property",
+  "note": "property — власність, майно (будинки, земля); властивість (речовини). possession — річ, якою володієш."
+ },
+ {
+  "word": "propose",
+  "note": "propose — пропонувати (офіційно план): propose a solution; освідчитися: He proposed to her. suggest — радити ідею неформально."
+ },
+ {
+  "word": "prove",
+  "note": "prove — довести (фактами): prove that he's wrong. Також prove — виявитися: It proved difficult."
+ },
+ {
+  "word": "provide",
+  "note": "provide — надавати (те, що потрібно): provide food; provide someone WITH something. supply — постачати (регулярно, товари)."
+ },
+ {
+  "word": "purpose",
+  "note": "purpose — мета/призначення (навіщо): What's the purpose of your visit? on purpose — навмисно. goal — мета-досягнення."
+ },
+ {
+  "word": "put on",
+  "note": "put on — вдягнути (дія): Put on a hat. wear — бути вдягненим. take off — зняти."
+ },
+ {
+  "word": "queue",
+  "note": "queue (брит.) — черга людей: stand in a queue. line (амер.) — те саме: wait in line. turn — черга (хто наступний)."
+ },
+ {
+  "word": "quiet",
+  "note": "quiet [ˈkwaɪət] — тихий. quite [kwaɪt] — досить, цілком. quit [kwɪt] — кинути. Три різні слова!"
+ },
+ {
+  "word": "quit (quit, quit)",
+  "note": "quit — кинути (роботу, курити, гру): I quit my job. give up — здатися, відмовитися від спроб. stop — зупинити, припинити."
+ },
+ {
+  "word": "quite",
+  "note": "quite — досить: quite good; цілком: quite right. quiet — тихий (інше слово!)."
+ },
+ {
+  "word": "raise",
+  "note": "raise — піднімати ЩОСЬ, підвищувати: raise your hand, raise prices; виховувати: raise children. rise — підніматися самому: Prices rise."
+ },
+ {
+  "word": "rare",
+  "note": "rare — рідкісний (мало трапляється); з кров'ю (стейк). scarce — дефіцитний (бракує, хоч потрібно)."
+ },
+ {
+  "word": "rather",
+  "note": "rather — досить (з негативним відтінком): rather cold; would rather — волів би: I'd rather stay. rather than — а не, замість."
+ },
+ {
+  "word": "reach",
+  "note": "reach — досягати, дотягтися: reach the top; reach someone — додзвонитися. achieve — досягти мети (зусиллями)."
+ },
+ {
+  "word": "realize",
+  "note": "realize — усвідомити, зрозуміти (раптом): I realized I'd lost my keys. understand — розуміти (пояснення, мову). recognize — впізнати."
+ },
+ {
+  "word": "reason",
+  "note": "reason for — причина чогось: the reason for the delay. cause of — причина (що спричинило): the cause of the fire."
+ },
+ {
+  "word": "receipt",
+  "note": "receipt [rɪˈsiːt] (p не читається) — чек, квитанція. recipe — рецепт (страви). prescription — рецепт від лікаря."
+ },
+ {
+  "word": "receive",
+  "note": "receive — отримати (формальніше): receive a letter. get — отримати (розмовно). accept — прийняти (погодитися взяти)."
+ },
+ {
+  "word": "recently",
+  "note": "recently — нещодавно (одна подія або період): I recently moved. lately — останнім часом (тривалий стан, Present Perfect)."
+ },
+ {
+  "word": "recipe",
+  "note": "recipe — рецепт страви. prescription — рецепт від лікаря. receipt — чек."
+ },
+ {
+  "word": "recognise",
+  "note": "recognise — впізнати (бачив раніше): I didn't recognise you! або визнати (офіційно): recognise a mistake. realise — усвідомити, зрозуміти."
+ },
+ {
+  "word": "recognize",
+  "note": "recognize — впізнати знайоме: I recognize this song. realize — усвідомити факт: I realized I was wrong."
+ },
+ {
+  "word": "recover",
+  "note": "recover — одужати; відновити: recover from flu. discover — відкрити. cover — накривати."
+ },
+ {
+  "word": "reduce",
+  "note": "reduce — зменшувати (щось): reduce costs. decrease — зменшуватися/зменшувати (кількість). cut — скорочувати (розмовно)."
+ },
+ {
+  "word": "refuse",
+  "note": "refuse — відмовитися: refuse to go. deny — заперечувати факт. reject — відхилити: reject an offer."
+ },
+ {
+  "word": "regret",
+  "note": "regret — шкодувати (про зроблене): I regret saying it; regret to inform — з жалем повідомляємо. sorry — вибачте; шкода."
+ },
+ {
+  "word": "reject",
+  "note": "reject — відхилити (пропозицію, кандидата, ідею). refuse — відмовитися зробити. decline — ввічливо відмовитися."
+ },
+ {
+  "word": "relationship",
+  "note": "relationship — стосунки (романтичні чи інші): a good relationship. relation — зв'язок, відношення (між речами)."
+ },
+ {
+  "word": "relative",
+  "note": "relative — родич (будь-який). relation — стосунок; також родич. relationship — стосунки (між людьми)."
+ },
+ {
+  "word": "remain",
+  "note": "remain — залишатися (формально, у стані): remain calm. stay — залишатися (розмовно, у місці): stay at home."
+ },
+ {
+  "word": "remind",
+  "note": "remind — нагадувати комусь: Remind me tomorrow. remind of — нагадувати (схожістю): You remind me of my sister. remember — самому пам'ятати."
+ },
+ {
+  "word": "rent",
+  "note": "rent — орендувати (платити за користування) і здавати: rent a flat. hire (брит.) — наймати на короткий час (авто, людину). lease — довгострокова оренда."
+ },
+ {
+  "word": "repair",
+  "note": "repair — ремонтувати (механізм, техніку): repair a car. fix — полагодити (розмовно, будь-що). renovate — ремонтувати (оновлювати житло)."
+ },
+ {
+  "word": "replace",
+  "note": "replace — замінити (на нове): replace the battery. substitute — підставити замість (тимчасово): substitute sugar with honey."
+ },
+ {
+  "word": "reply",
+  "note": "reply — відповісти (на лист, повідомлення): reply to an email (з to!). answer — відповісти (на питання, телефон): answer the question (без to)."
+ },
+ {
+  "word": "report",
+  "note": "report — звіт, доповідь; повідомляти. message — повідомлення. notice — оголошення."
+ },
+ {
+  "word": "request",
+  "note": "request — запит, прохання (офіційно): a request for information. ask for — просити (розмовно). Дієслово request — без for: request help."
+ },
+ {
+  "word": "require",
+  "note": "require — вимагати, потребувати (формально): This job requires experience. need — потребувати (розмовно). demand — вимагати (наполегливо)."
+ },
+ {
+  "word": "response",
+  "note": "response — реакція, відповідь (на подію, лист): in response to your request. answer — відповідь на питання. reply — відповідь (лист)."
+ },
+ {
+  "word": "rest",
+  "note": "rest — відпочинок, відпочивати; решта: the rest of the day. relax — розслаблятися. remainder — залишок (формально, математика)."
+ },
+ {
+  "word": "return",
+  "note": "return — повертатися: return home; повертати: return a book (без back!). come back — повертатися (розмовно). give back — повернути річ."
+ },
+ {
+  "word": "revenge",
+  "note": "revenge — помста (особиста, з емоцією): take revenge. vengeance — помста (книжне, сильніше). avenge — відплатити за когось (справедливість)."
+ },
+ {
+  "word": "review",
+  "note": "review — огляд, рецензія; повторювати (матеріал). revise (брит.) — повторювати до іспиту; переглядати. criticism — критика."
+ },
+ {
+  "word": "reward",
+  "note": "reward — винагорода за дію (допомогу, роботу): a reward of $100. award — нагорода/премія за досягнення: Nobel award."
+ },
+ {
+  "word": "rich",
+  "note": "rich — багатий (гроші, смак): rich food. wealthy — заможний (формальніше). well-off — забезпечений."
+ },
+ {
+  "word": "ride",
+  "note": "ride — їхати верхи чи на тому, де сидиш «зверху»: ride a horse/bike; або пасажиром: ride a bus. drive — бути за кермом авто."
+ },
+ {
+  "word": "rise (rose, risen)",
+  "note": "rise — підніматися самому (без об'єкта): The sun rises. raise — піднімати щось: Raise your hand. Ціни: prices rise / they raise prices."
+ },
+ {
+  "word": "rob",
+  "note": "rob — пограбувати КОГО/ЩО (людину, банк): They robbed a bank. steal — вкрасти ЩО (річ): They stole money from the bank."
+ },
+ {
+  "word": "room",
+  "note": "room — кімната; місце (незлічуване): Is there room for me? place — місце (конкретне), space — простір."
+ },
+ {
+  "word": "round",
+  "note": "round — круглий; навколо (брит.): walk round the park. around — навколо; приблизно (амер. частіше): around 5 o'clock."
+ },
+ {
+  "word": "row",
+  "note": "row [rəʊ] — ряд; грести. row [raʊ] — сварка (брит.). Пишуться однаково, читаються по-різному."
+ },
+ {
+  "word": "rubbish",
+  "note": "rubbish (брит.) — сміття; нісенітниця: That's rubbish! Амер.: garbage/trash."
+ },
+ {
+  "word": "rule",
+  "note": "rule — правило; правити. law — закон (державний). regulation — норматив, офіційне правило."
+ },
+ {
+  "word": "run",
+  "note": "run — бігати; керувати (бізнесом): run a company; працювати (про машину): The engine is running; run out of — закінчитися."
+ },
+ {
+  "word": "rush",
+  "note": "rush — поспішати (хаотично): Don't rush! hurry — поспішати: Hurry up! rush hour — година пік."
+ },
+ {
+  "word": "salary",
+  "note": "salary — місячна/річна зарплата (офіс). wage(s) — погодинна/тижнева оплата (часто фізична праця). income — увесь дохід. fee — гонорар за послугу."
+ },
+ {
+  "word": "sale",
+  "note": "sale — продаж; розпродаж: on sale (зі знижкою, амер.) / for sale (продається). discount — знижка."
+ },
+ {
+  "word": "scarce",
+  "note": "scarce — дефіцитний, якого бракує: Water is scarce. rare — рідкісний (просто мало існує)."
+ },
+ {
+  "word": "scare",
+  "note": "scare — лякати: You scared me! frighten — лякати (формальніше). afraid/scared — наляканий: I'm scared of spiders."
+ },
+ {
+  "word": "schedule",
+  "note": "schedule — розклад, графік (план подій, справ): a busy schedule. timetable (брит.) — розклад транспорту/уроків."
+ },
+ {
+  "word": "scream",
+  "note": "scream — пронизливо кричати від страху/болю/захвату. shout — кричати голосно (словами). yell — кричати (розмовно)."
+ },
+ {
+  "word": "search",
+  "note": "search — обшукувати місце: search the house (for keys). look for — шукати конкретну річ. seek — книжне «шукати» (роботу, допомогу)."
+ },
+ {
+  "word": "seat",
+  "note": "seat — місце, сидіння: take a seat. sit — сідати (дієслово). place — місце (загалом)."
+ },
+ {
+  "word": "seek (sought, sought)",
+  "note": "seek — шукати, прагнути (книжне, офіційне): seek help, seek a job. У розмові — look for."
+ },
+ {
+  "word": "seem",
+  "note": "seem — здаватися (судячи з ознак): He seems tired. look — виглядати (на вигляд): He looks tired. appear — здаватися (формально)."
+ },
+ {
+  "word": "sensible",
+  "note": "sensible — розсудливий, розумний: a sensible decision (не «сенситивний»!). sensitive — чутливий, вразливий."
+ },
+ {
+  "word": "sensitive",
+  "note": "sensitive — чутливий, вразливий: sensitive skin, a sensitive person. sensible — розсудливий, практичний."
+ },
+ {
+  "word": "sentence",
+  "note": "sentence — речення; вирок (суд). offer — пропозиція (щось дати). proposal — пропозиція (план)."
+ },
+ {
+  "word": "serve",
+  "note": "serve — подавати (їжу): serve dinner; обслуговувати; служити. service — сервіс, обслуговування (іменник)."
+ },
+ {
+  "word": "set (set, set)",
+  "note": "set — встановити, налаштувати (set an alarm), накрити стіл (set the table); також комплект. put — покласти. settle — влаштуватися."
+ },
+ {
+  "word": "severe",
+  "note": "severe — серйозний, тяжкий (хвороба, погода, покарання): a severe headache. strict — суворий (до правил)."
+ },
+ {
+  "word": "shade",
+  "note": "shade — тінь як прохолодне місце: sit in the shade. shadow — тінь-силует (від предмета): my shadow. Також shade — відтінок."
+ },
+ {
+  "word": "shadow",
+  "note": "shadow — тінь певної форми (від людини, предмета). shade — тінь як місце, де немає сонця."
+ },
+ {
+  "word": "shame",
+  "note": "shame — сором; It's a shame — шкода, прикро. pity — жаль (What a pity). ashamed — якому соромно."
+ },
+ {
+  "word": "share",
+  "note": "share — ділитися, ділити (спільно): share a room; частка; акція. divide — ділити на частини."
+ },
+ {
+  "word": "shore",
+  "note": "shore — берег моря/озера (з боку води). coast — узбережжя (смуга суходолу). bank — берег річки. beach — пляж."
+ },
+ {
+  "word": "shout",
+  "note": "shout — кричати (голосно, щоб почули/з гнівом): shout at someone (сердито) / shout to someone (щоб почув). scream — верещати (від страху). yell — кричати (розм.)."
+ },
+ {
+  "word": "shut (shut, shut)",
+  "note": "shut — зачинити (часто різко): shut the door; Shut up! — Замовкни (грубо). close — зачинити (нейтрально, ширше вжиток)."
+ },
+ {
+  "word": "sick",
+  "note": "sick — хворий: a sick person; feel sick — нудить; be sick of — набридло. ill — хворий (після дієслова, брит.)."
+ },
+ {
+  "word": "sight",
+  "note": "sight — зір; вид; пам'ятки (the sights). site — місце, ділянка, сайт. cite — цитувати. Звучать однаково [saɪt]."
+ },
+ {
+  "word": "sign",
+  "note": "sign — знак; підписати (документ). signature — підпис (іменник). Не кажуть «put a sign» про підпис — sign / put your signature."
+ },
+ {
+  "word": "silent",
+  "note": "silent — мовчазний, беззвучний: Be silent. quiet — тихий (негучний): a quiet street. calm — спокійний."
+ },
+ {
+  "word": "similar",
+  "note": "similar to — схожий на: similar to mine. same as — такий самий: the same as yours. alike — схожі між собою."
+ },
+ {
+  "word": "since",
+  "note": "since — з (моменту): since 2020, since Monday. for — протягом (тривалість): for 3 years. Також since — оскільки."
+ },
+ {
+  "word": "single",
+  "note": "single — один; неодружений: I'm single; квиток в один кінець (брит.). only — єдиний: my only friend. alone — сам."
+ },
+ {
+  "word": "site",
+  "note": "site — місце, ділянка (будівництва), вебсайт. sight — зір, видовище. cite — цитувати."
+ },
+ {
+  "word": "skill",
+  "note": "skill — навичка (навчився): communication skills. ability — здатність (може бути вродженою). talent — талант."
+ },
+ {
+  "word": "skinny",
+  "note": "skinny — дуже худий, кощавий (часто негативно); skinny jeans — вузькі. slim — стрункий (позитивно)."
+ },
+ {
+  "word": "slim",
+  "note": "slim — стрункий (позитивно). thin — худий, тонкий (нейтрально). skinny — кощавий (часто негативно)."
+ },
+ {
+  "word": "smart",
+  "note": "smart — розумний (амер.); стильний, охайний (брит.): smart clothes. clever — кмітливий. intelligent — з високим інтелектом."
+ },
+ {
+  "word": "smell",
+  "note": "smell — запах (нейтрально); пахнути, нюхати. scent — приємний аромат. stink — смердіти. odour — запах (часто неприємний, формально)."
+ },
+ {
+  "word": "sound",
+  "note": "sound — звук; звучати: That sounds great. noise — шум (неприємний, гучний). voice — голос."
+ },
+ {
+  "word": "space",
+  "note": "space — простір, вільне місце: parking space; космос. room — місце в приміщенні. place — конкретне місце."
+ },
+ {
+  "word": "special",
+  "note": "special — особливий (для особливої мети): a special day. especial — рідко. especially — особливо: I like fruit, especially apples. specially — спеціально (для): made specially for you."
+ },
+ {
+  "word": "spend (spent, spent)",
+  "note": "spend — витрачати (гроші), проводити (час): spend a weekend. waste — марнувати. pass — минати (про час: time passed)."
+ },
+ {
+  "word": "spill",
+  "note": "spill — розлити (ненавмисно): spill coffee. pour — наливати (навмисно): pour some tea."
+ },
+ {
+  "word": "spoil",
+  "note": "spoil — псувати (настрій, їжу, сюрприз); розбещувати (дитину). damage — пошкодити (фізично). ruin — зруйнувати повністю."
+ },
+ {
+  "word": "stand",
+  "note": "stand — стояти; терпіти: I can't stand it. bear — терпіти (формальніше). tolerate — толерувати."
+ },
+ {
+  "word": "stare",
+  "note": "stare — витріщатися, дивитися пильно (часто неввічливо): Don't stare! gaze — довго й мрійливо. glance — мигцем."
+ },
+ {
+  "word": "state",
+  "note": "state — держава; штат; стан: in a bad state; заявляти. country — країна (територія, народ). nation — нація."
+ },
+ {
+  "word": "stay",
+  "note": "stay — залишатися (у місці, на час): stay at a hotel. remain — залишатися в стані (формально). rest — відпочивати."
+ },
+ {
+  "word": "steal (stole, stolen)",
+  "note": "steal — вкрасти річ: Someone stole my phone. rob — пограбувати людину чи місце: I was robbed. Не кажуть «steal a bank»."
+ },
+ {
+  "word": "still",
+  "note": "still — все ще (продовжується): I'm still here. yet — вже/ще (у питаннях і запереченнях): Not yet. already — вже (раніше, ніж очікували)."
+ },
+ {
+  "word": "store",
+  "note": "store (амер.) — магазин; (брит.) — великий магазин. shop (брит.) — магазин. Дієслово store — зберігати."
+ },
+ {
+  "word": "strict",
+  "note": "strict — суворий (правила, батьки): a strict teacher. severe — суворий, тяжкий (наслідки, погода, хвороба). harsh — різкий, жорстокий."
+ },
+ {
+  "word": "stuff",
+  "note": "stuff — речі, штука (розмовно, незлічуване): my stuff. things — речі (злічуване). material — матеріал."
+ },
+ {
+  "word": "subject",
+  "note": "subject — предмет (шкільний), тема: my favourite subject; підмет (граматика). object — предмет (річ); додаток."
+ },
+ {
+  "word": "succeed",
+  "note": "succeed in doing — досягти успіху в: succeed in passing. success — успіх (іменник). successful — успішний."
+ },
+ {
+  "word": "success",
+  "note": "success — успіх (іменник). succeed — досягати успіху (дієслово). successful — успішний (прикметник)."
+ },
+ {
+  "word": "sudden",
+  "note": "sudden — раптовий (швидко): sudden pain; all of a sudden — раптом. unexpected — непередбачений."
+ },
+ {
+  "word": "suggest",
+  "note": "suggest — пропонувати ідею (не «suggest me»!): I suggest that we leave / suggest leaving. offer — пропонувати щось дати."
+ },
+ {
+  "word": "suit",
+  "note": "suit — пасувати (до обличчя, стилю), влаштовувати: Does Monday suit you? fit — підходити за розміром. Іменник suit — костюм."
+ },
+ {
+  "word": "suppose",
+  "note": "suppose — припускати, гадати: I suppose so. be supposed to — мати (обов'язок, план): You're supposed to be here at 9."
+ },
+ {
+  "word": "sure",
+  "note": "sure — впевнений: I'm sure; звичайно (амер.): Sure! certain — впевнений (формальніше). safe — безпечний."
+ },
+ {
+  "word": "surprise",
+  "note": "surprise — дивувати; сюрприз. surprised — здивований: I was surprised. surprising — дивовижний (що дивує)."
+ },
+ {
+  "word": "sympathy",
+  "note": "sympathy — співчуття (жаль до когось у біді): I have sympathy for her. Симпатія (подобається) — liking: I like him; I have a crush on him."
+ },
+ {
+  "word": "table",
+  "note": "table — стіл (обідній, журнальний); таблиця. desk — письмовий/офісний стіл."
+ },
+ {
+  "word": "take",
+  "note": "take — взяти/віднести ТУДИ (від мовця): Take an umbrella. bring — принести СЮДИ. Також take = займати час: It takes 2 hours."
+ },
+ {
+  "word": "take place",
+  "note": "take place — відбуватися (заплановані події): The wedding took place in June. happen — траплятися (часто несподівано)."
+ },
+ {
+  "word": "tall",
+  "note": "tall — високий (люди, вузькі предмети): a tall man, a tall tree. high — високий (гора, стеля, рівень, ціна): a high mountain."
+ },
+ {
+  "word": "taste",
+  "note": "taste — смак; куштувати; мати смак: It tastes good. flavour — присмак, аромат (особливий смак): strawberry flavour."
+ },
+ {
+  "word": "temper",
+  "note": "temper — вдача; lose your temper — розлютитися, втратити самовладання. mood — настрій. character — характер."
+ },
+ {
+  "word": "tend",
+  "note": "tend to do — мати схильність: I tend to sleep late. trend — тенденція (іменник)."
+ },
+ {
+  "word": "terrible",
+  "note": "terrible — жахливий (дуже поганий): terrible weather. terrific — чудовий! (позитивно, хоч звучить схоже)."
+ },
+ {
+  "word": "thin",
+  "note": "thin — тонкий, худий (нейтрально). slim — стрункий (комплімент). skinny — кощавий."
+ },
+ {
+  "word": "thorough",
+  "note": "thorough [ˈθʌrə] — ретельний, грунтовний: a thorough check. through [θruː] — через. though [ðəʊ] — хоча."
+ },
+ {
+  "word": "though (even though)",
+  "note": "though — хоча (розмовно, може стояти в кінці: It's cold, though). even though — підсилене «хоча». although — нейтрально, на початку речення."
+ },
+ {
+  "word": "thought",
+  "note": "thought — думка; минулий час від think. though — хоча. through — через. thorough — ретельний. Різні слова, схожі на письмі."
+ },
+ {
+  "word": "throw (threw, thrown)",
+  "note": "throw — кидати (сильно, на відстань): throw a ball. toss — кидати легко, недбало. drop — впустити, кинути вниз."
+ },
+ {
+  "word": "timetable",
+  "note": "timetable — розклад (транспорту, уроків): a train timetable. schedule — графік (робочий, план)."
+ },
+ {
+  "word": "tired",
+  "note": "tired — втомлений: I'm tired. tired of — набридло: I'm tired of waiting. tiring — виснажливий (те, що втомлює)."
+ },
+ {
+  "word": "touch",
+  "note": "touch — торкатися; дотик. keep in touch — підтримувати зв'язок. feel — відчувати (на дотик)."
+ },
+ {
+  "word": "treat",
+  "note": "treat — ставитися (treat someone badly); лікувати (treat a disease); пригощати (It's my treat). cure — вилікувати повністю."
+ },
+ {
+  "word": "trip",
+  "note": "trip — поїздка туди й назад (коротка, з метою): a day trip. journey — сам переїзд: The journey took 5 hours. travel — подорожувати."
+ },
+ {
+  "word": "trousers",
+  "note": "trousers (брит.) — штани (завжди множина: a pair of trousers). Амер. — pants. У Британії pants — це труси."
+ },
+ {
+  "word": "trust",
+  "note": "trust — довіряти (людині): I trust you. believe — вірити (словам, фактам): I believe you (вірю тому, що кажеш)."
+ },
+ {
+  "word": "turn",
+  "note": "turn — повертати(ся); черга: It's your turn. queue/line — черга (людей). turn into — перетворитися."
+ },
+ {
+  "word": "type",
+  "note": "type — тип; друкувати. kind/sort — вид, сорт (розмовно). print — друкувати на принтері."
+ },
+ {
+  "word": "unexpected",
+  "note": "unexpected — несподіваний: an unexpected visit. sudden — раптовий (швидко, без попередження): a sudden noise."
+ },
+ {
+  "word": "unless",
+  "note": "unless — якщо не (= if not): I'll go unless it rains. Не ставлять заперечення двічі: «unless it doesn't rain» — помилка."
+ },
+ {
+  "word": "upset",
+  "note": "upset — засмучений (eмоційно): She's upset. angry — злий. sad — сумний. Також upset stomach — розлад шлунку."
+ },
+ {
+  "word": "used to",
+  "note": "used to do — раніше робив (більше ні): I used to smoke. be used to doing — звик до: I'm used to working late. get used to — звикати."
+ },
+ {
+  "word": "vacation",
+  "note": "vacation (амер.) — відпустка, канікули. holiday (брит.) — відпустка; свято. leave — відпустка на роботі (офіційно): sick leave."
+ },
+ {
+  "word": "value",
+  "note": "value — цінність, вартість (наскільки цінне). price — ціна (скільки платиш). worth — вартість (прикметник: worth $5)."
+ },
+ {
+  "word": "various",
+  "note": "various — різні, різноманітні (багато видів): various reasons. different — різні, відмінні (не схожі). variable — змінний."
+ },
+ {
+  "word": "view",
+  "note": "view — вид (з вікна); погляд, думка: in my view. sight — видовище; зір. scenery — пейзаж (природний)."
+ },
+ {
+  "word": "village",
+  "note": "village — село. town — містечко. city — місто (велике). countryside — сільська місцевість."
+ },
+ {
+  "word": "visit",
+  "note": "visit — відвідати (місце, людину): visit Paris, visit a friend. Не «visit to Paris» (as verb). Іменник: a visit to Paris."
+ },
+ {
+  "word": "voyage",
+  "note": "voyage — довга подорож морем або в космос: a sea voyage. trip/journey — звичайні поїздки."
+ },
+ {
+  "word": "wage",
+  "note": "wage(s) — оплата за годину/тиждень: minimum wage. salary — фіксована зарплата на місяць/рік."
+ },
+ {
+  "word": "wake (up)",
+  "note": "wake up — прокидатися: I woke up at 7; будити: Wake me up at 7. get up — встати з ліжка. awake — не спить (прикметник)."
+ },
+ {
+  "word": "wallet",
+  "note": "wallet — гаманець (для купюр і карток). purse — жіночий гаманець (брит.) / сумочка (амер.)."
+ },
+ {
+  "word": "wander",
+  "note": "wander — блукати, бродити (без мети). wonder — дивуватися, цікавитися (I wonder why…). Звучать по-різному: [ˈwɒndə] vs [ˈwʌndə]."
+ },
+ {
+  "word": "warn",
+  "note": "warn — попереджати (про небезпеку): warn about the risk. inform — повідомляти. notify — офіційно сповіщати."
+ },
+ {
+  "word": "waste",
+  "note": "waste — марнувати: waste time; відходи. spend — витрачати (нейтрально)."
+ },
+ {
+  "word": "watch",
+  "note": "watch — дивитися за тим, що рухається/змінюється: watch TV, a match. look at — подивитися на щось. see — бачити, також see a film (у кіно)."
+ },
+ {
+  "word": "way",
+  "note": "way — шлях, спосіб: the way to the station; by the way — до речі. road — дорога (фізична). path — стежка."
+ },
+ {
+  "word": "wear",
+  "note": "wear — бути вдягненим (стан): She wears glasses. put on — вдягнути (дія): Put on your coat. dress — одягати когось/одягатися."
+ },
+ {
+  "word": "weigh",
+  "note": "weigh — важити (дієслово): It weighs 5 kg. weight — вага (іменник): lose weight."
+ },
+ {
+  "word": "weight",
+  "note": "weight — вага (іменник): my weight. weigh — важити (дієслово)."
+ },
+ {
+  "word": "welcome",
+  "note": "welcome — ласкаво просимо; вітати. You're welcome — будь ласка (у відповідь на «дякую»). Не плутати з please (прохання)."
+ },
+ {
+  "word": "well",
+  "note": "well — добре (прислівник): She sings well. good — добрий (прикметник): a good singer. I'm well = здоровий; I'm good = все добре (розм.)."
+ },
+ {
+  "word": "whether",
+  "note": "whether — чи (при виборі): I don't know whether to go. if — якщо; також чи (розмовно). weather — погода."
+ },
+ {
+  "word": "while",
+  "note": "while — поки, у той час як (+ речення): while I was cooking. during — під час (+ іменник): during dinner."
+ },
+ {
+  "word": "whole",
+  "note": "whole — увесь, цілий (з артиклем, однина): the whole day. all — усі, все: all day, all the people. hole — дірка (звучить так само)."
+ },
+ {
+  "word": "wide",
+  "note": "wide — широкий (відстань від краю до краю): a wide road. broad — широкий (переносно, книжне): broad shoulders, broad knowledge."
+ },
+ {
+  "word": "will",
+  "note": "will — майбутній час; рішення в момент мовлення: I'll call you. going to — запланований намір: I'm going to call her tonight."
+ },
+ {
+  "word": "wonder",
+  "note": "wonder — цікавитися, ставити собі питання: I wonder if it's true; диво. wander — блукати (інше слово)."
+ },
+ {
+  "word": "wood",
+  "note": "wood — деревина; (часто woods) ліс. tree — дерево (рослина). forest — великий ліс."
+ },
+ {
+  "word": "worry",
+  "note": "worry about — хвилюватися через: Don't worry about it. be worried — бути стурбованим. care — піклуватися."
+ },
+ {
+  "word": "worth",
+  "note": "worth — вартий: It's worth $10; worth doing — варто зробити. value — цінність."
+ },
+ {
+  "word": "wound",
+  "note": "wound [wuːnd] — рана від зброї; поранити: a gunshot wound. injury — травма (аварія, спорт). Не плутай із wound [waʊnd] — минуле від wind (намотувати)."
+ },
+ {
+  "word": "wrong",
+  "note": "wrong — неправильний, не той: the wrong answer. false — хибний, неправдивий (твердження). mistake — помилка (іменник)."
+ },
+ {
+  "word": "yell",
+  "note": "yell — кричати (розмовно, часто сердито): Don't yell at me! shout — кричати голосно. scream — верещати."
+ },
+ {
+  "word": "yet",
+  "note": "yet — ще (у запереченні): I haven't finished yet; вже (у питанні): Have you finished yet? still — все ще. already — вже."
+ },
+ {
+  "word": "youth",
+  "note": "youth — молодість; молодь (the youth); юнак. young people — молодь (розмовно). teenager — підліток."
+ }
+]
