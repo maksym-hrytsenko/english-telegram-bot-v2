@@ -13,6 +13,7 @@ from core.common.ai.provider import LLMProvider
 from core.common.storage.db import Database
 from core.common.storage.users import get_or_create_singleton_user
 from core.grammar.content import sync_content as sync_grammar_content
+from core.vocab.frequency import sync_content as sync_word_frequency
 from core.vocab.sentences import sync_content as sync_vocab_sentences
 from core.grammar.repository import GrammarRepository
 from core.grammar.topics import CURATED_TOPICS
@@ -90,6 +91,7 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     sync_grammar_content(grammar_repo)
     vocab_repo = VocabRepository(db)
     sync_vocab_sentences(vocab_repo, user.id)
+    sync_word_frequency(vocab_repo, user.id)
     practice_repo = PracticeRepository(db)
     sync_practice_content(practice_repo)
     sync_professional_terms(TermsRepository(db))

@@ -158,16 +158,39 @@ class VocabRepository:
     # --- words: daily pack selection ------------------------------------------
 
     def get_unlearned_words(self, user_id: int, limit: int) -> list[Word]:
-        """Lowest ids first, so a word the user hasn't marked learned keeps
-        coming back in the pack instead of being replaced by a fresh one."""
+        """Most useful words first (v1.1). The base used to be read in id
+        order - and it is mostly an alphabetical list, so packs were full of
+        rare "a..." words (abate, abduct) long before common ones.
+
+        Order: words without a known frequency first (in practice: added by
+        hand via "Додати слово", so wanted soon), in the order added; then by
+        frequency band (half a Zipf point, high first), and inside a band in a
+        fixed pseudo-random order - not alphabetical, but the same on every
+        call, so the choice is stable and testable."""
         if limit <= 0:
             return []
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? AND learned_at IS NULL ORDER BY id ASC LIMIT ?",
+                "SELECT * FROM words WHERE user_id = ? AND learned_at IS NULL "
+                "ORDER BY frequency IS NOT NULL, ROUND(frequency * 2) DESC, "
+                "CASE WHEN frequency IS NULL THEN id ELSE (id * 7919) % 10007 END "
+                "LIMIT ?",
                 (user_id, limit),
             ).fetchall()
             return [_row_to_word(r) for r in rows]
+
+    def set_frequencies(self, user_id: int, frequencies: dict[str, float]) -> int:
+        """`frequencies`: lowercased english -> Zipf value. Returns how many
+        of the user's words got a value."""
+        with self.db.connect() as conn:
+            cursor = conn.executemany(
+                "UPDATE words SET frequency = ? WHERE user_id = ? AND lower(english) = ? "
+                "AND (frequency IS NULL OR frequency != ?)",
+                [(value, user_id, english, value) for english, value in frequencies.items()],
+            )
+            conn.commit()
+            changed = cursor.rowcount
+        return changed
 
     def get_random_learned_words(self, user_id: int, limit: int) -> list[Word]:
         if limit <= 0:

@@ -23,6 +23,7 @@ CREATE TABLE IF NOT EXISTS words (
     last_reviewed_at DATETIME,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     learned_at DATETIME,
+    frequency REAL,  -- Zipf frequency (content/word_frequency.json); NULL: unknown / added by hand
     UNIQUE(user_id, english COLLATE NOCASE)
 );
 
@@ -221,6 +222,7 @@ CREATE TABLE IF NOT EXISTS notification_settings (
 # data/lexi.db) get these via ALTER TABLE in init_schema.
 _ADDED_COLUMNS = [
     ("words", "learned_at", "DATETIME"),
+    ("words", "frequency", "REAL"),
     ("grammar_topics", "content_version", "INTEGER"),
     ("grammar_topics", "completed_at", "DATETIME"),
     ("grammar_theory", "title_uk", "TEXT"),
