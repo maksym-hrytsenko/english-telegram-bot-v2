@@ -189,27 +189,28 @@ class VocabRepository:
 
     def set_usage_notes(self, user_id: int, notes: dict[str, str]) -> int:
         """`notes`: lowercased english -> note. Returns how many words changed."""
-        with self.db.connect() as conn:
-            cursor = conn.executemany(
-                "UPDATE words SET usage_note = ? WHERE user_id = ? AND lower(english) = ? "
-                "AND (usage_note IS NULL OR usage_note != ?)",
-                [(note, user_id, english, note) for english, note in notes.items()],
-            )
-            conn.commit()
-            return cursor.rowcount
+        return self._sync_column(user_id, "usage_note", notes)
 
     def set_frequencies(self, user_id: int, frequencies: dict[str, float]) -> int:
         """`frequencies`: lowercased english -> Zipf value. Returns how many
-        of the user's words got a value."""
+        of the user's words changed."""
+        return self._sync_column(user_id, "frequency", frequencies)
+
+    def _sync_column(self, user_id: int, column: str, values: dict) -> int:
+        """Sets `column` from `values` (keyed by lowercased, space-normalised
+        english), touching only rows whose value actually differs - so the
+        startup sync is one table read when nothing changed."""
         with self.db.connect() as conn:
-            cursor = conn.executemany(
-                "UPDATE words SET frequency = ? WHERE user_id = ? AND lower(english) = ? "
-                "AND (frequency IS NULL OR frequency != ?)",
-                [(value, user_id, english, value) for english, value in frequencies.items()],
-            )
-            conn.commit()
-            changed = cursor.rowcount
-        return changed
+            rows = conn.execute(f"SELECT id, english, {column} AS v FROM words WHERE user_id = ?", (user_id,)).fetchall()
+            updates = []
+            for row in rows:
+                key = " ".join(row["english"].lower().split())
+                if key in values and values[key] != row["v"]:
+                    updates.append((values[key], row["id"]))
+            if updates:
+                conn.executemany(f"UPDATE words SET {column} = ? WHERE id = ?", updates)
+                conn.commit()
+        return len(updates)
 
     def get_random_learned_words(self, user_id: int, limit: int) -> list[Word]:
         if limit <= 0:
