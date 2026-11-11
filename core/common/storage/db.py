@@ -299,7 +299,10 @@ _ADDED_COLUMNS = [
     ("grammar_attempts", "exercise_ref", "TEXT"),
     ("grammar_exercises", "matching", "TEXT"),  # JSON: items, item_start, items_uk, options_uk
     ("grammar_attempts", "given_answer", "TEXT"),  # what the user answered (NULL: "не знаю")
-    ("grammar_topics", "repeat_queue", "TEXT"),  # JSON list of refs left in a repeat pass, NULL: none
+    ("grammar_topics", "repeat_queue", "TEXT"),
+    # JSON {lang: {field: text}} - the *_uk fields in other languages (SPEC.md 5.1)
+    ("grammar_theory", "translations", "TEXT"),
+    ("grammar_exercises", "translations", "TEXT"),  # JSON list of refs left in a repeat pass, NULL: none
 ]
 
 

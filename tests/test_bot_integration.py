@@ -2204,7 +2204,7 @@ def test_term_translate_grades_spelling(live_bot):
     from interfaces.telegram.handlers import terms as terms_handler
 
     current = repo.get(terms_handler._runtime[ctx.user.id]["queue"][0])
-    assert current.native in sent[-1]["text"]
+    assert current.native() in sent[-1]["text"]
 
     sent.clear()
     bot.process_new_updates([make_message_update(current.term_en)])

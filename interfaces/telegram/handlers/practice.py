@@ -662,10 +662,10 @@ def register(ctx: BotContext) -> dict:
     # ------------------------------------------------------------------
 
     def _answer_build(p: dict) -> str:
-        return f"{p['en']}\n🇺🇦 {p['uk']}"
+        return f"{p['en']}\n" + t("🇺🇦 ") + p['uk']
 
     def _answer_dictation(p: dict) -> str:
-        return f"{p['en']}\n🇺🇦 {p['uk']}"
+        return f"{p['en']}\n" + t("🇺🇦 ") + p['uk']
 
     def _answer_find_error(p: dict) -> str:
         if p["answer"] == practice_tasks.REMOVE_WORD:

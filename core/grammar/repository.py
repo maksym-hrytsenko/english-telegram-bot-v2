@@ -3,6 +3,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from typing import TYPE_CHECKING
 
+from core.common.i18n import DEFAULT_LANGUAGE, pick
 from core.common.storage.db import Database
 from core.grammar.models import (
     STATUS_COMPLETED,
@@ -90,8 +91,9 @@ class ExerciseResult:
 
 
 class GrammarRepository:
-    def __init__(self, db: Database):
+    def __init__(self, db: Database, lang: str = DEFAULT_LANGUAGE):
         self.db = db
+        self.lang = lang  # language the *_uk fields are returned in (SPEC.md 5.1)
 
     def seed_if_empty(self, titles: list[str]) -> None:
         with self.db.connect() as conn:
@@ -308,28 +310,98 @@ class GrammarRepository:
     def get_theory(self, topic_id: int) -> list[TheoryBlock]:
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT title, body, title_uk, body_uk FROM grammar_theory "
+                "SELECT order_index, title, body, title_uk, body_uk, translations FROM grammar_theory "
                 "WHERE topic_id = ? ORDER BY order_index",
                 (topic_id,),
             ).fetchall()
-            return [
-                TheoryBlock(title=r["title"], body=r["body"], title_uk=r["title_uk"], body_uk=r["body_uk"])
-                for r in rows
-            ]
+        blocks = []
+        for r in rows:
+            other = self._translation(r["translations"])
+            key = f"unit topic {topic_id} theory {r['order_index']}"
+            blocks.append(
+                TheoryBlock(
+                    title=r["title"],
+                    body=r["body"],
+                    title_uk=self._pick(r["title_uk"], other.get("title"), key),
+                    body_uk=self._pick(r["body_uk"], other.get("body"), key),
+                )
+            )
+        return blocks
+
+    # --- other languages ------------------------------------------------------
+
+    def _translation(self, raw: str | None) -> dict:
+        if self.lang == DEFAULT_LANGUAGE or not raw:
+            return {}
+        return json.loads(raw).get(self.lang) or {}
+
+    def _pick(self, uk, other, key: str):
+        if self.lang == DEFAULT_LANGUAGE or uk is None:
+            return uk
+        return pick({DEFAULT_LANGUAGE: uk, self.lang: other}, self.lang, "grammar", key)
+
+    def _localize_exercise(self, row) -> GrammarExercise:
+        ex = _row_to_exercise(row)
+        if self.lang == DEFAULT_LANGUAGE:
+            return ex
+        other = self._translation(row["translations"])
+        key = f"grammar exercise {ex.ref}"
+        ex.prompt_uk = self._pick(ex.prompt_uk, other.get("prompt"), key)
+        ex.explanation_uk = self._pick(ex.explanation_uk, other.get("explanation"), key)
+        ex.items_uk = self._pick(ex.items_uk, other.get("items"), key)
+        ex.options_uk = self._pick(ex.options_uk, other.get("options"), key)
+        return ex
+
+    def sync_translations(self, unit: int, lang: str, theory: list[dict], exercises: dict[str, dict]) -> int:
+        """Stores `lang` versions of a unit's texts (content/translations/<lang>/grammar):
+        `theory` - per block in order {"title", "body"}; `exercises` - by ref
+        {"prompt", "explanation", "items", "options"}. Returns rows changed."""
+        changed = 0
+        with self.db.connect() as conn:
+            topic = conn.execute("SELECT id FROM grammar_topics WHERE order_index = ?", (unit,)).fetchone()
+            if topic is None:
+                return 0
+            rows = conn.execute(
+                "SELECT id, order_index, translations FROM grammar_theory WHERE topic_id = ?", (topic["id"],)
+            ).fetchall()
+            for r in rows:
+                i = r["order_index"] - 1
+                if i < len(theory):
+                    changed += self._merge(conn, "grammar_theory", r, lang, theory[i])
+            rows = conn.execute(
+                "SELECT id, ref, translations FROM grammar_exercises WHERE topic_id = ?", (topic["id"],)
+            ).fetchall()
+            for r in rows:
+                if r["ref"] in exercises:
+                    changed += self._merge(conn, "grammar_exercises", r, lang, exercises[r["ref"]])
+            conn.commit()
+        return changed
+
+    @staticmethod
+    def _merge(conn, table: str, row, lang: str, values: dict) -> int:
+        current = json.loads(row["translations"]) if row["translations"] else {}
+        clean = {k: v for k, v in values.items() if v}
+        if current.get(lang) == clean:
+            return 0
+        current[lang] = clean
+        conn.execute(
+            f"UPDATE {table} SET translations = ? WHERE id = ?", (json.dumps(current, ensure_ascii=False), row["id"])
+        )
+        return 1
 
     def get_exercises(self, topic_id: int) -> list[GrammarExercise]:
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT * FROM grammar_exercises WHERE topic_id = ? ORDER BY order_index", (topic_id,)
             ).fetchall()
-            return [_row_to_exercise(r) for r in rows]
+            return [self._localize_exercise(r) for r in rows]
 
     def get_exercise(self, topic_id: int, ref: str) -> GrammarExercise | None:
         with self.db.connect() as conn:
             row = conn.execute(
                 "SELECT * FROM grammar_exercises WHERE topic_id = ? AND ref = ?", (topic_id, ref)
             ).fetchone()
-            return _row_to_exercise(row) if row else None
+            return self._localize_exercise(row) if row else None
 
     def solved_refs(self, topic_id: int) -> set[str]:
         """Refs of the topic's current curated exercises answered correctly at least

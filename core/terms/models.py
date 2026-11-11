@@ -14,8 +14,9 @@ class ProfessionalTerm:
     status: str
     term_uk: str | None = None
 
-    @property
-    def native(self) -> str:
-        """What the user sees as the translation: Ukrainian (Russian only
-        for a term that has no Ukrainian yet)."""
+    def native(self, lang: str = "uk") -> str:
+        """The term in the user's language. The course was Russian, so
+        `term_ru` is the original; Ukrainian falls back to it if missing."""
+        if lang == "ru":
+            return self.term_ru
         return self.term_uk or self.term_ru

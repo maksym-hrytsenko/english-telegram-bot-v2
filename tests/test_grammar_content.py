@@ -457,3 +457,50 @@ def test_matching_feedback_marks_each_pair():
     assert "1 of 3 right" in result.message
     assert "3 → a ✗ correct: g" in result.message
     assert "3 Nowhere to live. → g option g" in result.message
+
+
+# --- other languages (SPEC.md 5.1) ----------------------------------------
+
+
+def _loaded_repo(db, tmp_path):
+    from core.grammar import content as grammar_content
+
+    repo = GrammarRepository(db)
+    repo.seed_if_empty(CURATED_TOPICS)
+    (tmp_path / "unit_001.json").write_text(json.dumps(_unit_dict(), ensure_ascii=False), encoding="utf-8")
+    grammar_content.sync_content(repo, tmp_path)
+    topic_id = next(t.id for t in repo.list_topics() if t.order_index == 1)
+    return repo, topic_id
+
+
+def _write_ru(tmp_path, data):
+    folder = tmp_path / "tr" / "ru" / "grammar"
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / "unit_001.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    return tmp_path / "tr"
+
+
+def test_russian_user_gets_russian_grammar_translations(db, tmp_path):
+    from core.grammar import translations
+
+    repo, topic_id = _loaded_repo(db, tmp_path)
+    root = _write_ru(
+        tmp_path,
+        {"unit": 1, "theory": [{"title": "Правило (ru)", "body": "am / is / are + -ing"}],
+         "exercises": {"1.1": {"prompt": "Она ___ (sleep).", "explanation": "Present continuous (ru)."}}},
+    )
+    assert translations.sync_content(repo, root) == 2
+    assert translations.sync_content(repo, root) == 0  # idempotent
+
+    assert repo.get_theory(topic_id)[0].title_uk == "Правило"
+    repo.lang = "ru"
+    assert repo.get_theory(topic_id)[0].title_uk == "Правило (ru)"
+    ex = repo.get_exercise(topic_id, "1.1")
+    assert (ex.prompt_uk, ex.explanation_uk) == ("Она ___ (sleep).", "Present continuous (ru).")
+
+
+def test_missing_russian_grammar_falls_back_to_ukrainian(db, tmp_path):
+    repo, topic_id = _loaded_repo(db, tmp_path)
+    repo.lang = "ru"
+    assert repo.get_exercise(topic_id, "1.1").prompt_uk == "Вона ___ (sleep)."
+    assert repo.get_exercise(topic_id, "1.2").prompt_uk is None  # nothing to translate stays nothing

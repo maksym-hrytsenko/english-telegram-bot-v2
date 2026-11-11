@@ -44,7 +44,7 @@ class BotContext:
         self.notif_repo = notif_repo
         self.motivation_repo = motivation_repo or MotivationRepository(db)
         self.writing_repo = WritingRepository(db)
-        self.vocab_repo.lang = self.lang
+        self._apply_language()
 
     # --- language (SPEC.md 5.1) ---------------------------------------------
 
@@ -67,7 +67,13 @@ class BotContext:
         lang = i18n.normalize(lang)
         set_language(self.db, self.user.id, lang)
         self.user.language = lang
-        self.vocab_repo.lang = lang
+        self._apply_language()
+
+    def _apply_language(self) -> None:
+        """Repositories hand out content (translations, grammar, practice
+        tasks) in the user's language."""
+        for repo in (self.vocab_repo, self.grammar_repo, self.practice_repo):
+            repo.lang = self.lang
 
     def record_activity(self, chat_id: int) -> None:
         """Call on every answered task (any mode). The first answer of a day

@@ -42,7 +42,9 @@ class GrammarTopic:
 @dataclass
 class TheoryBlock:
     """One titled section of a unit's explanation (shown in order). English
-    is the default; the Ukrainian version is shown only on request."""
+    is the default; the translation is shown only on request. The *_uk fields
+    hold the translation in the user's language: GrammarRepository swaps in
+    another language (Russian) there, falling back to Ukrainian."""
 
     title: str
     body: str
@@ -55,7 +57,8 @@ class GrammarExercise:
     """One curated exercise, checked locally (see grammar/exercises.py).
 
     prompt/explanation are English (the default); the *_uk fields are optional
-    translations. `ref` is the stable id from the content file ("1.3") - attempts are logged
+    translations - in the user's language once loaded by GrammarRepository
+    (Ukrainian when there is no translation into it). `ref` is the stable id from the content file ("1.3") - attempts are logged
     against it, so it survives re-loading a corrected content file.
     """
 

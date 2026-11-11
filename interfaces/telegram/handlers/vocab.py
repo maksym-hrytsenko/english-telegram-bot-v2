@@ -869,7 +869,7 @@ def register(ctx: BotContext) -> dict:
                 current["word_id"], sentence_id, current["options"], show_translation=False
             )
         bot.edit_message_text(
-            f"{call.message.text}\n\n🇺🇦 {sentence.translation}",
+            f"{call.message.text}\n\n" + t("🇺🇦 ") + sentence.translation,
             chat_id=call.message.chat.id,
             message_id=call.message.message_id,
             reply_markup=markup,

@@ -110,7 +110,7 @@ def test_old_database_gets_term_uk_and_sync_fills_it(tmp_path):
     sync_content(repo, _write(tmp_path, [{**_term(), "term_uk": "функція"}]))
 
     term = repo.get_all()[0]
-    assert term.term_uk == "функція" and term.native == "функція"
+    assert term.term_uk == "функція" and term.native() == "функція"
     assert term.status == "learned"  # progress kept
 
 

@@ -55,7 +55,7 @@ def register(ctx: BotContext) -> dict:
         lines = [t('📋 Вивчено термінів: {learned} з {total} ({v})', learned=learned, total=total, v=keyboards.progress_bar(learned, total))]
         if recent:
             lines.append(t('\nОстанні вивчені:'))
-            lines.extend(f"• {t.term_en} — {t.native}" for t in recent)
+            lines.extend(f"• {term.term_en} — {term.native(ctx.lang)}" for term in recent)
         nxt = repo.study_set(5)
         if learned < total and nxt:
             lines.append(t('\nДалі на черзі:'))
@@ -102,7 +102,7 @@ def register(ctx: BotContext) -> dict:
         if _current_card() != term_id:
             return
         term = repo.get(term_id)
-        text = f"{term.term_en} — {term.native}"
+        text = f"{term.term_en} — {term.native(ctx.lang)}"
         if term.context:
             text += f"\n\n💡 {term.context}"
         bot.edit_message_text(
@@ -175,7 +175,7 @@ def register(ctx: BotContext) -> dict:
         state = rt()
         term = repo.get(state["queue"][0])
         done = state["total"] - len(set(state["queue"]))
-        text = f"{keyboards.progress_bar(done + 1, state['total'])}\n\n🇺🇦 {term.native}"
+        text = f"{keyboards.progress_bar(done + 1, state['total'])}\n\n" + t("🇺🇦 ") + term.native(ctx.lang)
         if term.context:
             text += f"\n💡 {term.context}"
         text += t('\n\nНапиши термін англійською:') + menu.hint()

@@ -505,9 +505,9 @@ def register(ctx: BotContext) -> dict:
             parts = [instruction_uk, sentence_uk] if instruction_uk else [sentence_uk]
             if exercise.items_uk and exercise.options_uk:
                 parts.append(grammar_exercises.matching_columns(exercise.items_uk, exercise.options_uk, exercise.item_start))
-            bot.send_message(chat_id, "🇺🇦 " + "\n\n".join(parts))
+            bot.send_message(chat_id, t("🇺🇦 ") + "\n\n".join(parts))
             return
-        bot.send_message(chat_id, f"🇺🇦 {sentence_uk}")
+        bot.send_message(chat_id, t("🇺🇦 ") + sentence_uk)
 
     def _send_explanation_uk(chat_id: int, ref: str) -> None:
         topic = _topic()
