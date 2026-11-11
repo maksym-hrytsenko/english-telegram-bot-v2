@@ -27,48 +27,33 @@
 ## 4. Архітектура
 
 ```
-english_telegram_bot_v2/
-  core/
+english-telegram-bot-v2/
+  core/                          # уся логіка; нічого не знає про Telegram
     common/
-      models.py            # User + спільні типи
-      ai/
-        provider.py          # абстрактний LLM-інтерфейс
-        claude_provider.py
-      storage/
-        db.py                 # sqlite-з'єднання, створення схеми
-    vocab/
-      models.py              # Word, ReviewLog, Session
-      srs.py                  # SM-2 (застаріле, див. 6.3)
-      study_modes.py         # каталог режимів вивчення та їхніх варіантів
-      session.py             # пакет слів на день
-      exercises.py
-      repository.py
-    grammar/
-      models.py              # GrammarTopic, GrammarAttempt
-      topics.py               # курирований список тем (seed-дані)
-      exercises.py
-      repository.py
-    game/
-      models.py              # GameStats
-      rounds.py               # логіка міні-ігор
-      repository.py
-    notifications/
-      scheduler.py            # фоновий цикл розсилки
-      repository.py           # NotificationSettings
-  interfaces/
-    telegram/
-      bot.py                  # entrypoint, реєстрація хендлерів усіх модулів
-      handlers/
-        vocab.py
-        grammar.py
-        game.py
-        notifications.py
-      keyboards.py             # спільні inline-клавіатури/формат повідомлень
-  migrate_old_data.py
-  config.py
-  data/                        # lexi.db (у .gitignore)
-  .env.example
-  requirements.txt
+      i18n.py                    # мови навчання (uk, ru), переклад текстів бота t()/tr(), запасна українська
+      models.py                  # User (+ language)
+      text_match.py              # перевірка написання відповіді
+      tts.py                     # озвучення (gTTS)
+      ai/                        # LLMProvider: Claude (claude_provider.py) і FakeProvider для тестів
+      storage/                   # db.py (схема й міграції колонок), users.py
+    vocab/                       # слова: пакети, режими, речення, частотність, примітки, переклади (translations.py)
+    grammar/                     # граматика: юніти, вправи, переклади (translations.py)
+    practice/                    # тренування: 8 типів завдань, пул, переклади (translations.py)
+    writing/                     # письмо: теми, аналіз, збереження
+    terms/                       # професійні терміни
+    motivation/                  # серія днів, медалі
+    notifications/               # нагадування (фоновий цикл)
+  interfaces/telegram/           # єдиний шар, що працює з Telegram
+    bot.py                       # запуск, синхронізація контенту, /start (вибір мови), /stats, налаштування
+    context.py                   # BotContext: користувач, мова, репозиторії, record_activity
+    menu.py                      # динамічні меню (мітки перекладаються, навігація розуміє будь-яку мову)
+    keyboards.py
+    handlers/                    # vocab, grammar, practice, writing, terms, notifications
+  content/                       # підготовлений контент (у git)
+    translations/<lang>/         # той самий контент іншими мовами (SPEC 5.1)
+  locales/<lang>.json            # тексти бота іншими мовами (ключ — український текст)
+  scripts/                       # службові скрипти (переклад контенту, правки перекладів, i18n-інструменти)
+  config.py, data/ (lexi.db, у .gitignore), requirements.txt
 ```
 
 Принцип не змінився: `core/*` нічого не знає про Telegram, `interfaces/telegram` — єдина точка, що імпортує модулі ядра й мапить `chat_id` на `User`. Кожен модуль ядра — окремий підпакет зі своїми моделями/репозиторієм, `core/common` — те, чим користуються всі.
@@ -94,6 +79,31 @@ english_telegram_bot_v2/
 - **Доступ**: `ALLOWED_TELEGRAM_USER_ID` — гейт, спільний для всіх хендлерів усіх модулів; повідомлення від інших `chat_id` ігноруються.
 - **Сховище**: одна SQLite-база, спільна таблиця `users`, решта таблиць — по модулях (нижче).
 - **Обробка помилок AI-викликів**: кожен виклик `LLMProvider` обгорнутий у try/except; при таймауті/помилці Anthropic API — дружнє повідомлення користувачу ("Не вдалося згенерувати, спробуй ще раз за хвилину") + лог помилки, без падіння процесу бота чи scheduler-циклу нотифікацій.
+
+## 5.1 Мова навчання: українська або російська (v1.2)
+
+Користувач вивчає англійську з української або з російської. Мова — у профілі (`users.language`), прогрес від неї не залежить.
+
+**Вибір і зміна.** Під час першого `/start` (мова ще не обрана, `NULL`) бот спершу показує двомовне питання з кнопками «Українська» / «Русский». Користувачі, що були до появи мов, отримують українську автоматично (міграція колонки) і нічого не бачать. Змінити мову можна будь-коли: «⚙️ Налаштування» → «🌐 Мова навчання» або `/language`. Головне меню: «🔔 Нагадування» переїхало в «⚙️ Налаштування» разом із мовою. Вивчені слова, SRS, пакети, юніти граматики, тренування, серія й медалі при зміні мови не скидаються: змінюється лише мова текстів.
+
+**Тексти бота** (кнопки, меню, повідомлення, підказки) пишуться в коді українською й проходять через `t()` (`core/common/i18n.py`); переклад — у `locales/<мова>.json`, ключ — український текст, плейсхолдери `{name}` однакові. Мітки меню перекладаються під час показу, а `navigation_action` розуміє мітку будь-якою мовою. Тест перевіряє, що кожен текст має російський переклад з тими самими плейсхолдерами (`scripts/i18n_catalog.py` збирає список; `scripts/i18n_wrap.py` — інструмент, що обгортає українські рядки модуля в `t()`). Прапор 🇺🇦 як позначка «переклад» у російській версії — 🌐.
+
+**Контент — окремими полями за кодом мови, не копією бази.** Українська лишається в оригінальних полях; інші мови:
+
+| Що | Де в базі | Звідки береться |
+|---|---|---|
+| переклад слова, примітка «💡 Різниця» | `word_translations(word_id, lang, translation, usage_note)` | `content/translations/<lang>/words.json`, `notes.json` |
+| переклад речення з пропуском | `sentence_translations(sentence_id, lang, translation)` | `content/translations/<lang>/sentences.json` (ключ — англійське речення з `___`) |
+| граматика (теорія, завдання, пояснення, колонки matching) | JSON-колонка `translations` у `grammar_theory`, `grammar_exercises` | `content/translations/<lang>/grammar/unit_NNN.json` |
+| поля завдань тренування (`uk`, `explanation`, `situation`, `q`) | JSON-колонка `translations` у `practice_tasks` | `content/translations/<lang>/practice/<mode>.json` (ключ — id завдання) |
+| теми письма | поле `ru` у `content/writing/topics.json` | там само |
+| професійні терміни | `term_ru` (курс був російськомовний) | `content/professional_terms` |
+
+Під час старту бот завантажує ці файли в базу, записуючи лише змінене. Репозиторії (`VocabRepository`, `GrammarRepository`, `PracticeRepository`) мають `lang` і віддають контент уже мовою користувача; **немає перекладу — показується українська, а пропуск пишеться в лог** (`i18n.log_missing`, раз на процес). Нова мова = код у `i18n.LANGUAGES` + `locales/<код>.json` + `content/translations/<код>/`.
+
+**Генерація через AI.** Те, що створює AI, одразу приходить усіма мовами: переклад нового слова (`check_word`/`translate_all`), речення з пропуском і примітка (`generate_word_material`, `generate_fill_blank_sentence` — поле `translations`), нові завдання тренування (`translations` у кожному завданні). Тому перемикання мови не лишає «дірок». Відгуки (перевірка письма, `check_sentence`) пишуться мовою користувача. AI-методи граматики (`explain_grammar_rule` тощо) не використовуються — граматика з готового контенту.
+
+**Переклад наявного контенту** — `scripts/translate_content.py` (Message Batches API, −50% до ціни): `estimate` (без API) → `submit` → `collect <batch_id>`. Перекладає лише ще не перекладене (можна перезапускати), перевіряє кожен результат (ті самі ключі, `___`, Markdown, переноси рядків) і пише у `content/translations/<lang>/`. Оцінка для всієї бази (5,5 тис. слів, 533 примітки, 16,5 тис. речень, 145 юнітів граматики, ~2,5 тис. завдань): ~504 запити, ~1,07 млн вхідних і ~1,0 млн вихідних токенів — ≈ $3 на Claude Haiku 4.5 через Batches (≈ $6 без знижки). Запуск — лише з явного дозволу (CLAUDE.md).
 
 ## 6. Модуль 1 — Слова (SRS)
 
