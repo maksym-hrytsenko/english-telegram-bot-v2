@@ -302,7 +302,8 @@ _ADDED_COLUMNS = [
     ("grammar_topics", "repeat_queue", "TEXT"),
     # JSON {lang: {field: text}} - the *_uk fields in other languages (SPEC.md 5.1)
     ("grammar_theory", "translations", "TEXT"),
-    ("grammar_exercises", "translations", "TEXT"),  # JSON list of refs left in a repeat pass, NULL: none
+    ("grammar_exercises", "translations", "TEXT"),
+    ("practice_tasks", "translations", "TEXT"),  # JSON {lang: {field: text}}, see core/practice/translations.py  # JSON list of refs left in a repeat pass, NULL: none
 ]
 
 

@@ -25,6 +25,7 @@ from core.grammar.topics import CURATED_TOPICS
 from core.notifications.repository import NotificationRepository
 from core.notifications.scheduler import NotificationScheduler
 from core.practice.content import sync_content as sync_practice_content
+from core.practice.translations import sync_content as sync_practice_translations
 from core.practice.repository import PracticeRepository
 from core.terms.content import sync_content as sync_professional_terms
 from core.terms.repository import TermsRepository
@@ -98,6 +99,7 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     sync_word_base_translations(vocab_repo, user.id)
     practice_repo = PracticeRepository(db)
     sync_practice_content(practice_repo)
+    sync_practice_translations(practice_repo)
     sync_professional_terms(TermsRepository(db))
 
     return BotContext(

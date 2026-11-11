@@ -78,3 +78,41 @@ def test_old_database_gets_the_translation_tables(tmp_path):
     Database(path).init_schema()
     tables = {r[0] for r in sqlite3.connect(path).execute("SELECT name FROM sqlite_master WHERE type='table'")}
     assert {"word_translations", "sentence_translations"} <= tables
+
+
+# --- practice ----------------------------------------------------------------
+
+
+def test_russian_user_gets_russian_practice_fields(db, tmp_path):
+    from core.practice import translations as practice_translations
+    from core.practice.repository import PracticeRepository
+
+    repo = PracticeRepository(db)
+    repo.sync_prepared("build", [("b001", {"uk": "Я живу тут.", "en": "I live here.", "extra": []})])
+    repo.sync_prepared("blitz", [("z001", {"q": "🇺🇦 впевнений", "options": ["confident", "x"], "answer": "confident"})])
+    folder = tmp_path / "ru" / "practice"
+    folder.mkdir(parents=True)
+    (folder / "build.json").write_text(json.dumps({"b001": {"uk": "Я живу здесь."}}, ensure_ascii=False), encoding="utf-8")
+
+    assert practice_translations.sync_content(repo, tmp_path) == 1
+    assert practice_translations.sync_content(repo, tmp_path) == 0
+
+    uk_task = repo.unseen_tasks(1, "build", 5)[0]
+    assert uk_task.payload["uk"] == "Я живу тут."
+    repo.lang = "ru"
+    assert repo.get_task(uk_task.id).payload == {"uk": "Я живу здесь.", "en": "I live here.", "extra": []}
+    blitz = repo.unseen_tasks(1, "blitz", 5)[0]
+    assert blitz.payload["q"] == "🇺🇦 впевнений"  # not translated yet: Ukrainian, never empty
+
+
+def test_generated_practice_tasks_keep_their_translations(db):
+    from core.practice.repository import PracticeRepository
+
+    repo = PracticeRepository(db, lang="ru")
+    task = repo.add_generated(
+        "dictation", [{"en": "Hi.", "uk": "Привіт."}], "ai", translations=[{"ru": {"uk": "Привет."}}]
+    )[0]
+    assert task.payload["uk"] == "Привет."
+    assert repo.get_task(task.id).payload["uk"] == "Привет."
+    repo.lang = "uk"
+    assert repo.get_task(task.id).payload["uk"] == "Привіт."

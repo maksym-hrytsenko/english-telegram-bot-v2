@@ -2,6 +2,7 @@ import json
 import uuid
 from datetime import datetime
 
+from core.common.i18n import DEFAULT_LANGUAGE, log_missing
 from core.common.storage.db import Database
 from core.practice.models import PracticeStats, PracticeTask
 
@@ -9,12 +10,40 @@ from core.practice.models import PracticeStats, PracticeTask
 MISTAKE_CLEAR_STREAK = 2
 
 
-def _row_to_task(row) -> PracticeTask:
+# Payload fields written in Ukrainian; other languages override exactly these
+# (core/practice/translations.py).
+TRANSLATABLE_FIELDS = ("uk", "explanation", "situation", "q")
+_CYRILLIC = set("абвгґдеєжзиіїйклмнопрстуфхцчшщьюя")
+
+
+def _has_ukrainian(value) -> bool:
+    return isinstance(value, str) and bool(_CYRILLIC & set(value.lower()))
+
+
+def localize_payload(payload: dict, translations: dict | None, lang: str, key: str) -> dict:
+    """The payload with its Ukrainian fields replaced by `lang` ones; a
+    field without a translation stays Ukrainian (logged)."""
+    if lang == DEFAULT_LANGUAGE:
+        return payload
+    other = (translations or {}).get(lang) or {}
+    result = dict(payload)
+    for field in TRANSLATABLE_FIELDS:
+        if not _has_ukrainian(payload.get(field)):
+            continue
+        if other.get(field):
+            result[field] = other[field]
+        else:
+            log_missing(lang, "practice task", f"{key}.{field}")
+    return result
+
+
+def _row_to_task(row, lang: str = DEFAULT_LANGUAGE) -> PracticeTask:
+    translations = json.loads(row["translations"]) if row["translations"] else None
     return PracticeTask(
         id=row["id"],
         mode=row["mode"],
         key=row["key"],
-        payload=json.loads(row["payload"]),
+        payload=localize_payload(json.loads(row["payload"]), translations, lang, f"{row['mode']}:{row['key']}"),
         source=row["source"],
     )
 
@@ -24,8 +53,9 @@ def _placeholders(values) -> str:
 
 
 class PracticeRepository:
-    def __init__(self, db: Database):
+    def __init__(self, db: Database, lang: str = DEFAULT_LANGUAGE):
         self.db = db
+        self.lang = lang  # tasks are handed out in this language (SPEC.md 5.1)
 
     # --- tasks ---------------------------------------------------------
 
@@ -40,18 +70,48 @@ class PracticeRepository:
             )
             conn.commit()
 
-    def add_generated(self, mode: str, payloads: list[dict], source: str) -> list[PracticeTask]:
+    def add_generated(self, mode: str, payloads: list[dict], source: str,
+                      translations: list[dict] | None = None) -> list[PracticeTask]:
+        """`translations[i]` - {lang: {field: text}} for payloads[i] (the AI
+        writes every language at once)."""
         added = []
         with self.db.connect() as conn:
-            for payload in payloads:
+            for i, payload in enumerate(payloads):
                 key = f"{source}-{uuid.uuid4().hex[:12]}"
+                tr = translations[i] if translations and i < len(translations) else None
                 cursor = conn.execute(
-                    "INSERT INTO practice_tasks (mode, key, payload, source) VALUES (?, ?, ?, ?)",
-                    (mode, key, json.dumps(payload, ensure_ascii=False), source),
+                    "INSERT INTO practice_tasks (mode, key, payload, source, translations) VALUES (?, ?, ?, ?, ?)",
+                    (mode, key, json.dumps(payload, ensure_ascii=False), source,
+                     json.dumps(tr, ensure_ascii=False) if tr else None),
                 )
-                added.append(PracticeTask(id=cursor.lastrowid, mode=mode, key=key, payload=payload, source=source))
+                shown = localize_payload(payload, tr, self.lang, f"{mode}:{key}")
+                added.append(PracticeTask(id=cursor.lastrowid, mode=mode, key=key, payload=shown, source=source))
             conn.commit()
         return added
+
+    def sync_translations(self, mode: str, lang: str, values: dict[str, dict]) -> int:
+        """`values`: task id in the content file -> {field: text in `lang`}.
+        Writes only what changed; returns rows changed."""
+        changed = 0
+        with self.db.connect() as conn:
+            rows = conn.execute(
+                "SELECT id, key, translations FROM practice_tasks WHERE mode = ? AND source = 'prepared'", (mode,)
+            ).fetchall()
+            for r in rows:
+                new = {k: v for k, v in (values.get(r["key"]) or {}).items() if k in TRANSLATABLE_FIELDS and v}
+                if not new:
+                    continue
+                current = json.loads(r["translations"]) if r["translations"] else {}
+                if current.get(lang) == new:
+                    continue
+                current[lang] = new
+                conn.execute(
+                    "UPDATE practice_tasks SET translations = ? WHERE id = ?",
+                    (json.dumps(current, ensure_ascii=False), r["id"]),
+                )
+                changed += 1
+            conn.commit()
+        return changed
 
     def delete_by_source(self, source: str) -> None:
         with self.db.connect() as conn:
@@ -65,7 +125,7 @@ class PracticeRepository:
     def get_task(self, task_id: int) -> PracticeTask | None:
         with self.db.connect() as conn:
             row = conn.execute("SELECT * FROM practice_tasks WHERE id = ?", (task_id,)).fetchone()
-        return _row_to_task(row) if row else None
+        return _row_to_task(row, self.lang) if row else None
 
     def unseen_tasks(self, user_id: int, mode: str, limit: int, exclude_ids=()) -> list[PracticeTask]:
         """Tasks the user has never answered: the file's first, in random order."""
@@ -78,7 +138,7 @@ class PracticeRepository:
                 "ORDER BY t.source != 'prepared', RANDOM() LIMIT ?",
                 (user_id, mode, *exclude, limit),
             ).fetchall()
-        return [_row_to_task(r) for r in rows]
+        return [_row_to_task(r, self.lang) for r in rows]
 
     def least_recent_tasks(self, user_id: int, mode: str, limit: int, exclude_ids=()) -> list[PracticeTask]:
         """Fallback when nothing new is left and the AI could not make more:
@@ -92,7 +152,7 @@ class PracticeRepository:
                 "ORDER BY p.last_answered_at IS NOT NULL, p.last_answered_at, RANDOM() LIMIT ?",
                 (user_id, mode, *exclude, limit),
             ).fetchall()
-        return [_row_to_task(r) for r in rows]
+        return [_row_to_task(r, self.lang) for r in rows]
 
     def sample_payloads(self, mode: str, limit: int, source: str | None = None) -> list[dict]:
         query = "SELECT payload FROM practice_tasks WHERE mode = ?"
@@ -161,7 +221,7 @@ class PracticeRepository:
                 "ORDER BY p.last_answered_at LIMIT ?",
                 (user_id, *exclude, limit),
             ).fetchall()
-        return [_row_to_task(r) for r in rows]
+        return [_row_to_task(r, self.lang) for r in rows]
 
     def count_mistakes(self, user_id: int) -> int:
         with self.db.connect() as conn:
