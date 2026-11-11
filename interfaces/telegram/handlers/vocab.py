@@ -255,8 +255,18 @@ def register(ctx: BotContext) -> dict:
             chat_id=call.message.chat.id,
             message_id=call.message.message_id,
             parse_mode="Markdown",
-            reply_markup=keyboards.cards_keyboard(word.id, revealed=True, show_audio=True),
+            reply_markup=keyboards.cards_keyboard(word.id, revealed=True, show_audio=True, has_note=bool(word.usage_note)),
         )
+
+    def _send_usage_note(chat_id: int, word_id: int) -> None:
+        word = repo.get_word(word_id)
+        if word is None or not word.usage_note:
+            return
+        bot.send_message(chat_id, f"💡 {word.english} — {word.translation}\n\n{word.usage_note}")
+
+    def _note_word_id(words) -> int | None:
+        """The first of `words` that has a usage note (for "💡 Різниця")."""
+        return next((w.id for w in words if w and w.usage_note), None)
 
     def _say_card(call, word_id: int) -> None:
         word = repo.get_word(word_id)
@@ -629,9 +639,7 @@ def register(ctx: BotContext) -> dict:
             bot.send_message(
                 chat_id,
                 _wrong_answer_text(answer, grade, closest, right_answers),
-                reply_markup=keyboards.single_button(
-                    "✏️ Це автокорекція — зарахувати", f"v:tr:ok:{word_id}"
-                ),
+                reply_markup=keyboards.answer_feedback_keyboard(f"v:tr:ok:{word_id}", _note_word_id(candidates)),
             )
         if state["queue"]:
             _ask_translate_word(chat_id)
@@ -823,9 +831,8 @@ def register(ctx: BotContext) -> dict:
                 head = f"🤷 Нічого страшного.\nПравильно: {sentence.answer}"
             else:
                 head = _wrong_answer_text(answer, grade, closest, sentence.answer, retry_note=False)
-            markup = None
-            if not is_skip and state["variant"] == FILL_BLANK_WRITE:
-                markup = keyboards.single_button("✏️ Це автокорекція — зарахувати", f"v:fb:ok:{word_id}")
+            autocorrect = f"v:fb:ok:{word_id}" if not is_skip and state["variant"] == FILL_BLANK_WRITE else None
+            markup = keyboards.answer_feedback_keyboard(autocorrect, _note_word_id([word]))
             bot.send_message(
                 chat_id,
                 f"{head}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.",
@@ -1023,8 +1030,10 @@ def register(ctx: BotContext) -> dict:
         added: the fill-blank mode generates them when it gets there."""
         if _report_existing(chat_id, english):
             return
+        note = None
         try:
-            generated = provider.generate_fill_blank_sentences(english, translation, fb_sentences.PREPARED_PER_WORD)
+            material = provider.generate_word_material(english, translation, fb_sentences.PREPARED_PER_WORD)
+            generated, note = material.sentences, material.usage_note
         except AIGenerationError:
             generated = []
         example = None
@@ -1032,7 +1041,11 @@ def register(ctx: BotContext) -> dict:
             example = generated[0].sentence.replace(fb_sentences.BLANK, generated[0].answer)
         word = repo.add_word(ctx.user.id, english, translation, example)
         fb_sentences.save_generated(repo, provider, word.id, generated)
+        if note:
+            repo.set_usage_note(word.id, note)
         lines = [f"✅ Додано: {word.english} — {word.translation}"]
+        if note:
+            lines.append(f"\n💡 {note}")
         if generated:
             lines.append(f"\nРечення для вправи «Речення з пропуском» ({len(generated)}):")
             lines.extend(f"• {s.sentence.replace(fb_sentences.BLANK, s.answer)}\n  {s.translation}" for s in generated)
@@ -1314,6 +1327,8 @@ def register(ctx: BotContext) -> dict:
                 _advance_stage(chat_id)
         elif action == "say":
             _say_word_by_id(call, int(parts[2]))
+        elif action == "note":
+            _send_usage_note(chat_id, int(parts[2]))
         elif action == "cards":
             sub = parts[2]
             if sub == "round":

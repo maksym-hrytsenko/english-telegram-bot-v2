@@ -44,6 +44,8 @@ class Word:
     # Set only by the user marking the word "learned" by hand (never by SM-2):
     # a word stays in the daily pack until then, however often it is repeated.
     learned_at: datetime | None = None
+    # When to use this word vs a similar one (say/tell...); None for most words.
+    usage_note: str | None = None
 
     @property
     def is_learned(self) -> bool:

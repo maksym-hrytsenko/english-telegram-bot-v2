@@ -29,6 +29,7 @@ def _row_to_word(row) -> Word:
         last_reviewed_at=_parse_datetime(row["last_reviewed_at"]),
         created_at=_parse_datetime(row["created_at"]),
         learned_at=_parse_datetime(row["learned_at"]),
+        usage_note=row["usage_note"],
     )
 
 
@@ -180,6 +181,22 @@ class VocabRepository:
                 (user_id, limit),
             ).fetchall()
             return [_row_to_word(r) for r in rows]
+
+    def set_usage_note(self, word_id: int, note: str | None) -> None:
+        with self.db.connect() as conn:
+            conn.execute("UPDATE words SET usage_note = ? WHERE id = ?", (note, word_id))
+            conn.commit()
+
+    def set_usage_notes(self, user_id: int, notes: dict[str, str]) -> int:
+        """`notes`: lowercased english -> note. Returns how many words changed."""
+        with self.db.connect() as conn:
+            cursor = conn.executemany(
+                "UPDATE words SET usage_note = ? WHERE user_id = ? AND lower(english) = ? "
+                "AND (usage_note IS NULL OR usage_note != ?)",
+                [(note, user_id, english, note) for english, note in notes.items()],
+            )
+            conn.commit()
+            return cursor.rowcount
 
     def set_frequencies(self, user_id: int, frequencies: dict[str, float]) -> int:
         """`frequencies`: lowercased english -> Zipf value. Returns how many

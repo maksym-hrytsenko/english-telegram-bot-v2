@@ -29,6 +29,16 @@ class FillBlankSentence:
     translation: str  # the whole sentence in Ukrainian
 
 
+@dataclass
+class WordMaterial:
+    """What a newly added word gets in one AI request: its fill-blank
+    sentences and - only for a word that is easy to confuse with another -
+    a short note on when to use it (else None)."""
+
+    sentences: list[FillBlankSentence]
+    usage_note: str | None = None
+
+
 WORD_OK = "ok"  # a real English word/phrase, spelled correctly
 WORD_TYPO = "typo"  # looks like a misspelled English word
 WORD_UNKNOWN = "unknown"  # gibberish / not an English word
@@ -78,6 +88,7 @@ class LLMProvider(Protocol):
         self, word: str, translation: str, avoid: list[str] | None = None
     ) -> FillBlankSentence: ...
     def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]: ...
+    def generate_word_material(self, word: str, translation: str, count: int) -> WordMaterial: ...
 
     # письмо: оцінка тексту користувача (core/writing/models.py)
     def review_writing(self, text: str, task: "WritingTask") -> "WritingReview": ...

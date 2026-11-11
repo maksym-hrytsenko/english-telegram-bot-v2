@@ -98,6 +98,11 @@ class FakeProvider:
             for i in range(1, count + 1)
         ]
 
+    def generate_word_material(self, word: str, translation: str, count: int):
+        from core.common.ai.provider import WordMaterial
+
+        return WordMaterial(sentences=self.generate_fill_blank_sentences(word, translation, count), usage_note=None)
+
     def generate_practice_tasks(self, mode: str, examples: list[dict], avoid: list[str], count: int) -> list[dict]:
         """Valid placeholder tasks of every practice type, numbered so they differ."""
         return [_FAKE_PRACTICE_TASKS[mode](n) for n in range(1, count + 1)]

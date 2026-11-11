@@ -1787,7 +1787,7 @@ def test_add_mode_still_adds_the_word_when_sentences_fail(live_bot, monkeypatch)
     def fail(*args):
         raise AIGenerationError("boom")
 
-    monkeypatch.setattr(ctx.provider, "generate_fill_blank_sentences", fail)
+    monkeypatch.setattr(ctx.provider, "generate_word_material", fail)  # sentences + note, one request
     bot.process_new_updates([make_message_update("✍️ Додати слово")])
     bot.process_new_updates([make_message_update("hello")])
 
@@ -2213,3 +2213,61 @@ def test_term_translate_grades_spelling(live_bot):
     bot.process_new_updates([make_message_update(nxt.term_en[:-1] + "x")])
     assert sent[0]["text"].startswith(("🟡", "❌"))
     assert terms_handler._runtime[ctx.user.id]["queue"][-1] == nxt.id
+
+
+# ----------------------------------------------------------------------
+# usage notes "💡 Різниця" (v1.1)
+# ----------------------------------------------------------------------
+
+
+def test_revealed_card_offers_the_usage_note_only_when_there_is_one(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    w = ctx.vocab_repo.add_word(ctx.user.id, "say", "казати")
+    ctx.vocab_repo.set_usage_note(w.id, "say — сказати щось; tell — сказати комусь.")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+
+    bot.process_new_updates([make_callback_update(f"v:cards:show:{w.id}")])
+    assert f"v:note:{w.id}" in _callbacks({"kwargs": edits[-1]["kwargs"]})
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:note:{w.id}")])
+    assert sent[0]["text"].startswith("💡 say — казати") and "tell" in sent[0]["text"]
+
+
+def test_card_without_a_note_has_no_note_button(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    w = ctx.vocab_repo.add_word(ctx.user.id, "house", "дім")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+    bot.process_new_updates([make_callback_update(f"v:cards:show:{w.id}")])
+    assert not any(c.startswith("v:note:") for c in _callbacks({"kwargs": edits[-1]["kwargs"]}))
+
+
+def test_wrong_translation_offers_the_usage_note(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    w = ctx.vocab_repo.add_word(ctx.user.id, "borrow", "позичати (у когось)")
+    ctx.vocab_repo.set_usage_note(w.id, "borrow — брати в борг; lend — давати в борг.")
+    bot.process_new_updates([make_callback_update("v:mode:translate")])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("lend")])
+
+    assert _callbacks(sent[0]) == [f"v:tr:ok:{w.id}", f"v:note:{w.id}"]
+
+
+def test_added_word_keeps_the_ai_usage_note(live_bot, monkeypatch):
+    from core.common.ai.provider import WordMaterial
+
+    bot, ctx, sent, edits, answered = live_bot
+    real = ctx.provider.generate_word_material
+
+    def with_note(word, translation, count):
+        return WordMaterial(real(word, translation, count).sentences, "steal — що вкрали; rob — кого пограбували.")
+
+    monkeypatch.setattr(ctx.provider, "generate_word_material", with_note)
+    bot.process_new_updates([make_message_update("✍️ Додати слово")])
+    sent.clear()
+    bot.process_new_updates([make_message_update("steal")])
+
+    word = ctx.vocab_repo.find_word(ctx.user.id, "steal")
+    assert word.usage_note.startswith("steal —")
+    assert any("💡 steal —" in m["text"] for m in sent)

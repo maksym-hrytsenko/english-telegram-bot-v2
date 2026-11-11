@@ -43,7 +43,26 @@ def buttons_row(buttons: list[tuple[str, str]]) -> types.InlineKeyboardMarkup:
     return markup
 
 
-def cards_keyboard(word_id: int, revealed: bool, show_audio: bool) -> types.InlineKeyboardMarkup:
+NOTE_LABEL = "💡 Різниця"
+
+
+def note_button(word_id: int) -> types.InlineKeyboardButton:
+    return types.InlineKeyboardButton(NOTE_LABEL, callback_data=f"v:note:{word_id}")
+
+
+def answer_feedback_keyboard(autocorrect_data: str | None, note_word_id: int | None) -> types.InlineKeyboardMarkup | None:
+    """Under a wrong answer: "це автокорекція" and/or "💡 Різниця"."""
+    if autocorrect_data is None and note_word_id is None:
+        return None
+    markup = types.InlineKeyboardMarkup()
+    if autocorrect_data is not None:
+        markup.add(types.InlineKeyboardButton("✏️ Це автокорекція — зарахувати", callback_data=autocorrect_data))
+    if note_word_id is not None:
+        markup.add(note_button(note_word_id))
+    return markup
+
+
+def cards_keyboard(word_id: int, revealed: bool, show_audio: bool, has_note: bool = False) -> types.InlineKeyboardMarkup:
     """`show_audio` reflects whether English text is currently on screen:
     before reveal only in the en_uk direction (English is the front side),
     after reveal always (both sides are shown)."""
@@ -55,6 +74,8 @@ def cards_keyboard(word_id: int, revealed: bool, show_audio: bool) -> types.Inli
     else:
         if show_audio:
             markup.add(types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:cards:say:{word_id}"))
+        if has_note:
+            markup.add(note_button(word_id))
         markup.row(
             types.InlineKeyboardButton("✅ Вивчив", callback_data=f"v:cards:know:{word_id}"),
             types.InlineKeyboardButton("🔁 Ще ні", callback_data=f"v:cards:again:{word_id}"),

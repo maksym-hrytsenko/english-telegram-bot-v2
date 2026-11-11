@@ -23,6 +23,7 @@ CREATE TABLE IF NOT EXISTS words (
     last_reviewed_at DATETIME,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     learned_at DATETIME,
+    usage_note TEXT,  -- when to use this word vs a similar one (content/vocab_notes/); NULL: none
     frequency REAL,  -- Zipf frequency (content/word_frequency.json); NULL: unknown / added by hand
     UNIQUE(user_id, english COLLATE NOCASE)
 );
@@ -261,6 +262,7 @@ CREATE TABLE IF NOT EXISTS achievements (
 _ADDED_COLUMNS = [
     ("words", "learned_at", "DATETIME"),
     ("words", "frequency", "REAL"),
+    ("words", "usage_note", "TEXT"),
     ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
     ("word_sentences", "last_shown_at", "DATETIME"),
     ("professional_terms", "term_uk", "TEXT"),

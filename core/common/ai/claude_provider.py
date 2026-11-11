@@ -13,6 +13,7 @@ from core.common.ai.provider import (
     Feedback,
     FillBlankSentence,
     RuleExplanation,
+    WordMaterial,
     WordCheck,
     WordSuggestion,
 )
@@ -325,26 +326,38 @@ class ClaudeProvider:
         return result
 
     def generate_fill_blank_sentences(self, word: str, translation: str, count: int) -> list[FillBlankSentence]:
+        return self.generate_word_material(word, translation, count).sentences
+
+    def generate_word_material(self, word: str, translation: str, count: int) -> WordMaterial:
         """`count` sentences in one request (cheaper than `count` separate
-        calls). Unusable items are dropped; fails only if none is usable."""
+        calls), plus a usage note when the word is easy to confuse with
+        another (say/tell, borrow/lend...). Unusable sentences are dropped;
+        fails only if none is usable."""
         data = self._complete_json(
             system=(
                 f"Створюєш {count} різні короткі природні речення англійською (рівень A2-B1) "
                 "для вправи 'встав слово'. Кожне речення використовує задане слово в "
                 "заданому значенні (форму можна змінювати; речення мають відрізнятись "
                 "контекстом і, де можливо, формою слова), але замість самого слова стоїть "
-                'рівно один пропуск "___". Відповідай JSON: {"sentences": [{"sentence": '
+                'рівно один пропуск "___". '
+                "Крім того, вирішіть, чи українськомовний учень легко сплутає це слово з іншим "
+                "англійським словом з тим самим чи схожим перекладом (наприклад say/tell, "
+                "borrow/lend, rob/steal, actual/current). Лише якщо так — usage_note: 2-3 короткі "
+                "речення українською, коли вживати саме це слово й чим воно відрізняється від "
+                "схожого, з міні-прикладом англійською. Якщо плутанини немає — usage_note: \"\". "
+                'Відповідай JSON: {"sentences": [{"sentence": '
                 '"речення з ___", "answer": "слово саме в тій формі, що стоїть у пропуску", '
-                '"translation": "переклад повного речення українською"}]}'
+                '"translation": "переклад повного речення українською"}], "usage_note": ""}'
             ),
             user=f"Слово: {word} ({translation})",
-            max_tokens=150 + 150 * count,
+            max_tokens=250 + 150 * count,
         )
         items = data.get("sentences") if isinstance(data, dict) else None
         result = [s for s in map(_parse_fill_blank, items or []) if s is not None][:count]
         if not result:
             raise AIGenerationError("AI returned no usable sentences")
-        return result
+        note = str(data.get("usage_note") or "").strip() if isinstance(data, dict) else ""
+        return WordMaterial(sentences=result, usage_note=note or None)
 
 
     # --- тренування ------------------------------------------------------
