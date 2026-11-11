@@ -84,19 +84,78 @@ def test_broken_file_is_skipped_not_fatal(repo, tmp_path):
     assert sentences.sync_content(repo, 1, tmp_path) == 1
 
 
-def test_sentence_for_attempt_walks_the_stored_ones_then_generates(repo, tmp_path):
+def test_next_sentence_walks_the_stored_ones_within_a_run_then_generates(repo, tmp_path):
     word = repo.add_word(1, "go", "йти")
     _write(tmp_path, "a.json", [_item("go")])
     sentences.sync_content(repo, 1, tmp_path)
     provider = FakeProvider()
 
-    picked = [sentences.sentence_for_attempt(repo, provider, word, n).sentence for n in range(4)]
+    used = set()
+    picked = []
+    for _ in range(4):
+        s = sentences.next_sentence(repo, provider, word, used)
+        used.add(s.id)
+        picked.append(s.sentence)
 
     assert picked[:3] == ["Sentence 1 with ___.", "Sentence 2 with ___.", "Sentence 3 with ___."]
     assert "[test mode]" in picked[3]
-    # stored: the next run reuses it instead of paying for it again
-    assert sentences.sentence_for_attempt(repo, provider, word, 3).sentence == picked[3]
-    assert len(repo.get_sentences(word.id)) == 4
+    assert len(repo.get_sentences(word.id)) == 4  # stored: paid for once
+
+
+def test_a_new_run_does_not_start_with_the_sentence_shown_last_time(repo, tmp_path):
+    # User report: every run of the mode showed the same first sentence,
+    # which they already remembered for that word.
+    word = repo.add_word(1, "go", "йти")
+    _write(tmp_path, "a.json", [_item("go")])
+    sentences.sync_content(repo, 1, tmp_path)
+    provider = FakeProvider()
+
+    firsts = [sentences.next_sentence(repo, provider, word).sentence for _ in range(3)]
+
+    assert len(set(firsts)) == 3
+
+
+def test_ai_is_asked_only_once_every_stored_sentence_was_shown_twice(repo, tmp_path):
+    word = repo.add_word(1, "go", "йти")
+    _write(tmp_path, "a.json", [_item("go")])
+    sentences.sync_content(repo, 1, tmp_path)
+    provider = FakeProvider()
+
+    shown = [sentences.next_sentence(repo, provider, word).sentence for _ in range(6)]
+    assert not any("[test mode]" in s for s in shown)  # 3 stored x 2 shows, no AI yet
+
+    assert "[test mode]" in sentences.next_sentence(repo, provider, word).sentence
+
+
+def test_shows_are_recorded(repo):
+    word = repo.add_word(1, "go", "йти")
+    s = repo.add_sentence(word.id, "We ___ home.", "went", "Ми пішли додому.", "prepared")
+    sentences.next_sentence(repo, FakeProvider(), word)
+    stored = repo.get_sentence(s.id)
+    assert stored.times_shown == 1 and stored.last_shown_at is not None
+
+
+def test_old_database_gets_the_sentence_show_columns(tmp_path):
+    import sqlite3
+
+    from core.common.storage.db import Database
+
+    path = str(tmp_path / "legacy.db")
+    conn = sqlite3.connect(path)
+    conn.executescript(
+        "CREATE TABLE word_sentences (id INTEGER PRIMARY KEY, word_id INTEGER NOT NULL, "
+        "order_index INTEGER NOT NULL, sentence TEXT NOT NULL, answer TEXT NOT NULL, "
+        "translation TEXT NOT NULL, source TEXT NOT NULL, created_at DATETIME DEFAULT CURRENT_TIMESTAMP);"
+        "INSERT INTO word_sentences (word_id, order_index, sentence, answer, translation, source) "
+        "VALUES (1, 1, 'We ___ home.', 'went', 'x', 'prepared');"
+    )
+    conn.commit()
+    conn.close()
+
+    Database(path).init_schema()
+
+    row = sqlite3.connect(path).execute("SELECT times_shown, last_shown_at FROM word_sentences").fetchone()
+    assert row == (0, None)
 
 
 class _RealishProvider(FakeProvider):
@@ -105,8 +164,8 @@ class _RealishProvider(FakeProvider):
 
 def test_real_ai_sentences_are_kept_fake_ones_are_dropped_on_sync(repo, tmp_path):
     word = repo.add_word(1, "go", "йти")
-    sentences.sentence_for_attempt(repo, _RealishProvider(), word, 0)
-    sentences.sentence_for_attempt(repo, FakeProvider(), word, 1)
+    first = sentences.next_sentence(repo, _RealishProvider(), word)
+    sentences.next_sentence(repo, FakeProvider(), word, {first.id})
     assert [s.source for s in repo.get_sentences(word.id)] == ["ai", "fake"]
 
     sentences.sync_content(repo, 1, tmp_path)
@@ -125,8 +184,12 @@ def test_ai_failure_falls_back_to_a_stored_sentence_or_none(repo, tmp_path):
     _write(tmp_path, "a.json", [_item("go")])
     sentences.sync_content(repo, 1, tmp_path)
 
-    assert sentences.sentence_for_attempt(repo, _FailingProvider(), word, 4).sentence == "Sentence 2 with ___."
-    assert sentences.sentence_for_attempt(repo, _FailingProvider(), lonely, 0) is None
+    all_ids = {s.id for s in repo.get_sentences(word.id)}
+    first_id = min(all_ids)
+    # this run used all 3 -> AI needed -> it fails -> least-shown stored one
+    fallback = sentences.next_sentence(repo, _FailingProvider(), word, all_ids)
+    assert fallback.sentence == "Sentence 1 with ___." and fallback.id == first_id
+    assert sentences.next_sentence(repo, _FailingProvider(), lonely) is None
 
 
 def test_check_answer_accepts_blank_form_and_base_word(repo):

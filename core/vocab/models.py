@@ -111,3 +111,5 @@ class WordSentence:
     answer: str
     translation: str
     source: str
+    times_shown: int = 0
+    last_shown_at: datetime | None = None

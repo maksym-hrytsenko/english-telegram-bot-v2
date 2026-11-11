@@ -141,7 +141,9 @@ CREATE TABLE IF NOT EXISTS word_sentences (
     answer TEXT NOT NULL,
     translation TEXT NOT NULL,
     source TEXT NOT NULL,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    times_shown INTEGER NOT NULL DEFAULT 0,
+    last_shown_at DATETIME
 );
 
 CREATE INDEX IF NOT EXISTS idx_word_sentences_word ON word_sentences(word_id, order_index);
@@ -223,6 +225,8 @@ CREATE TABLE IF NOT EXISTS notification_settings (
 _ADDED_COLUMNS = [
     ("words", "learned_at", "DATETIME"),
     ("words", "frequency", "REAL"),
+    ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
+    ("word_sentences", "last_shown_at", "DATETIME"),
     ("grammar_topics", "content_version", "INTEGER"),
     ("grammar_topics", "completed_at", "DATETIME"),
     ("grammar_theory", "title_uk", "TEXT"),

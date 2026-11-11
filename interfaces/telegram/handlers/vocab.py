@@ -503,10 +503,10 @@ def register(ctx: BotContext) -> dict:
     # nothing here touches `words.learned_at` (SPEC.md 6.1: only "✅ Пакет
     # вивчено" does, for the whole pack at once). A correct answer just
     # drops the word for the rest of THIS run; a wrong one (or "не знаю")
-    # re-inserts it FB_REQUEUE_GAP words later. `attempts[word_id]` picks the
-    # sentence: the N-th try shows the word's N-th sentence, so a retry never
-    # repeats the previous one - after the 3 prepared ones, core/vocab/
-    # sentences.py generates more via AI. Sentences go out as plain text:
+    # re-inserts it FB_REQUEUE_GAP words later. The sentence comes from
+    # core/vocab/sentences.next_sentence: the least-shown one this run hasn't
+    # used, so a retry never repeats a sentence and a new run doesn't start
+    # with the same one; the AI makes more when they run out. Sentences go out as plain text:
     # "___" would open italics in Telegram Markdown.
     # ------------------------------------------------------------------
 
@@ -528,6 +528,7 @@ def register(ctx: BotContext) -> dict:
             queue=queue,
             total=len(queue),
             attempts={},
+            used_sentences={},  # word_id -> sentence ids shown in this run
             mistakes=0,
             repeated=[],
             no_sentence=[],
@@ -567,9 +568,10 @@ def register(ctx: BotContext) -> dict:
         state = rt()
         while state["queue"]:
             word = repo.get_word(state["queue"][0])
-            attempt = state["attempts"].get(word.id, 0)
-            sentence = fb_sentences.sentence_for_attempt(repo, provider, word, attempt)
+            used = state["used_sentences"].setdefault(word.id, set())
+            sentence = fb_sentences.next_sentence(repo, provider, word, used)
             if sentence is not None:
+                used.add(sentence.id)
                 break
             state["queue"].pop(0)
             state["no_sentence"].append(word.english)

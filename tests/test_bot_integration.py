@@ -1835,3 +1835,17 @@ def test_fill_blank_near_miss_is_a_mistake(live_bot):
 
     assert sent[0]["text"].startswith("🟡 Майже!")
     assert vocab_session.get_runtime(ctx.user.id)["mistakes"] == 1
+
+
+def test_fill_blank_rerun_starts_with_a_different_sentence(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    _fb_word(ctx)
+
+    firsts = []
+    for _ in range(3):
+        sent.clear()
+        bot.process_new_updates([make_callback_update("v:mode:fill_blank:write")])
+        firsts.append(_fb_questions(sent)[0]["text"])
+        bot.process_new_updates([make_message_update("went")])
+
+    assert "(1)" in firsts[0] and "(2)" in firsts[1] and "(3)" in firsts[2]

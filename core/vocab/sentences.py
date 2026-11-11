@@ -2,12 +2,16 @@
 
 Every word gets 3 prepared sentences, written in advance into JSON files in
 content/vocab_sentences/ (see the README there for the format) and loaded
-into the `word_sentences` table at startup by `sync_content`. Within one run
-of the mode, the word's N-th attempt shows its N-th sentence, so a wrong
-answer is always retried with a different sentence. Once the stored
-sentences run out (a word answered wrong with all 3 prepared ones, or a word
-nobody has prepared sentences for yet), `sentence_for_attempt` asks the AI
-provider for a new one and stores it too, so it is paid for only once.
+into the `word_sentences` table at startup by `sync_content`.
+
+Which sentence is shown (`next_sentence`, v1.1): every show is counted in the
+database (`times_shown`, `last_shown_at`), and the word's least-shown
+sentence that this run hasn't used yet is picked (ties: the one shown longest
+ago, then the stored order). So a new run no longer starts with the same
+first sentence the user already remembers, and a retry inside one run always
+gets a different sentence. A new sentence is asked from the AI (and stored,
+so it is paid for only once) when this run has used up all stored ones, or
+when every stored one has already been shown ROTATE_LIMIT times.
 """
 
 import json
@@ -108,22 +112,41 @@ def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTEN
     return added
 
 
-def sentence_for_attempt(repo: VocabRepository, provider: LLMProvider, word: Word, attempt: int) -> WordSentence | None:
-    """The sentence to show for the word's `attempt`-th try (0-based) in the
-    current run of the mode: the stored one with that position, or - once
-    they run out - a new AI-generated one (stored for next time). If the AI
-    fails, falls back to reusing a stored sentence; None only when the word
+ROTATE_LIMIT = 2
+
+
+def _least_shown(candidates: list[WordSentence]) -> WordSentence:
+    return min(
+        candidates,
+        key=lambda s: (s.times_shown, s.last_shown_at.isoformat() if s.last_shown_at else "", s.order_index),
+    )
+
+
+def next_sentence(
+    repo: VocabRepository, provider: LLMProvider, word: Word, used_ids: set[int] | frozenset = frozenset()
+) -> WordSentence | None:
+    """The sentence to show for `word` now; `used_ids` - sentences already
+    shown to it in this run. Records the show. If the AI fails, falls back
+    to a stored sentence (preferably an unused one); None only when the word
     has no sentence at all and the AI failed too."""
     stored = repo.get_sentences(word.id)
-    if attempt < len(stored):
-        return stored[attempt]
-    try:
-        generated = provider.generate_fill_blank_sentence(word.english, word.translation)
-    except AIGenerationError:
-        logger.warning("Could not generate a fill-blank sentence for %r", word.english)
-        return stored[attempt % len(stored)] if stored else None
-    source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
-    return repo.add_sentence(word.id, generated.sentence, generated.answer, generated.translation, source)
+    fresh = [s for s in stored if s.id not in used_ids]
+    worn_out = bool(stored) and all(s.times_shown >= ROTATE_LIMIT for s in stored)
+    if fresh and not worn_out:
+        chosen = _least_shown(fresh)
+    else:
+        try:
+            generated = provider.generate_fill_blank_sentence(word.english, word.translation)
+        except AIGenerationError:
+            logger.warning("Could not generate a fill-blank sentence for %r", word.english)
+            if not stored:
+                return None
+            chosen = _least_shown(fresh or stored)
+        else:
+            source = SENTENCE_FAKE if getattr(provider, "is_fake", False) else SENTENCE_AI
+            chosen = repo.add_sentence(word.id, generated.sentence, generated.answer, generated.translation, source)
+    repo.mark_sentence_shown(chosen.id)
+    return chosen
 
 
 def save_generated(repo: VocabRepository, provider: LLMProvider, word_id: int, generated: list[FillBlankSentence]) -> None:

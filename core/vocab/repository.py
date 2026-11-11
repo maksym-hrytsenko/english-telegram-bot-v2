@@ -41,6 +41,8 @@ def _row_to_sentence(row) -> WordSentence:
         answer=row["answer"],
         translation=row["translation"],
         source=row["source"],
+        times_shown=row["times_shown"] or 0,
+        last_shown_at=_parse_datetime(row["last_shown_at"]),
     )
 
 
@@ -379,6 +381,14 @@ class VocabRepository:
                 "SELECT * FROM word_sentences WHERE word_id = ? ORDER BY order_index", (word_id,)
             ).fetchall()
             return [_row_to_sentence(r) for r in rows]
+
+    def mark_sentence_shown(self, sentence_id: int, when: datetime | None = None) -> None:
+        with self.db.connect() as conn:
+            conn.execute(
+                "UPDATE word_sentences SET times_shown = times_shown + 1, last_shown_at = ? WHERE id = ?",
+                ((when or clock.now()).isoformat(), sentence_id),
+            )
+            conn.commit()
 
     def get_sentence(self, sentence_id: int) -> WordSentence | None:
         with self.db.connect() as conn:
