@@ -1,6 +1,6 @@
 import random
 
-from core.common.text_match import fuzzy_match
+from core.common.text_match import CORRECT, NEAR, WRONG, exact_match, grade_answer
 from core.vocab.models import Word
 from core.vocab.repository import VocabRepository
 
@@ -23,7 +23,21 @@ def build_multiple_choice_options(repo: VocabRepository, word: Word) -> tuple[li
 
 
 def check_write_answer(user_answer: str, correct_translation: str) -> bool:
-    return fuzzy_match(user_answer, correct_translation)
+    """Spelling must be exact (formatting aside) - see core/common/text_match."""
+    return exact_match(user_answer, correct_translation)
+
+
+def grade_write_answer(user_answer: str, accepted: list[str]) -> tuple[str, str | None]:
+    """Best grade of the answer against any accepted spelling, plus the
+    spelling it was closest to when it's a near miss."""
+    best, closest = WRONG, None
+    for expected in accepted:
+        grade = grade_answer(user_answer, expected)
+        if grade == CORRECT:
+            return CORRECT, expected
+        if grade == NEAR and best == WRONG:
+            best, closest = NEAR, expected
+    return best, closest
 
 
 def group_words_for_sentences(words: list[Word], group_size: int = SENTENCE_GROUP_SIZE) -> list[list[Word]]:

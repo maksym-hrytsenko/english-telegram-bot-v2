@@ -16,7 +16,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from core.common.ai.provider import AIGenerationError, FillBlankSentence, LLMProvider
-from core.common.text_match import fuzzy_match
+from core.common.text_match import CORRECT
+from core.vocab.exercises import grade_write_answer
 from core.vocab.models import SENTENCE_AI, SENTENCE_FAKE, SENTENCE_PREPARED, Word, WordSentence
 from core.vocab.repository import VocabRepository
 
@@ -135,5 +136,10 @@ def save_generated(repo: VocabRepository, provider: LLMProvider, word_id: int, g
 
 def check_answer(given: str, word: Word, sentence: WordSentence) -> bool:
     """Accepts both the form in the blank ("went") and the word as stored
-    ("go"), with the same typo tolerance as the translate mode."""
-    return fuzzy_match(given, sentence.answer) or fuzzy_match(given, word.english)
+    ("go"); spelling must be exact, as in the translate mode."""
+    return grade(given, word, sentence)[0] == CORRECT
+
+
+def grade(given: str, word: Word, sentence: WordSentence) -> tuple[str, str | None]:
+    """(CORRECT | NEAR | WRONG, the spelling it was compared with)."""
+    return grade_write_answer(given, [sentence.answer, word.english])

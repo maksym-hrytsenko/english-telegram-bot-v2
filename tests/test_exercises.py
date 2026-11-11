@@ -31,11 +31,39 @@ def test_check_write_answer_case_and_whitespace_insensitive():
     assert exercises.check_write_answer("  ПРИВІТ  ", "привіт")
 
 
-def test_check_write_answer_tolerates_small_typo_in_longer_phrase():
-    # a single dropped letter in a short word (e.g. "привит"/"привіт") drops
-    # the ratio well below 0.85 - the tolerance is proportional, so it only
-    # meaningfully kicks in for longer answers.
-    assert exercises.check_write_answer("прийняти рішеня", "прийняти рішення")
+def test_check_write_answer_rejects_a_misspelling():
+    # v1.1 (user request): spelling counts in vocabulary. Replaces the old
+    # "tolerates small typo" test - the 0.85 similarity ratio accepted
+    # "patince" for "patience".
+    assert not exercises.check_write_answer("patince", "patience")
+    assert not exercises.check_write_answer("прийняти рішеня", "прийняти рішення")
+
+
+def test_check_write_answer_still_forgives_formatting():
+    assert exercises.check_write_answer("Patience.", "patience")
+    assert exercises.check_write_answer("don’t", "don't")
+    assert exercises.check_write_answer("  look   up ", "look up")
+
+
+def test_grade_write_answer_marks_one_letter_slip_as_near():
+    assert exercises.grade_write_answer("patince", ["patience"]) == ("near", "patience")
+    assert exercises.grade_write_answer("teh", ["the"]) == ("near", "the")  # swapped letters = 1 slip
+
+
+def test_grade_write_answer_wrong_word_is_wrong_not_near():
+    assert exercises.grade_write_answer("cat", ["dog"])[0] == "wrong"
+    assert exercises.grade_write_answer("patent", ["patience"])[0] == "wrong"
+
+
+def test_grade_write_answer_any_accepted_spelling_counts():
+    assert exercises.grade_write_answer("response", ["answer", "response"]) == ("correct", "response")
+
+
+def test_spelling_hint_names_the_missing_letter():
+    from core.common.text_match import spelling_hint
+
+    assert spelling_hint("patince", "patience") == "пропущено «e»"
+    assert spelling_hint("recieve", "receive") != ""
 
 
 def test_check_write_answer_rejects_wrong_word():

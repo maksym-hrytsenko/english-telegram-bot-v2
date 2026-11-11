@@ -2,7 +2,7 @@ import io
 import logging
 import random
 
-from core.common import clock, tts
+from core.common import clock, text_match, tts
 from core.common.ai.provider import WORD_OK, WORD_TYPO, AIGenerationError
 from core.vocab import exercises
 from core.vocab import sentences as fb_sentences
@@ -442,9 +442,9 @@ def register(ctx: BotContext) -> dict:
         word_id = state["queue"].pop(0)
         word = repo.get_word(word_id)
         candidates = repo.get_words_by_translation(ctx.user.id, word.translation) or [word]
-        answer = message.text.strip()
-        correct = any(exercises.check_write_answer(answer, c.english) for c in candidates)
-        if correct:
+        answer = (message.text or "").strip()
+        grade, closest = exercises.grade_write_answer(answer, [c.english for c in candidates])
+        if grade == text_match.CORRECT:
             bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}")
         else:
             state["mistakes"] += 1
@@ -452,8 +452,7 @@ def register(ctx: BotContext) -> dict:
             right_answers = ", ".join(sorted({c.english for c in candidates}))
             bot.send_message(
                 chat_id,
-                f"❌ Твоя відповідь: {answer}\nПравильно: *{right_answers}*",
-                parse_mode="Markdown",
+                _wrong_answer_text(answer, grade, closest, right_answers),
                 reply_markup=keyboards.single_button(
                     "✏️ Це автокорекція — зарахувати", f"v:tr:ok:{word_id}"
                 ),
@@ -462,6 +461,20 @@ def register(ctx: BotContext) -> dict:
             _ask_translate_word(chat_id)
         else:
             _finish_translate(chat_id)
+
+    def _wrong_answer_text(
+        answer: str, grade: str, closest: str | None, right_answers: str, retry_note: bool = True
+    ) -> str:
+        """Plain text (no Markdown: answers may contain _ or *). A near miss
+        is still a mistake, but says which letters are off."""
+        if grade == text_match.NEAR and closest:
+            hint = text_match.spelling_hint(answer, closest)
+            return (
+                f"🟡 Майже! Твоя відповідь: {answer}\nПравильно: {right_answers}"
+                + (f"\nНе так: {hint}" if hint else "")
+                + ("\nПравопис теж рахується, тож слово ще повернеться." if retry_note else "")
+            )
+        return f"❌ Твоя відповідь: {answer}\nПравильно: {right_answers}"
 
     def _accept_autocorrect(chat_id: int, word_id: int) -> None:
         """"✏️ Це автокорекція — зарахувати" on a wrong-answer message. The
@@ -618,7 +631,8 @@ def register(ctx: BotContext) -> dict:
         word = repo.get_word(word_id)
         sentence = repo.get_sentence(current["sentence_id"])
         full = sentence.sentence.replace(fb_sentences.BLANK, sentence.answer.upper())
-        if not is_skip and fb_sentences.check_answer(answer, word, sentence):
+        grade, closest = (text_match.WRONG, None) if is_skip else fb_sentences.grade(answer, word, sentence)
+        if grade == text_match.CORRECT:
             bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}\n\n{full}")
         else:
             state["mistakes"] += 1
@@ -626,13 +640,16 @@ def register(ctx: BotContext) -> dict:
             if word.english not in state["repeated"]:
                 state["repeated"].append(word.english)
             state["queue"].insert(min(FB_REQUEUE_GAP, len(state["queue"])), word_id)
-            head = "🤷 Нічого страшного." if is_skip else f"❌ Твоя відповідь: {answer}"
+            if is_skip:
+                head = f"🤷 Нічого страшного.\nПравильно: {sentence.answer}"
+            else:
+                head = _wrong_answer_text(answer, grade, closest, sentence.answer, retry_note=False)
             markup = None
             if not is_skip and state["variant"] == FILL_BLANK_WRITE:
                 markup = keyboards.single_button("✏️ Це автокорекція — зарахувати", f"v:fb:ok:{word_id}")
             bot.send_message(
                 chat_id,
-                f"{head}\nПравильно: {sentence.answer}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.",
+                f"{head}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.",
                 reply_markup=markup,
             )
         _ask_fill_blank(chat_id)

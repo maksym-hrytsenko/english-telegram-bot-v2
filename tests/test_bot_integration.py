@@ -1801,3 +1801,37 @@ def test_add_mode_menu_button_leaves_the_mode(live_bot):
     assert ctx.vocab_repo.count_words(ctx.user.id) == 0
     bot.process_new_updates([make_message_update("hello")])  # no longer in the mode
     assert ctx.vocab_repo.count_words(ctx.user.id) == 0
+
+
+# ----------------------------------------------------------------------
+# strict spelling (v1.1): a near miss is a mistake with a hint
+# ----------------------------------------------------------------------
+
+
+def test_translate_near_miss_is_counted_as_a_mistake_with_a_hint(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    word = ctx.vocab_repo.add_word(ctx.user.id, "patience", "терпіння")
+    bot.process_new_updates([make_callback_update("v:mode:translate")])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("patince")])
+
+    feedback = sent[0]["text"]
+    assert feedback.startswith("🟡 Майже!")
+    assert "пропущено «e»" in feedback
+    state = vocab_session.get_runtime(ctx.user.id)
+    assert state["mistakes"] == 1 and state["queue"] == [word.id]
+    assert _callbacks(sent[0]) == [f"v:tr:ok:{word.id}"]  # the manual override stays
+
+
+def test_fill_blank_near_miss_is_a_mistake(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    word = ctx.vocab_repo.add_word(ctx.user.id, "patience", "терпіння")
+    ctx.vocab_repo.add_sentence(word.id, "You need ___ to learn.", "patience", "Потрібне терпіння.", "prepared")
+    bot.process_new_updates([make_callback_update("v:mode:fill_blank:write")])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("patiense")])
+
+    assert sent[0]["text"].startswith("🟡 Майже!")
+    assert vocab_session.get_runtime(ctx.user.id)["mistakes"] == 1
