@@ -13,6 +13,7 @@ learned -> a random review set).
   a wrong answer comes back at the end of the queue. Does not change status.
 """
 
+from core.common.i18n import t
 import io
 import logging
 import random
@@ -43,11 +44,7 @@ def register(ctx: BotContext) -> dict:
         learned, total = repo.counts()
         bot.send_message(
             chat_id,
-            "💼 Професійні терміни (курс Python)\n\n"
-            f"Вивчено: {learned} з {total}\n\n"
-            f"• {menu.TERMS_CARDS_LABEL} — англійський термін → згадай переклад; «✅ Знаю» позначає термін вивченим.\n"
-            f"• {menu.TERMS_TRANSLATE_LABEL} — бачиш український термін, пишеш англійський.\n\n"
-            f"За раз — до {SESSION_SIZE} ще не вивчених термінів у порядку курсу.",
+            t('💼 Професійні терміни (курс Python)\n\nВивчено: {learned} з {total}\n\n• {TERMS_CARDS_LABEL} — англійський термін → згадай переклад; «✅ Знаю» позначає термін вивченим.\n• {TERMS_TRANSLATE_LABEL} — бачиш український термін, пишеш англійський.\n\nЗа раз — до {SESSION_SIZE} ще не вивчених термінів у порядку курсу.', learned=learned, total=total, TERMS_CARDS_LABEL=menu.TERMS_CARDS_LABEL, TERMS_TRANSLATE_LABEL=menu.TERMS_TRANSLATE_LABEL, SESSION_SIZE=SESSION_SIZE),
             reply_markup=menu.keyboard(menu.TERMS_MENU),
         )
 
@@ -55,13 +52,13 @@ def register(ctx: BotContext) -> dict:
         learned, total = repo.counts()
         terms = repo.get_all()
         recent = [t for t in terms if t.status == STATUS_LEARNED][-10:]
-        lines = [f"📋 Вивчено термінів: {learned} з {total} ({keyboards.progress_bar(learned, total)})"]
+        lines = [t('📋 Вивчено термінів: {learned} з {total} ({v})', learned=learned, total=total, v=keyboards.progress_bar(learned, total))]
         if recent:
-            lines.append("\nОстанні вивчені:")
+            lines.append(t('\nОстанні вивчені:'))
             lines.extend(f"• {t.term_en} — {t.native}" for t in recent)
         nxt = repo.study_set(5)
         if learned < total and nxt:
-            lines.append("\nДалі на черзі:")
+            lines.append(t('\nДалі на черзі:'))
             lines.extend(f"• {t.term_en}" for t in nxt)
         bot.send_message(chat_id, "\n".join(lines), reply_markup=menu.keyboard(menu.TERMS_MENU))
 
@@ -70,14 +67,14 @@ def register(ctx: BotContext) -> dict:
     def _start_cards(chat_id: int) -> None:
         terms = repo.study_set(SESSION_SIZE)
         if not terms:
-            bot.send_message(chat_id, "Термінів поки немає.")
+            bot.send_message(chat_id, t('Термінів поки немає.'))
             return
         ids = [t.id for t in terms]
         random.shuffle(ids)
         state = rt()
         state.clear()
         state.update(mode="cards", round=ids, index=0, retry=[], msg_id=None, learned=0)
-        bot.send_message(chat_id, "🃏 Картки термінів", reply_markup=menu.keyboard(menu.TERMS_MENU))
+        bot.send_message(chat_id, t('🃏 Картки термінів'), reply_markup=menu.keyboard(menu.TERMS_MENU))
         _send_card(chat_id)
 
     def _current_card() -> int | None:
@@ -87,11 +84,11 @@ def register(ctx: BotContext) -> dict:
         return state["round"][state["index"]]
 
     def _card_markup(term_id: int, revealed: bool):
-        buttons = [("🔊 Озвучити", f"t:say:{term_id}")]
+        buttons = [(t('🔊 Озвучити'), f"t:say:{term_id}")]
         if revealed:
-            buttons += [("✅ Знаю", f"t:know:{term_id}"), ("🔁 Ще ні", f"t:again:{term_id}")]
+            buttons += [(t('✅ Знаю'), f"t:know:{term_id}"), (t('🔁 Ще ні'), f"t:again:{term_id}")]
         else:
-            buttons.append(("Показати", f"t:show:{term_id}"))
+            buttons.append((t('Показати'), f"t:show:{term_id}"))
         return keyboards.buttons_row(buttons)
 
     def _send_card(chat_id: int) -> None:
@@ -138,22 +135,22 @@ def register(ctx: BotContext) -> dict:
             retry = state["retry"]
             random.shuffle(retry)
             state.update(round=retry, retry=[], index=0)
-            bot.send_message(chat_id, f"Коло завершено. Ще раз — терміни, які поки не знаєш: {len(retry)}")
+            bot.send_message(chat_id, t('Коло завершено. Ще раз — терміни, які поки не знаєш: {v}', v=len(retry)))
             _send_card(chat_id)
             return
         learned, total = repo.counts()
         _runtime.pop(ctx.user.id, None)
         bot.send_message(
             chat_id,
-            f"🎉 Сесію завершено! Нових вивчених: {state['learned']}. Усього вивчено: {learned} з {total}.",
-            reply_markup=keyboards.single_button("🃏 Наступні терміни", "t:more"),
+            t('🎉 Сесію завершено! Нових вивчених: {v}. Усього вивчено: {learned} з {total}.', v=state['learned'], learned=learned, total=total),
+            reply_markup=keyboards.single_button(t('🃏 Наступні терміни'), "t:more"),
         )
 
     def _say(call, term_id: int) -> None:
         term = repo.get(term_id)
         audio = tts.synthesize_speech(term.term_en) if term else None
         if audio is None:
-            bot.send_message(call.message.chat.id, "Не вдалося згенерувати озвучення, спробуй ще раз.")
+            bot.send_message(call.message.chat.id, t('Не вдалося згенерувати озвучення, спробуй ще раз.'))
             return
         buffer = io.BytesIO(audio)
         buffer.name = "term.mp3"
@@ -164,14 +161,14 @@ def register(ctx: BotContext) -> dict:
     def _start_translate(chat_id: int) -> None:
         terms = repo.study_set(SESSION_SIZE)
         if not terms:
-            bot.send_message(chat_id, "Термінів поки немає.")
+            bot.send_message(chat_id, t('Термінів поки немає.'))
             return
         queue = [t.id for t in terms]
         random.shuffle(queue)
         state = rt()
         state.clear()
         state.update(mode="translate", queue=queue, total=len(queue), mistakes=0)
-        bot.send_message(chat_id, "✍️ Переклад термінів: пиши англійський термін.", reply_markup=menu.keyboard(menu.TERMS_MENU))
+        bot.send_message(chat_id, t('✍️ Переклад термінів: пиши англійський термін.'), reply_markup=menu.keyboard(menu.TERMS_MENU))
         _ask(chat_id)
 
     def _ask(chat_id: int) -> None:
@@ -181,7 +178,7 @@ def register(ctx: BotContext) -> dict:
         text = f"{keyboards.progress_bar(done + 1, state['total'])}\n\n🇺🇦 {term.native}"
         if term.context:
             text += f"\n💡 {term.context}"
-        text += "\n\nНапиши термін англійською:" + menu.MENU_HINT
+        text += t('\n\nНапиши термін англійською:') + menu.hint()
         sent = bot.send_message(chat_id, text)
         bot.clear_step_handler_by_chat_id(chat_id)
         bot.register_next_step_handler(sent, _handle_answer)
@@ -202,15 +199,15 @@ def register(ctx: BotContext) -> dict:
         answer = (message.text or "").strip()
         grade, closest = exercises.grade_write_answer(answer, [term.term_en])
         if grade == text_match.CORRECT:
-            bot.send_message(chat_id, f"✅ Правильно! {term.term_en}")
+            bot.send_message(chat_id, t('✅ Правильно! {term_en}', term_en=term.term_en))
         else:
             state["mistakes"] += 1
             state["queue"].append(term.id)
             if grade == text_match.NEAR:
                 hint = text_match.spelling_hint(answer, term.term_en)
-                bot.send_message(chat_id, f"🟡 Майже! Правильно: {term.term_en}" + (f"\nНе так: {hint}" if hint else ""))
+                bot.send_message(chat_id, t('🟡 Майже! Правильно: {term_en}', term_en=term.term_en) + (t('\nНе так: {hint}', hint=hint) if hint else ""))
             else:
-                bot.send_message(chat_id, f"❌ Твоя відповідь: {answer}\nПравильно: {term.term_en}")
+                bot.send_message(chat_id, t('❌ Твоя відповідь: {answer}\nПравильно: {term_en}', answer=answer, term_en=term.term_en))
         if state["queue"]:
             _ask(chat_id)
             return
@@ -218,7 +215,7 @@ def register(ctx: BotContext) -> dict:
         _runtime.pop(ctx.user.id, None)
         bot.send_message(
             chat_id,
-            "🎉 Переклад термінів завершено!" + (f" Помилок: {mistakes}" if mistakes else " Без жодної помилки!"),
+            t('🎉 Переклад термінів завершено!') + (t(' Помилок: {mistakes}', mistakes=mistakes) if mistakes else t(' Без жодної помилки!')),
         )
 
     @bot.callback_query_handler(func=lambda c: c.data.startswith("t:"))

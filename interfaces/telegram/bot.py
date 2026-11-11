@@ -1,12 +1,14 @@
+from core.common.i18n import t
 import logging
 import shutil
 from datetime import timedelta
 from pathlib import Path
 
 import telebot
+from telebot import types
 
 import config
-from core.common import clock
+from core.common import clock, i18n
 from core.common.ai.claude_provider import ClaudeProvider
 from core.common.ai.fake_provider import FakeProvider
 from core.common.ai.provider import LLMProvider
@@ -34,20 +36,13 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 logger = logging.getLogger(__name__)
 
 HELP_TEXT = (
-    "*Що вміє бот:*\n\n"
-    "/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n"
-    "/add — додати нове слово вручну\n"
-    "/grammar — граматика: по програмі, список тем, повторення\n"
-    "/practice — тренування: 8 типів завдань окремо або міксом\n"
-    "/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n"
-    "/terms — професійні IT-терміни з курсу Python: картки й переклад\n"
-    "/notify — налаштування фонових нагадувань\n"
-    "/stats — статистика по всіх модулях\n"
-    "/menu — показати меню внизу екрана\n"
-    "/help — цей список"
+    '*Що вміє бот:*\n\n/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n/add — додати нове слово вручну\n/grammar — граматика: по програмі, список тем, повторення\n/practice — тренування: 8 типів завдань окремо або міксом\n/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n/terms — професійні IT-терміни з курсу Python: картки й переклад\n/notify — налаштування фонових нагадувань\n/language — мова, якою вивчаєш англійську\n/stats — статистика по всіх модулях\n/menu — показати меню внизу екрана\n/help — цей список'
 )
 
-GREETING_TEXT = "👋 Привіт! Обери дію в меню внизу або команду.\n\n" + HELP_TEXT
+GREETING_TEXT = '👋 Привіт! Обери дію в меню внизу або команду.'
+LANGUAGE_PROMPT = (
+    '🌐 Якою мовою тобі зручніше вивчати англійську?\n🌐 На каком языке тебе удобнее учить английский?'
+)
 
 
 def build_provider() -> LLMProvider:
@@ -114,23 +109,23 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
 
 
 def _motivation_text(ctx: BotContext, streak) -> str:
-    lines = [f"🔥 *Серія:* {streak.days} дн. поспіль" + ("" if streak.active_today or not streak.days else " (сьогодні ще не займався)")]
+    lines = [t('🔥 *Серія:* {days} дн. поспіль', days=streak.days) + ("" if streak.active_today or not streak.days else t(' (сьогодні ще не займався)'))]
     if streak.frozen:
-        lines.append("🧊 Заморожено днів (1 пропуск на тиждень не рве серію): " + ", ".join(d.strftime("%d.%m") for d in streak.frozen))
+        lines.append(t('🧊 Заморожено днів (1 пропуск на тиждень не рве серію): ') + ", ".join(d.strftime("%d.%m") for d in streak.frozen))
     upcoming = next_medal(streak.days)
     if upcoming:
-        lines.append(f"До медалі {upcoming.emoji} «{upcoming.title}»: ще {upcoming.days - streak.days} дн.")
+        lines.append(t('До медалі {emoji} «{title}»: ще {v} дн.', emoji=upcoming.emoji, title=t(upcoming.title), v=upcoming.days - streak.days))
     awarded = ctx.motivation_repo.awarded(ctx.user.id)
     medals = [m for m in MEDALS if m.code in awarded]
-    lines.append("🏅 *Досягнення:* " + (", ".join(f"{m.emoji} {m.title}" for m in medals) if medals else "ще немає"))
+    lines.append(t('🏅 *Досягнення:* ') + (", ".join(f"{m.emoji} {t(m.title)}" for m in medals) if medals else t('ще немає')))
     return "\n".join(lines)
 
 
 def _writing_stats_text(ctx: BotContext) -> str:
     count, average, best = ctx.writing_repo.stats(ctx.user.id)
-    text = f"*Письмо:*\nнаписано текстів: {count}"
+    text = t('*Письмо:*\nнаписано текстів: {count}', count=count)
     if average is not None:
-        text += f", середня оцінка (останні 5): {average:.1f}/20, найкраща: {best}/20"
+        text += t(', середня оцінка (останні 5): {average:.1f}/20, найкраща: {best}/20', average=average, best=best)
     return text
 
 
@@ -141,27 +136,13 @@ def _build_stats_text(ctx: BotContext) -> str:
     accuracy = ctx.vocab_repo.recent_accuracy(ctx.user.id, 50)
     due_today = ctx.vocab_repo.count_due(ctx.user.id, today)
     due_tomorrow = ctx.vocab_repo.count_due(ctx.user.id, today + timedelta(days=1))
-    accuracy_text = f"{accuracy:.0%}" if accuracy is not None else "н/д"
+    accuracy_text = f"{accuracy:.0%}" if accuracy is not None else t('н/д')
 
     grammar_counts = ctx.grammar_repo.counts_by_status()
     practice_stats = ctx.practice_repo.get_stats(ctx.user.id)
 
     return (
-        "📊 *Статистика*\n\n"
-        f"{_motivation_text(ctx, streak)}\n\n"
-        "*Слова:*\n"
-        f"вивчено: {ctx.vocab_repo.count_learned(ctx.user.id)} з {ctx.vocab_repo.count_words(ctx.user.id)}\n"
-        f"нових: {vocab_counts.get('new', 0)}, вивчається: {vocab_counts.get('learning', 0)}, "
-        f"повторення: {vocab_counts.get('review', 0)}\n"
-        f"точність (останні 50 повторень): {accuracy_text}\n"
-        f"due сьогодні/завтра: {due_today}/{due_tomorrow}\n\n"
-        "*Граматика:*\n"
-        f"завершено: {grammar_counts.get('completed', 0)}, вивчається: {grammar_counts.get('learning', 0)}, "
-        f"не почато: {grammar_counts.get('not_started', 0)}\n\n"
-        "*Тренування:*\n"
-        f"зіграно раундів: {practice_stats.rounds_played}, рекорд бліцу: {practice_stats.blitz_best}\n"
-        f"завдань у роботі над помилками: {practice_stats.mistakes}\n\n"
-        f"{_writing_stats_text(ctx)}"
+        t('📊 *Статистика*\n\n{v}\n\n*Слова:*\nвивчено: {v2} з {v3}\nнових: {v4}, вивчається: {v5}, повторення: {v6}\nточність (останні 50 повторень): {accuracy_text}\ndue сьогодні/завтра: {due_today}/{due_tomorrow}\n\n*Граматика:*\nзавершено: {v7}, вивчається: {v8}, не почато: {v9}\n\n*Тренування:*\nзіграно раундів: {rounds_played}, рекорд бліцу: {blitz_best}\nзавдань у роботі над помилками: {mistakes}\n\n{v10}', v=_motivation_text(ctx, streak), v2=ctx.vocab_repo.count_learned(ctx.user.id), v3=ctx.vocab_repo.count_words(ctx.user.id), v4=vocab_counts.get('new', 0), v5=vocab_counts.get('learning', 0), v6=vocab_counts.get('review', 0), accuracy_text=accuracy_text, due_today=due_today, due_tomorrow=due_tomorrow, v7=grammar_counts.get('completed', 0), v8=grammar_counts.get('learning', 0), v9=grammar_counts.get('not_started', 0), rounds_played=practice_stats.rounds_played, blitz_best=practice_stats.blitz_best, mistakes=practice_stats.mistakes, v10=_writing_stats_text(ctx))
     )
 
 
@@ -169,18 +150,67 @@ def register_core_commands(ctx: BotContext) -> dict:
     bot = ctx.bot
     guarded = require_access(bot)
 
+    i18n.set_current_language_provider(lambda: ctx.lang)
+
     @bot.message_handler(commands=["start", "menu"])
     @guarded
     def handle_start(message):
+        if ctx.user.language is None:  # first start: choose the language first
+            _ask_language(message.chat.id, onboarding=True)
+            return
         _show_menu(message.chat.id)
 
     def _show_menu(chat_id: int) -> None:
-        bot.send_message(chat_id, GREETING_TEXT, parse_mode="Markdown", reply_markup=menu.keyboard())
+        text = ctx.t(GREETING_TEXT) + "\n\n" + ctx.t(HELP_TEXT)
+        bot.send_message(chat_id, text, parse_mode="Markdown", reply_markup=menu.keyboard())
+
+    def _ask_language(chat_id: int, onboarding: bool = False) -> None:
+        """Language picker: at the first /start (before anything else) and
+        from "⚙️ Налаштування" / /language at any time."""
+        markup = types.InlineKeyboardMarkup()
+        for code, name in i18n.LANGUAGES.items():
+            mark = "✅ " if not onboarding and code == ctx.lang else ""
+            markup.add(types.InlineKeyboardButton(f"{mark}{name}", callback_data=f"lang:{code}"))
+        text = LANGUAGE_PROMPT
+        if not onboarding:
+            text += "\n\n" + ctx.t("Прогрес (вивчені слова, пакети, граматика, серія) при зміні мови зберігається.")
+        bot.send_message(chat_id, text, reply_markup=markup)
+
+    @bot.callback_query_handler(func=lambda c: c.data.startswith("lang:"))
+    @guarded
+    def handle_language_choice(call):
+        bot.answer_callback_query(call.id)
+        code = call.data.split(":", 1)[1]
+        if code not in i18n.LANGUAGES:
+            return
+        first_time = ctx.user.language is None
+        ctx.set_language(code)
+        bot.edit_message_text(
+            ctx.t("🌐 Мова навчання: {name}", name=i18n.LANGUAGES[code]),
+            chat_id=call.message.chat.id,
+            message_id=call.message.message_id,
+        )
+        if first_time:
+            _show_menu(call.message.chat.id)
+        else:
+            bot.send_message(call.message.chat.id, ctx.t("Готово ✅"), reply_markup=menu.keyboard())
+
+    @bot.message_handler(commands=["language"])
+    @guarded
+    def handle_language(message):
+        _ask_language(message.chat.id)
+
+    def _show_settings(chat_id: int) -> None:
+        bot.send_message(
+            chat_id,
+            ctx.t("⚙️ Налаштування: нагадування та мова навчання."),
+            reply_markup=menu.keyboard(menu.SETTINGS_MENU),
+        )
 
     @bot.message_handler(commands=["help"])
     @guarded
     def handle_help(message):
-        bot.send_message(message.chat.id, HELP_TEXT, parse_mode="Markdown")
+        bot.send_message(message.chat.id, ctx.t(HELP_TEXT), parse_mode="Markdown")
 
     @bot.message_handler(commands=["stats"])
     @guarded
@@ -190,7 +220,7 @@ def register_core_commands(ctx: BotContext) -> dict:
     def _show_stats(chat_id: int) -> None:
         bot.send_message(chat_id, _build_stats_text(ctx), parse_mode="Markdown")
 
-    return {"menu": _show_menu, "stats": _show_stats}
+    return {"menu": _show_menu, "stats": _show_stats, "settings": _show_settings, "language": _ask_language}
 
 
 def register_navigation_fallback(ctx: BotContext) -> None:

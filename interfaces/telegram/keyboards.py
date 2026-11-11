@@ -1,3 +1,4 @@
+from core.common.i18n import t
 from telebot import types
 
 
@@ -12,11 +13,11 @@ def progress_bar(current: int, total: int, width: int = 10) -> str:
 def flashcard_keyboard(index: int, revealed: bool) -> types.InlineKeyboardMarkup:
     markup = types.InlineKeyboardMarkup()
     if not revealed:
-        markup.add(types.InlineKeyboardButton("Показати переклад", callback_data=f"v:fc:show:{index}"))
+        markup.add(types.InlineKeyboardButton(t('Показати переклад'), callback_data=f"v:fc:show:{index}"))
     else:
         markup.row(
-            types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:fc:say:{index}"),
-            types.InlineKeyboardButton("Далі →", callback_data=f"v:fc:next:{index}"),
+            types.InlineKeyboardButton(t('🔊 Озвучити'), callback_data=f"v:fc:say:{index}"),
+            types.InlineKeyboardButton(t('Далі →'), callback_data=f"v:fc:next:{index}"),
         )
     return markup
 
@@ -43,11 +44,11 @@ def buttons_row(buttons: list[tuple[str, str]]) -> types.InlineKeyboardMarkup:
     return markup
 
 
-NOTE_LABEL = "💡 Різниця"
+NOTE_LABEL = '💡 Різниця'
 
 
 def note_button(word_id: int) -> types.InlineKeyboardButton:
-    return types.InlineKeyboardButton(NOTE_LABEL, callback_data=f"v:note:{word_id}")
+    return types.InlineKeyboardButton(t(NOTE_LABEL), callback_data=f"v:note:{word_id}")
 
 
 def answer_feedback_keyboard(autocorrect_data: str | None, note_word_id: int | None) -> types.InlineKeyboardMarkup | None:
@@ -56,7 +57,7 @@ def answer_feedback_keyboard(autocorrect_data: str | None, note_word_id: int | N
         return None
     markup = types.InlineKeyboardMarkup()
     if autocorrect_data is not None:
-        markup.add(types.InlineKeyboardButton("✏️ Це автокорекція — зарахувати", callback_data=autocorrect_data))
+        markup.add(types.InlineKeyboardButton(t('✏️ Це автокорекція — зарахувати'), callback_data=autocorrect_data))
     if note_word_id is not None:
         markup.add(note_button(note_word_id))
     return markup
@@ -69,16 +70,16 @@ def cards_keyboard(word_id: int, revealed: bool, show_audio: bool, has_note: boo
     markup = types.InlineKeyboardMarkup()
     if not revealed:
         if show_audio:
-            markup.add(types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:cards:say:{word_id}"))
-        markup.add(types.InlineKeyboardButton("Показати", callback_data=f"v:cards:show:{word_id}"))
+            markup.add(types.InlineKeyboardButton(t('🔊 Озвучити'), callback_data=f"v:cards:say:{word_id}"))
+        markup.add(types.InlineKeyboardButton(t('Показати'), callback_data=f"v:cards:show:{word_id}"))
     else:
         if show_audio:
-            markup.add(types.InlineKeyboardButton("🔊 Озвучити", callback_data=f"v:cards:say:{word_id}"))
+            markup.add(types.InlineKeyboardButton(t('🔊 Озвучити'), callback_data=f"v:cards:say:{word_id}"))
         if has_note:
             markup.add(note_button(word_id))
         markup.row(
-            types.InlineKeyboardButton("✅ Вивчив", callback_data=f"v:cards:know:{word_id}"),
-            types.InlineKeyboardButton("🔁 Ще ні", callback_data=f"v:cards:again:{word_id}"),
+            types.InlineKeyboardButton(t('✅ Вивчив'), callback_data=f"v:cards:know:{word_id}"),
+            types.InlineKeyboardButton(t('🔁 Ще ні'), callback_data=f"v:cards:again:{word_id}"),
         )
     return markup
 
@@ -97,14 +98,14 @@ def match_keyboard(cells: list[tuple[tuple[str, str], tuple[str, str]]]) -> type
 
 def cards_undo_keyboard(word_id: int, learned: bool) -> types.InlineKeyboardMarkup:
     """The one button left on the last answered card: flips its answer."""
-    label = "↩️ Змінити на «Ще ні»" if learned else "↩️ Змінити на «Вивчив»"
+    label = t('↩️ Змінити на «Ще ні»') if learned else t('↩️ Змінити на «Вивчив»')
     return single_button(label, f"v:cards:undo:{word_id}")
 
 
 def cards_round_summary_keyboard(has_remaining: bool) -> types.InlineKeyboardMarkup:
-    buttons = [("Завершити", "v:cards:done")]
+    buttons = [(t('Завершити'), "v:cards:done")]
     if has_remaining:
-        buttons.insert(0, ("Ще коло", "v:cards:round"))
+        buttons.insert(0, (t('Ще коло'), "v:cards:round"))
     return buttons_row(buttons)
 
 
@@ -118,10 +119,10 @@ def fill_blank_keyboard(
     run ends by itself with a summary; the bottom menu is the way out."""
     markup = types.InlineKeyboardMarkup()
     if show_translation:
-        markup.add(types.InlineKeyboardButton("🇺🇦 Переклад речення", callback_data=f"v:fb:tr:{sentence_id}"))
+        markup.add(types.InlineKeyboardButton(t('🇺🇦 Переклад речення'), callback_data=f"v:fb:tr:{sentence_id}"))
     for i, option in enumerate(options or []):
         markup.add(types.InlineKeyboardButton(option, callback_data=f"v:fb:pick:{word_id}:{i}"))
-    markup.add(types.InlineKeyboardButton("🤷 Не знаю", callback_data=f"v:fb:skip:{word_id}"))
+    markup.add(types.InlineKeyboardButton(t('🤷 Не знаю'), callback_data=f"v:fb:skip:{word_id}"))
     return markup
 
 

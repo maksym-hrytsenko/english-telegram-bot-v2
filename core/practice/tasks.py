@@ -9,6 +9,7 @@ exactly - a typo is a mistake, "✏️ Це автокорекція" covers the
 autocorrect.
 """
 
+from core.common.i18n import t
 import difflib
 import random
 import re
@@ -119,7 +120,7 @@ def corrected_sentence(payload: dict) -> str:
 
 
 def option_label(option: str) -> str:
-    return "🗑 прибрати слово" if option == REMOVE_WORD else option
+    return t('🗑 прибрати слово') if option == REMOVE_WORD else option
 
 
 # --- tasks answered with one of the option buttons -------------------------

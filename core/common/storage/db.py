@@ -6,7 +6,27 @@ SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY,
     telegram_id INTEGER UNIQUE NOT NULL,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    language TEXT  -- the language the user learns English from (core/common/i18n.py); NULL: not chosen yet
+);
+
+-- Translations of content into languages other than Ukrainian (SPEC.md 5.1).
+-- Ukrainian stays in the original columns (words.translation,
+-- words.usage_note, word_sentences.translation); a missing row here falls back
+-- to Ukrainian. Keyed by language code, so a new language is just new rows.
+CREATE TABLE IF NOT EXISTS word_translations (
+    word_id INTEGER NOT NULL REFERENCES words(id),
+    lang TEXT NOT NULL,
+    translation TEXT,
+    usage_note TEXT,
+    PRIMARY KEY (word_id, lang)
+);
+
+CREATE TABLE IF NOT EXISTS sentence_translations (
+    sentence_id INTEGER NOT NULL REFERENCES word_sentences(id),
+    lang TEXT NOT NULL,
+    translation TEXT NOT NULL,
+    PRIMARY KEY (sentence_id, lang)
 );
 
 CREATE TABLE IF NOT EXISTS words (
@@ -260,6 +280,7 @@ CREATE TABLE IF NOT EXISTS achievements (
 # alters a table that already exists, so databases created earlier (the real
 # data/lexi.db) get these via ALTER TABLE in init_schema.
 _ADDED_COLUMNS = [
+    ("users", "language", "TEXT"),
     ("words", "learned_at", "DATETIME"),
     ("words", "frequency", "REAL"),
     ("words", "usage_note", "TEXT"),
@@ -305,4 +326,7 @@ class Database:
                 existing = {row["name"] for row in conn.execute(f"PRAGMA table_info({table})")}
                 if column not in existing:
                     conn.execute(f"ALTER TABLE {table} ADD COLUMN {column} {column_type}")
+                    if (table, column) == ("users", "language"):
+                        # users from before languages existed learned from Ukrainian
+                        conn.execute("UPDATE users SET language = 'uk'")
             conn.commit()

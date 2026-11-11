@@ -71,8 +71,11 @@ def _row_to_session(row) -> Session:
 
 
 class VocabRepository:
-    def __init__(self, db: Database):
+    def __init__(self, db: Database, lang: str = "uk"):
         self.db = db
+        # Language translations are returned in (SPEC.md 5.1). One user per
+        # bot process, so it lives here; BotContext keeps it in sync.
+        self.lang = lang
 
     # --- words: lookup ----------------------------------------------------
 

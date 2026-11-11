@@ -13,7 +13,7 @@ def get_or_create_singleton_user(db: Database, telegram_id: int | None) -> User:
     """
     resolved_id = telegram_id if telegram_id is not None else _PLACEHOLDER_TELEGRAM_ID
     with db.connect() as conn:
-        row = conn.execute("SELECT id, telegram_id FROM users LIMIT 1").fetchone()
+        row = conn.execute("SELECT id, telegram_id, language FROM users LIMIT 1").fetchone()
         if row is None:
             cur = conn.execute(
                 "INSERT INTO users (telegram_id) VALUES (?)", (resolved_id,)
@@ -27,6 +27,12 @@ def get_or_create_singleton_user(db: Database, telegram_id: int | None) -> User:
                 (telegram_id, row["id"]),
             )
             conn.commit()
-            return User(id=row["id"], telegram_id=telegram_id)
+            return User(id=row["id"], telegram_id=telegram_id, language=row["language"])
 
-        return User(id=row["id"], telegram_id=row["telegram_id"])
+        return User(id=row["id"], telegram_id=row["telegram_id"], language=row["language"])
+
+
+def set_language(db: Database, user_id: int, language: str) -> None:
+    with db.connect() as conn:
+        conn.execute("UPDATE users SET language = ? WHERE id = ?", (language, user_id))
+        conn.commit()

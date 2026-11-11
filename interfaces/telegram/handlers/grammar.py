@@ -18,6 +18,7 @@ unit or only the exercises whose latest answer was wrong - a repeat pass
 stored in the DB, see repository.start_repeat).
 """
 
+from core.common.i18n import t
 from telebot import types
 
 from core.common import clock
@@ -41,11 +42,11 @@ TOPICS_PER_PAGE = 25
 _MARKDOWN_CHARS = str.maketrans("", "", "_*`[")
 
 _ANSWER_HINTS = {
-    EXERCISE_FILL_BLANK: "✍️ Напиши, що має стояти замість ___ (або все речення).",
-    EXERCISE_TRANSFORM: "✍️ Напиши речення повністю.",
-    EXERCISE_MATCHING: "✍️ Напиши пари номер + літера, напр.: 2e 3g 4a … (або лише літери по порядку: e g a …)",
+    EXERCISE_FILL_BLANK: '✍️ Напиши, що має стояти замість ___ (або все речення).',
+    EXERCISE_TRANSFORM: '✍️ Напиши речення повністю.',
+    EXERCISE_MATCHING: '✍️ Напиши пари номер + літера, напр.: 2e 3g 4a … (або лише літери по порядку: e g a …)',
 }
-_DEFAULT_ANSWER_HINT = "✍️ Напиши правильний варіант."
+_DEFAULT_ANSWER_HINT = '✍️ Напиши правильний варіант.'
 
 # Per-user state of the exercise run: the exercise waiting for an answer and
 # the instruction shown last (repeated only when the task group changes).
@@ -90,20 +91,20 @@ def _short(text: str) -> str:
 def _summary_text(unit: int, title: str, results, total: int, completed: bool) -> str:
     right = [r for r in results if r.is_correct]
     wrong = [r for r in results if not r.is_correct]
-    lines = [f"📊 Підсумок — Unit {unit}", title, "", f"Правильно: {len(right)} з {total}"]
+    lines = [t('📊 Підсумок — Unit {unit}', unit=unit), title, "", t('Правильно: {len} з {total}', len=len(right), total=total)]
     if completed:
-        lines.append("Статус: ✅ юніт вивчено")
+        lines.append(t('Статус: ✅ юніт вивчено'))
     if right:
         by_group: dict[str, list[str]] = {}
         for r in right:
             group, item = _ref_parts(r.exercise)
             by_group.setdefault(group, []).extend([f"№{item}"] if item else [])
-        lines += ["", f"✅ Правильно ({len(right)}):"]
+        lines += ["", t('✅ Правильно ({len}):', len=len(right))]
         lines += [f"{group}: {' '.join(items)}" if items else group for group, items in by_group.items()]
     if wrong:
-        lines += ["", f"❌ Помилки ({len(wrong)}):"]
+        lines += ["", t('❌ Помилки ({len}):', len=len(wrong))]
         for r in wrong:
-            given = f"«{_short(r.given_answer)}»" if r.given_answer is not None else "🤷 не знаю"
+            given = f"«{_short(r.given_answer)}»" if r.given_answer is not None else t('🤷 не знаю')
             correct = _short(grammar_exercises.correct_answer_text(r.exercise))
             lines.append(f"{_ref_label(r.exercise)} — {given} → {correct}")
     text = "\n".join(lines)
@@ -113,18 +114,18 @@ def _summary_text(unit: int, title: str, results, total: int, completed: bool) -
 def _summary_keyboard(completed: bool, in_review: bool) -> types.InlineKeyboardMarkup:
     markup = types.InlineKeyboardMarkup()
     if in_review:
-        markup.add(types.InlineKeyboardButton("✅ Повторення завершено", callback_data="g:done"))
+        markup.add(types.InlineKeyboardButton(t('✅ Повторення завершено'), callback_data="g:done"))
     elif not completed:
-        markup.add(types.InlineKeyboardButton("✅ Позначити юніт вивченим", callback_data="g:done"))
-    markup.add(types.InlineKeyboardButton("🔁 Повторити", callback_data="g:rep"))
+        markup.add(types.InlineKeyboardButton(t('✅ Позначити юніт вивченим'), callback_data="g:done"))
+    markup.add(types.InlineKeyboardButton(t('🔁 Повторити'), callback_data="g:rep"))
     return markup
 
 
 def _repeat_keyboard(wrong_count: int) -> types.InlineKeyboardMarkup:
     markup = types.InlineKeyboardMarkup()
-    markup.add(types.InlineKeyboardButton("🔁 Весь юніт", callback_data="g:rep:all"))
+    markup.add(types.InlineKeyboardButton(t('🔁 Весь юніт'), callback_data="g:rep:all"))
     if wrong_count:
-        markup.add(types.InlineKeyboardButton(f"❌ Лише помилки ({wrong_count})", callback_data="g:rep:wrong"))
+        markup.add(types.InlineKeyboardButton(t('❌ Лише помилки ({count})', count=wrong_count), callback_data="g:rep:wrong"))
     return markup
 
 
@@ -141,11 +142,11 @@ def _status_icon(topic, review: set[int]) -> str:
 def _topics_page_text(topics, review: set[int], next_topic, page: int, pages: int) -> str:
     done = sum(1 for t in topics if t.status == STATUS_COMPLETED)
     lines = [
-        f"📋 Теми граматики — вивчено {done} з {len(topics)} (сторінка {page + 1}/{pages})",
-        "✅ вивчено · ▶️ почато · 🔁 у черзі повторення · ⬜ не почато",
+        t('📋 Теми граматики — вивчено {done} з {len} (сторінка {v}/{pages})', done=done, len=len(topics), v=page + 1, pages=pages),
+        t('✅ вивчено · ▶️ почато · 🔁 у черзі повторення · ⬜ не почато'),
     ]
     if next_topic is not None:
-        lines.append(f"👉 Далі по програмі: {next_topic.order_index}. {next_topic.title}")
+        lines.append(t('👉 Далі по програмі: {index}. {title}', index=next_topic.order_index, title=next_topic.title))
     lines.append("")
     for topic in topics[page * TOPICS_PER_PAGE : (page + 1) * TOPICS_PER_PAGE]:
         lines.append(f"{_status_icon(topic, review)} {topic.order_index}. {topic.title}")
@@ -175,12 +176,12 @@ def _theory_keyboard(index: int, total: int, ukrainian: bool, has_uk: bool) -> t
     row = []
     if has_uk:
         lang = "en" if ukrainian else "uk"
-        label = "🇬🇧 English" if ukrainian else "🇺🇦 Українською"
+        label = "🇬🇧 English" if ukrainian else t('🇺🇦 Українською')
         row.append(types.InlineKeyboardButton(label, callback_data=f"g:lang:{index}:{lang}"))
     if index + 1 < total:
-        row.append(types.InlineKeyboardButton("Далі →", callback_data=f"g:th:{index + 1}"))
+        row.append(types.InlineKeyboardButton(t('Далі →'), callback_data=f"g:th:{index + 1}"))
     else:
-        row.append(types.InlineKeyboardButton("✏️ До вправ", callback_data="g:ex"))
+        row.append(types.InlineKeyboardButton(t('✏️ До вправ'), callback_data="g:ex"))
     markup.row(*row)
     return markup
 
@@ -192,8 +193,8 @@ def _exercise_keyboard(exercise: GrammarExercise) -> types.InlineKeyboardMarkup:
             markup.add(types.InlineKeyboardButton(option, callback_data=f"g:mc:{exercise.ref}:{i}"))
     row = []
     if exercise.prompt_uk:
-        row.append(types.InlineKeyboardButton("🇺🇦 Переклад", callback_data=f"g:tr:{exercise.ref}"))
-    row.append(types.InlineKeyboardButton("🤷 Не знаю", callback_data=f"g:skip:{exercise.ref}"))
+        row.append(types.InlineKeyboardButton(t('🇺🇦 Переклад'), callback_data=f"g:tr:{exercise.ref}"))
+    row.append(types.InlineKeyboardButton(t('🤷 Не знаю'), callback_data=f"g:skip:{exercise.ref}"))
     markup.row(*row)
     # No "finish" button on every exercise (too easy to hit by accident): a run
     # ends with the unit summary; the bottom menu is the way out mid-unit.
@@ -235,22 +236,22 @@ def register(ctx: BotContext) -> dict:
         _open_units.pop(ctx.user.id, None)
         topics = repo.list_topics()
         done = sum(1 for t in topics if t.status == STATUS_COMPLETED)
-        lines = ["📖 Граматика", "", f"Вивчено тем: {done} з {len(topics)}"]
+        lines = [t('📖 Граматика'), "", t('Вивчено тем: {done} з {len}', done=done, len=len(topics))]
         next_topic = repo.next_program_topic()
         if next_topic is not None:
-            lines.append(f"👉 Далі по програмі: {next_topic.order_index}. {next_topic.title}")
+            lines.append(t('👉 Далі по програмі: {index}. {title}', index=next_topic.order_index, title=next_topic.title))
         review = repo.review_queue()
         if review:
             units = ", ".join(str(repo.get_topic(t).order_index) for t in review)
-            lines.append(f"🔁 У черзі повторення: {units}")
-        lines += ["", "Обери в меню внизу 👇"]
+            lines.append(t('🔁 У черзі повторення: {units}', units=units))
+        lines += ["", t('Обери в меню внизу 👇')]
         bot.send_message(chat_id, "\n".join(lines), reply_markup=menu.keyboard(menu.GRAMMAR_MENU))
 
     def _go_program(chat_id: int) -> None:
         _reset(chat_id)
         topic = repo.next_program_topic()
         if topic is None:
-            bot.send_message(chat_id, "🎉 Усі теми граматики пройдено!", reply_markup=menu.keyboard(menu.GRAMMAR_MENU))
+            bot.send_message(chat_id, t('🎉 Усі теми граматики пройдено!'), reply_markup=menu.keyboard(menu.GRAMMAR_MENU))
             return
         _open_unit(chat_id, topic)
 
@@ -258,7 +259,7 @@ def register(ctx: BotContext) -> dict:
         _reset(chat_id)
         _open_units[ctx.user.id] = topic.id
         if not repo.has_content(topic.id):
-            bot.send_message(chat_id, "Контент цього юніту ще не завантажено.")
+            bot.send_message(chat_id, t('Контент цього юніту ще не завантажено.'))
             return
         total = len(repo.get_exercises(topic.id))
         attempted = len(repo.attempted_refs(topic.id))
@@ -267,19 +268,19 @@ def register(ctx: BotContext) -> dict:
             f"📖 *Unit {topic.order_index}*",
             topic.title.translate(_MARKDOWN_CHARS),
             "",
-            f"Теорія: {len(repo.get_theory(topic.id))} блоків",
-            f"Вправи: виконано {attempted} з {total}, правильно хоча б раз — {solved}",
+            t('Теорія: {len} блоків', len=len(repo.get_theory(topic.id))),
+            t('Вправи: виконано {attempted} з {total}, правильно хоча б раз — {solved}', attempted=attempted, total=total, solved=solved),
         ]
         if topic.id in repo.review_queue():
-            lines.append("🔁 Тема в черзі повторення")
+            lines.append(t('🔁 Тема в черзі повторення'))
         elif topic.status == STATUS_COMPLETED:
-            lines.append("Статус: ✅ вивчено")
+            lines.append(t('Статус: ✅ вивчено'))
         queue = repo.repeat_queue(topic.id)
         if queue:
-            lines.append(f"Триває повтор вправ: залишилось {len(queue)}")
+            lines.append(t('Триває повтор вправ: залишилось {len}', len=len(queue)))
         elif total and attempted >= total:
-            lines.append("Усі вправи пройдено — «✏️ Вправи» покаже підсумок.")
-        lines += ["", "Обери «📘 Теорія» або «✏️ Вправи» в меню внизу 👇"]
+            lines.append(t('Усі вправи пройдено — «✏️ Вправи» покаже підсумок.'))
+        lines += ["", t('Обери «📘 Теорія» або «✏️ Вправи» в меню внизу 👇')]
         bot.send_message(
             chat_id, "\n".join(lines), parse_mode="Markdown", reply_markup=menu.keyboard(menu.GRAMMAR_UNIT_MENU)
         )
@@ -301,8 +302,7 @@ def register(ctx: BotContext) -> dict:
         count = len(repo.list_topics())
         sent = bot.send_message(
             chat_id,
-            f"🔁 Напиши номер теми (1–{count}), яку хочеш повторити. "
-            "Вона стане першою в плані «▶️ Йти по програмі»." + menu.MENU_HINT,
+            t('🔁 Напиши номер теми (1–{count}), яку хочеш повторити. Вона стане першою в плані «▶️ Йти по програмі».', count=count) + menu.hint(),
         )
         bot.register_next_step_handler(sent, _handle_review_number)
 
@@ -316,18 +316,17 @@ def register(ctx: BotContext) -> dict:
         topic = repo.get_topic_by_unit(int(text)) if text.isdigit() else None
         if topic is None:
             count = len(repo.list_topics())
-            sent = bot.send_message(message.chat.id, f"Потрібен номер теми від 1 до {count}." + menu.MENU_HINT)
+            sent = bot.send_message(message.chat.id, t('Потрібен номер теми від 1 до {count}.', count=count) + menu.hint())
             bot.register_next_step_handler(sent, _handle_review_number)
             return
         repo.add_to_review(topic.id)
         if repo.pick_exercise(topic.id) is None:  # already gone through: go through all of it again
             repo.start_repeat(topic.id, [e.ref for e in repo.get_exercises(topic.id)])
         markup = types.InlineKeyboardMarkup()
-        markup.add(types.InlineKeyboardButton("▶️ Почати зараз", callback_data="g:prog"))
+        markup.add(types.InlineKeyboardButton(t('▶️ Почати зараз'), callback_data="g:prog"))
         bot.send_message(
             message.chat.id,
-            f"🔁 Тему {topic.order_index} «{topic.title}» додано на початок плану. "
-            "Вона відкриється в «▶️ Йти по програмі».",
+            t('🔁 Тему {index} «{title}» додано на початок плану. Вона відкриється в «▶️ Йти по програмі».', index=topic.order_index, title=topic.title),
             reply_markup=markup,
         )
 
@@ -343,7 +342,7 @@ def register(ctx: BotContext) -> dict:
         topic = _topic()
         blocks = repo.get_theory(topic.id) if topic else []
         if not 0 <= index < len(blocks):
-            bot.send_message(chat_id, "Теорію не знайдено.")
+            bot.send_message(chat_id, t('Теорію не знайдено.'))
             return
         block = blocks[index]
         bot.send_message(
@@ -379,7 +378,7 @@ def register(ctx: BotContext) -> dict:
         bot.clear_step_handler_by_chat_id(chat_id)  # never two live answer handlers
         topic = _topic()
         if topic is None:
-            bot.send_message(chat_id, "Вправ не знайдено.")
+            bot.send_message(chat_id, t('Вправ не знайдено.'))
             return
         exercise = repo.pick_exercise(topic.id)
         if exercise is None:
@@ -390,11 +389,11 @@ def register(ctx: BotContext) -> dict:
 
         queue = repo.repeat_queue(topic.id)
         if queue:
-            progress = f"повтор, залишилось {len(queue)}"
+            progress = t('повтор, залишилось {len}', len=len(queue))
         else:
             progress = f"{len(repo.attempted_refs(topic.id)) + 1}/{len(repo.get_exercises(topic.id))}"
         instruction, sentence = _split_prompt(exercise.prompt)
-        parts = [f"✏️ Вправа {_ref_label(exercise)} ({progress})"]
+        parts = [t('✏️ Вправа {label} ({progress})', label=_ref_label(exercise), progress=progress)]
         if instruction and instruction != state.get("instruction"):
             parts.append(instruction)
         state["instruction"] = instruction
@@ -402,9 +401,9 @@ def register(ctx: BotContext) -> dict:
         if exercise.exercise_type == EXERCISE_MATCHING:
             parts.append(grammar_exercises.matching_columns(exercise.items, exercise.options, exercise.item_start))
         if exercise.exercise_type == EXERCISE_MULTIPLE_CHOICE:
-            parts.append("Обери відповідь:")
+            parts.append(t('Обери відповідь:'))
         else:
-            parts.append(_ANSWER_HINTS.get(exercise.exercise_type, _DEFAULT_ANSWER_HINT) + menu.MENU_HINT)
+            parts.append(t(_ANSWER_HINTS.get(exercise.exercise_type, _DEFAULT_ANSWER_HINT)) + menu.hint())
 
         # Plain text on purpose: "___" would open an italic entity in Markdown.
         sent = bot.send_message(chat_id, "\n\n".join(parts), reply_markup=_exercise_keyboard(exercise))
@@ -431,7 +430,7 @@ def register(ctx: BotContext) -> dict:
             return  # stray text left over from a finished/abandoned run
         answer = (message.text or "").strip()
         if not answer:
-            sent = bot.send_message(message.chat.id, "Напиши відповідь текстом." + menu.MENU_HINT)
+            sent = bot.send_message(message.chat.id, t('Напиши відповідь текстом.') + menu.hint())
             bot.register_next_step_handler(sent, _handle_text_answer)
             return
         if exercise.exercise_type == EXERCISE_MATCHING:
@@ -439,8 +438,8 @@ def register(ctx: BotContext) -> dict:
             if not matching.complete:
                 sent = bot.send_message(
                     message.chat.id,
-                    "Бракує пар для: " + ", ".join(map(str, matching.missing))
-                    + ". Надішли всі пари разом, напр.: 2e 3g 4a …" + menu.MENU_HINT,
+                    t('Бракує пар для: ') + ", ".join(map(str, matching.missing))
+                    + t('. Надішли всі пари разом, напр.: 2e 3g 4a …') + menu.hint(),
                 )
                 bot.register_next_step_handler(sent, _handle_text_answer)
                 return
@@ -452,7 +451,7 @@ def register(ctx: BotContext) -> dict:
     def _answer_choice(chat_id: int, ref: str, index: int) -> None:
         exercise = _current_exercise(ref)
         if exercise is None or exercise.exercise_type != EXERCISE_MULTIPLE_CHOICE:
-            bot.send_message(chat_id, "Це завдання вже неактуальне.")
+            bot.send_message(chat_id, t('Це завдання вже неактуальне.'))
             return
         feedback = grammar_exercises.check_curated_choice(exercise, index)
         chosen = exercise.options[index] if 0 <= index < len(exercise.options) else None
@@ -461,7 +460,7 @@ def register(ctx: BotContext) -> dict:
     def _skip(chat_id: int, ref: str) -> None:
         exercise = _current_exercise(ref)
         if exercise is None:
-            bot.send_message(chat_id, "Це завдання вже неактуальне.")
+            bot.send_message(chat_id, t('Це завдання вже неактуальне.'))
             return
         if exercise.exercise_type == EXERCISE_MATCHING:
             pairs = [
@@ -469,10 +468,10 @@ def register(ctx: BotContext) -> dict:
                 for n, letter in zip(exercise.item_labels(), exercise.answers)
             ]
             message = (
-                f"🤷 Правильна відповідь: {grammar_exercises.matching_answer_key(exercise)}\n\n" + "\n".join(pairs)
+                t('🤷 Правильна відповідь: {key}\n\n', key=grammar_exercises.matching_answer_key(exercise)) + "\n".join(pairs)
             )
         else:
-            message = "🤷 Правильна відповідь: " + " / ".join(exercise.answers)
+            message = t('🤷 Правильна відповідь: ') + " / ".join(exercise.answers)
         if exercise.explanation:
             message += f"\n\n💡 {exercise.explanation}"
         _finish_exercise(chat_id, exercise, False, message, None)
@@ -492,7 +491,7 @@ def register(ctx: BotContext) -> dict:
         markup = None
         if exercise.explanation_uk:
             markup = types.InlineKeyboardMarkup()
-            markup.add(types.InlineKeyboardButton("🇺🇦 Пояснення українською", callback_data=f"g:why:{exercise.ref}"))
+            markup.add(types.InlineKeyboardButton(t('🇺🇦 Пояснення українською'), callback_data=f"g:why:{exercise.ref}"))
         bot.send_message(chat_id, icon + message, reply_markup=markup)
         _send_exercise(chat_id)
 
@@ -536,13 +535,13 @@ def register(ctx: BotContext) -> dict:
         """Marking a unit learned moves the plan on, so it is asked first."""
         topic = _topic()
         if topic.id in repo.review_queue():
-            question = f"Завершити повторення Unit {topic.order_index} і прибрати його з черги?"
+            question = t('Завершити повторення Unit {index} і прибрати його з черги?', index=topic.order_index)
         else:
-            question = f"Ви впевнені, що хочете позначити Unit {topic.order_index} вивченим?"
+            question = t('Ви впевнені, що хочете позначити Unit {index} вивченим?', index=topic.order_index)
         markup = types.InlineKeyboardMarkup()
         markup.row(
-            types.InlineKeyboardButton("✅ Так", callback_data="g:done:yes"),
-            types.InlineKeyboardButton("❌ Ні", callback_data="g:done:no"),
+            types.InlineKeyboardButton(t('✅ Так'), callback_data="g:done:yes"),
+            types.InlineKeyboardButton(t('❌ Ні'), callback_data="g:done:no"),
         )
         bot.send_message(chat_id, question, reply_markup=markup)
 
@@ -552,34 +551,34 @@ def register(ctx: BotContext) -> dict:
         topic = _topic()
         repo.complete_topic(topic.id, clock.now())
         repo.remove_from_review(topic.id)
-        lines = [f"✅ Unit {topic.order_index} позначено як вивчений."]
+        lines = [t('✅ Unit {index} позначено як вивчений.', index=topic.order_index)]
         next_topic = repo.next_program_topic()
         markup = None
         if next_topic is None:
-            lines.append("🎉 Усі теми граматики пройдено!")
+            lines.append(t('🎉 Усі теми граматики пройдено!'))
         else:
-            lines.append(f"👉 Далі по програмі: {next_topic.order_index}. {next_topic.title}")
+            lines.append(t('👉 Далі по програмі: {index}. {title}', index=next_topic.order_index, title=next_topic.title))
             markup = types.InlineKeyboardMarkup()
-            markup.add(types.InlineKeyboardButton("▶️ Далі по програмі", callback_data="g:prog"))
+            markup.add(types.InlineKeyboardButton(t('▶️ Далі по програмі'), callback_data="g:prog"))
         bot.send_message(chat_id, "\n".join(lines), reply_markup=markup)
 
     def _ask_repeat(chat_id: int) -> None:
         topic = _topic()
         wrong = [r for r in repo.latest_results(topic.id) if not r.is_correct]
-        bot.send_message(chat_id, "🔁 Що повторити?", reply_markup=_repeat_keyboard(len(wrong)))
+        bot.send_message(chat_id, t('🔁 Що повторити?'), reply_markup=_repeat_keyboard(len(wrong)))
 
     def _start_repeat(chat_id: int, only_wrong: bool) -> None:
         topic = _topic()
         if only_wrong:
             refs = [r.exercise.ref for r in repo.latest_results(topic.id) if not r.is_correct]
             if not refs:
-                bot.send_message(chat_id, "Помилок немає — повторювати нічого 🎉")
+                bot.send_message(chat_id, t('Помилок немає — повторювати нічого 🎉'))
                 return
         else:
             refs = [e.ref for e in repo.get_exercises(topic.id)]
         repo.start_repeat(topic.id, refs)
         _runtime.pop(ctx.user.id, None)
-        bot.send_message(chat_id, f"🔁 Повторюємо: {len(refs)} вправ.")
+        bot.send_message(chat_id, t('🔁 Повторюємо: {len} вправ.', len=len(refs)))
         _send_exercise(chat_id)
 
     # ------------------------------------------------------------------
@@ -617,11 +616,11 @@ def register(ctx: BotContext) -> dict:
                 _confirm_learned(chat_id)
             elif parts[2] == "yes":
                 # drop the Так/Ні buttons so the answer can't be sent twice
-                bot.edit_message_text(f"{call.message.text} — так", chat_id=chat_id, message_id=call.message.message_id)
+                bot.edit_message_text(t('{text} — так', text=call.message.text), chat_id=chat_id, message_id=call.message.message_id)
                 _mark_learned(chat_id)
             else:
                 bot.edit_message_text(
-                    "Добре, юніт не позначено. Повернутись до нього можна будь-коли.",
+                    t('Добре, юніт не позначено. Повернутись до нього можна будь-коли.'),
                     chat_id=chat_id,
                     message_id=call.message.message_id,
                 )

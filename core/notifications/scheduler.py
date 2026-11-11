@@ -1,3 +1,4 @@
+from core.common.i18n import t
 import logging
 import threading
 from datetime import datetime
@@ -50,10 +51,9 @@ def streak_reminder_due(settings: NotificationSettings, now: datetime, active_to
 def streak_reminder_text(streak_days: int) -> str:
     if streak_days > 0:
         return (
-            f"🔥 Серія: {streak_days} дн. поспіль — не перервай її!\n"
-            "Сьогодні ще не було жодної вправи. Кілька карток або одне тренування — і день зараховано."
+            t('🔥 Серія: {streak_days} дн. поспіль — не перервай її!\nСьогодні ще не було жодної вправи. Кілька карток або одне тренування — і день зараховано.', streak_days=streak_days)
         )
-    return "📚 Сьогодні ще не було занять. 5 хвилин карток чи тренування — і почнеться нова серія 🔥"
+    return t('📚 Сьогодні ще не було занять. 5 хвилин карток чи тренування — і почнеться нова серія 🔥')
 
 
 class NotificationScheduler:

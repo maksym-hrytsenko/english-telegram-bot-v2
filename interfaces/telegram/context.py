@@ -1,3 +1,4 @@
+from core.common.i18n import t
 import functools
 import logging
 
@@ -5,6 +6,7 @@ import telebot
 from telebot import types
 
 import config
+from core.common import i18n
 from core.common.ai.provider import LLMProvider
 from core.common.models import User
 from core.common.storage.db import Database
@@ -42,6 +44,30 @@ class BotContext:
         self.notif_repo = notif_repo
         self.motivation_repo = motivation_repo or MotivationRepository(db)
         self.writing_repo = WritingRepository(db)
+        self.vocab_repo.lang = self.lang
+
+    # --- language (SPEC.md 5.1) ---------------------------------------------
+
+    @property
+    def lang(self) -> str:
+        """The language the user learns English from (default until chosen)."""
+        return i18n.normalize(self.user.language)
+
+    def t(self, text: str, /, **values) -> str:
+        """A bot text (written in Ukrainian in the code) in the user's
+        language; `values` fill its {placeholders}."""
+        translated = i18n.tr(text, self.lang)
+        return translated.format(**values) if values else translated
+
+    def set_language(self, lang: str) -> None:
+        """Only the language of texts changes: progress (learned words, SRS,
+        packs, grammar units, streak) is language-independent and kept."""
+        from core.common.storage.users import set_language
+
+        lang = i18n.normalize(lang)
+        set_language(self.db, self.user.id, lang)
+        self.user.language = lang
+        self.vocab_repo.lang = lang
 
     def record_activity(self, chat_id: int) -> None:
         """Call on every answered task (any mode). The first answer of a day
@@ -56,8 +82,7 @@ class BotContext:
                 if self.motivation_repo.award(self.user.id, medal.code):
                     self.bot.send_message(
                         chat_id,
-                        f"🏅 Нова медаль: {medal.emoji} «{medal.title}»!\n"
-                        f"Ти займаєшся {streak.days} дн. поспіль 🔥 Так тримати!",
+                        t('🏅 Нова медаль: {emoji} «{title}»!\nТи займаєшся {days} дн. поспіль 🔥 Так тримати!', emoji=medal.emoji, title=t(medal.title), days=streak.days),
                     )
         except Exception:
             logger.exception("Could not record activity")
@@ -82,9 +107,7 @@ def guard(bot: telebot.TeleBot, telegram_user_id: int, chat_id: int) -> bool:
     if config.ALLOWED_TELEGRAM_USER_ID is None:
         bot.send_message(
             chat_id,
-            "Бот ще не налаштований.\n"
-            f"Твій Telegram user id: `{telegram_user_id}`\n"
-            "Встав його в `.env` як ALLOWED_TELEGRAM_USER_ID і перезапусти бота.",
+            t('Бот ще не налаштований.\nТвій Telegram user id: `{telegram_user_id}`\nВстав його в `.env` як ALLOWED_TELEGRAM_USER_ID і перезапусти бота.', telegram_user_id=telegram_user_id),
             parse_mode="Markdown",
         )
         return False

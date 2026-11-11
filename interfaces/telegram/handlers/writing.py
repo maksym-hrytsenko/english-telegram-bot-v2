@@ -14,6 +14,7 @@ usage and returns the corrected text. Texts and scores are stored
 (`writing_submissions`) for "📈 Мої тексти" and /stats.
 """
 
+from core.common.i18n import t
 import logging
 import random
 
@@ -50,20 +51,20 @@ def _chunks(text: str, limit: int = TELEGRAM_LIMIT) -> list[str]:
 
 
 def review_text(task: WritingTask, text: str, review: WritingReview, word_count: int) -> str:
-    lines = [f"📝 Оцінка: {review.total}/{review.max_total}" + (f" · рівень ≈ {review.level}" if review.level else "")]
+    lines = [t('📝 Оцінка: {total}/{max_total}', total=review.total, max_total=review.max_total) + (t(' · рівень ≈ {level}', level=review.level) if review.level else "")]
     lines.append("")
-    for key, title in CRITERIA:
+    for key, title in ((k, t(v)) for k, v in CRITERIA):
         lines.append(f"• {title}: {review.scores.get(key, 0)}/{MAX_PER_CRITERION}")
-    limits = f"{task.min_words}–{task.max_words}" if task.max_words else f"від {task.min_words}"
+    limits = f"{task.min_words}–{task.max_words}" if task.max_words else t('від {min_words}', min_words=task.min_words)
     in_range = word_count >= task.min_words and (task.max_words is None or word_count <= task.max_words)
-    lines.append(f"\nОбсяг: {word_count} слів (потрібно {limits}) {'✅' if in_range else '⚠️'}")
+    lines.append(t('\nОбсяг: {word_count} слів (потрібно {limits}) {v}', word_count=word_count, limits=limits, v='✅' if in_range else '⚠️'))
     if review.word_usage:
-        lines.append("\nОбов'язкові слова:")
+        lines.append(t("\nОбов'язкові слова:"))
         for usage in review.word_usage:
             if not usage.used:
-                lines.append(f"❌ {usage.word} — не вжито" + (f": {usage.comment}" if usage.comment else ""))
+                lines.append(t('❌ {word} — не вжито', word=usage.word) + (f": {usage.comment}" if usage.comment else ""))
             elif not usage.correct:
-                lines.append(f"⚠️ {usage.word} — вжито неточно" + (f": {usage.comment}" if usage.comment else ""))
+                lines.append(t('⚠️ {word} — вжито неточно', word=usage.word) + (f": {usage.comment}" if usage.comment else ""))
             else:
                 lines.append(f"✅ {usage.word}")
     if review.summary:
@@ -73,8 +74,8 @@ def review_text(task: WritingTask, text: str, review: WritingReview, word_count:
 
 def errors_text(review: WritingReview) -> str:
     if not review.errors:
-        return "🔍 Помилок не знайдено 🎉"
-    lines = [f"🔍 Помилки ({len(review.errors)}):"]
+        return t('🔍 Помилок не знайдено 🎉')
+    lines = [t('🔍 Помилки ({v}):', v=len(review.errors))]
     for n, error in enumerate(review.errors, 1):
         lines.append(f"\n{n}. «{error.fragment}» → «{error.correction}»")
         if error.explanation:
@@ -94,11 +95,7 @@ def register(ctx: BotContext) -> dict:
         _runtime.pop(ctx.user.id, None)
         bot.send_message(
             chat_id,
-            "📝 *Письмо*\n\n"
-            f"• *{menu.WRITING_TOPIC_LABEL}* — тема + 5 обов'язкових слів, 80–150 слів.\n"
-            f"• *{menu.WRITING_PACK_LABEL}* — будь-яка розповідь з 5–8 словами пакета.\n\n"
-            "Після відправки AI оцінить текст (4 критерії по 5 балів), випише всі помилки з поясненнями "
-            "й надішле виправлений варіант.",
+            t("📝 *Письмо*\n\n• *{WRITING_TOPIC_LABEL}* — тема + 5 обов'язкових слів, 80–150 слів.\n• *{WRITING_PACK_LABEL}* — будь-яка розповідь з 5–8 словами пакета.\n\nПісля відправки AI оцінить текст (4 критерії по 5 балів), випише всі помилки з поясненнями й надішле виправлений варіант.", WRITING_TOPIC_LABEL=menu.WRITING_TOPIC_LABEL, WRITING_PACK_LABEL=menu.WRITING_PACK_LABEL),
             parse_mode="Markdown",
             reply_markup=menu.keyboard(menu.WRITING_MENU),
         )
@@ -124,25 +121,25 @@ def register(ctx: BotContext) -> dict:
             topic = repo.pick_topic(ctx.user.id)
             words = _pick_words(TOPIC_WORDS, TOPIC_WORDS)
             task = WritingTask(KIND_TOPIC, topic["en"], topic["uk"], [w for w, _ in words], 80, 150)
-            head = f"📝 Текст на тему\n\nТема: {task.topic_en}\n🇺🇦 {task.topic_uk}\n\nОбсяг: 80–150 слів."
+            head = t('📝 Текст на тему\n\nТема: {topic_en}\n🇺🇦 {topic_uk}\n\nОбсяг: 80–150 слів.', topic_en=task.topic_en, topic_uk=task.topic_uk)
         else:
             words = _pick_words(PACK_WORDS_MIN, PACK_WORDS_MAX)
             task = WritingTask(
                 KIND_PACK, "Write a short story or text on any topic using the given words.",
-                "Розповідь на будь-яку тему з цими словами.", [w for w, _ in words], 50, None,
+                t('Розповідь на будь-яку тему з цими словами.'), [w for w, _ in words], 50, None,
             )
-            head = "🧱 Текст зі словами пакета\n\nНапиши зв'язну розповідь на будь-яку тему, від 50 слів."
+            head = t("🧱 Текст зі словами пакета\n\nНапиши зв'язну розповідь на будь-яку тему, від 50 слів.")
         state = rt()
         state.clear()
         state["task"] = task
         lines = [head]
         if words:
-            lines.append("\nОбов'язково використай ці слова (форму можна змінювати):")
+            lines.append(t("\nОбов'язково використай ці слова (форму можна змінювати):"))
             lines.extend(f"• {english} — {translation}" for english, translation in words)
-        lines.append("\nНадішли текст одним повідомленням 👇" + menu.MENU_HINT)
-        markup = keyboards.single_button("🔄 Інше завдання", f"w:new:{kind}")
+        lines.append(t('\nНадішли текст одним повідомленням 👇') + menu.hint())
+        markup = keyboards.single_button(t('🔄 Інше завдання'), f"w:new:{kind}")
         bot.send_message(chat_id, "\n".join(lines), reply_markup=markup)
-        bot.send_message(chat_id, "Чекаю на текст ✍️", reply_markup=menu.keyboard(menu.WRITING_MENU))
+        bot.send_message(chat_id, t('Чекаю на текст ✍️'), reply_markup=menu.keyboard(menu.WRITING_MENU))
         _wait_for_text(chat_id)
 
     def _wait_for_text(chat_id: int) -> None:
@@ -166,16 +163,15 @@ def register(ctx: BotContext) -> dict:
         if word_count < TOO_SHORT:
             bot.send_message(
                 chat_id,
-                f"Це лише {word_count} англ. слів — замало для перевірки. "
-                f"Напиши хоча б {task.min_words} слів і надішли ще раз.",
+                t('Це лише {word_count} англ. слів — замало для перевірки. Напиши хоча б {min_words} слів і надішли ще раз.', word_count=word_count, min_words=task.min_words),
             )
             _wait_for_text(chat_id)
             return
-        bot.send_message(chat_id, "⏳ Перевіряю текст, це займе кілька секунд…")
+        bot.send_message(chat_id, t('⏳ Перевіряю текст, це займе кілька секунд…'))
         try:
             review = ctx.provider.review_writing(text, task)
         except AIGenerationError:
-            bot.send_message(chat_id, "Не вдалося перевірити текст. Спробуй надіслати його ще раз за хвилину.")
+            bot.send_message(chat_id, t('Не вдалося перевірити текст. Спробуй надіслати його ще раз за хвилину.'))
             _wait_for_text(chat_id)
             return
         for usage in review.word_usage:  # an irregular form the local check missed, or the reverse
@@ -189,29 +185,29 @@ def register(ctx: BotContext) -> dict:
         bot.send_message(chat_id, review_text(task, text, review, word_count))
         for part in _chunks(errors_text(review)):
             bot.send_message(chat_id, part)
-        again = keyboards.buttons_row([("📝 Ще текст на тему", "w:new:topic"), ("🧱 Ще зі словами", "w:new:pack")])
+        again = keyboards.buttons_row([(t('📝 Ще текст на тему'), "w:new:topic"), (t('🧱 Ще зі словами'), "w:new:pack")])
         corrected = review.corrected_text or text
-        parts = _chunks("✍️ Виправлений текст:\n\n" + corrected)
+        parts = _chunks(t('✍️ Виправлений текст:\n\n') + corrected)
         for i, part in enumerate(parts):
             bot.send_message(chat_id, part, reply_markup=again if i == len(parts) - 1 else None)
 
     def _show_history(chat_id: int) -> None:
         recent = repo.recent(ctx.user.id, 10)
         if not recent:
-            bot.send_message(chat_id, "Ти ще не написав жодного тексту. Почни з «📝 Текст на тему» 👇",
+            bot.send_message(chat_id, t('Ти ще не написав жодного тексту. Почни з «📝 Текст на тему» 👇'),
                              reply_markup=menu.keyboard(menu.WRITING_MENU))
             return
         count, average, best = repo.stats(ctx.user.id)
-        lines = [f"📈 Мої тексти: {count}"]
+        lines = [t('📈 Мої тексти: {count}', count=count)]
         if average is not None:
-            lines.append(f"Середня оцінка (останні 5): {average:.1f}/20 · найкраща: {best}/20")
+            lines.append(t('Середня оцінка (останні 5): {average:.1f}/20 · найкраща: {best}/20', average=average, best=best))
         lines.append("")
         for s in recent:
-            score = f"{s.score_total}/20" if s.score_total is not None else "без оцінки"
+            score = f"{s.score_total}/20" if s.score_total is not None else t('без оцінки')
             level = f" · {s.level}" if s.level else ""
             kind = "📝" if s.kind == KIND_TOPIC else "🧱"
-            topic = s.topic if s.kind == KIND_TOPIC else "зі словами пакета"
-            lines.append(f"{s.created_at:%d.%m} {kind} {score}{level} · {s.word_count} сл. — {topic}")
+            topic = s.topic if s.kind == KIND_TOPIC else t('зі словами пакета')
+            lines.append(t('{created_at:%d.%m} {kind} {score}{level} · {word_count} сл. — {topic}', created_at=s.created_at, kind=kind, score=score, level=level, word_count=s.word_count, topic=topic))
         bot.send_message(chat_id, "\n".join(lines), reply_markup=menu.keyboard(menu.WRITING_MENU))
 
     @bot.callback_query_handler(func=lambda c: c.data.startswith("w:"))

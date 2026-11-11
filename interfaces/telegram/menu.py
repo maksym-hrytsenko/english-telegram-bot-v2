@@ -24,10 +24,12 @@ from typing import Callable
 
 from telebot import types
 
+from core.common import i18n
 from core.practice.modes import PRACTICE_MODES
 from core.vocab.study_modes import STUDY_MODES
 
 MAIN_MENU = "main"
+SETTINGS_MENU = "settings"
 WORDS_MENU = "words"
 GRAMMAR_MENU = "grammar"
 GRAMMAR_UNIT_MENU = "grammar_unit"
@@ -88,8 +90,16 @@ _MENUS: dict[str, _Menu] = {
             "🎯 Тренування": "practice",
             "📝 Письмо": "writing",
             "💼 Терміни": "terms",
-            "🔔 Нагадування": "notify",
+            "⚙️ Налаштування": "settings",
             "📊 Статистика": "stats",
+        },
+        columns=2,
+    ),
+    SETTINGS_MENU: _Menu(
+        {
+            "🔔 Нагадування": "notify",
+            "🌐 Мова навчання": "language",
+            BACK_TO_MAIN_LABEL: "menu",
         },
         columns=2,
     ),
@@ -175,7 +185,15 @@ _MENUS: dict[str, _Menu] = {
 
 MENU_HINT = "\n\n(або обери пункт з меню внизу)"
 
+
+def hint() -> str:
+    """MENU_HINT in the user's language."""
+    return i18n.t(MENU_HINT)
+
 _actions: dict[str, Callable[[int], None]] = {}
+def label(text: str, lang: str | None = None) -> str:
+    """A button label in the user's language (labels are written in Ukrainian)."""
+    return i18n.tr(text, lang or i18n.current_language())
 _navigation_hooks: dict[str, Callable[[str, int], None]] = {}
 
 
@@ -212,6 +230,9 @@ def navigation_action(text: str | None) -> str | None:
     for menu in _MENUS.values():
         if stripped in menu.labels:
             return menu.labels[stripped]
+        for source, action in menu.labels.items():  # a label in any language counts
+            if any(i18n.tr(source, lang) == stripped for lang in i18n.LANGUAGES):
+                return action
     if stripped.lower() in ("/menu", "меню"):
         return "menu"
     return None
@@ -221,14 +242,15 @@ def keyboard(menu_key: str = MAIN_MENU) -> types.ReplyKeyboardMarkup:
     menu = _MENUS[menu_key]
     markup = types.ReplyKeyboardMarkup(resize_keyboard=True)
     row: list[str] = []
-    for label in menu.labels:
-        if label in menu.full_width:
+    for source in menu.labels:
+        text = label(source)
+        if source in menu.full_width:
             if row:
                 markup.row(*row)
                 row = []
-            markup.row(label)
+            markup.row(text)
             continue
-        row.append(label)
+        row.append(text)
         if len(row) == menu.columns:
             markup.row(*row)
             row = []

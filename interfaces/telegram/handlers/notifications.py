@@ -1,3 +1,4 @@
+from core.common.i18n import t
 import logging
 
 from telebot import types
@@ -12,50 +13,46 @@ HOURS_PER_ROW = 6
 
 def _quiet_hours_text(settings) -> str:
     if settings.quiet_hours_start == settings.quiet_hours_end:
-        return "🌙 Не турбувати: вимкнено (нагадування цілодобово)"
+        return t('🌙 Не турбувати: вимкнено (нагадування цілодобово)')
     return (
-        f"🌙 Не турбувати: з {settings.quiet_hours_start:02d}:00 "
-        f"до {settings.quiet_hours_end:02d}:00"
+        t('🌙 Не турбувати: з {quiet_hours_start:02d}:00 до {quiet_hours_end:02d}:00', quiet_hours_start=settings.quiet_hours_start, quiet_hours_end=settings.quiet_hours_end)
     )
 
 
 def _streak_text(settings) -> str:
     if not settings.streak_reminder_enabled:
-        return "🔥 Нагадування про серію: вимкнено"
-    return f"🔥 Нагадування про серію: о {settings.streak_reminder_hour:02d}:00, якщо за день ще не було вправ"
+        return t('🔥 Нагадування про серію: вимкнено')
+    return t('🔥 Нагадування про серію: о {streak_reminder_hour:02d}:00, якщо за день ще не було вправ', streak_reminder_hour=settings.streak_reminder_hour)
 
 
 def _settings_text(settings) -> str:
-    status = "увімкнено ✅" if settings.enabled else "вимкнено ❌"
+    status = t('увімкнено ✅') if settings.enabled else t('вимкнено ❌')
     return (
-        f"🔔 Нотифікації: {status}\n"
-        f"⏱ Нагадування: раз на {settings.interval_hours} год.\n"
-        f"{_quiet_hours_text(settings)}\n"
-        f"{_streak_text(settings)}"
+        t('🔔 Нотифікації: {status}\n⏱ Нагадування: раз на {interval_hours} год.\n{v}\n{v2}', status=status, interval_hours=settings.interval_hours, v=_quiet_hours_text(settings), v2=_streak_text(settings))
     )
 
 
 def _settings_keyboard(settings) -> types.InlineKeyboardMarkup:
-    toggle_label = "🔕 Вимкнути" if settings.enabled else "🔔 Увімкнути"
+    toggle_label = t('🔕 Вимкнути') if settings.enabled else t('🔔 Увімкнути')
     markup = types.InlineKeyboardMarkup()
     markup.row(types.InlineKeyboardButton(toggle_label, callback_data="n:toggle"))
     markup.row(
         types.InlineKeyboardButton(
-            f"⏱ Інтервал: раз на {settings.interval_hours} год", callback_data="n:iv"
+            t('⏱ Інтервал: раз на {interval_hours} год', interval_hours=settings.interval_hours), callback_data="n:iv"
         )
     )
     markup.row(
         types.InlineKeyboardButton(
-            f"🌙 Тиша з {settings.quiet_hours_start:02d}:00", callback_data="n:qs"
+            t('🌙 Тиша з {quiet_hours_start:02d}:00', quiet_hours_start=settings.quiet_hours_start), callback_data="n:qs"
         ),
         types.InlineKeyboardButton(
-            f"☀️ до {settings.quiet_hours_end:02d}:00", callback_data="n:qe"
+            t('☀️ до {quiet_hours_end:02d}:00', quiet_hours_end=settings.quiet_hours_end), callback_data="n:qe"
         ),
     )
-    streak_toggle = "🔥 Серія: вимкнути" if settings.streak_reminder_enabled else "🔥 Серія: увімкнути"
+    streak_toggle = t('🔥 Серія: вимкнути') if settings.streak_reminder_enabled else t('🔥 Серія: увімкнути')
     markup.row(
         types.InlineKeyboardButton(streak_toggle, callback_data="n:st"),
-        types.InlineKeyboardButton(f"🕖 о {settings.streak_reminder_hour:02d}:00", callback_data="n:sh"),
+        types.InlineKeyboardButton(t('🕖 о {streak_reminder_hour:02d}:00', streak_reminder_hour=settings.streak_reminder_hour), callback_data="n:sh"),
     )
     return markup
 
@@ -69,12 +66,12 @@ def _interval_keyboard(settings) -> types.InlineKeyboardMarkup:
     markup.add(
         *(
             types.InlineKeyboardButton(
-                _mark(f"{h} год", h == settings.interval_hours), callback_data=f"n:iv:{h}"
+                _mark(t('{h} год', h=h), h == settings.interval_hours), callback_data=f"n:iv:{h}"
             )
             for h in INTERVAL_PRESETS
         )
     )
-    markup.row(types.InlineKeyboardButton("⬅️ Назад", callback_data="n:back"))
+    markup.row(types.InlineKeyboardButton(t('⬅️ Назад'), callback_data="n:back"))
     return markup
 
 
@@ -88,33 +85,28 @@ def _hour_keyboard(prefix: str, current: int) -> types.InlineKeyboardMarkup:
             for h in range(24)
         )
     )
-    markup.row(types.InlineKeyboardButton("⬅️ Назад", callback_data="n:back"))
+    markup.row(types.InlineKeyboardButton(t('⬅️ Назад'), callback_data="n:back"))
     return markup
 
 
 def _picker_view(kind: str, settings) -> tuple[str, types.InlineKeyboardMarkup]:
     if kind == "iv":
         return (
-            f"⏱ Як часто надсилати нагадування?\nЗараз: раз на {settings.interval_hours} год.",
+            t('⏱ Як часто надсилати нагадування?\nЗараз: раз на {interval_hours} год.', interval_hours=settings.interval_hours),
             _interval_keyboard(settings),
         )
     if kind == "sh":
         return (
-            "🔥 О котрій нагадувати, якщо за день ще не було жодної вправи?\n"
-            f"Зараз: о {settings.streak_reminder_hour:02d}:00 (✅ — поточне значення)",
+            t('🔥 О котрій нагадувати, якщо за день ще не було жодної вправи?\nЗараз: о {streak_reminder_hour:02d}:00 (✅ — поточне значення)', streak_reminder_hour=settings.streak_reminder_hour),
             _hour_keyboard("sh", settings.streak_reminder_hour),
         )
     if kind == "qs":
         return (
-            "🌙 З якої години не турбувати?\n"
-            f"Зараз: з {settings.quiet_hours_start:02d}:00 "
-            f"до {settings.quiet_hours_end:02d}:00 (✅ — поточне значення)",
+            t('🌙 З якої години не турбувати?\nЗараз: з {quiet_hours_start:02d}:00 до {quiet_hours_end:02d}:00 (✅ — поточне значення)', quiet_hours_start=settings.quiet_hours_start, quiet_hours_end=settings.quiet_hours_end),
             _hour_keyboard("qs", settings.quiet_hours_start),
         )
     return (
-        "☀️ З якої години знову надсилати нагадування?\n"
-        f"Зараз: з {settings.quiet_hours_start:02d}:00 "
-        f"до {settings.quiet_hours_end:02d}:00 (✅ — поточне значення)",
+        t('☀️ З якої години знову надсилати нагадування?\nЗараз: з {quiet_hours_start:02d}:00 до {quiet_hours_end:02d}:00 (✅ — поточне значення)', quiet_hours_start=settings.quiet_hours_start, quiet_hours_end=settings.quiet_hours_end),
         _hour_keyboard("qe", settings.quiet_hours_end),
     )
 

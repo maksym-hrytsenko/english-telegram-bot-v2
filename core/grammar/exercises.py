@@ -1,3 +1,4 @@
+from core.common.i18n import t
 import re
 
 from core.common.ai.provider import Exercise, Feedback
@@ -14,13 +15,13 @@ def check_multiple_choice(exercise: Exercise, chosen_index: int) -> Feedback:
         if exercise.options and exercise.correct_index is not None
         else ""
     )
-    message = "Правильно!" if correct else f"Неправильно. Правильна відповідь: {correct_text}"
+    message = t('Правильно!') if correct else t('Неправильно. Правильна відповідь: {correct_text}', correct_text=correct_text)
     return Feedback(correct=correct, message=message)
 
 
 def check_fill_blank(exercise: Exercise, answer: str) -> Feedback:
     correct = fuzzy_match(answer, exercise.correct_answer or "")
-    message = "Правильно!" if correct else f"Неправильно. Правильна відповідь: {exercise.correct_answer}"
+    message = t('Правильно!') if correct else t('Неправильно. Правильна відповідь: {correct_answer}', correct_answer=exercise.correct_answer)
     return Feedback(correct=correct, message=message)
 
 
@@ -107,7 +108,7 @@ def _curated_feedback(exercise: GrammarExercise, correct: bool, given: str) -> F
 
 # Option letters typed without switching to the Latin layout: a Cyrillic
 # letter that looks or sounds like the Latin one (а б с/ц д е ф г х).
-_CYRILLIC_LETTERS = str.maketrans("абсцдефгх", "abccdefgh")
+_CYRILLIC_LETTERS = str.maketrans('абсцдефгх', "abccdefgh")
 _PAIR = re.compile(r"(\d+)\s*[-–—.:)=>→]*\s*([a-z])(?![a-z])")
 _LONE_LETTER = re.compile(r"(?<![a-z])([a-z])(?![a-z])")
 

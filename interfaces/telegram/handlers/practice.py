@@ -25,6 +25,7 @@ message is recognised as stale):
     pr:bz:go                                start the blitz timer
 """
 
+from core.common.i18n import t
 import io
 import logging
 import random
@@ -56,7 +57,7 @@ logger = logging.getLogger(__name__)
 BATCH_SIZE = 10  # tasks fetched at a time for an endless run
 BLITZ_SECONDS = 60
 BLITZ_BATCH = 30  # tasks fetched for a blitz at once (more are fetched if they run out)
-SKIP_LABEL = "🤷 Не знаю"
+SKIP_LABEL = '🤷 Не знаю'
 
 # Per-user state of the round in progress; single user, lost on restart (the
 # answers themselves are already in the DB).
@@ -137,29 +138,28 @@ def register(ctx: BotContext) -> dict:
 
     def _show_practice_menu(chat_id: int) -> None:
         _end_run(chat_id)
-        lines = ["🎯 Тренування\n", f"{menu.PRACTICE_MIX_LABEL} — завдання різних типів упереміш (обери, яких саме)"]
-        lines.extend(f"{m.label} — {m.description}" for m in PRACTICE_MODES)
+        lines = [t('🎯 Тренування\n'), t('{LABEL} — завдання різних типів упереміш (обери, яких саме)', LABEL=menu.PRACTICE_MIX_LABEL)]
+        lines.extend(f"{menu.label(m.label)} — {t(m.description)}" for m in PRACTICE_MODES)
         mistakes = repo.count_mistakes(user_id)
         if mistakes:
-            lines.append(f"\nУ роботі над помилками: {mistakes}.")
-        lines.append("\nОбери в меню внизу 👇")
+            lines.append(t('\nУ роботі над помилками: {mistakes}.', mistakes=mistakes))
+        lines.append(t('\nОбери в меню внизу 👇'))
         bot.send_message(chat_id, "\n".join(lines), reply_markup=menu.keyboard(menu.PRACTICE_MENU))
 
     def _mix_markup() -> types.InlineKeyboardMarkup:
         chosen = _mix_choice.get(user_id, set())
-        rows = [[(f"{'✅' if m.key in chosen else '⬜'} {m.label}", f"pr:mx:t:{m.key}")] for m in PRACTICE_MODES]
-        rows.append([(f"▶️ Грати вибрані ({len(chosen)})", "pr:mx:go")])
-        rows.append([("🎲 Грати всі режими", "pr:mx:all")])
+        rows = [[(f"{'✅' if m.key in chosen else '⬜'} {menu.label(m.label)}", f"pr:mx:t:{m.key}")] for m in PRACTICE_MODES]
+        rows.append([(t('▶️ Грати вибрані ({len})', len=len(chosen)), "pr:mx:go")])
+        rows.append([(t('🎲 Грати всі режими'), "pr:mx:all")])
         return _markup(rows)
 
     MIX_TEXT = (
-        "🎲 Мікс\n\nВідміть режими, які хочеш бачити в міксі, і тисни «▶️ Грати вибрані» — "
-        "або одразу «🎲 Грати всі режими»."
+        '🎲 Мікс\n\nВідміть режими, які хочеш бачити в міксі, і тисни «▶️ Грати вибрані» — або одразу «🎲 Грати всі режими».'
     )
 
     def _show_mix_picker(chat_id: int) -> None:
         _end_run(chat_id)
-        bot.send_message(chat_id, MIX_TEXT, reply_markup=_mix_markup())
+        bot.send_message(chat_id, t(MIX_TEXT), reply_markup=_mix_markup())
 
     def _toggle_mix(call, mode_key: str) -> None:
         if get_mode(mode_key) is None:
@@ -167,7 +167,7 @@ def register(ctx: BotContext) -> dict:
         chosen = _mix_choice.setdefault(user_id, set())
         chosen.symmetric_difference_update({mode_key})
         bot.edit_message_text(
-            MIX_TEXT, chat_id=call.message.chat.id, message_id=call.message.message_id, reply_markup=_mix_markup()
+            t(MIX_TEXT), chat_id=call.message.chat.id, message_id=call.message.message_id, reply_markup=_mix_markup()
         )
 
     def _play_mix(chat_id: int, all_modes: bool) -> None:
@@ -177,7 +177,7 @@ def register(ctx: BotContext) -> dict:
             chosen = _mix_choice.get(user_id, set())
             modes = [m.key for m in PRACTICE_MODES if m.key in chosen]
             if not modes:
-                bot.send_message(chat_id, "Відміть хоча б один режим або тисни «🎲 Грати всі режими».")
+                bot.send_message(chat_id, t('Відміть хоча б один режим або тисни «🎲 Грати всі режими».'))
                 return
         _start_round(chat_id, modes, mix=True)
 
@@ -187,7 +187,7 @@ def register(ctx: BotContext) -> dict:
 
     def _preparing_notice(chat_id: int):
         def notify() -> None:
-            bot.send_message(chat_id, "⏳ Нові завдання цього типу закінчились — готую ще, це кілька секунд…")
+            bot.send_message(chat_id, t('⏳ Нові завдання цього типу закінчились — готую ще, це кілька секунд…'))
 
         return notify
 
@@ -226,13 +226,13 @@ def register(ctx: BotContext) -> dict:
         if modes == [MISTAKES] and repo.count_mistakes(user_id) == 0:
             bot.send_message(
                 chat_id,
-                "🔁 У роботі над помилками зараз порожньо 🎉\nСюди потрапляє кожне завдання, де ти помилився.",
+                t('🔁 У роботі над помилками зараз порожньо 🎉\nСюди потрапляє кожне завдання, де ти помилився.'),
                 reply_markup=menu.keyboard(menu.PRACTICE_MENU),
             )
             return
         round_tasks = _collect(chat_id, modes, set())
         if not round_tasks:
-            bot.send_message(chat_id, "Не вдалося підготувати завдання, спробуй ще раз за хвилину.")
+            bot.send_message(chat_id, t('Не вдалося підготувати завдання, спробуй ще раз за хвилину.'))
             return
         _active[user_id] = {
             "kind": "round",
@@ -246,14 +246,14 @@ def register(ctx: BotContext) -> dict:
         }
         _last_answers[user_id] = {}
         if mix:
-            intro = "🎲 Мікс: " + ", ".join(get_mode(m).label for m in modes)
+            intro = t('🎲 Мікс: ') + ", ".join(menu.label(get_mode(m).label) for m in modes)
         else:
             mode = get_mode(modes[0])
-            intro = f"{mode.label}\n{mode.description[:1].upper() + mode.description[1:]}."
+            description = t(mode.description)
+            intro = f"{menu.label(mode.label)}\n{description[:1].upper() + description[1:]}."
         bot.send_message(
             chat_id,
-            f"{intro}\n\nЗавдання йтимуть одне за одним, скільки захочеш. "
-            f"Коли набридне — тисни «{menu.BACK_TO_PRACTICE_LABEL}», покажу підсумок.",
+            t('{intro}\n\nЗавдання йтимуть одне за одним, скільки захочеш. Коли набридне — тисни «{LABEL}», покажу підсумок.', intro=intro, LABEL=menu.BACK_TO_PRACTICE_LABEL),
             reply_markup=menu.keyboard(menu.PRACTICE_RUN_MENU),
         )
         _send_task(chat_id)
@@ -270,15 +270,15 @@ def register(ctx: BotContext) -> dict:
             return
         task = run["tasks"][run["index"]]
         answered = run["index"]
-        score = f" · правильно {run['correct']} з {answered}" if answered else ""
-        head = f"Завдання {answered + 1}{score}\n"
+        score = t(' · правильно {run} з {answered}', run=run['correct'], answered=answered) if answered else ""
+        head = t('Завдання {v}{score}\n', v=answered + 1, score=score)
         run["current"] = {"task": task, "head": head}
         _RENDERERS[task.mode](chat_id, task, run["current"])
 
     def _current(chat_id: int, task_id: int) -> dict | None:
         current = state().get("current")
         if current is None or current["task"].id != task_id:
-            bot.send_message(chat_id, "Це завдання вже неактуальне.")
+            bot.send_message(chat_id, t('Це завдання вже неактуальне.'))
             return None
         return current
 
@@ -294,7 +294,7 @@ def register(ctx: BotContext) -> dict:
             run["correct"] += 1
         else:
             run["wrong"].append(task.id)
-        bot.send_message(chat_id, ("✅ Правильно!\n\n" if correct else "❌ ") + feedback, reply_markup=markup)
+        bot.send_message(chat_id, (t('✅ Правильно!\n\n') if correct else "❌ ") + feedback, reply_markup=markup)
         run["index"] += 1
         _send_task(chat_id)
 
@@ -302,17 +302,17 @@ def register(ctx: BotContext) -> dict:
         """The run ran out of tasks by itself (only possible when it draws on
         the mistakes list alone)."""
         run = _active.pop(user_id)
-        bot.send_message(chat_id, "🎉 Завдання з помилками на цей раз закінчилися.")
+        bot.send_message(chat_id, t('🎉 Завдання з помилками на цей раз закінчилися.'))
         _send_summary(chat_id, run, markup=menu.keyboard(menu.PRACTICE_MENU))
 
     def _send_summary(chat_id: int, run: dict, markup) -> None:
         answered = run["index"]
         repo.record_round(user_id, clock.now())
-        lines = [f"🏁 Тренування завершено. Відповідей: {answered}, правильно: {run['correct']}."]
+        lines = [t('🏁 Тренування завершено. Відповідей: {answered}, правильно: {run}.', answered=answered, run=run['correct'])]
         if run["wrong"]:
-            lines.append(f"Завдання з помилками ({len(run['wrong'])}) — у «🔁 Робота над помилками».")
+            lines.append(t('Завдання з помилками ({len}) — у «🔁 Робота над помилками».', len=len(run['wrong'])))
         else:
-            lines.append("Без жодної помилки! 🎉")
+            lines.append(t('Без жодної помилки! 🎉'))
         bot.send_message(chat_id, "\n".join(lines), reply_markup=markup)
 
     def _skip(chat_id: int, task_id: int) -> None:
@@ -320,7 +320,7 @@ def register(ctx: BotContext) -> dict:
         if current is None:
             return
         task = current["task"]
-        _grade(chat_id, False, "Нічого страшного.\n\n" + _ANSWER_TEXT[task.mode](task.payload))
+        _grade(chat_id, False, t('Нічого страшного.\n\n') + _ANSWER_TEXT[task.mode](task.payload))
 
     def _close_question(call, suffix: str) -> None:
         """Freezes an answered question: its buttons go, what was chosen is added."""
@@ -334,17 +334,16 @@ def register(ctx: BotContext) -> dict:
         task = current["task"]
         chosen = [current["tiles"][i] for i in current["chosen"]]
         return (
-            f"{current['head']}🧱 Збери речення англійською:\n\n🇺🇦 {task.payload['uk']}\n\n"
-            f"✏️ {practice_tasks.assembled_text(chosen)}"
+            t('{current}🧱 Збери речення англійською:\n\n🇺🇦 {payload}\n\n✏️ {text}', current=current['head'], payload=task.payload['uk'], text=practice_tasks.assembled_text(chosen))
         )
 
     def _build_markup(current: dict) -> types.InlineKeyboardMarkup:
         tid = current["task"].id
         left = [(tile, f"pr:b:{tid}:{i}") for i, tile in enumerate(current["tiles"]) if i not in current["chosen"]]
         rows = _chunks(left, 3)
-        controls = [(SKIP_LABEL, f"pr:skip:{tid}")]
+        controls = [(t(SKIP_LABEL), f"pr:skip:{tid}")]
         if current["chosen"]:
-            controls.insert(0, ("↩️ Стерти", f"pr:b:{tid}:x"))
+            controls.insert(0, (t('↩️ Стерти'), f"pr:b:{tid}:x"))
         return _markup([*rows, controls])
 
     def _render_build(chat_id: int, task, current: dict) -> None:
@@ -386,16 +385,16 @@ def register(ctx: BotContext) -> dict:
             return False
         buffer = io.BytesIO(audio)
         buffer.name = "dictation.mp3"
-        bot.send_audio(chat_id, buffer, title="🎧 Диктант")  # not the sentence: it is the answer
+        bot.send_audio(chat_id, buffer, title=t('🎧 Диктант'))  # not the sentence: it is the answer
         return True
 
     def _render_dictation(chat_id: int, task, current: dict) -> None:
         tid = task.id
         sent = bot.send_message(
             chat_id,
-            f"{current['head']}🎧 Прослухай і напиши речення англійською:" + menu.MENU_HINT,
+            t('{current}🎧 Прослухай і напиши речення англійською:', current=current['head']) + menu.hint(),
             reply_markup=_markup(
-                [[("🔁 Ще раз", f"pr:say:{tid}:n"), ("🐢 Повільніше", f"pr:say:{tid}:s")], [(SKIP_LABEL, f"pr:skip:{tid}")]]
+                [[(t('🔁 Ще раз'), f"pr:say:{tid}:n"), (t('🐢 Повільніше'), f"pr:say:{tid}:s")], [(t(SKIP_LABEL), f"pr:skip:{tid}")]]
             ),
         )
         if not _send_dictation_audio(chat_id, task):
@@ -411,13 +410,13 @@ def register(ctx: BotContext) -> dict:
         run["modes"] = [m for m in run["modes"] if m != DICTATION]
         run["tasks"][run["index"] :] = [t for t in run["tasks"][run["index"] :] if t.mode != DICTATION]
         if run["modes"]:
-            bot.send_message(chat_id, "Сервіс озвучки зараз недоступний — диктант пропускаю, решта завдань далі.")
+            bot.send_message(chat_id, t('Сервіс озвучки зараз недоступний — диктант пропускаю, решта завдань далі.'))
             _send_task(chat_id)
             return
         _active.pop(user_id, None)
         bot.send_message(
             chat_id,
-            "Сервіс озвучки зараз недоступний, тож диктант не працює. Спробуй пізніше.",
+            t('Сервіс озвучки зараз недоступний, тож диктант не працює. Спробуй пізніше.'),
             reply_markup=menu.keyboard(menu.PRACTICE_MENU),
         )
         if run["index"]:
@@ -427,7 +426,7 @@ def register(ctx: BotContext) -> dict:
         chat_id = call.message.chat.id
         current = _current(chat_id, task_id)
         if current is not None and not _send_dictation_audio(chat_id, current["task"], slow=slow):
-            bot.send_message(chat_id, "Не вдалося озвучити, спробуй ще раз.")
+            bot.send_message(chat_id, t('Не вдалося озвучити, спробуй ще раз.'))
 
     @guarded
     def _handle_dictation_text(message) -> None:
@@ -444,27 +443,27 @@ def register(ctx: BotContext) -> dict:
             _grade(message.chat.id, True, _ANSWER_TEXT[DICTATION](task.payload))
             return
         misses = practice_tasks.dictation_misses(answer, task.payload)
-        feedback = f"Твоя відповідь: {answer}\nПравильно: " + _ANSWER_TEXT[DICTATION](task.payload)
+        feedback = t('Твоя відповідь: {answer}\nПравильно: ', answer=answer) + _ANSWER_TEXT[DICTATION](task.payload)
         if misses:
-            feedback += "\n\nНе так: " + ", ".join(misses)
+            feedback += t('\n\nНе так: ') + ", ".join(misses)
         _grade(
             message.chat.id,
             False,
             feedback,
-            markup=keyboards.single_button("✏️ Це автокорекція — зарахувати", f"pr:ok:{task.id}"),
+            markup=keyboards.single_button(t('✏️ Це автокорекція — зарахувати'), f"pr:ok:{task.id}"),
         )
 
     def _accept_autocorrect(chat_id: int, task_id: int) -> None:
         answers = _last_answers.get(user_id, {})
         run = state()
         if task_id not in answers or (run and task_id not in run.get("wrong", [])):
-            bot.send_message(chat_id, "Це завдання вже опрацьоване.")
+            bot.send_message(chat_id, t('Це завдання вже опрацьоване.'))
             return
         repo.accept_after_all(user_id, task_id, answers.pop(task_id))
         if run:
             run["wrong"].remove(task_id)
             run["correct"] += 1
-        bot.send_message(chat_id, "Зараховано ✅")
+        bot.send_message(chat_id, t('Зараховано ✅'))
 
     # --- 🔍 find the error -------------------------------------------------
 
@@ -473,8 +472,8 @@ def register(ctx: BotContext) -> dict:
         buttons = [(w, f"pr:e:{tid}:{i}") for i, w in enumerate(practice_tasks.error_words(task.payload))]
         bot.send_message(
             chat_id,
-            f"{current['head']}🔍 У реченні одна помилка. Натисни слово з помилкою:\n\n{task.payload['sentence']}",
-            reply_markup=_markup([*_chunks(buttons, 4), [(SKIP_LABEL, f"pr:skip:{tid}")]]),
+            t('{current}🔍 У реченні одна помилка. Натисни слово з помилкою:\n\n{payload}', current=current['head'], payload=task.payload['sentence']),
+            reply_markup=_markup([*_chunks(buttons, 4), [(t(SKIP_LABEL), f"pr:skip:{tid}")]]),
         )
 
     def _tap_error_word(call, task_id: int, index: int) -> None:
@@ -487,17 +486,16 @@ def register(ctx: BotContext) -> dict:
         if index >= len(words):
             return
         if index != practice_tasks.error_index(task.payload):
-            _close_question(call, f"Ти обрав: «{words[index]}»")
-            _grade(chat_id, False, f"Помилка не в «{words[index]}».\n\n" + _ANSWER_TEXT[FIND_ERROR](task.payload))
+            _close_question(call, t('Ти обрав: «{words}»', words=words[index]))
+            _grade(chat_id, False, t('Помилка не в «{words}».\n\n', words=words[index]) + _ANSWER_TEXT[FIND_ERROR](task.payload))
             return
         current["options"] = practice_tasks.shuffled_options(task.payload)
         buttons = [(practice_tasks.option_label(o), f"pr:e2:{task_id}:{i}") for i, o in enumerate(current["options"])]
         bot.edit_message_text(
-            f"{current['head']}🔍 {task.payload['sentence']}\n\n"
-            f"✅ Так, помилка в «{task.payload['error']}». Як має бути?",
+            t('{current}🔍 {payload}\n\n✅ Так, помилка в «{payload2}». Як має бути?', current=current['head'], payload=task.payload['sentence'], payload2=task.payload['error']),
             chat_id=chat_id,
             message_id=call.message.message_id,
-            reply_markup=_markup([buttons, [(SKIP_LABEL, f"pr:skip:{task_id}")]]),
+            reply_markup=_markup([buttons, [(t(SKIP_LABEL), f"pr:skip:{task_id}")]]),
         )
 
     def _pick_correction(call, task_id: int, index: int) -> None:
@@ -507,7 +505,7 @@ def register(ctx: BotContext) -> dict:
             return
         chosen = current["options"][index]
         task = current["task"]
-        _close_question(call, f"Твоя відповідь: {practice_tasks.option_label(chosen)}")
+        _close_question(call, t('Твоя відповідь: {label}', label=practice_tasks.option_label(chosen)))
         _grade(chat_id, chosen == task.payload["answer"], _ANSWER_TEXT[FIND_ERROR](task.payload))
 
     # --- option tasks: definition, collocation, dialogue, blitz (in a round) -
@@ -515,11 +513,11 @@ def register(ctx: BotContext) -> dict:
     def _option_prompt(task) -> str:
         p = task.payload
         if task.mode == DEFINITION:
-            return f"💡 Яке слово має таке визначення?\n\n“{p['definition']}”"
+            return t('💡 Яке слово має таке визначення?\n\n“{p}”', p=p['definition'])
         if task.mode == COLLOCATION:
-            return f"🤝 Яке слово тут підходить?\n\n{p['sentence']}"
+            return t('🤝 Яке слово тут підходить?\n\n{p}', p=p['sentence'])
         if task.mode == DIALOGUE:
-            return f"💬 {p['situation']}\n\n" + "\n".join(p["lines"]) + "\n\nЯка репліка найдоречніша?"
+            return f"💬 {p['situation']}\n\n" + "\n".join(p["lines"]) + t('\n\nЯка репліка найдоречніша?')
         return f"⚡ {p['q']}"
 
     def _render_options(chat_id: int, task, current: dict) -> None:
@@ -532,7 +530,7 @@ def register(ctx: BotContext) -> dict:
             rows = [[(str(i + 1), f"pr:o:{task.id}:{i}") for i in range(len(options))]]
         else:
             rows = _chunks([(o, f"pr:o:{task.id}:{i}") for i, o in enumerate(options)], 2)
-        rows.append([(SKIP_LABEL, f"pr:skip:{task.id}")])
+        rows.append([(t(SKIP_LABEL), f"pr:skip:{task.id}")])
         bot.send_message(chat_id, text, reply_markup=_markup(rows))
 
     def _pick_option(call, task_id: int, index: int) -> None:
@@ -545,7 +543,7 @@ def register(ctx: BotContext) -> dict:
             return
         chosen = current["options"][index]
         task = current["task"]
-        _close_question(call, f"Твоя відповідь: {chosen}")
+        _close_question(call, t('Твоя відповідь: {chosen}', chosen=chosen))
         _grade(chat_id, chosen == task.payload["answer"], _ANSWER_TEXT[task.mode](task.payload))
 
     # ------------------------------------------------------------------
@@ -556,7 +554,7 @@ def register(ctx: BotContext) -> dict:
         _end_run(chat_id)
         batch = _fetch(chat_id, BLITZ, BLITZ_BATCH, set())
         if not batch:
-            bot.send_message(chat_id, "Не вдалося підготувати питання, спробуй ще раз за хвилину.")
+            bot.send_message(chat_id, t('Не вдалося підготувати питання, спробуй ще раз за хвилину.'))
             return
         _active[user_id] = {
             "kind": "blitz",
@@ -575,19 +573,17 @@ def register(ctx: BotContext) -> dict:
         best = repo.get_stats(user_id).blitz_best
         bot.send_message(
             chat_id,
-            f"⚡ Бліц {BLITZ_SECONDS} секунд\n\nВідповідай якомога швидше. Серія правильних відповідей "
-            "дає множник: 3 поспіль — ×2 очки, 6 поспіль — ×3. Помилка обнуляє серію.\n\n"
-            f"Твій рекорд: {best}.",
+            t('⚡ Бліц {SECONDS} секунд\n\nВідповідай якомога швидше. Серія правильних відповідей дає множник: 3 поспіль — ×2 очки, 6 поспіль — ×3. Помилка обнуляє серію.\n\nТвій рекорд: {best}.', SECONDS=BLITZ_SECONDS, best=best),
             reply_markup=menu.keyboard(menu.PRACTICE_RUN_MENU),
         )
-        bot.send_message(chat_id, "Готовий?", reply_markup=keyboards.single_button("▶️ Старт", "pr:bz:go"))
+        bot.send_message(chat_id, t('Готовий?'), reply_markup=keyboards.single_button(t('▶️ Старт'), "pr:bz:go"))
 
     def _go_blitz(call) -> None:
         chat_id = call.message.chat.id
         run = state()
         if run.get("kind") != "blitz" or run["deadline"] is not None:
             return
-        bot.edit_message_text("Поїхали! ⏱", chat_id=chat_id, message_id=call.message.message_id)
+        bot.edit_message_text(t('Поїхали! ⏱'), chat_id=chat_id, message_id=call.message.message_id)
         run["deadline"] = time.monotonic() + BLITZ_SECONDS
         run["timer"] = _start_timer(BLITZ_SECONDS, lambda: _finish_blitz(chat_id, run))
         _send_blitz_question(chat_id)
@@ -601,10 +597,10 @@ def register(ctx: BotContext) -> dict:
         run["current"] = {"task": task, "options": options}
         left = max(0, round(run["deadline"] - time.monotonic()))
         multiplier = _blitz_multiplier(run["streak"])
-        streak = f" · серія {run['streak']}" + (f" (×{multiplier})" if multiplier > 1 else "") if run["streak"] else ""
+        streak = t(' · серія {run}', run=run['streak']) + (f" (×{multiplier})" if multiplier > 1 else "") if run["streak"] else ""
         bot.send_message(
             chat_id,
-            f"⏱ {left} с · очки: {run['score']}{streak}\n\n{task.payload['q']}",
+            t('⏱ {left} с · очки: {run}{streak}\n\n{payload}', left=left, run=run['score'], streak=streak, payload=task.payload['q']),
             reply_markup=_markup(_chunks([(o, f"pr:o:{task.id}:{i}") for i, o in enumerate(options)], 2)),
         )
 
@@ -618,7 +614,7 @@ def register(ctx: BotContext) -> dict:
             if current is None or current["task"].id != task_id or index >= len(current["options"]):
                 return
             if time.monotonic() > run["deadline"]:
-                _close_question(call, "⏱ Не встиг")
+                _close_question(call, t('⏱ Не встиг'))
                 _finish_blitz_locked(chat_id, run)
                 return
             task = current["task"]
@@ -634,7 +630,7 @@ def register(ctx: BotContext) -> dict:
                 _close_question(call, f"✅ +{points}")
             else:
                 run["streak"] = 0
-                _close_question(call, f"❌ {current['options'][index]} → правильно: {task.payload['answer']}")
+                _close_question(call, t('❌ {current} → правильно: {payload}', current=current['options'][index], payload=task.payload['answer']))
             run["index"] += 1
             _send_blitz_question(chat_id)
 
@@ -652,13 +648,13 @@ def register(ctx: BotContext) -> dict:
         _active.pop(user_id, None)
         best, is_record = repo.record_blitz(user_id, run["score"], clock.now())
         lines = [
-            "⏱ Час вийшов!",
-            f"Очки: {run['score']}",
-            f"Правильних відповідей: {run['correct']} з {run['answered']}",
-            "🏆 Новий рекорд!" if is_record else f"Рекорд: {best}",
+            t('⏱ Час вийшов!'),
+            t('Очки: {run}', run=run['score']),
+            t('Правильних відповідей: {run} з {run2}', run=run['correct'], run2=run['answered']),
+            t('🏆 Новий рекорд!') if is_record else t('Рекорд: {best}', best=best),
         ]
         if run["correct"] < run["answered"]:
-            lines.append("Питання з помилками — у «🔁 Робота над помилками».")
+            lines.append(t('Питання з помилками — у «🔁 Робота над помилками».'))
         bot.send_message(chat_id, "\n".join(lines), reply_markup=menu.keyboard(menu.PRACTICE_MENU))
 
     # ------------------------------------------------------------------
@@ -673,12 +669,11 @@ def register(ctx: BotContext) -> dict:
 
     def _answer_find_error(p: dict) -> str:
         if p["answer"] == practice_tasks.REMOVE_WORD:
-            fix = f"«{p['error']}» — зайве слово"
+            fix = t('«{p}» — зайве слово', p=p['error'])
         else:
             fix = f"«{p['error']}» → «{p['answer']}»"
         return (
-            f"Помилка: {fix}\n\n{practice_tasks.corrected_sentence(p)}\n🇺🇦 {p['uk']}"
-            f"\n\n💡 {p['explanation']}"
+            t('Помилка: {fix}\n\n{sentence}\n🇺🇦 {p}\n\n💡 {p2}', fix=fix, sentence=practice_tasks.corrected_sentence(p), p=p['uk'], p2=p['explanation'])
         )
 
     def _answer_definition(p: dict) -> str:
@@ -690,10 +685,10 @@ def register(ctx: BotContext) -> dict:
         return f"{filled}\n\n{p['phrase']} — {p['uk']}"
 
     def _answer_dialogue(p: dict) -> str:
-        return f"Найдоречніше: {p['answer']}\n\n💡 {p['explanation']}"
+        return t('Найдоречніше: {p}\n\n💡 {p2}', p=p['answer'], p2=p['explanation'])
 
     def _answer_blitz_question(p: dict) -> str:
-        return f"Правильно: {p['answer']}"
+        return t('Правильно: {p}', p=p['answer'])
 
     _RENDERERS = {
         BUILD: _render_build,

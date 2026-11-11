@@ -1,3 +1,4 @@
+from core.common.i18n import t
 import io
 import logging
 import random
@@ -33,16 +34,16 @@ def _word_list_text(words) -> str:
     Пакет вивчено" fires - without needing a separate snapshot."""
     new_words = [w for w in words if not w.is_learned]
     learned_words = [w for w in words if w.is_learned]
-    lines = [f"📚 *Слова на день:* {len(new_words)} нових + {len(learned_words)} вивчених\n"]
+    lines = [t('📚 *Слова на день:* {len} нових + {len2} вивчених\n', len=len(new_words), len2=len(learned_words))]
     if new_words:
-        lines.append("*Нові:*")
+        lines.append(t('*Нові:*'))
         lines.extend(f"• {w.english}" for w in new_words)
     if learned_words:
-        lines.append("\n*Вивчені (для повторення):*")
+        lines.append(t('\n*Вивчені (для повторення):*'))
         lines.extend(f"• {w.english}" for w in learned_words)
     else:
-        lines.append("\n_Вивчених слів ще немає — вони з'являться, коли ти позначиш весь пакет вивченим._")
-    lines.append("\nОбери режим у меню внизу 👇 Коли опануєш усі слова — тисни «✅ Пакет вивчено».")
+        lines.append(t("\n_Вивчених слів ще немає — вони з'являться, коли ти позначиш весь пакет вивченим._"))
+    lines.append(t('\nОбери режим у меню внизу 👇 Коли опануєш усі слова — тисни «✅ Пакет вивчено».'))
     return "\n".join(lines)
 
 
@@ -80,13 +81,12 @@ def register(ctx: BotContext) -> dict:
         pool and a new pack is built), so it is asked first."""
         pack = repo.get_active_pack(ctx.user.id)
         if pack is None or not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         bot.send_message(
             chat_id,
-            f"Ви впевнені, що вивчили цей пакет ({len(pack.word_ids)} слів)? "
-            "Слова перейдуть до вивчених, і ти отримаєш новий пакет.",
-            reply_markup=keyboards.buttons_row([("✅ Так", "v:pack:yes"), ("❌ Ні", "v:pack:no")]),
+            t('Ви впевнені, що вивчили цей пакет ({len} слів)? Слова перейдуть до вивчених, і ти отримаєш новий пакет.', len=len(pack.word_ids)),
+            reply_markup=keyboards.buttons_row([(t('✅ Так'), "v:pack:yes"), (t('❌ Ні'), "v:pack:no")]),
         )
 
     def _mark_pack_learned(chat_id: int) -> None:
@@ -96,17 +96,17 @@ def register(ctx: BotContext) -> dict:
         and immediately shows the hub again, which lazily builds the next one."""
         pack = repo.get_active_pack(ctx.user.id)
         if pack is None or not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         repo.mark_words_learned(pack.word_ids)
         repo.complete_pack(pack.id, clock.now())
         vocab_session.clear_runtime(ctx.user.id)
-        bot.send_message(chat_id, "🎉 Пакет позначено вивченим! Ось новий пакет:")
+        bot.send_message(chat_id, t('🎉 Пакет позначено вивченим! Ось новий пакет:'))
         _show_today(chat_id)
 
     def _show_words_menu(chat_id: int) -> None:
         """Back from a mode's variant menu to the list of study modes."""
-        bot.send_message(chat_id, "Обери режим вивчення:", reply_markup=menu.keyboard(menu.WORDS_MENU))
+        bot.send_message(chat_id, t('Обери режим вивчення:'), reply_markup=menu.keyboard(menu.WORDS_MENU))
 
     # ------------------------------------------------------------------
     # study modes. `_mode_starters` maps (mode key, variant key or None) ->
@@ -123,12 +123,12 @@ def register(ctx: BotContext) -> dict:
 
         mode = study_modes.get_mode(key)
         if mode is None:
-            bot.send_message(chat_id, "Невідомий режим.")
+            bot.send_message(chat_id, t('Невідомий режим.'))
             return
 
         if variant_key is None and mode.variants:
-            lines = [f"*{mode.label}* — {mode.description}\n", "Обери варіант у меню внизу:"]
-            lines.extend(f"• {v.title} — {v.description}" for v in mode.variants)
+            lines = [f"*{menu.label(mode.label)}* — {t(mode.description)}\n", t('Обери варіант у меню внизу:')]
+            lines.extend(f"• {menu.label(v.title)} — {t(v.description)}" for v in mode.variants)
             bot.send_message(
                 chat_id,
                 "\n".join(lines),
@@ -139,19 +139,18 @@ def register(ctx: BotContext) -> dict:
 
         variant = mode.get_variant(variant_key) if variant_key else None
         if variant_key and variant is None:
-            bot.send_message(chat_id, "Невідомий варіант режиму.")
+            bot.send_message(chat_id, t('Невідомий варіант режиму.'))
             return
-        name = f"{mode.label} — {variant.title}" if variant else mode.label
-        bot.send_message(chat_id, f"🚧 Режим «{name}» ще в розробці.")
+        name = f"{menu.label(mode.label)} — {menu.label(variant.title)}" if variant else menu.label(mode.label)
+        bot.send_message(chat_id, t('🚧 Режим «{name}» ще в розробці.', name=name))
 
     def _start_full_cycle(chat_id: int) -> None:
         session = vocab_session.get_or_create_today_session(repo, ctx.user.id)
         if session.completed_at is not None:
             bot.send_message(
                 chat_id,
-                "Сьогоднішню сесію вже пройдено ✅\nХочеш вільно повторити ці слова "
-                "(без впливу на прогрес)?",
-                reply_markup=keyboards.single_button("Повторити", "v:repeat"),
+                t('Сьогоднішню сесію вже пройдено ✅\nХочеш вільно повторити ці слова (без впливу на прогрес)?'),
+                reply_markup=keyboards.single_button(t('Повторити'), "v:repeat"),
             )
             return
 
@@ -189,7 +188,7 @@ def register(ctx: BotContext) -> dict:
     # ------------------------------------------------------------------
 
     CARDS_MODE = "cards"
-    CARD_HIDDEN_TEXT = "🃏 картку приховано"
+    CARD_HIDDEN_TEXT = '🃏 картку приховано'
 
     def _card_sides(word, direction: str) -> tuple[str, str]:
         return (word.english, word.translation) if direction == CARDS_EN_UK else (word.translation, word.english)
@@ -201,7 +200,7 @@ def register(ctx: BotContext) -> dict:
     def _start_cards(chat_id: int, direction: str) -> None:
         pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
         if not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         word_ids = list(pack.word_ids)
         random.shuffle(word_ids)
@@ -317,7 +316,7 @@ def register(ctx: BotContext) -> dict:
         state = _cards_state()
         last = state.get("last_answer") if state else None
         if last is None or last["word_id"] != word_id:
-            bot.send_message(chat_id, "Змінити можна лише останню відповідь.")
+            bot.send_message(chat_id, t('Змінити можна лише останню відповідь.'))
             return
         learned = not last["learned"]
         last["learned"] = learned
@@ -344,12 +343,12 @@ def register(ctx: BotContext) -> dict:
     def _send_round_summary(chat_id: int, corrected: bool = False) -> None:
         state = rt()
         remaining = len(state["next_ids"])
-        prefix = "Виправлено ↩️\n" if corrected else ""
+        prefix = t('Виправлено ↩️\n') if corrected else ""
         if not remaining:
-            bot.send_message(chat_id, prefix + "🎉 Пройдено всі слова цього кола карток!")
+            bot.send_message(chat_id, prefix + t('🎉 Пройдено всі слова цього кола карток!'))
             return
         total = len(state["round_word_ids"])
-        text = f"{prefix}Коло завершено ✅\nЛишилось повторити: {remaining} з {total}"
+        text = t('{prefix}Коло завершено ✅\nЛишилось повторити: {remaining} з {total}', prefix=prefix, remaining=remaining, total=total)
         bot.send_message(chat_id, text, reply_markup=keyboards.cards_round_summary_keyboard(has_remaining=True))
 
     def _hide_round_cards(chat_id: int) -> None:
@@ -362,7 +361,7 @@ def register(ctx: BotContext) -> dict:
                 bot.delete_message(chat_id, msg_id)
             except Exception:
                 try:
-                    bot.edit_message_text(CARD_HIDDEN_TEXT, chat_id=chat_id, message_id=msg_id, reply_markup=None)
+                    bot.edit_message_text(t(CARD_HIDDEN_TEXT), chat_id=chat_id, message_id=msg_id, reply_markup=None)
                 except Exception:
                     logger.debug("Could not hide card message %s", msg_id, exc_info=True)
         state["card_msg_ids"] = []
@@ -370,7 +369,7 @@ def register(ctx: BotContext) -> dict:
     def _restart_cards_round(chat_id: int) -> None:
         state = _cards_state()
         if state is None or state["phase"] != "summary" or not state["next_ids"]:
-            bot.send_message(chat_id, "Це коло вже неактуальне.")
+            bot.send_message(chat_id, t('Це коло вже неактуальне.'))
             return
         _hide_round_cards(chat_id)
         state.update(
@@ -383,7 +382,7 @@ def register(ctx: BotContext) -> dict:
 
     def _finish_cards(chat_id: int) -> None:
         vocab_session.clear_runtime(ctx.user.id)
-        bot.send_message(chat_id, "Гарна робота! 👍")
+        bot.send_message(chat_id, t('Гарна робота! 👍'))
 
     # ------------------------------------------------------------------
     # study mode 2: match pairs (SPEC.md 6.2 #2)
@@ -405,7 +404,7 @@ def register(ctx: BotContext) -> dict:
     def _start_match(chat_id: int) -> None:
         pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
         if not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         queue = list(pack.word_ids)
         random.shuffle(queue)
@@ -457,9 +456,9 @@ def register(ctx: BotContext) -> dict:
     def _match_text(note: str = "") -> str:
         state = rt()
         rounds = len(state["rounds"])
-        text = f"{MATCH_TITLE}\nРаунд {state['round_no'] + 1} з {rounds}"
+        text = t('{TITLE}\nРаунд {state} з {rounds}', TITLE=t(MATCH_TITLE), state=state['round_no'] + 1, rounds=rounds)
         if state["mistakes"]:
-            text += f" · помилок: {state['mistakes']}"
+            text += t(' · помилок: {state}', state=state['mistakes'])
         return text + (f"\n\n{note}" if note else "")
 
     def _match_markup():
@@ -522,16 +521,16 @@ def register(ctx: BotContext) -> dict:
         state = rt()
         state["total_mistakes"] += state["mistakes"]
         state["words_done"] += state["own_count"]
-        lines = [f"{MATCH_TITLE}\nРаунд {state['round_no'] + 1} з {len(state['rounds'])} — усі пари знайдено ✅"]
+        lines = [t('{TITLE}\nРаунд {state} з {len} — усі пари знайдено ✅', TITLE=t(MATCH_TITLE), state=state['round_no'] + 1, len=len(state['rounds']))]
         lines.extend(f"{repo.get_word(i).english} — {repo.get_word(i).translation}" for i in state["words"])
         _edit_match(chat_id, "\n".join(lines), with_buttons=False)
         has_next = state["round_no"] + 1 < len(state["rounds"])
-        result = f"Помилок у раунді: {state['mistakes']}" if state["mistakes"] else "Без жодної помилки! 🎯"
+        result = t('Помилок у раунді: {state}', state=state['mistakes']) if state["mistakes"] else t('Без жодної помилки! 🎯')
         if has_next:
             bot.send_message(
                 chat_id,
                 result,
-                reply_markup=keyboards.buttons_row([("Наступний раунд", "v:mt:next"), ("Завершити", "v:mt:done")]),
+                reply_markup=keyboards.buttons_row([(t('Наступний раунд'), "v:mt:next"), (t('Завершити'), "v:mt:done")]),
             )
         else:
             _match_summary(chat_id, prefix=result + "\n\n")
@@ -539,7 +538,7 @@ def register(ctx: BotContext) -> dict:
     def _next_match_round(chat_id: int) -> None:
         state = rt()
         if state.get("mode") != MATCH_MODE or state["round_no"] + 1 >= len(state["rounds"]):
-            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            bot.send_message(chat_id, t('Ця вправа вже завершена.'))
             return
         if len(state["done_left"]) < len(state["words"]):
             return  # the current round is still going (a stray old button)
@@ -549,12 +548,12 @@ def register(ctx: BotContext) -> dict:
     def _match_summary(chat_id: int, prefix: str = "") -> None:
         state = rt()
         if state.get("mode") != MATCH_MODE:
-            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            bot.send_message(chat_id, t('Ця вправа вже завершена.'))
             return
         total = state["total_mistakes"]
         text = (
-            f"{prefix}🔗 Пари завершено! Слів пакета пройдено: {state['words_done']}\n"
-            + (f"Помилок усього: {total}" if total else "Без жодної помилки!")
+            t('{prefix}🔗 Пари завершено! Слів пакета пройдено: {state}\n', prefix=prefix, state=state['words_done'])
+            + (t('Помилок усього: {total}', total=total) if total else t('Без жодної помилки!'))
         )
         vocab_session.clear_runtime(ctx.user.id)
         bot.send_message(chat_id, text)
@@ -582,7 +581,7 @@ def register(ctx: BotContext) -> dict:
     def _start_translate(chat_id: int) -> None:
         pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
         if not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         queue = list(pack.word_ids)
         random.shuffle(queue)
@@ -594,11 +593,7 @@ def register(ctx: BotContext) -> dict:
         state["mistakes"] = 0
         bot.send_message(
             chat_id,
-            "✍️ Переклад укр → англ\n\n"
-            "Порада: клавіатура телефона любить автовиправляти англійські слова. "
-            "Якщо відповідь через це зарахують неправильно — під нею буде кнопка "
-            "«це автокорекція», яка перезарахує її на правильну. Вимкнути автовиправлення "
-            "самому можна в налаштуваннях клавіатури телефона.",
+            t('✍️ Переклад укр → англ\n\nПорада: клавіатура телефона любить автовиправляти англійські слова. Якщо відповідь через це зарахують неправильно — під нею буде кнопка «це автокорекція», яка перезарахує її на правильну. Вимкнути автовиправлення самому можна в налаштуваннях клавіатури телефона.'),
         )
         _ask_translate_word(chat_id)
 
@@ -607,8 +602,7 @@ def register(ctx: BotContext) -> dict:
         word = repo.get_word(state["queue"][0])
         done = state["total"] - len(set(state["queue"]))
         text = (
-            f"{keyboards.progress_bar(done + 1, state['total'])}\n\n"
-            f"🇺🇦 *{word.translation}*\n\nНапиши переклад англійською:" + menu.MENU_HINT
+            t('{bar}\n\n🇺🇦 *{translation}*\n\nНапиши переклад англійською:', bar=keyboards.progress_bar(done + 1, state['total']), translation=word.translation) + menu.hint()
         )
         sent = bot.send_message(chat_id, text, parse_mode="Markdown")
         bot.register_next_step_handler(sent, _handle_translate_answer)
@@ -631,7 +625,7 @@ def register(ctx: BotContext) -> dict:
         ctx.record_activity(chat_id)
         grade, closest = exercises.grade_write_answer(answer, [c.english for c in candidates])
         if grade == text_match.CORRECT:
-            bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}")
+            bot.send_message(chat_id, t('✅ Правильно! Твоя відповідь: {answer}', answer=answer))
         else:
             state["mistakes"] += 1
             state["queue"].append(word_id)  # ask again later in this session
@@ -654,11 +648,11 @@ def register(ctx: BotContext) -> dict:
         if grade == text_match.NEAR and closest:
             hint = text_match.spelling_hint(answer, closest)
             return (
-                f"🟡 Майже! Твоя відповідь: {answer}\nПравильно: {right_answers}"
-                + (f"\nНе так: {hint}" if hint else "")
-                + ("\nПравопис теж рахується, тож слово ще повернеться." if retry_note else "")
+                t('🟡 Майже! Твоя відповідь: {answer}\nПравильно: {answers}', answer=answer, answers=right_answers)
+                + (t('\nНе так: {hint}', hint=hint) if hint else "")
+                + (t('\nПравопис теж рахується, тож слово ще повернеться.') if retry_note else "")
             )
-        return f"❌ Твоя відповідь: {answer}\nПравильно: {right_answers}"
+        return t('❌ Твоя відповідь: {answer}\nПравильно: {answers}', answer=answer, answers=right_answers)
 
     def _accept_autocorrect(chat_id: int, word_id: int) -> None:
         """"✏️ Це автокорекція — зарахувати" on a wrong-answer message. The
@@ -667,16 +661,16 @@ def register(ctx: BotContext) -> dict:
         must not re-send a question or it would duplicate the live prompt."""
         state = rt()
         if state.get("mode") != "translate" or word_id not in state.get("queue", []):
-            bot.send_message(chat_id, "Це слово вже опрацьоване.")
+            bot.send_message(chat_id, t('Це слово вже опрацьоване.'))
             return
         state["queue"].remove(word_id)
         state["mistakes"] = max(0, state["mistakes"] - 1)
-        bot.send_message(chat_id, "Зараховано ✅ Більше не питатиму це слово в цій сесії.")
+        bot.send_message(chat_id, t('Зараховано ✅ Більше не питатиму це слово в цій сесії.'))
 
     def _finish_translate(chat_id: int) -> None:
         mistakes = rt().get("mistakes", 0)
         vocab_session.clear_runtime(ctx.user.id)
-        text = "🎉 Переклад завершено!" + (f"\nПомилок: {mistakes}" if mistakes else " Без жодної помилки!")
+        text = t('🎉 Переклад завершено!') + (t('\nПомилок: {mistakes}', mistakes=mistakes) if mistakes else t(' Без жодної помилки!'))
         bot.send_message(chat_id, text)
 
     # ------------------------------------------------------------------
@@ -699,7 +693,7 @@ def register(ctx: BotContext) -> dict:
     def _start_fill_blank(chat_id: int, variant: str) -> None:
         pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
         if not pack.word_ids:
-            bot.send_message(chat_id, "У пакеті ще немає слів.")
+            bot.send_message(chat_id, t('У пакеті ще немає слів.'))
             return
         queue = list(pack.word_ids)
         random.shuffle(queue)
@@ -718,9 +712,9 @@ def register(ctx: BotContext) -> dict:
             no_sentence=[],
             current=None,
         )
-        intro = "🧩 Речення з пропуском\n\nВстав пропущене слово. Якщо в реченні є інші незнайомі слова — тисни «🇺🇦 Переклад речення»."
+        intro = t('🧩 Речення з пропуском\n\nВстав пропущене слово. Якщо в реченні є інші незнайомі слова — тисни «🇺🇦 Переклад речення».')
         if variant == FILL_BLANK_WRITE:
-            intro += "\n\nПорада: якщо клавіатура автовиправить слово й відповідь не зарахують — під нею буде кнопка «це автокорекція»."
+            intro += t('\n\nПорада: якщо клавіатура автовиправить слово й відповідь не зарахують — під нею буде кнопка «це автокорекція».')
         bot.send_message(chat_id, intro)
         _ask_fill_blank(chat_id)
 
@@ -766,7 +760,7 @@ def register(ctx: BotContext) -> dict:
         options = _fill_blank_options(word, sentence) if state["variant"] == FILL_BLANK_CHOICE else None
         state["current"] = {"word_id": word.id, "sentence_id": sentence.id, "options": options}
         done = state["total"] - len(set(state["queue"]))
-        prompt = "Обери пропущене слово:" if options else "Напиши пропущене слово:" + menu.MENU_HINT
+        prompt = t('Обери пропущене слово:') if options else t('Напиши пропущене слово:') + menu.hint()
         text = f"{keyboards.progress_bar(done + 1, state['total'])}\n\n{sentence.sentence}\n\n{prompt}"
         sent = bot.send_message(
             chat_id,
@@ -799,13 +793,13 @@ def register(ctx: BotContext) -> dict:
     def _pick_fill_blank_option(chat_id: int, word_id: int, index: int) -> None:
         current = _fill_blank_current(word_id)
         if current is None or not current["options"] or index >= len(current["options"]):
-            bot.send_message(chat_id, "Це питання вже неактуальне.")
+            bot.send_message(chat_id, t('Це питання вже неактуальне.'))
             return
         _grade_fill_blank(chat_id, current["options"][index], is_skip=False)
 
     def _skip_fill_blank(chat_id: int, word_id: int) -> None:
         if _fill_blank_current(word_id) is None:
-            bot.send_message(chat_id, "Це питання вже неактуальне.")
+            bot.send_message(chat_id, t('Це питання вже неактуальне.'))
             return
         _grade_fill_blank(chat_id, "", is_skip=True)
 
@@ -820,7 +814,7 @@ def register(ctx: BotContext) -> dict:
         grade, closest = (text_match.WRONG, None) if is_skip else fb_sentences.grade(answer, word, sentence)
         ctx.record_activity(chat_id)
         if grade == text_match.CORRECT:
-            bot.send_message(chat_id, f"✅ Правильно! Твоя відповідь: {answer}\n\n{full}")
+            bot.send_message(chat_id, t('✅ Правильно! Твоя відповідь: {answer}\n\n{full}', answer=answer, full=full))
         else:
             state["mistakes"] += 1
             state["attempts"][word_id] = state["attempts"].get(word_id, 0) + 1
@@ -828,14 +822,14 @@ def register(ctx: BotContext) -> dict:
                 state["repeated"].append(word.english)
             state["queue"].insert(min(FB_REQUEUE_GAP, len(state["queue"])), word_id)
             if is_skip:
-                head = f"🤷 Нічого страшного.\nПравильно: {sentence.answer}"
+                head = t('🤷 Нічого страшного.\nПравильно: {answer}', answer=sentence.answer)
             else:
                 head = _wrong_answer_text(answer, grade, closest, sentence.answer, retry_note=False)
             autocorrect = f"v:fb:ok:{word_id}" if not is_skip and state["variant"] == FILL_BLANK_WRITE else None
             markup = keyboards.answer_feedback_keyboard(autocorrect, _note_word_id([word]))
             bot.send_message(
                 chat_id,
-                f"{head}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.",
+                t('{head}\n\n{full}\n\nЦе слово ще повернеться з іншим реченням.', head=head, full=full),
                 reply_markup=markup,
             )
         _ask_fill_blank(chat_id)
@@ -847,7 +841,7 @@ def register(ctx: BotContext) -> dict:
         move on to the next one instead."""
         state = rt()
         if state.get("mode") != FILL_BLANK or word_id not in state.get("queue", []):
-            bot.send_message(chat_id, "Це слово вже опрацьоване.")
+            bot.send_message(chat_id, t('Це слово вже опрацьоване.'))
             return
         is_live = state.get("current") is not None and state["current"]["word_id"] == word_id
         state["queue"].remove(word_id)
@@ -856,7 +850,7 @@ def register(ctx: BotContext) -> dict:
             english = repo.get_word(word_id).english
             if english in state["repeated"]:
                 state["repeated"].remove(english)
-        bot.send_message(chat_id, "Зараховано ✅ Більше не питатиму це слово в цій сесії.")
+        bot.send_message(chat_id, t('Зараховано ✅ Більше не питатиму це слово в цій сесії.'))
         if is_live:
             state["current"] = None
             _ask_fill_blank(chat_id)
@@ -884,17 +878,17 @@ def register(ctx: BotContext) -> dict:
     def _finish_fill_blank(chat_id: int) -> None:
         state = rt()
         if state.get("mode") != FILL_BLANK:
-            bot.send_message(chat_id, "Ця вправа вже завершена.")
+            bot.send_message(chat_id, t('Ця вправа вже завершена.'))
             return
         bot.clear_step_handler_by_chat_id(chat_id)
         passed = state["total"] - len(set(state["queue"])) - len(state["no_sentence"])
-        lines = ["🧩 Речення з пропуском завершено!" if not state["queue"] else "🧩 Вправу зупинено."]
-        lines.append(f"Правильно вставлено слів: {passed} з {state['total']}")
-        lines.append(f"Помилок: {state['mistakes']}" if state["mistakes"] else "Без жодної помилки!")
+        lines = [t('🧩 Речення з пропуском завершено!') if not state["queue"] else t('🧩 Вправу зупинено.')]
+        lines.append(t('Правильно вставлено слів: {passed} з {state}', passed=passed, state=state['total']))
+        lines.append(t('Помилок: {state}', state=state['mistakes']) if state["mistakes"] else t('Без жодної помилки!'))
         if state["repeated"]:
-            lines.append("Довелося повторювати: " + ", ".join(state["repeated"]))
+            lines.append(t('Довелося повторювати: ') + ", ".join(state["repeated"]))
         if state["no_sentence"]:
-            lines.append(f"Не вдалося підготувати речення для {len(state['no_sentence'])} слів — спробуй пізніше.")
+            lines.append(t('Не вдалося підготувати речення для {len} слів — спробуй пізніше.', len=len(state['no_sentence'])))
         vocab_session.clear_runtime(ctx.user.id)
         bot.send_message(chat_id, "\n".join(lines))
 
@@ -938,15 +932,12 @@ def register(ctx: BotContext) -> dict:
         state["suggestions"] = []
         bot.send_message(
             chat_id,
-            "✍️ Додавання слів\n\n"
-            "Напиши англійське слово або вираз — я перевірю написання, покажу переклад "
-            "і додам його в базу разом із 3 реченнями для режиму «Речення з пропуском». "
-            "Можна додавати слова одне за одним; щоб вийти — скористайся меню внизу.",
+            t('✍️ Додавання слів\n\nНапиши англійське слово або вираз — я перевірю написання, покажу переклад і додам його в базу разом із 3 реченнями для режиму «Речення з пропуском». Можна додавати слова одне за одним; щоб вийти — скористайся меню внизу.'),
             reply_markup=menu.keyboard(menu.ADD_WORD_MENU),
         )
         _ask_add_word(chat_id)
 
-    def _ask_add_word(chat_id: int, text: str = "Напиши слово:") -> None:
+    def _ask_add_word(chat_id: int, text: str = t('Напиши слово:')) -> None:
         sent = bot.send_message(chat_id, text)
         bot.clear_step_handler_by_chat_id(chat_id)  # never two live word handlers
         bot.register_next_step_handler(sent, _handle_add_word)
@@ -963,39 +954,39 @@ def register(ctx: BotContext) -> dict:
         chat_id = message.chat.id
         text = " ".join((message.text or "").split())
         if not text:
-            _ask_add_word(chat_id, "Надішли слово текстом:")
+            _ask_add_word(chat_id, t('Надішли слово текстом:'))
             return
         rt()["suggestions"] = []
         if _report_existing(chat_id, text):
-            _ask_add_word(chat_id, "Наступне слово:")
+            _ask_add_word(chat_id, t('Наступне слово:'))
             return
         try:
             check = provider.check_word(text)
         except AIGenerationError:
-            _ask_add_word(chat_id, "Не вдалося перевірити слово, спробуй ще раз за хвилину.")
+            _ask_add_word(chat_id, t('Не вдалося перевірити слово, спробуй ще раз за хвилину.'))
             return
         if check.status == WORD_OK:
             _add_checked_word(chat_id, check.word, check.translation)
-            _ask_add_word(chat_id, "Наступне слово:")
+            _ask_add_word(chat_id, t('Наступне слово:'))
         elif check.status == WORD_TYPO:
             rt()["suggestions"] = [(s.word, s.translation) for s in check.suggestions]
-            lines = [f"🤔 Слова «{text}» не знайшов. Можливо, ви мали на увазі:"]
+            lines = [t('🤔 Слова «{text}» не знайшов. Можливо, ви мали на увазі:', text=text)]
             lines.extend(f"• {s.word} — {s.translation}" if s.translation else f"• {s.word}" for s in check.suggestions)
             bot.send_message(
                 chat_id,
                 "\n".join(lines),
                 reply_markup=keyboards.add_word_suggestions_keyboard([s.word for s in check.suggestions]),
             )
-            _ask_add_word(chat_id, "Обери варіант або напиши слово ще раз:")
+            _ask_add_word(chat_id, t('Обери варіант або напиши слово ще раз:'))
         else:
-            bot.send_message(chat_id, f"🚫 Слова «{text}» не існує. Перевір, що написав, і спробуй ще раз.")
-            _ask_add_word(chat_id, "Напиши слово:")
+            bot.send_message(chat_id, t('🚫 Слова «{text}» не існує. Перевір, що написав, і спробуй ще раз.', text=text))
+            _ask_add_word(chat_id, t('Напиши слово:'))
 
     def _pick_add_suggestion(chat_id: int, index: int) -> None:
         state = rt()
         suggestions = state.get("suggestions") if state.get("mode") == ADD_MODE else None
         if not suggestions or index >= len(suggestions):
-            bot.send_message(chat_id, "Ці варіанти вже неактуальні.")
+            bot.send_message(chat_id, t('Ці варіанти вже неактуальні.'))
             return
         state["suggestions"] = []
         english, translation = suggestions[index]
@@ -1006,8 +997,8 @@ def register(ctx: BotContext) -> dict:
                 try:
                     _add_checked_word(chat_id, english, provider.translate(english))
                 except AIGenerationError:
-                    bot.send_message(chat_id, "Не вдалося отримати переклад, спробуй ще раз за хвилину.")
-        _ask_add_word(chat_id, "Наступне слово:")
+                    bot.send_message(chat_id, t('Не вдалося отримати переклад, спробуй ще раз за хвилину.'))
+        _ask_add_word(chat_id, t('Наступне слово:'))
 
     def _report_existing(chat_id: int, english: str) -> bool:
         """Tells the user if `english` is already in their base (it is not
@@ -1015,11 +1006,11 @@ def register(ctx: BotContext) -> dict:
         word = repo.find_word(ctx.user.id, english)
         if word is None:
             return False
-        when = "Ти його вже вивчив 🎓" if word.is_learned else "Воно ще буде у твоїх пакетах для вивчення 📚"
+        when = t('Ти його вже вивчив 🎓') if word.is_learned else t('Воно ще буде у твоїх пакетах для вивчення 📚')
         bot.send_message(
             chat_id,
-            f"«{word.english}» — {word.translation}\n\nЦе слово вже є в базі, тож повторно не додаю. {when}",
-            reply_markup=keyboards.single_button("🔊 Озвучити", f"v:say:{word.id}"),
+            t('«{english}» — {translation}\n\nЦе слово вже є в базі, тож повторно не додаю. {when}', english=word.english, translation=word.translation, when=when),
+            reply_markup=keyboards.single_button(t('🔊 Озвучити'), f"v:say:{word.id}"),
         )
         return True
 
@@ -1043,18 +1034,18 @@ def register(ctx: BotContext) -> dict:
         fb_sentences.save_generated(repo, provider, word.id, generated)
         if note:
             repo.set_usage_note(word.id, note)
-        lines = [f"✅ Додано: {word.english} — {word.translation}"]
+        lines = [t('✅ Додано: {english} — {translation}', english=word.english, translation=word.translation)]
         if note:
             lines.append(f"\n💡 {note}")
         if generated:
-            lines.append(f"\nРечення для вправи «Речення з пропуском» ({len(generated)}):")
+            lines.append(t('\nРечення для вправи «Речення з пропуском» ({len}):', len=len(generated)))
             lines.extend(f"• {s.sentence.replace(fb_sentences.BLANK, s.answer)}\n  {s.translation}" for s in generated)
         else:
-            lines.append("\nРечення зараз не вдалося згенерувати — вони з'являться, коли слово дійде до вправи.")
+            lines.append(t("\nРечення зараз не вдалося згенерувати — вони з'являться, коли слово дійде до вправи."))
         bot.send_message(
             chat_id,
             "\n".join(lines),
-            reply_markup=keyboards.single_button("🔊 Озвучити", f"v:say:{word.id}"),
+            reply_markup=keyboards.single_button(t('🔊 Озвучити'), f"v:say:{word.id}"),
         )
 
     # ------------------------------------------------------------------
@@ -1095,7 +1086,7 @@ def register(ctx: BotContext) -> dict:
         state["results"] = {}
         state["practice_mode"] = True
         state["mc_options"] = {}
-        bot.send_message(chat_id, "Вільне повторення (не впливає на прогрес):")
+        bot.send_message(chat_id, t('Вільне повторення (не впливає на прогрес):'))
         _start_stage(chat_id, STAGE_FLASHCARDS)
 
     # ------------------------------------------------------------------
@@ -1137,7 +1128,7 @@ def register(ctx: BotContext) -> dict:
     def _send_word_audio(chat_id: int, word) -> None:
         audio = tts.synthesize_speech(word.english)
         if audio is None:
-            bot.send_message(chat_id, "Не вдалося згенерувати озвучення, спробуй ще раз.")
+            bot.send_message(chat_id, t('Не вдалося згенерувати озвучення, спробуй ще раз.'))
             return
         buffer = io.BytesIO(audio)
         buffer.name = f"{word.english}.mp3"
@@ -1162,7 +1153,7 @@ def register(ctx: BotContext) -> dict:
         if index not in state["mc_options"]:
             state["mc_options"][index] = exercises.build_multiple_choice_options(repo, word)
         options, _ = state["mc_options"][index]
-        text = f"{keyboards.progress_bar(index + 1, len(words))}\n\nЯкий переклад слова *{word.english}*?"
+        text = t('{bar}\n\nЯкий переклад слова *{english}*?', bar=keyboards.progress_bar(index + 1, len(words)), english=word.english)
         bot.send_message(
             chat_id, text, parse_mode="Markdown",
             reply_markup=keyboards.options_keyboard("v:mc", index, options),
@@ -1176,7 +1167,7 @@ def register(ctx: BotContext) -> dict:
         state["results"].setdefault(word.id, {})["mc_correct"] = correct
         if not state.get("practice_mode"):
             repo.log_review(word.id, clock.today(), EXERCISE_MULTIPLE_CHOICE, 5 if correct else 1)
-        feedback = "✅ Правильно!" if correct else f"❌ Правильна відповідь: {options[correct_index]}"
+        feedback = t('✅ Правильно!') if correct else t('❌ Правильна відповідь: {options}', options=options[correct_index])
         bot.send_message(call.message.chat.id, feedback)
         if index + 1 < len(state["words"]):
             _send_mc_question(call.message.chat.id, index + 1)
@@ -1191,8 +1182,7 @@ def register(ctx: BotContext) -> dict:
         words = rt()["words"]
         word = words[index]
         text = (
-            f"{keyboards.progress_bar(index + 1, len(words))}\n\n"
-            f"Напиши переклад слова: *{word.english}*" + menu.MENU_HINT
+            t('{bar}\n\nНапиши переклад слова: *{english}*', bar=keyboards.progress_bar(index + 1, len(words)), english=word.english) + menu.hint()
         )
         sent = bot.send_message(chat_id, text, parse_mode="Markdown")
         bot.register_next_step_handler(sent, _handle_write_answer, index=index)
@@ -1210,7 +1200,7 @@ def register(ctx: BotContext) -> dict:
         state["results"].setdefault(word.id, {})["write_correct"] = correct
         if not state.get("practice_mode"):
             repo.log_review(word.id, clock.today(), EXERCISE_WRITE, 5 if correct else 1)
-        feedback = "✅ Правильно!" if correct else f"❌ Правильна відповідь: {word.translation}"
+        feedback = t('✅ Правильно!') if correct else t('❌ Правильна відповідь: {translation}', translation=word.translation)
         bot.send_message(message.chat.id, feedback)
         if index + 1 < len(state["words"]):
             _ask_write(message.chat.id, index + 1)
@@ -1226,9 +1216,7 @@ def register(ctx: BotContext) -> dict:
         group = groups[group_index]
         words_str = ", ".join(w.english for w in group)
         text = (
-            f"{keyboards.progress_bar(group_index + 1, len(groups))}\n\n"
-            f"Склади ОДНЕ речення англійською з цими словами (форми можна "
-            f"змінювати): {words_str}" + menu.MENU_HINT
+            t('{bar}\n\nСклади ОДНЕ речення англійською з цими словами (форми можна змінювати): {str}', bar=keyboards.progress_bar(group_index + 1, len(groups)), str=words_str) + menu.hint()
         )
         sent = bot.send_message(chat_id, text)
         bot.register_next_step_handler(sent, _handle_sentence_answer, group_index=group_index)
@@ -1246,8 +1234,8 @@ def register(ctx: BotContext) -> dict:
         try:
             feedback = provider.check_sentence(message.text, [w.english for w in group])
         except AIGenerationError:
-            bot.send_message(message.chat.id, "Не вдалося перевірити, спробуй ще раз за хвилину.")
-            sent = bot.send_message(message.chat.id, "Напиши речення ще раз:")
+            bot.send_message(message.chat.id, t('Не вдалося перевірити, спробуй ще раз за хвилину.'))
+            sent = bot.send_message(message.chat.id, t('Напиши речення ще раз:'))
             bot.register_next_step_handler(sent, _handle_sentence_answer, group_index=group_index)
             return
         for w in group:
@@ -1272,20 +1260,20 @@ def register(ctx: BotContext) -> dict:
         except AIGenerationError:
             bot.send_message(
                 chat_id,
-                "Не вдалося згенерувати текст, спробуй ще раз за хвилину.",
-                reply_markup=keyboards.single_button("Спробувати ще", "v:read:retry"),
+                t('Не вдалося згенерувати текст, спробуй ще раз за хвилину.'),
+                reply_markup=keyboards.single_button(t('Спробувати ще'), "v:read:retry"),
             )
             return
-        bot.send_message(chat_id, text, reply_markup=keyboards.single_button("Готово ✅", "v:read:done"))
+        bot.send_message(chat_id, text, reply_markup=keyboards.single_button(t('Готово ✅'), "v:read:done"))
 
     def _finish_reading(chat_id: int) -> None:
         state = rt()
         session = state["session"]
         if state.get("practice_mode"):
-            bot.send_message(chat_id, "Гарне повторення! 🎉")
+            bot.send_message(chat_id, t('Гарне повторення! 🎉'))
         else:
             vocab_session.finalize_session(repo, session, state["results"])
-            bot.send_message(chat_id, "День завершено! 🎉 Прогрес слів оновлено. До зустрічі завтра!")
+            bot.send_message(chat_id, t('День завершено! 🎉 Прогрес слів оновлено. До зустрічі завтра!'))
         vocab_session.clear_runtime(ctx.user.id)
 
     # ------------------------------------------------------------------
@@ -1307,11 +1295,11 @@ def register(ctx: BotContext) -> dict:
         elif action == "pack":
             if parts[2] == "yes":
                 # drop the Так/Ні buttons so the answer can't be sent twice
-                bot.edit_message_text(f"{call.message.text} — так", chat_id=chat_id, message_id=call.message.message_id)
+                bot.edit_message_text(t('{text} — так', text=call.message.text), chat_id=chat_id, message_id=call.message.message_id)
                 _mark_pack_learned(chat_id)
             else:
                 bot.edit_message_text(
-                    "Добре, пакет лишається — вчимо далі.", chat_id=chat_id, message_id=call.message.message_id
+                    t('Добре, пакет лишається — вчимо далі.'), chat_id=chat_id, message_id=call.message.message_id
                 )
         elif action == "repeat":
             _start_practice_repeat(chat_id)

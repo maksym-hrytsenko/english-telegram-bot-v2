@@ -10,6 +10,7 @@ but the bot says "almost" and shows where the letters differ
 (`grade_answer` / `spelling_hint`).
 """
 
+from core.common.i18n import t
 import difflib
 
 FUZZY_MATCH_THRESHOLD = 0.85
@@ -73,11 +74,11 @@ def spelling_hint(answer: str, expected: str) -> str:
     notes = []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, e, autojunk=False).get_opcodes():
         if tag == "insert":
-            notes.append(f"пропущено «{e[j1:j2]}»")
+            notes.append(t('пропущено «{v}»', v=e[j1:j2]))
         elif tag == "delete":
-            notes.append(f"зайве «{a[i1:i2]}»")
+            notes.append(t('зайве «{v}»', v=a[i1:i2]))
         elif tag == "replace":
-            notes.append(f"«{a[i1:i2]}» замість «{e[j1:j2]}»")
+            notes.append(t('«{v}» замість «{v2}»', v=a[i1:i2], v2=e[j1:j2]))
     return ", ".join(notes)
 
 

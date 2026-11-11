@@ -114,6 +114,8 @@ def live_bot(tmp_path, monkeypatch):
     bot.send_audio = fake_send_audio
 
     ctx = build_context(bot, db_path=str(tmp_path / "integration.db"), provider=FakeProvider())
+    # an existing (Ukrainian) user; the first-start language choice has its own tests
+    ctx.set_language("uk")
     register_all_handlers(ctx)
 
     return bot, ctx, sent, edits, answered
