@@ -97,6 +97,12 @@ def live_bot(tmp_path, monkeypatch):
         answered.append(callback_query_id)
 
     bot.sent_audio = []
+    bot.deleted = []
+
+    def fake_delete_message(chat_id, message_id, *args, **kwargs):
+        bot.deleted.append(message_id)
+
+    bot.delete_message = fake_delete_message
 
     def fake_send_audio(chat_id, audio, **kwargs):
         bot.sent_audio.append({"chat_id": chat_id, "audio": audio, "kwargs": kwargs})
@@ -938,6 +944,156 @@ def test_cards_with_an_empty_pack_shows_a_friendly_message(live_bot):
     bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
 
     assert "немає" in sent[0]["text"].lower()
+
+
+def _two_card_round(bot, ctx, sent):
+    """Starts en_uk cards over two words; returns (first shown, other)."""
+    w1 = ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    w2 = ctx.vocab_repo.add_word(ctx.user.id, "bye", "бувай")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+    first = ctx.vocab_repo.get_word(_card_word_id(sent[-1]))
+    return first, (w2 if first.id == w1.id else w1)
+
+
+def test_cards_double_tap_does_not_skip_the_next_card(live_bot):
+    # Bug from real use: tapping "Вивчив" twice on one card answered the
+    # next card too, so its word flew past unseen.
+    bot, ctx, sent, edits, answered = live_bot
+    w3 = ctx.vocab_repo.add_word(ctx.user.id, "cat", "кіт")
+    first, other = _two_card_round(bot, ctx, sent)
+    del w3
+
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+    second_id = _card_word_id(sent[-1])
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])  # the stray second tap
+
+    assert sent == []  # nothing advanced
+    assert vocab_session.get_runtime(ctx.user.id)["round_word_ids"][1] == second_id
+    assert vocab_session.get_runtime(ctx.user.id)["index"] == 1
+
+
+def test_cards_tap_on_an_older_card_is_ignored(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+
+    edits.clear()
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:show:{first.id}")])
+    bot.process_new_updates([make_callback_update(f"v:cards:again:{first.id}")])
+
+    assert edits == [] and sent == []
+    assert vocab_session.get_runtime(ctx.user.id)["retry_ids"] == []
+
+
+def test_cards_answered_card_collapses_without_the_other_side(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    card_msg_id = vocab_session.get_runtime(ctx.user.id)["current_msg_id"]
+
+    edits.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+
+    collapse = [e for e in edits if e["kwargs"]["message_id"] == card_msg_id][-1]
+    assert collapse["text"] == f"✅ {first.english}"
+    assert first.translation not in collapse["text"]
+    assert _callbacks({"kwargs": collapse["kwargs"]}) == [f"v:cards:undo:{first.id}"]
+
+
+def test_cards_only_the_last_answered_card_keeps_the_undo_button(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    ctx.vocab_repo.add_word(ctx.user.id, "cat", "кіт")
+    first, other = _two_card_round(bot, ctx, sent)
+    first_msg = vocab_session.get_runtime(ctx.user.id)["current_msg_id"]
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+    second_id = _card_word_id(sent[-1])
+
+    edits.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:again:{second_id}")])
+
+    first_edit = [e for e in edits if e["kwargs"]["message_id"] == first_msg][-1]
+    assert first_edit["kwargs"]["reply_markup"] is None
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:undo:{first.id}")])  # two cards back: refused
+    assert "лише останню" in sent[0]["text"]
+
+
+def test_cards_undo_flips_learned_to_retry(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    ctx.vocab_repo.add_word(ctx.user.id, "cat", "кіт")
+    first, other = _two_card_round(bot, ctx, sent)
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+
+    edits.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:undo:{first.id}")])
+
+    assert vocab_session.get_runtime(ctx.user.id)["retry_ids"] == [first.id]
+    assert edits[-1]["text"] == f"🔁 {first.english}"
+    assert _callbacks({"kwargs": edits[-1]["kwargs"]}) == [f"v:cards:undo:{first.id}"]
+
+    bot.process_new_updates([make_callback_update(f"v:cards:undo:{first.id}")])  # and back
+    assert vocab_session.get_runtime(ctx.user.id)["retry_ids"] == []
+
+
+def test_cards_undo_on_the_last_card_corrects_the_round_summary(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{first.id}")])
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{other.id}")])
+    assert "Пройдено всі слова" in sent[-1]["text"]
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update(f"v:cards:undo:{other.id}")])
+
+    assert "Лишилось повторити: 1 з 2" in sent[-1]["text"]
+    sent.clear()
+    bot.process_new_updates([make_callback_update("v:cards:round")])
+    assert other.english in sent[-1]["text"]
+
+
+def test_cards_next_round_deletes_the_previous_rounds_cards(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    round_msgs = list(vocab_session.get_runtime(ctx.user.id)["card_msg_ids"])
+    bot.process_new_updates([make_callback_update(f"v:cards:again:{first.id}")])
+    round_msgs = list(vocab_session.get_runtime(ctx.user.id)["card_msg_ids"])
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{other.id}")])
+
+    bot.deleted.clear()
+    bot.process_new_updates([make_callback_update("v:cards:round")])
+
+    assert bot.deleted == round_msgs and len(round_msgs) == 2
+
+
+def test_cards_hides_old_cards_by_editing_when_telegram_refuses_to_delete(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    bot.process_new_updates([make_callback_update(f"v:cards:again:{first.id}")])
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{other.id}")])
+
+    def refuse(*args, **kwargs):
+        raise RuntimeError("message can't be deleted")
+
+    bot.delete_message = refuse
+    edits.clear()
+    bot.process_new_updates([make_callback_update("v:cards:round")])
+
+    assert sum(1 for e in edits if e["text"] == "🃏 картку приховано") == 2
+
+
+def test_cards_next_round_button_twice_does_not_restart_twice(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    first, other = _two_card_round(bot, ctx, sent)
+    bot.process_new_updates([make_callback_update(f"v:cards:again:{first.id}")])
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{other.id}")])
+    bot.process_new_updates([make_callback_update("v:cards:round")])
+
+    sent.clear()
+    bot.process_new_updates([make_callback_update("v:cards:round")])
+
+    assert "неактуальне" in sent[0]["text"]
 
 
 def test_cards_round_order_is_shuffled(live_bot, monkeypatch):

@@ -176,8 +176,27 @@ def register(ctx: BotContext) -> dict:
     # from the words menu forgets all of that and deals the full pack again.
     # ------------------------------------------------------------------
 
+    #
+    # Robustness rules (all from real use):
+    # - only the card currently on screen reacts to "Показати" / "Вивчив" /
+    #   "Ще ні": a double tap, or a tap on an older card, used to advance
+    #   the round past a word that was never answered;
+    # - an answered card collapses to "✅ front" / "🔁 front" (no other
+    #   side), so scrolling up never shows answers;
+    # - the most recently answered card - and only that one - keeps a
+    #   "↩️" button that flips its answer, in case of a mis-tap;
+    # - "Ще коло" deletes the previous round's cards from the chat.
+    # ------------------------------------------------------------------
+
+    CARDS_MODE = "cards"
+    CARD_HIDDEN_TEXT = "🃏 картку приховано"
+
     def _card_sides(word, direction: str) -> tuple[str, str]:
         return (word.english, word.translation) if direction == CARDS_EN_UK else (word.translation, word.english)
+
+    def _cards_state() -> dict | None:
+        state = rt()
+        return state if state.get("mode") == CARDS_MODE else None
 
     def _start_cards(chat_id: int, direction: str) -> None:
         pack = vocab_session.get_or_create_active_pack(repo, ctx.user.id)
@@ -188,12 +207,24 @@ def register(ctx: BotContext) -> dict:
         random.shuffle(word_ids)
         state = rt()
         state.clear()
-        state["mode"] = "cards"
-        state["direction"] = direction
-        state["round_word_ids"] = word_ids
-        state["retry_ids"] = []
-        state["index"] = 0
+        state.update(
+            mode=CARDS_MODE,
+            direction=direction,
+            round_word_ids=word_ids,
+            retry_ids=[],
+            index=0,
+            phase="card",  # "card" while a card waits for an answer, "summary" between rounds
+            card_msg_ids=[],  # cards of the current round, deleted when the next one starts
+            current_msg_id=None,
+            last_answer=None,  # {"word_id", "learned", "msg_id"} - the one card "↩️" can flip
+        )
         _send_card(chat_id)
+
+    def _current_card_id() -> int | None:
+        state = _cards_state()
+        if state is None or state["phase"] != "card":
+            return None
+        return state["round_word_ids"][state["index"]]
 
     def _send_card(chat_id: int) -> None:
         state = rt()
@@ -203,12 +234,16 @@ def register(ctx: BotContext) -> dict:
         front, _ = _card_sides(word, state["direction"])
         text = f"{keyboards.progress_bar(index + 1, len(word_ids))}\n\n*{front}*"
         show_audio = state["direction"] == CARDS_EN_UK
-        bot.send_message(
+        sent = bot.send_message(
             chat_id, text, parse_mode="Markdown",
             reply_markup=keyboards.cards_keyboard(word.id, revealed=False, show_audio=show_audio),
         )
+        state["current_msg_id"] = sent.message_id
+        state["card_msg_ids"].append(sent.message_id)
 
     def _reveal_card(call, word_id: int) -> None:
+        if _current_card_id() != word_id:
+            return  # an old card: revealing it would only leak an answer
         state = rt()
         word = repo.get_word(word_id)
         front, back = _card_sides(word, state["direction"])
@@ -228,10 +263,34 @@ def register(ctx: BotContext) -> dict:
         if word is not None:
             _send_word_audio(call.message.chat.id, word)
 
+    def _collapse_card(chat_id: int, msg_id: int, word_id: int, learned: bool, undoable: bool) -> None:
+        """Answered card -> just its mark and front side; the "↩️" button
+        only while it is the last answered card."""
+        state = rt()
+        front, _ = _card_sides(repo.get_word(word_id), state["direction"])
+        mark = "✅" if learned else "🔁"
+        try:
+            bot.edit_message_text(
+                f"{mark} {front}",
+                chat_id=chat_id,
+                message_id=msg_id,
+                reply_markup=keyboards.cards_undo_keyboard(word_id, learned) if undoable else None,
+            )
+        except Exception:  # message too old / already gone - nothing to collapse
+            logger.debug("Could not collapse card message %s", msg_id, exc_info=True)
+
     def _mark_card(chat_id: int, word_id: int, learned: bool) -> None:
+        if _current_card_id() != word_id:
+            return  # double tap or a tap on an older card: never advance twice
         state = rt()
         if not learned:
             state["retry_ids"].append(word_id)  # "ще ні" - back in the next round
+        previous = state["last_answer"]
+        if previous is not None:
+            _collapse_card(chat_id, previous["msg_id"], previous["word_id"], previous["learned"], undoable=False)
+        msg_id = state["current_msg_id"]
+        state["last_answer"] = {"word_id": word_id, "learned": learned, "msg_id": msg_id}
+        _collapse_card(chat_id, msg_id, word_id, learned, undoable=True)
         index = state["index"]
         word_ids = state["round_word_ids"]
         if index + 1 < len(word_ids):
@@ -240,23 +299,75 @@ def register(ctx: BotContext) -> dict:
         else:
             _finish_round(chat_id)
 
+    def _undo_card(chat_id: int, word_id: int) -> None:
+        """"↩️" on the last answered card: flips "вивчив" <-> "ще ні". Works
+        both mid-round and right after the round's summary (then the summary
+        is re-sent with the corrected count)."""
+        state = _cards_state()
+        last = state.get("last_answer") if state else None
+        if last is None or last["word_id"] != word_id:
+            bot.send_message(chat_id, "Змінити можна лише останню відповідь.")
+            return
+        learned = not last["learned"]
+        last["learned"] = learned
+        target = state["retry_ids"] if state["phase"] == "card" else state["next_ids"]
+        if learned:
+            if word_id in target:
+                target.remove(word_id)
+        elif word_id not in target:
+            target.append(word_id)
+        _collapse_card(chat_id, last["msg_id"], word_id, learned, undoable=True)
+        if state["phase"] == "summary":
+            _send_round_summary(chat_id, corrected=True)
+
     def _finish_round(chat_id: int) -> None:
         state = rt()
-        total = len(state["round_word_ids"])
         remaining_ids = state["retry_ids"]
         random.shuffle(remaining_ids)
-        state["round_word_ids"] = remaining_ids
+        state["next_ids"] = remaining_ids
         state["retry_ids"] = []
-        state["index"] = 0
-        if not remaining_ids:
-            bot.send_message(chat_id, "🎉 Пройдено всі слова цього кола карток!")
-            vocab_session.clear_runtime(ctx.user.id)
+        state["phase"] = "summary"
+        state["current_msg_id"] = None
+        _send_round_summary(chat_id)
+
+    def _send_round_summary(chat_id: int, corrected: bool = False) -> None:
+        state = rt()
+        remaining = len(state["next_ids"])
+        prefix = "Виправлено ↩️\n" if corrected else ""
+        if not remaining:
+            bot.send_message(chat_id, prefix + "🎉 Пройдено всі слова цього кола карток!")
             return
-        text = f"Коло завершено ✅\nЛишилось повторити: {len(remaining_ids)} з {total}"
+        total = len(state["round_word_ids"])
+        text = f"{prefix}Коло завершено ✅\nЛишилось повторити: {remaining} з {total}"
         bot.send_message(chat_id, text, reply_markup=keyboards.cards_round_summary_keyboard(has_remaining=True))
 
+    def _hide_round_cards(chat_id: int) -> None:
+        """Removes the finished round's cards, so the next round can't be
+        answered by scrolling up. Telegram refuses to delete messages older
+        than 48h - those get blanked instead."""
+        state = rt()
+        for msg_id in state["card_msg_ids"]:
+            try:
+                bot.delete_message(chat_id, msg_id)
+            except Exception:
+                try:
+                    bot.edit_message_text(CARD_HIDDEN_TEXT, chat_id=chat_id, message_id=msg_id, reply_markup=None)
+                except Exception:
+                    logger.debug("Could not hide card message %s", msg_id, exc_info=True)
+        state["card_msg_ids"] = []
+
     def _restart_cards_round(chat_id: int) -> None:
-        rt()["index"] = 0
+        state = _cards_state()
+        if state is None or state["phase"] != "summary" or not state["next_ids"]:
+            bot.send_message(chat_id, "Це коло вже неактуальне.")
+            return
+        _hide_round_cards(chat_id)
+        state.update(
+            round_word_ids=state.pop("next_ids"),
+            index=0,
+            phase="card",
+            last_answer=None,
+        )
         _send_card(chat_id)
 
     def _finish_cards(chat_id: int) -> None:
@@ -1020,6 +1131,8 @@ def register(ctx: BotContext) -> dict:
                     _mark_card(chat_id, word_id, True)
                 elif sub == "again":
                     _mark_card(chat_id, word_id, False)
+                elif sub == "undo":
+                    _undo_card(chat_id, word_id)
         elif action == "add":
             if parts[2] == "pick":
                 _pick_add_suggestion(chat_id, int(parts[3]))

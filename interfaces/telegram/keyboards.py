@@ -62,6 +62,12 @@ def cards_keyboard(word_id: int, revealed: bool, show_audio: bool) -> types.Inli
     return markup
 
 
+def cards_undo_keyboard(word_id: int, learned: bool) -> types.InlineKeyboardMarkup:
+    """The one button left on the last answered card: flips its answer."""
+    label = "↩️ Змінити на «Ще ні»" if learned else "↩️ Змінити на «Вивчив»"
+    return single_button(label, f"v:cards:undo:{word_id}")
+
+
 def cards_round_summary_keyboard(has_remaining: bool) -> types.InlineKeyboardMarkup:
     buttons = [("Завершити", "v:cards:done")]
     if has_remaining:
