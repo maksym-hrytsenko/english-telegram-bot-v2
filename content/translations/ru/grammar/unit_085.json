@@ -1,0 +1,141 @@
+{
+ "exercises": {
+  "85.1.10": {
+   "prompt": "Вставьте some или any.\n\nЕсли есть ___ непонятные слова, посмотри их в словаре."
+  },
+  "85.1.11a": {
+   "prompt": "Вставьте some или any.\n\nМы хотели купить ___ винограда, но в магазине не было any."
+  },
+  "85.1.11b": {
+   "prompt": "Вставьте some или any.\n\nМы хотели купить some винограда, но в магазине не было ___."
+  },
+  "85.1.2": {
+   "prompt": "Вставьте some или any.\n\nСегодня вечером я иду гулять с ___ друзьями."
+  },
+  "85.1.3": {
+   "prompt": "Вставьте some или any.\n\nТы видел ___ хорошие фильмы в последнее время?"
+  },
+  "85.1.4": {
+   "prompt": "Вставьте some или any.\n\nЯ бы хотел ___ информацию о том, что можно посмотреть в городе."
+  },
+  "85.1.5a": {
+   "prompt": "Вставьте some или any.\n\nУ меня не было ___ денег. Пришлось занять some."
+  },
+  "85.1.5b": {
+   "prompt": "Вставьте some или any.\n\nУ меня не было any денег. Пришлось занять ___."
+  },
+  "85.1.6": {
+   "prompt": "Вставьте some или any.\n\nСнять деньги картой можно в ___ банкомате."
+  },
+  "85.1.7": {
+   "prompt": "Вставьте some или any.\n\nТе яблоки хорошие. Купим ___?"
+  },
+  "85.1.8": {
+   "prompt": "Вставьте some или any.\n\nСо специальным туристическим билетом можно ехать ___ поездом."
+  },
+  "85.1.9": {
+   "prompt": "Вставьте some или any.\n\n«Можно мне ещё ___ кофе?» — «Конечно. Наливай.»"
+  },
+  "85.2.10": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nПочему ты заглядываешь под кровать? Ты ___ потерял?"
+  },
+  "85.2.11": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nЗдесь запрещено парковаться. ___, кто здесь припаркуется, заплатит штраф."
+  },
+  "85.2.12a": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nБыстрее, пошли! ___ идёт, и я не хочу, чтобы anybody нас увидел."
+  },
+  "85.2.12b": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nБыстрее, пошли! somebody идёт, и я не хочу, чтобы ___ нас увидел."
+  },
+  "85.2.13": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nОни всё время сидят дома. Кажется, они никогда ___ не ходят."
+  },
+  "85.2.14": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nДжонатан встал и вышел, не сказав ___."
+  },
+  "85.2.15": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\n«Можно тебя ___ спросить?» — «Конечно. Что именно?»"
+  },
+  "85.2.16a": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nСара из-за ___ расстроилась и отказывалась говорить с anybody."
+  },
+  "85.2.16b": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nСара из-за something расстроилась и отказывалась говорить с ___."
+  },
+  "85.2.17a": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nМне нужен ___, чтобы перевести. Здесь есть anybody, кто говорит по-английски?"
+  },
+  "85.2.17b": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nМне нужен somebody, чтобы перевести. Здесь есть ___, кто говорит по-английски?"
+  },
+  "85.2.18": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nСью очень скрытная. Она никогда ___. (2 слова)"
+  },
+  "85.2.2": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\n___ у двери. Посмотришь, кто там?"
+  },
+  "85.2.3": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\n___ не против, если я открою окно?"
+  },
+  "85.2.4": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nЯ не умею водить и ___ не знаю о машинах."
+  },
+  "85.2.5": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nТы, наверное, голоден. Давай принесу тебе ___ поесть."
+  },
+  "85.2.6": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nЭмма очень терпима. Она никогда ни на ___ не жалуется."
+  },
+  "85.2.7": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nНа пляже почти ___ не было. Он был почти пуст."
+  },
+  "85.2.8": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nДавай куда-нибудь поедем. Поедем ___, где тепло и солнечно."
+  },
+  "85.2.9": {
+   "prompt": "Дополните предложения: some- или any- + -body/-thing/-where.\n\nЯ сейчас ухожу. Если ___ спросит, где я, скажи, что не знаешь."
+  },
+  "85.3.2": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Когда встретимся? В понедельник?\nB: Мне всё равно. ___ на следующей неделе подойдёт."
+  },
+  "85.3.3": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Что будешь есть?\nB: ___. Мне всё равно. Что есть."
+  },
+  "85.3.4": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Кого мне пригласить на вечеринку?\nB: Это твоя вечеринка. Можешь пригласить ___, кого хочешь."
+  },
+  "85.3.5": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Какую работу ты ищешь?\nB: ___. Неважно какую."
+  },
+  "85.3.6": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Куда мне сесть?\nB: Как хочешь. Садись ___."
+  },
+  "85.3.7": {
+   "prompt": "Дополните ответ. Употребляйте any (+ существительное) или anybody/anything/anywhere.\n\nA: Этой машиной сложно пользоваться?\nB: Нет, легко. ___ быстро научится."
+  }
+ },
+ "theory": [
+  {
+   "body": "В целом *some* (а также somebody/someone/something) употребляем в *утвердительных* предложениях, а *any* (anybody и т. п.) — в *отрицательных*:\nWe bought some flowers. / We didn't buy any flowers.\nHe's busy. He has some work to do. / He's lazy. He never does any work.\nThere's somebody at the door. / There isn't anybody at the door.\nI want something to eat. / I don't want anything to eat.\n\nany употребляем и здесь, потому что значение отрицательное:\nShe went out without any money. (не взяла денег)\nHe refused to eat anything. (ничего не съел)\nIt's a very easy exam. Hardly anybody fails. (= почти никто не проваливает)",
+   "title": "some в утвердительных, any в отрицательных предложениях"
+  },
+  {
+   "body": "В вопросах употребляем и some, и any. *some/somebody/something* — когда знаем или думаем, что человек или вещь *существует*:\nAre you waiting for somebody? (думаю, ты кого-то ждёшь)\nsome — в вопросах, когда *просим или предлагаем*:\nCan I have some sugar, please? (сахар, наверное, есть)\nWould you like something to eat? (есть что поесть)\nНо в основном в вопросах — *any*: мы не знаем, существует ли вещь или человек:\nDo you have any luggage? (возможно, есть, возможно, нет)\nIs there anybody in the house? (возможно, кто-то есть, а возможно, нет)",
+   "title": "some и any в вопросах"
+  },
+  {
+   "body": "Можно употреблять *if + any*:\nLet me know if you need anything.\nIf anyone has any questions, I'll be pleased to answer them.\nЭти предложения имеют значение «если»:\nI'm sorry for any trouble I've caused. (= если я доставил хлопоты)\nThe police want to speak to anyone who saw the accident. (= если кто-то видел)\n\nany также значит *«любой, неважно какой»*:\nYou can take any bus. They all go to the centre.\nCome and see me any time you want.\nТак же anybody/anyone/anything/anywhere:\nWe forgot to lock the door. Anybody could have come in.\nA: I'm hungry. I want something to eat. B: What would you like? A: I don't mind. Anything. (= что угодно)\nB: Let's go out somewhere. A: Where shall we go? B: Anywhere. I just want to go out.\n\n*Somebody/someone/anybody/anyone* — единственное число: Someone is here to see you.\nНо после них употребляем *they/them/their*:\nSomeone has forgotten their umbrella. (= его или её зонт)\nIf anybody wants to leave early, they can.\n\nСм. также: not … any — юнит 86; some of / any of — 88; hardly any — 101C.",
+   "title": "if + any; any = неважно какой"
+  },
+  {
+   "body": "*some: утвердительные предложения, предложения и просьбы*\nI bought some bread. · Would you like some tea? · Can I have some water?\n*any: отрицания и вопросы*\nI don't have any money. · Have you got any questions?\n\n*some в вопросах, когда ждём \"да\"*\nDid you buy some milk? (думаю, что купил)\n\n*any = неважно какой (в утверждениях)*\nYou can take any bus — they all go to the centre. · Call me any time.\n\n*somebody / something / somewhere и anybody / anything / anywhere — по тем же правилам*\nSomebody called you. · Did anybody call? · I didn't see anything.\nif + any: If you need anything, ask me.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I don't have some money. → ✓ I don't have any money.\n✗ Would you like any coffee? (предложение) → ✓ Would you like some coffee?\n✗ I didn't see nobody. → ✓ I didn't see anybody. / I saw nobody.\n✗ There are any people outside. → ✓ There are some people outside.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 85
+}

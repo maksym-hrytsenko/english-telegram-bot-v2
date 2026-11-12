@@ -1,0 +1,118 @@
+{
+ "exercises": {
+  "88.1.10": {
+   "explanation": "most + существительное: без of.",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nБольшинство ___ дней я встаю до 7."
+  },
+  "88.1.11": {
+   "explanation": "a little + существительное: без of.",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nЯ обычно кладу немного ___ сахара в кофе."
+  },
+  "88.1.12": {
+   "explanation": "most of the …",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nНесколько лет назад они выиграли в лотерею, но потратили большую часть ___ денег."
+  },
+  "88.1.3": {
+   "explanation": "some + существительное (без the): без of.",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nВ аэропорту были проблемы, и некоторые ___ рейсы отменили."
+  },
+  "88.1.4": {
+   "explanation": "some of the …",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nНекоторые ___ фильмы, которые я недавно видел, очень жестокие."
+  },
+  "88.1.5": {
+   "explanation": "Вообще: без of.",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nДжо никогда не ходит в музеи. Говорит, что все ___ музеи скучные."
+  },
+  "88.1.6": {
+   "explanation": "some + существительное: без of.",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nДумаю, некоторые ___ люди слишком много смотрят телевизор."
+  },
+  "88.1.7": {
+   "explanation": "any of these …",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nТебе нужен какой-нибудь ___ из этих журналов, или можно выбросить?"
+  },
+  "88.1.8": {
+   "explanation": "most of + my/her …",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nКейт прожила в Лондоне большую часть ___ своей жизни."
+  },
+  "88.1.9": {
+   "explanation": "После all of не обязательно (all of тоже правильно).",
+   "prompt": "Вставьте of, где нужно, или выберите — (ничего), если предложение уже полное.\n\nДжо прожил в Чикаго всю ___ жизнь."
+  },
+  "88.2.10": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nУ нас с Эммой разные взгляды. Я не согласен со многими ___."
+  },
+  "88.2.11": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nСара много путешествует по Европе. Она побывала в большинстве ___."
+  },
+  "88.2.12": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nУ меня не было аппетита. Я смог съесть только половину ___."
+  },
+  "88.2.3": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nЯ посвящаю много ___ садоводству."
+  },
+  "88.2.4": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nМного ___ происходит из-за плохого вождения."
+  },
+  "88.2.5": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nЭто исторический город. Многим ___ больше 400 лет."
+  },
+  "88.2.6": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nКогда Эмили вышла замуж, она держала это в секрете. Она не сказала ни одной ___."
+  },
+  "88.2.7": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nНа севере страны живёт немного людей. Большая часть ___ живёт на юге."
+  },
+  "88.2.8": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nНе все ___ летают. Например, пингвин не летает."
+  },
+  "88.2.9": {
+   "prompt": "Дополните предложения. Выберите из: accidents, European countries, my dinner, the players, birds, her friends, my spare time, the population, cars, her opinions, the buildings, these books. Где нужно, употребляйте of.\n\nНаша команда играла плохо и проиграла. Ни один ___ не сыграл хорошо."
+  },
+  "88.4.2": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\n«Сколько из этих книг ты прочитал?» — «___. Каждую.»"
+  },
+  "88.4.3": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nМы все промокли под дождём, потому что ___ не было зонта."
+  },
+  "88.4.4": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nЧасть этих денег твоя, а ___ моя."
+  },
+  "88.4.5": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nМногие мои друзья много путешествовали, но ___ не был в Африке."
+  },
+  "88.4.6": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nНе все туристы в группе были испанцами. ___ были французами."
+  },
+  "88.4.7": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nЯ посмотрел большую часть фильма, но не ___."
+  },
+  "88.4.8": {
+   "prompt": "Дополните предложения: all of / some of / none of + it/them/us.\n\nОн рассказал нам историю своей жизни, но ___ не было правдой. Всё выдумано."
+  }
+ },
+ "theory": [
+  {
+   "body": "*all, some, any, most, much, many, (a) little, (a) few, no* можно употреблять с существительным (some food / few books и т. п.):\nAll cars have wheels.\nSome cars can go faster than others.\nMany people drive too fast.\nI go away most weekends.\nI feel really tired. I've got no energy.\nНе говорим 'all of cars', 'some of people' и т. п.:\nSome people learn more easily than others. (не Some of people)",
+   "title": "all/some/most … + существительное"
+  },
+  {
+   "body": "*all, half, some, any, most, much, many, (a) little, (a) few, none* можно употреблять с *of* + *the … / my … / this … / these … / that … / those …*:\nsome of the people, some of those people (но не some of people)\nmost of my time, most of the time (но не most of time)\nSome of the people I work with are very strange.\nNone of this money is mine.\nHave you read any of these books?\nI was ill yesterday. I spent most of the day in bed.\n\nПосле *all* и *half* of не обязательно:\nAll my friends live near here. / All of my friends …\nHalf this money is mine. / Half of this money …\n\nСравните:\nAll flowers are beautiful. (= все цветы вообще) / All (of) these flowers are beautiful. (= конкретные цветы)\nMost problems have a solution. (= вообще) / We were able to solve most of the problems we had. (= конкретные проблемы)",
+   "title": "some of / most of / none of + the/my/this …"
+  },
+  {
+   "body": "Можно *all of / some of / none of* и т. п. + *it/us/you/them*:\nA: Do you like this music? B: Some of it. Not all of it.\nA: How many of these people do you know? B: None of them. / A few of them.\nDo any of you want to come to a party tonight?\nПеред it/us/you/them *of* обязательно:\nAll of us were late. (не all us)\nI haven't finished the book yet. I've only read half of it. (не half it)\n\nsome/most и т. п. можно употреблять и *самостоятельно*, без существительного:\nSome cars have four doors and some have two.\nA few of the shops were open, but most (of them) were closed.\nHalf this money is mine, and half (of it) is yours. (не the half)\n\nСм. также: all — юниты 75B, 90, 110D; some и any — 85; no и none — 86; much/many/little/few — 87; all of whom / most of which — 96B.",
+   "title": "all of it / some of them / none of us"
+  },
+  {
+   "body": "*Без of: вообще*\nall / most / some / many / much / few / no + существительное\nMost people like music. · Some cars are expensive. · All cats have tails.\n\n*С of: конкретная группа — перед the / my / this / those / местоимениями*\nall (of) / most of / some of / many of / much of / none of + the / my / these …\nMost of the people I know like music. · Some of my friends are here.\nAll of us / some of them / none of it (перед местоимением of обязательно)\nall: перед существительным of не обязательно: all (of) my friends · но all of us\n\n*none of + множественное: глагол в единственном или множественном числе*\nNone of the students has / have passed.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Most of people like music. (вообще) → ✓ Most people like music.\n✗ Some my friends came. → ✓ Some of my friends came.\n✗ All us agreed. → ✓ All of us agreed. / We all agreed.\n✗ The most people … → ✓ Most people …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 88
+}

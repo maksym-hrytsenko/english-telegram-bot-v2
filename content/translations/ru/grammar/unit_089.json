@@ -1,0 +1,115 @@
+{
+ "exercises": {
+  "89.1.2": {
+   "prompt": "Дополните предложения: both/neither/either.\n\n«Какое сегодня число — 18-е или 19-е?» — «___. Сегодня 20-е.»"
+  },
+  "89.1.3": {
+   "prompt": "Дополните предложения: both/neither/either.\n\nA: Куда вы ездили — в Корею или в Японию?\nB: ___. Неделю в Корее и неделю в Японии."
+  },
+  "89.1.4": {
+   "prompt": "Дополните предложения: both/neither/either.\n\n«Сядем в углу или у окна?» — «___. Мне всё равно.»"
+  },
+  "89.1.5": {
+   "prompt": "Дополните предложения: both/neither/either.\n\n«Где Лиза? На работе или дома?» — «___. Она в отпуске.»"
+  },
+  "89.1.6": {
+   "prompt": "Дополните предложения: both/neither/either.\n\n«Правда, что Кейт говорит по-испански и по-арабски?» — «Да, она свободно говорит на ___.»"
+  },
+  "89.2.2": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\nВ центр можно идти вдоль реки или по дороге. Можно идти ___ путём."
+  },
+  "89.2.3": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\nЯ дважды ходил к Карлу, но ___ раза его не было дома."
+  },
+  "89.2.4": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\n___ из родителей Тома не англичанин. Отец поляк, а мама итальянка."
+  },
+  "89.2.5a": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\nСегодня утром я видел аварию: одна машина въехала в другую сзади. К счастью, ___ водитель не пострадал, но both машины сильно повреждены."
+  },
+  "89.2.5b": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\nСегодня утром я видел аварию: одна машина въехала в другую сзади. К счастью, neither водитель не пострадал, но ___ машины сильно повреждены."
+  },
+  "89.2.6": {
+   "prompt": "Дополните предложения: both/neither/either. Где нужно, употребляйте of.\n\nУ меня две сестры и брат. Брат работает, а ___ сестры ещё в школе."
+  },
+  "89.3.2": {
+   "prompt": "Дополните предложения: both/neither/either + of us / of them.\n\nНа прошлой неделе меня пригласили на две вечеринки, но я не смог пойти ни на ___."
+  },
+  "89.3.3": {
+   "prompt": "Дополните предложения: both/neither/either + of us / of them.\n\nВ комнате было два окна. Было очень тепло, поэтому я открыл ___."
+  },
+  "89.3.4": {
+   "prompt": "Дополните предложения: both/neither/either + of us / of them.\n\nМы с Сэмом часто играем в теннис, но не очень хорошо. ___ не играет хорошо."
+  },
+  "89.3.5": {
+   "prompt": "Дополните предложения: both/neither/either + of us / of them.\n\nЯ искал нужную книгу в двух книжных магазинах, но ___ её не было."
+  },
+  "89.4.3": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nФильм был скучный. И длинный.\nThe movie …"
+  },
+  "89.4.4": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nУ Джо нет машины. У Сэма тоже."
+  },
+  "89.4.5": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nЭмили говорит по-немецки, а ещё по-русски."
+  },
+  "89.4.6": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nБен не смотрит телевизор и не читает газет.\nBen …"
+  },
+  "89.4.7": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nТого мужчину зовут Ричард? Или Роберт? Одно из двух.\nThat man's name …"
+  },
+  "89.4.8": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nУ меня нет времени на отпуск. И денег нет.\nI have …"
+  },
+  "89.4.9": {
+   "prompt": "Напишите предложение с both … and … / neither … nor … / either … or … .\n\nМожем поехать сегодня или завтра — как хочешь.\nWe …"
+  },
+  "89.5.2": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nУ Сэма две сестры, но я не знаком ни с ___ из них."
+  },
+  "89.5.3": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nУ Эмили четверо братьев, но я не знаком ни с ___ из них."
+  },
+  "89.5.4": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nНа улице было несколько магазинов, но ___ из них не работал."
+  },
+  "89.5.5": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nИспания, Италия, Греция, Турция — ты был в ___ из этих стран?"
+  },
+  "89.5.6": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nЯ могу встретиться в понедельник или в четверг. Тебе подойдёт ___ из этих дней?"
+  },
+  "89.5.7": {
+   "prompt": "Дополните предложения: neither/either/none/any.\n\nМы с Марком не могли попасть в дом, потому что ни у ___ из нас не было ключа."
+  }
+ },
+ "theory": [
+  {
+   "body": "*both/neither/either* употребляем, когда речь о *двух* вещах. Можно с существительным (both books, neither book и т. п.).\nВы идёте поесть, и есть два ресторана на выбор:\nBoth restaurants are good. (оба; не the both restaurants)\nNeither restaurant is expensive. (ни один)\nWe can go to either restaurant. I don't mind. (= любой из двух)\nI haven't been to either restaurant before. (= ни в одном из двух)\n\nМожно употреблять и без существительного:\n'Which do you prefer, basketball or tennis?' 'It's hard to say. I like both.'\n'Is your friend British or American?' 'Neither. She's Australian.'\n'Do you want tea or coffee?' 'Either. I don't mind.'",
+   "title": "both / neither / either (две вещи)"
+  },
+  {
+   "body": "*both of / neither of / either of + the/these/my/Tom's …* и т. п. (но не both of restaurants):\nBoth of these restaurants are good.\nNeither of the restaurants we went to was expensive.\nI haven't been to either of those restaurants.\nПосле both of не обязательно: Both of these restaurants are good. / Both these restaurants are good.\n\nТакже both of / neither of / either of + *us/you/them*:\n(к двум людям) Can either of you speak Russian?\nI asked two people how to get to the station, but neither of them knew.\nПеред us/you/them после both нужно of: Both of us were tired. (не Both us were …)\nПосле neither of … глагол может быть в единственном или множественном числе:\nNeither of them is at home. / Neither of them are at home.",
+   "title": "both of / neither of / either of"
+  },
+  {
+   "body": "Both Chris and Paul were late. (и … и …)\nI was both tired and hungry when I arrived home.\nNeither Chris nor Paul came to the party. (ни … ни …)\nThere was an accident outside our house, but we neither saw nor heard anything.\nI'm not sure where Maria's from. She's either Spanish or Italian. (или … или …)\nEither you apologise, or I'll never speak to you again.",
+   "title": "both … and … / neither … nor … / either … or …"
+  },
+  {
+   "body": "There are two good hotels here. You could stay at either of them. / There are many good hotels here. You could stay at any of them.\nWe tried two hotels. Neither of them had a room. Both of them were full.\nWe tried a lot of hotels. None of them had a room. All of them were full.\n\nСм. также: neither do I / I don't either — юнит 51C; any — 85–86; none — 86A, 88; all — 88; both of whom / neither of which — 96B; both — 110D.",
+   "title": "either/neither/both (два) и any/none/all (больше двух)"
+  },
+  {
+   "body": "*Для двух вещей или людей*\nboth = и тот, и другой · neither = ни тот, ни другой · either = тот или другой (любой из двух)\n\n*Без of + единственное (neither / either) или множественное (both)*\nBoth restaurants are good. · Neither restaurant is cheap. · You can use either door.\n*С of + the / my / these / местоимения*\nboth (of) the / my … · neither of the … · either of the …\nNeither of them came. · Either of these is fine. · Both of us agree.\n\n*Пары*\nboth … and …: Both Anna and Tom were late.\nneither … nor …: Neither Anna nor Tom came.\neither … or …: We can go either today or tomorrow.\n\n*Краткие ответы*\nI don't like it. — Neither do I. · Me neither. · I don't either.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Neither of them didn't come. → ✓ Neither of them came.\n✗ Both of restaurants → ✓ Both restaurants / Both of the restaurants\n✗ I don't like it too. → ✓ I don't like it either.\n✗ Either Anna and Tom → ✓ Either Anna or Tom",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 89
+}

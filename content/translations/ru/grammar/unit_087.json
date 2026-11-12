@@ -1,0 +1,143 @@
+{
+ "exercises": {
+  "87.1.10": {
+   "explanation": "Утвердительное предложение: a lot.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nМайк любит путешествовать. Он много путешествует."
+  },
+  "87.1.3": {
+   "explanation": "Отрицательное предложение: much подходит.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nБыстрее. У нас мало времени."
+  },
+  "87.1.4": {
+   "explanation": "Утвердительное предложение: a lot.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nРемонт машины стоил дорого."
+  },
+  "87.1.5": {
+   "explanation": "Вопрос: much подходит.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nРемонт машины стоил дорого?"
+  },
+  "87.1.6": {
+   "explanation": "Утвердительное предложение: a lot of.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nУ тебя много багажа. Давай помогу."
+  },
+  "87.1.7": {
+   "explanation": "Отрицание, неисчисляемое: much.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nСегодня утром было немного машин."
+  },
+  "87.1.8": {
+   "explanation": "people — множественное число: many.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nЯ знаю немного людей в этом городе."
+  },
+  "87.1.9": {
+   "explanation": "Вопрос, неисчисляемое: much.",
+   "prompt": "В некоторых предложениях much неправильно или неестественно. Если предложение правильное, напишите OK. Если нет — напишите правильный вариант (замените much на many или a lot (of)).\n\nТы ешь много фруктов?"
+  },
+  "87.2.2": {
+   "prompt": "Дополните предложения с plenty of … или plenty to … . Выберите из: hotels, learn, money, room, see, time.\n\nУ него нет финансовых проблем. He has …"
+  },
+  "87.2.3": {
+   "prompt": "Дополните предложения с plenty of … или plenty to … . Выберите из: hotels, learn, money, room, see, time.\n\nСадись с нами. There's …"
+  },
+  "87.2.4": {
+   "prompt": "Дополните предложения с plenty of … или plenty to … . Выберите из: hotels, learn, money, room, see, time.\n\nОна много знает, но ей ещё есть … (she still has …)"
+  },
+  "87.2.5": {
+   "prompt": "Дополните предложения с plenty of … или plenty to … . Выберите из: hotels, learn, money, room, see, time.\n\nЭто интересный город для посещения. There …"
+  },
+  "87.2.6": {
+   "prompt": "Дополните предложения с plenty of … или plenty to … . Выберите из: hotels, learn, money, room, see, time.\n\nУверен, мы найдём, где остановиться. There …"
+  },
+  "87.3.2": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nАнна теперь очень занята. У неё ___ свободного времени."
+  },
+  "87.3.3": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nТы сделал ___ фото на свадьбе?"
+  },
+  "87.3.4": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nЭто современный город. Здесь ___ старых зданий."
+  },
+  "87.3.5": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nВ последнее время очень сухо. Дождя было ___."
+  },
+  "87.3.6": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nЯ плохо знаю Лондон. Я не был там ___ лет."
+  },
+  "87.3.7": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nЭти две машины похожи. Разницы между ними ___."
+  },
+  "87.3.8": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nЯ сегодня не очень занят. У меня ___ дел."
+  },
+  "87.3.9": {
+   "prompt": "Вставьте much, many, little или few (только одно слово).\n\nЗдесь прекрасно жить. ___ где лучше."
+  },
+  "87.4.2": {
+   "prompt": "Какой вариант правильный?\n\nМожешь одолжить мне ___?"
+  },
+  "87.4.3": {
+   "prompt": "Какой вариант правильный?\n\nБыла глубокая ночь, поэтому машин было ___."
+  },
+  "87.4.4": {
+   "prompt": "Какой вариант правильный?\n\nОни поженились ___."
+  },
+  "87.4.5": {
+   "prompt": "Какой вариант правильный?\n\nЯ ещё не могу дать ответ. Мне нужно ___ подумать."
+  },
+  "87.4.6": {
+   "prompt": "Какой вариант правильный?\n\nЯ немного знаю по-русски — ___."
+  },
+  "87.4.7": {
+   "prompt": "Какой вариант правильный?\n\nЕго победа была неожиданностью. ___ ожидали, что он выиграет."
+  },
+  "87.5.10": {
+   "prompt": "Вставьте little / a little / few / a few.\n\n«Ты всё это сделал сам?» — «Нет, друзья ___ помогли.»"
+  },
+  "87.5.2": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nСлушай внимательно. Я дам тебе ___ совет."
+  },
+  "87.5.3": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nНичего, если я задам тебе ___ вопросов?"
+  },
+  "87.5.4": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nМесто не очень интересное, поэтому туристов ___."
+  },
+  "87.5.5": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nНе думаю, что из Эми получится хорошая учительница. У неё ___ терпения."
+  },
+  "87.5.6": {
+   "prompt": "Вставьте little / a little / few / a few.\n\n«Молока в кофе?» — «Да, ___, пожалуйста.»"
+  },
+  "87.5.7": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nЗдесь скучно жить. Делать здесь ___."
+  },
+  "87.5.8": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nЯ довольно хорошо знаю Гонконг. Был там ___ раз."
+  },
+  "87.5.9": {
+   "prompt": "Вставьте little / a little / few / a few.\n\nНа собрании было всего ___ человек."
+  }
+ },
+ "theory": [
+  {
+   "body": "*much* и *little* — с *неисчисляемыми*: much luck, much time, little energy, little money.\n*many* и *few* — с *множественным числом*: many friends, many people, few cars, few children.\n*a lot of / lots of / plenty of* — с *обоими*: a lot of luck, lots of time, plenty of money, a lot of friends, lots of people, plenty of ideas.\n*plenty* = более чем достаточно:\nThere's no need to hurry. We've got plenty of time.\nThere's plenty to do in this town.",
+   "title": "much, many, a lot of, plenty of"
+  },
+  {
+   "body": "*Much* в утвердительных предложениях непривычно (особенно в разговоре). Сравните:\nWe didn't spend much money. но We spent a lot of money.\nDo you see David much? но I see David a lot.\nНо *too much / so much / as much* в утвердительных предложениях — нормально:\nWe spent too much money.\n\n*many* и *a lot of* — в любых предложениях:\nMany people drive too fast. / A lot of people drive too fast.\nDo you know many people? / Do you know a lot of people?\nThere aren't many tourists here. / There aren't a lot of tourists here.\nГоворим *many years / many weeks / many days*:\nWe've lived here for many years. (обычно не a lot of years)",
+   "title": "much в утвердительных предложениях"
+  },
+  {
+   "body": "*little* = мало (not much), *few* = мало (not many) — негативный оттенок, «слишком мало»:\nGary is very busy with his job. He has little time for other things. (= мало времени, меньше, чем хотелось бы)\nVicky doesn't like living in London. She has few friends there. (= мало друзей, меньше, чем хотелось бы)\nЧасто *very little* и *very few*: Gary has very little time … / Vicky has very few friends …\n\n*a little* = немного; *a few* = несколько — позитивный оттенок, «достаточно»:\nLet's go and have coffee. We have a little time before the train leaves. (= достаточно, чтобы выпить кофе)\n'Do you speak English?' 'A little.' (немного — можем поговорить)\nI enjoy my life here. I have a few friends and we meet quite often.\n'When was the last time you saw Clare?' 'A few days ago.' (= 3–4 дня назад)\n\nСравните:\nHe spoke little English, so it was difficult to communicate with him.\nHe spoke a little English, so we were able to communicate with him.\nShe's lucky. She has few problems. (= мало проблем)\nThings are not going so well for her. She has a few problems. (= есть несколько проблем)\nГоворим *only a little* (не only little) и *only a few* (не only few):\nHurry! We only have a little time.\nThe village was small. There were only a few houses.\n\nСм. также: исчисляемые и неисчисляемые — юниты 69–70.",
+   "title": "little / few и a little / a few"
+  },
+  {
+   "body": "*Исчисляемые (множественное) и неисчисляемые*\nmany / few / a few + множественное: many books, few people, a few friends\nmuch / little / a little + неисчисляемое: much money, little time, a little water\na lot of / lots of / plenty of + оба: a lot of books, a lot of money, plenty of time\n\n*much / many — в основном в вопросах и отрицаниях; a lot of — в утверждениях*\nDo you have many friends? · I don't have much time. · I have a lot of friends.\nНо too much / so many / as many в утверждениях — нормально: You talk too much.\n\n*little / few (негативно: слишком мало) и a little / a few (позитивно: немного есть)*\nFew people came. (= почти никто, жаль)\nA few people came. (= несколько человек, немного, но достаточно)\nI have little money. (= почти нет) / I have a little money. (= немного есть)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ How much people? → ✓ How many people?\n✗ I have much friends. → ✓ I have a lot of friends.\n✗ There are a lot of informations. → ✓ There is a lot of information.\n✗ I have a few money. → ✓ I have a little money.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 87
+}
