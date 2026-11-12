@@ -1,0 +1,136 @@
+{
+ "exercises": {
+  "3.1.10": {
+   "explanation": "Происходит сейчас — present continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\n«Давай! Пора идти.» — «Хорошо, иду.»\nГлагол: I come"
+  },
+  "3.1.11": {
+   "explanation": "always + simple = каждый раз. always + continuous значит «слишком часто» (жалоба).",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nПол никогда не опаздывает. Он всегда начинает работу вовремя.\nГлагол: He's always starting"
+  },
+  "3.1.12": {
+   "explanation": "always + continuous = слишком часто (жалоба).",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nОни не ладят. Они постоянно ссорятся.\nГлагол: They're always arguing"
+  },
+  "3.1.3": {
+   "explanation": "Он сейчас в процессе поиска — временная ситуация.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nБен пытается найти работу, но пока безуспешно.\nГлагол: tries"
+  },
+  "3.1.4": {
+   "explanation": "Регулярное действие (every day) — present simple.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nМартина каждый день звонит маме.\nГлагол: is phoning"
+  },
+  "3.1.5": {
+   "explanation": "Общая истина — present simple.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nЛуна обращается вокруг Земли примерно за 27 дней.\nГлагол: goes"
+  },
+  "3.1.6": {
+   "explanation": "Происходит сейчас — present continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nСлышишь тех людей? О чём они говорят?\nГлагол: do they talk"
+  },
+  "3.1.7": {
+   "explanation": "Общий вопрос о привычках — present simple.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nЧто ты делаешь в свободное время?\nГлагол: do you do"
+  },
+  "3.1.8": {
+   "explanation": "Постоянная ситуация — present simple.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nСара вегетарианка. Она не ест мяса.\nГлагол: doesn't eat"
+  },
+  "3.1.9": {
+   "explanation": "Изменение, происходящее сейчас, — present continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nМне уже пора идти. Поздно.\nГлагол: It gets"
+  },
+  "3.2.2a": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n«___ (you / listen) радио?» — «Нет, можешь выключить.»"
+  },
+  "3.2.2b": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n«___ (you / listen) часто радио?» — «Нет, не очень часто.»"
+  },
+  "3.2.3a": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nНил ___ (flow) в Средиземное море."
+  },
+  "3.2.3b": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nРека сегодня ___ (flow) очень быстро — гораздо быстрее, чем обычно."
+  },
+  "3.2.4a": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nЯ не очень активный. ___ (I / not / do) никаким спортом."
+  },
+  "3.2.4b": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nЧто ___ (you / usually / do) на выходных?"
+  },
+  "3.2.5a": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nРейчел сейчас в Нью-Йорке. ___ (she / stay) в отеле «Парк»."
+  },
+  "3.2.5b": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n___ (she / always / stay) там, когда бывает в Нью-Йорке."
+  },
+  "3.3.10": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n«Чем ___ (your father / do)?» — «Он архитектор.»"
+  },
+  "3.3.11": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nСегодня утром я добирался до работы час. Обычно ___ (it / not / take) так долго."
+  },
+  "3.3.12a": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n___ (I / learn) водить. Экзамен по вождению в следующем месяце. Меня учит папа."
+  },
+  "3.3.12b": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nЯ учусь водить. Экзамен в следующем месяце. Меня ___ (teach) папа."
+  },
+  "3.3.2": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nДжулия способна к языкам. ___ (she / speak) на четырёх языках очень хорошо."
+  },
+  "3.3.3": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nТы уже готов? ___ (everybody / wait) тебя."
+  },
+  "3.3.4": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nЯ никогда не слышал этого слова. Как ___ (you / pronounce) его?"
+  },
+  "3.3.5": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nКейт на этой неделе ___ (not / work). Она в отпуске."
+  },
+  "3.3.6": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nДумаю, мой английский медленно ___ (improve). Он лучше, чем был."
+  },
+  "3.3.7": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nНикола ___ (live) в Манчестере. Она никогда не жила где-то ещё."
+  },
+  "3.3.8": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nМожно скоро остановиться? ___ (I / start) уставать."
+  },
+  "3.3.9": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nСэм и Тина сейчас в Мадриде. ___ (they / visit) своего друга."
+  },
+  "3.4.2": {
+   "prompt": "Закончите предложение B. Употребляйте always -ing.\n\nA: Машина снова сломалась.\nB: Эта машина никуда не годится. Она …"
+  },
+  "3.4.3": {
+   "prompt": "Закончите предложение B. Употребляйте always -ing.\n\nA: Смотри! Ты снова сделал ту же ошибку.\nB: О нет, опять! Я …"
+  },
+  "3.4.4": {
+   "prompt": "Закончите предложение B. Употребляйте always -ing.\n\nA: Ой, я снова оставил телефон дома.\nB: Как всегда! …"
+  }
+ },
+ "theory": [
+  {
+   "body": "*Present continuous (I am doing)* — то, что происходит в момент речи или в период вокруг него. Действие не завершено.\nThe water is boiling. Be careful.\nListen to those people. What language are they speaking?\nLet's go out. It isn't raining now.\n'I'm busy.' 'What are you doing?'\nI'm getting hungry. Let's go and eat.\nKate wants to work in Italy, so she's learning Italian.\nThe population of the world is increasing very fast.\n\n*Present simple (I do)* — общие факты или то, что повторяется.\nWater boils at 100 degrees Celsius.\nExcuse me, do you speak English?\nIt doesn't rain very much in summer.\nWhat do you usually do at weekends?\nI always get hungry in the afternoon.\nMost people learn to swim when they are children.\nEvery day the population of the world increases by about 200,000 people.",
+   "title": "Present continuous или present simple"
+  },
+  {
+   "body": "Continuous употребляем для *временных* ситуаций (длится недолго):\nI'm living with some friends until I find a place of my own.\nA: You're working hard today. B: Yes, I have a lot to do.\n\nSimple употребляем для *постоянных* ситуаций (длится долго):\nMy parents live in London. They have lived there all their lives.\nJoe isn't lazy. He works hard most of the time.\nПодробнее — юниты 1 и 2.",
+   "title": "Временные и постоянные ситуации"
+  },
+  {
+   "body": "*I always do something* = я делаю это каждый раз:\nI always go to work by car. (не I'm always going)\n\n*I'm always doing something* = я делаю это слишком часто, чаще, чем обычно (часто с оттенком раздражения):\nI've lost my keys again. I'm always losing them.\nPaul is never satisfied. He's always complaining. (= он постоянно жалуется)\nYou're always looking at your phone. Don't you have anything else to do?\n\nСм. также: present continuous и simple 2 — юнит 4; настоящие времена для будущего — юнит 19.",
+   "title": "I always do и I'm always doing"
+  },
+  {
+   "body": "*Present continuous: am/is/are + глагол с -ing*\nI'm working · She isn't working · Are you working?\n= происходит сейчас или в этот период, временно, не завершено\n\n*Present simple: глагол / глагол с -s, do/does в отрицаниях и вопросах*\nI work · She doesn't work · Do you work?\n= вообще, регулярно, постоянно\n\n*Рядом*\nThe water is boiling. Can you turn it off? (сейчас)\nWater boils at 100 degrees. (всегда правда)\nI'm living with friends until I find a flat. (временно)\nMy parents live in Kyiv. (постоянно)\nWhat are you doing? — I'm reading. (сейчас)\nWhat do you do? — I'm a teacher. (профессия, вообще)",
+   "title": "Структура: два настоящих времени рядом"
+  },
+  {
+   "body": "*Спроси себя*\nЭто происходит сейчас / в этот период / временно? → continuous\nЭто привычка, факт, что-то постоянное? → simple\nHow often …? → simple: How often do you go to the gym?\n\n*Слова-маркеры*\ncontinuous: now, at the moment, today, this week, these days, Look! Listen!\nsimple: always, usually, often, never, every day, on Sundays, twice a week\n\n*I always do и I'm always doing*\nI always go to work by bus. (= каждый раз, нейтрально)\nI'm always losing my keys. (= слишком часто, и это раздражает)\n\n*Типичные ошибки*\n✗ I'm usually getting up at 7. → ✓ I usually get up at 7.\n✗ Look! It rains. → ✓ Look! It's raining.\n✗ What do you do now? (в значении «в эту минуту») → ✓ What are you doing now?",
+   "title": "Как выбрать, слова-маркеры, типичные ошибки"
+  }
+ ],
+ "unit": 3
+}

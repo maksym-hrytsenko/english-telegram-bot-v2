@@ -29,7 +29,17 @@ LANG = "ru"
 def _units(part: str, size: int | None):
     if size:
         tc.CHUNK[part] = size
-    return tc.build_units(LANG, {part}, tc.ROOT / "data" / "lexi.db")
+    units = tc.build_units(LANG, {part}, tc.ROOT / "data" / "lexi.db")
+    if part == "grammar":
+        units = [u for u in units if not _grammar_piece_done(u)]
+    return units
+
+
+def _grammar_piece_done(unit) -> bool:
+    """A piece of a multi-piece grammar unit already applied in full (pieces
+    wait in the unit's .partial file until every piece has arrived)."""
+    partial = tc._load_json(tc._out_dir(LANG) / "grammar" / f".{unit.meta['file']}.partial")
+    return partial.get("pieces", {}).get(unit.custom_id, {}).keys() == unit.items.keys()
 
 
 def status() -> dict[str, int]:

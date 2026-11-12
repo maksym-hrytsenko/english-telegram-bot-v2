@@ -1,0 +1,130 @@
+{
+ "exercises": {
+  "5.1.10": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ никуда вчера вечером."
+  },
+  "5.1.11": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ в 11."
+  },
+  "5.1.12": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ хорошо прошлой ночью."
+  },
+  "5.1.2": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\nОна ___ плотно позавтракала."
+  },
+  "5.1.3": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ на работу."
+  },
+  "5.1.4": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\nЧтобы добраться до работы, ___."
+  },
+  "5.1.5": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ в 8:45."
+  },
+  "5.1.6": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ обедала."
+  },
+  "5.1.7": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ в 5."
+  },
+  "5.1.8": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ уставшая, когда ___ домой. (напишите всё предложение)"
+  },
+  "5.1.9": {
+   "prompt": "Лора рассказывает о своём обычном рабочем дне: 'I usually get up at 7 o'clock and have a big breakfast. I walk to work, which takes me about half an hour. I start work at 8.45. I never have lunch. I finish work at 5 o'clock. I'm always tired when I get home. I usually cook a meal in the evening. I don't usually go out. I go to bed at about 11 o'clock, and I always sleep well.'\\nВчера у Лоры был обычный рабочий день. Напишите, что она делала или не делала вчера.\n\n___ ужин вчера вечером."
+  },
+  "5.2.2": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\n«Как ты научился водить?» — «Меня ___ папа.»"
+  },
+  "5.2.3": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nМы не могли позволить себе содержать машину, поэтому ___ её."
+  },
+  "5.2.4a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nДэйв ___ с лестницы сегодня утром и повредил ногу."
+  },
+  "5.2.4b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nДэйв упал с лестницы сегодня утром и ___ ногу."
+  },
+  "5.2.5a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nДжо ___ мяч Сью, и она его поймала."
+  },
+  "5.2.5b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nДжо бросил мяч Сью, и она его ___."
+  },
+  "5.2.6a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nКейт вчера ___ много денег. Она купила платье за £100."
+  },
+  "5.2.6b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nКейт вчера потратила много денег. Она ___ платье за £100."
+  },
+  "5.2.6c": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: buy, catch, cost, fall, hurt, sell, spend, teach, throw, write.\n\nКейт вчера потратила много денег. Она купила платье, которое ___ £100."
+  },
+  "5.3.2": {
+   "prompt": "Вы расспрашиваете Джеймса о его отпуске в США. Напишите свой вопрос.\n\nВЫ: How ___? На машине?\nДЖЕЙМС: Да, мы взяли машину напрокат в Сан-Франциско."
+  },
+  "5.3.3": {
+   "prompt": "Вы расспрашиваете Джеймса о его отпуске в США. Напишите свой вопрос.\n\nВЫ: Это длинная дорога. How long ___?\nДЖЕЙМС: Две недели. Мы останавливались во многих местах."
+  },
+  "5.3.4": {
+   "prompt": "Вы расспрашиваете Джеймса о его отпуске в США. Напишите свой вопрос.\n\nВЫ: Where ___? В отелях?\nДЖЕЙМС: Да, в небольших отелях или мотелях."
+  },
+  "5.3.5": {
+   "prompt": "Вы расспрашиваете Джеймса о его отпуске в США. Напишите свой вопрос.\n\nВЫ: ___ good?\nДЖЕЙМС: Да, но было очень жарко — иногда даже слишком."
+  },
+  "5.3.6": {
+   "prompt": "Вы расспрашиваете Джеймса о его отпуске в США. Напишите свой вопрос.\n\nВЫ: ___ the Grand Canyon?\nДЖЕЙМС: Конечно. Это было чудесно."
+  },
+  "5.4.10": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nМне не понравился отель. Номер ___ очень чистый. (be)"
+  },
+  "5.4.3": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nЯ знал, что Сара занята, поэтому я ___ её. (disturb)"
+  },
+  "5.4.4": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nМы очень устали, поэтому ___ с вечеринки рано. (leave)"
+  },
+  "5.4.5": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nТяжело было нести сумки. Они ___ очень тяжёлые. (be)"
+  },
+  "5.4.6": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nКровать была очень неудобная. Я ___ хорошо. (sleep)"
+  },
+  "5.4.7": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nЭти часы были недорогие. Они ___ много. (cost)"
+  },
+  "5.4.8": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nОкно было открыто, и в комнату ___ птица. (fly)"
+  },
+  "5.4.9": {
+   "prompt": "Дополните предложения. Поставьте глагол в правильную форму, утвердительную или отрицательную.\n\nЯ спешил, поэтому ___ времени тебе позвонить. (have)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Вольфганг Амадей Моцарт — австрийский музыкант и композитор. Он жил с 1756 по 1791 год, начал писать музыку в пять лет и создал более 600 произведений. Умер он в 35.\n*lived / started / wrote / was / died* — всё это past simple.\n\nОчень часто past simple оканчивается на *-ed* (правильные глаголы):\nI work in a travel agency now. Before that I worked in a department store.\nThey invited us to their party, but we decided not to go.\nThe police stopped me on my way home last night.\nLaura passed her exam because she studied very hard.\nПравописание (stopped, studied и т. п.) — Appendix 6.\n\nНо многие глаголы *неправильные* — их past simple не оканчивается на -ed:\nwrite → wrote: Mozart wrote more than 600 pieces of music.\nsee → saw: We saw Alice in town a few days ago.\ngo → went: I went to the cinema three times last week.\nshut → shut: It was cold, so I shut the window.\nСписок неправильных глаголов — Appendix 1.",
+   "title": "Past simple: правильные и неправильные глаголы"
+  },
+  {
+   "body": "В вопросах и отрицаниях употребляем *did/didn't + инфинитив* (enjoy/see/go и т. п.):\nI/she/they enjoyed / saw / went\ndid you/she/they enjoy? / see? / go?\nI/she/they didn't enjoy / see / go\n\nI enjoyed the party a lot. Did you enjoy it?\nHow many people did they invite to the wedding?\nI didn't buy anything because I didn't have any money.\n'Did you go out?' 'No, I didn't.'\n\nИногда *do* — основной глагол (did you do?, I didn't do):\nWhat did you do at the weekend? (не What did you at the weekend?)\nI didn't do anything. (не I didn't anything)",
+   "title": "Вопросы и отрицания: did/didn't"
+  },
+  {
+   "body": "Прошедшее время от *be* (am/is/are) — *was/were*:\nI/he/she/it was / wasn't — was I/he/she/it?\nwe/you/they were / weren't — were we/you/they?\n\nI was annoyed because they were late.\nWas the weather good when you were on holiday?\nThey weren't able to come because they were so busy.\nI wasn't hungry, so I didn't eat anything.\nDid you go out last night or were you too tired?\n\nСм. также: past simple и past continuous — юнит 6; past simple и present perfect — юниты 12–14.",
+   "title": "was/were"
+  },
+  {
+   "body": "*Утвердительная форма: подлежащее + форма прошедшего времени (одинакова для всех лиц)*\nправильные глаголы: глагол + -ed: work → worked, stay → stayed\nнеправильные глаголы: особая форма: go → went, see → saw, buy → bought\n\n*Отрицание: didn't + базовый глагол*\nI didn't work · She didn't go (не She didn't went.)\n\n*Вопрос: did + подлежащее + базовый глагол*\nDid you see it? · Where did they go? · What did she say?\nКраткие ответы: Yes, I did. / No, I didn't.\nWho saw it? (who — подлежащее: без did)\n\n*Глагол be: was / were, без did*\nI / he / she / it was · we / you / they were\nwasn't / weren't · Was she at home? · Where were you?",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Правописание*\nбольшинство глаголов: + ed: play → played, want → wanted\nокончание на -e: + d: live → lived, arrive → arrived\nсогласная + y: y → ied: study → studied, try → tried (но play → played)\nодна гласная + одна согласная под ударением: удваиваем: stop → stopped, plan → planned, prefer → preferred\n(британский вариант: travel → travelled)\n\n*Произношение -ed*\n/t/ после p, k, s, sh, ch: stopped, worked, washed\n/id/ после t, d: wanted, needed\n/d/ в остальных случаях: played, lived\n\n*Неправильные глаголы, которые стоит знать наизусть*\nbe – was/were · have – had · do – did · go – went · come – came · get – got · make – made · take – took · give – gave · see – saw · say – said · tell – told · know – knew · think – thought · buy – bought · bring – brought · find – found · leave – left · meet – met · pay – paid · put – put · read – read · sit – sat · speak – spoke · write – wrote",
+   "title": "Правописание -ed и распространённые неправильные глаголы"
+  },
+  {
+   "body": "*Употребление*\nЗавершённое действие или ситуация в определённый момент в прошлом:\nI met her in 2019. · We went to the cinema last night.\nПоследовательность прошлых действий: I got up, had a shower and left.\nПривычка в прошлом: When I was a child, I played football every day.\n\n*Слова-маркеры*\nyesterday, last night / week / year, ago (two days ago), in 2020, when I was young, then, after that\nВопросы с When …?: When did you arrive?\n\n*Типичные ошибки*\n✗ Did you went? → ✓ Did you go?\n✗ I didn't saw him. → ✓ I didn't see him.\n✗ I have seen him yesterday. → ✓ I saw him yesterday. (завершённое время → past simple, см. юнит 13)\n✗ She was go home. → ✓ She went home.",
+   "title": "Когда употреблять, слова-маркеры, типичные ошибки"
+  }
+ ],
+ "unit": 5
+}

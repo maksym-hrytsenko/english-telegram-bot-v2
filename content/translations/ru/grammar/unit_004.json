@@ -1,0 +1,119 @@
+{
+ "exercises": {
+  "4.1.10": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\n___ (I / think) продать машину. Тебя не интересует?"
+  },
+  "4.1.11": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nНе могу решить. Как ___ (you / think), что мне делать?"
+  },
+  "4.1.12": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nГэри раньше было плохо, но теперь ___ (he / seem) всё в порядке."
+  },
+  "4.1.2": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nАлан говорит, что ему 90, но никто ему ___ (believe)."
+  },
+  "4.1.3": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nОна сказала мне своё имя, но сейчас ___ (I / not / remember) его."
+  },
+  "4.1.4": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nНе убирай словарь. ___ (I / use) его."
+  },
+  "4.1.5": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nНе убирай словарь. ___ (I / need) его."
+  },
+  "4.1.6": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nВоздух ___ (consist) в основном из азота и кислорода."
+  },
+  "4.1.7": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nКто тот мужчина? Чего ___ (he / want)?"
+  },
+  "4.1.8": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nКто тот мужчина? Почему ___ (he / look) на нас?"
+  },
+  "4.1.9": {
+   "prompt": "Поставьте глагол в правильную форму: present continuous или present simple.\n\nКто тот мужчина? ___ (you / recognise) его?"
+  },
+  "4.2.2": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nA: Ты в порядке? Выглядишь обеспокоенным.\nB: (I / think)"
+  },
+  "4.2.3": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nA: (who / this umbrella / belong to?)\nB: Понятия не имею."
+  },
+  "4.2.4": {
+   "prompt": "Составьте предложения из слов в скобках.\n\n(на кухне что-то готовится) (this / smell / good)"
+  },
+  "4.2.5": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nA: Извините. (anybody / sit / there?)\nB: Нет, свободно."
+  },
+  "4.2.6": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nA: (these gloves / not / fit / me)\nОни малы."
+  },
+  "4.3.3": {
+   "explanation": "С feel (как себя чувствуешь сейчас) возможны и simple, и continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nЯ голоден. Есть что-нибудь поесть?\nГлагол: I'm feeling"
+  },
+  "4.3.4": {
+   "explanation": "taste (= иметь вкус) не употребляется в continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nЯ никогда не ел этот фрукт. Какой он на вкус?\nГлагол: is it tasting"
+  },
+  "4.3.5": {
+   "explanation": "think = считать: present simple.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nНе знаю точно, чем она занимается. Думаю, работает в магазине.\nГлагол: I think"
+  },
+  "4.3.6": {
+   "explanation": "see обычно не употребляется в continuous.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nПосмотри туда. Что ты видишь?\nГлагол: are you seeing"
+  },
+  "4.3.7": {
+   "explanation": "think about = обдумывать: continuous возможен.",
+   "prompt": "Правильный ли глагол приведён после предложения? Если да, напишите OK. Если нет — напишите правильную форму.\n\nТы очень тихий. О чём ты думаешь?\nГлагол: are you thinking"
+  },
+  "4.4.2": {
+   "explanation": "Она милая вообще, а не только сейчас.",
+   "prompt": "Дополните предложения. Употребляйте is/are being (continuous) или is/are (simple).\n\nТебе понравится Софи, когда познакомишься. Она ___ очень милая."
+  },
+  "4.4.3": {
+   "explanation": "О её поведении именно сейчас.",
+   "prompt": "Дополните предложения. Употребляйте is/are being (continuous) или is/are (simple).\n\nСара ___ сейчас очень мила со мной. Интересно почему."
+  },
+  "4.4.4": {
+   "explanation": "Счастье — не поведение, которое контролируешь.",
+   "prompt": "Дополните предложения. Употребляйте is/are being (continuous) или is/are (simple).\n\nОни ___ очень счастливы. Они только что поженились."
+  },
+  "4.4.5": {
+   "explanation": "О поведении сейчас.",
+   "prompt": "Дополните предложения. Употребляйте is/are being (continuous) или is/are (simple).\n\nТы обычно очень терпеливый, так почему ___ таким неразумным из-за ещё десяти минут ожидания?"
+  },
+  "4.4.6": {
+   "explanation": "не are you being hungry.",
+   "prompt": "Дополните предложения. Употребляйте is/are being (continuous) или is/are (simple).\n\nХочешь что-нибудь поесть? ___ голоден?"
+  }
+ },
+ "theory": [
+  {
+   "body": "Формы continuous (I'm waiting, it's raining и т. п.) употребляем для действий и событий, которые начались, но не закончились.\nНекоторые глаголы (например, know и like) обычно так не употребляются. Не говорим 'I am knowing', 'they are liking' — говорим 'I know', 'they like'.\n\nЭти глаголы обычно не употребляются в present continuous:\nlike, want, need, prefer\nknow, realise, understand, recognise\nbelieve, suppose, remember, mean\nbelong, fit, contain, consist, seem\n\nI'm hungry. I want something to eat. (не I'm wanting)\nDo you understand what I mean?\nAnna doesn't seem very happy right now.",
+   "title": "Глаголы, которые не употребляются в continuous"
+  },
+  {
+   "body": "Когда *think* значит «считать, иметь мнение», continuous не употребляем:\nI think Mary is Canadian, but I'm not sure. (не I'm thinking)\nWhat do you think of my idea? (= каково твоё мнение?)\n\nКогда *think* значит «обдумывать», continuous возможен:\nI'm thinking about what happened. I often think about it.\nNicky is thinking of giving up her job. (= она это обдумывает)",
+   "title": "think"
+  },
+  {
+   "body": "С see/hear/smell/taste обычно употребляем present simple (не continuous):\nDo you see that man over there? (не are you seeing)\nThe room smells. Let's open a window.\nThis soup doesn't taste very good.\n\nЧтобы сказать, как кто-то выглядит или чувствует себя сейчас, можно употребить и simple, и continuous:\nYou look well today. / You're looking well today.\nHow do you feel now? / How are you feeling now?\nно: I usually feel tired in the morning. (не I'm usually feeling)",
+   "title": "see, hear, smell, taste, look, feel"
+  },
+  {
+   "body": "*he's being … , you're being …* и т. п. говорим о том, как человек ведёт себя сейчас:\nI can't understand why he's being so selfish. He isn't usually like that. (being selfish = ведёт себя эгоистично именно сейчас)\n'The path is icy. Don't slip.' 'Don't worry. I'm being very careful.'\n\nСравните:\nHe never thinks about other people. He's very selfish. (= он эгоист вообще, не только сейчас)\nI don't like to take risks. I'm a very careful person.\n\nam/is/are being употребляем о поведении (том, что человек контролирует) сейчас. В других случаях обычно нет:\nSam is ill. (не is being ill)\nAre you tired? (не are you being tired)\n\nСм. также: юнит 3; have — юнит 17; настоящие времена для будущего — юнит 19.",
+   "title": "am/is/are being"
+  },
+  {
+   "body": "Некоторые глаголы описывают состояние, а не действие. Обычно они *не употребляются в continuous*.\n\n*Группы глаголов состояния*\nчувства: like, love, hate, want, need, prefer\nмышление: know, understand, believe, remember, forget, mean, realise, suppose, recognise\nобладание: have (= иметь), own, belong, contain, consist\nдругие: seem, appear (= казаться), depend, matter, cost, weigh (= иметь вес)\n\n✓ I know her. (не I'm knowing her.)\n✓ Do you understand? (не Are you understanding?)\n✓ This bag belongs to me. (не is belonging)\n\n*Глаголы с двумя значениями*\nthink: I think you're right. (= мнение: simple) / I'm thinking about the problem. (= обдумываю: continuous)\nhave: I have a car. (= имею: simple) / I'm having breakfast / a shower / a good time. (= действие: continuous)\nsee: I see what you mean. (= понимаю) / I'm seeing the doctor tomorrow. (= встречаюсь)\ntaste, smell: This soup tastes good. (состояние) / I'm tasting the soup. (действие)",
+   "title": "Структура: глаголы состояния"
+  },
+  {
+   "body": "*I am / I'm being*\nHe's selfish. (= такой у него характер)\nHe's being selfish. (= сейчас, сегодня ведёт себя эгоистично)\nBeing — только с прилагательными поведения: careful, silly, rude, stupid, nice, polite…\n✗ I'm being tired. → ✓ I'm tired.\n\n*Feel, hurt, ache: можно обе формы*\nHow do you feel? = How are you feeling?\nMy head hurts. = My head is hurting.\n\n*Типичные ошибки*\n✗ I'm wanting a coffee. → ✓ I want a coffee.\n✗ She is having a new car. → ✓ She has a new car.\n✗ What are you thinking of my idea? → ✓ What do you think of my idea?\n✗ It's depending on the weather. → ✓ It depends on the weather.",
+   "title": "be и behave; how are you feeling; типичные ошибки"
+  }
+ ],
+ "unit": 4
+}

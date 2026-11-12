@@ -1,0 +1,134 @@
+{
+ "exercises": {
+  "1.1.2": {
+   "prompt": "Что происходит на картинках? Дополните предложения, употребив present continuous глаголов в скобках.\n\n(Мужчина наклонился к ботинку.) Он ___ шнурок. (tie)"
+  },
+  "1.1.3": {
+   "prompt": "Что происходит на картинках? Дополните предложения, употребив present continuous глаголов в скобках.\n\n(Два человека на пешеходном переходе.) Они ___ дорогу. (cross)"
+  },
+  "1.1.4": {
+   "prompt": "Что происходит на картинках? Дополните предложения, употребив present continuous глаголов в скобках.\n\n(Мужчина озадачен, рука на голове.) Он ___ затылок. (scratch)"
+  },
+  "1.1.5": {
+   "prompt": "Что происходит на картинках? Дополните предложения, употребив present continuous глаголов в скобках.\n\n(Девочка играет в прятки в парке.) Она ___ за деревом. (hide)"
+  },
+  "1.1.6": {
+   "prompt": "Что происходит на картинках? Дополните предложения, употребив present continuous глаголов в скобках.\n\n(Двое детей видят друга через дорогу.) Они ___ кому-то. (wave)"
+  },
+  "1.2": {
+   "explanation": "Все ответы — present continuous: то, что происходит сейчас или в этот период, или изменение, которое уже началось (getting late, getting hungry, starting to rain).",
+   "items": [
+    "Нам надо скоро идти.",
+    "Мне сейчас негде жить.",
+    "Мне надо скоро что-нибудь съесть.",
+    "Им больше не нужна машина.",
+    "На работе дела не очень.",
+    "Неправда то, что они говорят.",
+    "Мы сейчас промокнем."
+   ],
+   "options": [
+    "Я проголодался.",
+    "Они врут.",
+    "Начинается дождь.",
+    "Они пытаются её продать.",
+    "Уже поздно.",
+    "Я пытаюсь работать.",
+    "Я живу у друзей.",
+    "Компания теряет деньги."
+   ],
+   "prompt": "Предложения справа продолжают предложения слева. Какое с каким сочетается?\n\nПример: 1 Please don't make so much noise. → f I'm trying to work."
+  },
+  "1.3.2": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nЧто случилось? (why / you / cry?)"
+  },
+  "1.3.3": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nГде твоя мама? (she / work / today?)"
+  },
+  "1.3.4": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nЯ тебя сто лет не видел. (what / you / do / these days?)"
+  },
+  "1.3.5": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nЭми студентка. (what / she / study?)"
+  },
+  "1.3.6": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nКто эти люди? (what / they / do?)"
+  },
+  "1.3.7": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nЯ слышал, ты начал новую работу. (you / enjoy / it?)"
+  },
+  "1.3.8": {
+   "prompt": "Составьте вопросы. Употребляйте present continuous.\n\nМы не спешим. (why / you / walk / so fast?)"
+  },
+  "1.4.10": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nСтиральную машину починили. ___ (it / work) теперь."
+  },
+  "1.4.11": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\n___ (they / build) новую больницу. Её достроят в следующем году."
+  },
+  "1.4.12": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nБен студент, но он не очень счастлив. ___ (he / enjoy) свой курс."
+  },
+  "1.4.13": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\n___ (the weather / change). Посмотри на те тучи. Кажется, будет дождь."
+  },
+  "1.4.14": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nДэн уже давно на той же работе. ___ (he / start) скучать."
+  },
+  "1.4.3": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nМожешь выключить радио. ___ (I / listen) его."
+  },
+  "1.4.4": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nКейт звонила вчера вечером. Она в отпуске с друзьями. ___ (she / have) отлично проводит время и не хочет возвращаться."
+  },
+  "1.4.5": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nЭндрю недавно начал ходить на вечерние курсы. ___ (he / learn) японский."
+  },
+  "1.4.6": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nПол и Сара поссорились, и теперь ___ (they / speak) друг с другом."
+  },
+  "1.4.7": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nСитуация уже очень плохая, а теперь ___ (it / get) ещё хуже."
+  },
+  "1.4.8": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\nТим сегодня ___ (work). Он взял выходной."
+  },
+  "1.4.9": {
+   "prompt": "Поставьте глагол в правильную форму, утвердительную (I'm doing и т. п.) или отрицательную (I'm not doing и т. п.).\n\n___ (I / look) Софи. Ты знаешь, где она?"
+  }
+ },
+ "theory": [
+  {
+   "body": "Сара в машине. Она едет на работу.\nShe's driving to work. (= She is driving …)\nЭто значит: она едет *сейчас*, в момент речи. Действие не завершено.\n\n*am/is/are + -ing* — это present continuous:\nI am (= I'm) driving / working / doing\nhe/she/it is (= he's etc.) driving / working / doing\nwe/you/they are (= we're etc.) driving / working / doing",
+   "title": "Форма и значение"
+  },
+  {
+   "body": "*I am doing something* = я начал это делать и ещё не закончил; я в процессе.\nPlease don't make so much noise. I'm trying to work. (не I try)\n'Where's Mark?' 'He's having a shower.' (не He has a shower)\nLet's go out now. It isn't raining any more. (не It doesn't rain)\nHow's your new job? Are you enjoying it?\nWhat's all that noise? What's going on? / What's happening?",
+   "title": "I am doing = я в процессе"
+  },
+  {
+   "body": "Иногда действие происходит не именно в момент речи.\nСтив говорит с другом по телефону: 'I'm reading a really good book at the moment.'\nСейчас он не читает книгу. Он имеет в виду, что начал её, но ещё не дочитал — он в процессе чтения.\nKate wants to work in Italy, so she's learning Italian. (но, возможно, именно сейчас она не учит итальянский)\nSome friends of mine are building their own house. They hope to finish it next summer.",
+   "title": "Не обязательно в момент речи"
+  },
+  {
+   "body": "Present continuous употребляем с *today / this week / this year* и т. п. (периоды вокруг «сейчас»):\nA: You're working hard today. (не You work hard today)\nB: Yes, I have a lot to do.\nThe company I work for isn't doing so well this year.",
+   "title": "today / this week / this year"
+  },
+  {
+   "body": "Present continuous употребляем для изменений, которые уже начались. Часто с такими глаголами:\ngetting, becoming, changing, improving, starting, beginning, increasing, rising, falling, growing\nIs your English getting better? (не Does your English get better)\nThe population of the world is increasing very fast. (не increases)\nAt first I didn't like my job, but I'm starting to enjoy it now. (не I start)\n\nСм. также: present continuous и present simple — юниты 3–4; настоящие времена для будущего — юнит 19.",
+   "title": "Изменения"
+  },
+  {
+   "body": "*Формула: подлежащее + am/is/are + глагол с -ing*\n\n*Утвердительная форма*\nI am working → I'm working\nhe / she / it is working → he's / she's / it's working\nwe / you / they are working → we're / you're / they're working\n\n*Отрицание: am/is/are + not + глагол с -ing*\nI'm not working\nhe isn't working = he's not working\nthey aren't working = they're not working\n(формы \"I amn't\" нет)\n\n*Вопрос: am/is/are ставится перед подлежащим*\nAm I working? / Is she working? / Are they working?\nКраткие ответы: Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't. · Yes, they are. / No, they aren't.\n(В утвердительном кратком ответе сокращения нет: Yes, I am., а не Yes, I'm.)\n\n*Специальные вопросы: вопросительное слово + am/is/are + подлежащее + -ing*\nWhat are you doing? · Why is she crying? · Where are they going?\nWho is talking? (who — само подлежащее, поэтому другого подлежащего нет)\n\nAm/is/are нельзя пропускать: She is working. (не She working.)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Большинство глаголов: + ing*\nwork → working · play → playing · read → reading\n\n*Глагол оканчивается на немое -e: e отбрасываем*\nmake → making · write → writing · come → coming\nНо: be → being, see → seeing (здесь e произносится)\n\n*Одна гласная + одна согласная в конце ударного слога: согласную удваиваем*\nrun → running · sit → sitting · stop → stopping · begin → beginning\nНо не тогда, когда последний слог безударный: visit → visiting, happen → happening\nВ британском английском удваивается и конечная l: travel → travelling (в американском — traveling)\nw, x, y никогда не удваиваются: snow → snowing, fix → fixing, stay → staying\n\n*-ie переходит в -y*\nlie → lying · die → dying · tie → tying",
+   "title": "Правописание: как добавлять -ing"
+  },
+  {
+   "body": "*Три основных случая*\n1. Происходит сейчас, в момент речи: Look! It's snowing.\n2. Временная ситуация в этот период, даже если не именно в эту секунду: I'm reading a great book at the moment. / She's staying with friends this week.\n3. Изменение, которое уже происходит: The climate is getting warmer. / Prices are rising.\n\n*Слова-маркеры*\nnow, right now, at the moment, currently, today, this week / month / year, these days, still\nLook! / Listen! / Be quiet! (что-то происходит именно сейчас)\n\n*Типичные ошибки*\n✗ I work now. → ✓ I'm working now.\n✗ Why you are crying? → ✓ Why are you crying?\n✗ He is knowing the answer. → ✓ He knows the answer. (глаголы состояния — know, want, like, believe, need — обычно не употребляются в continuous, см. юнит 4)\n✗ She is study English. → ✓ She is studying English.\n\n*Сравните с present simple*\nI'm working (сейчас / в эти дни, временно) ≠ I work (вообще, всегда, регулярно) — см. юнит 3.",
+   "title": "Когда употреблять, слова-маркеры, типичные ошибки"
+  }
+ ],
+ "unit": 1
+}

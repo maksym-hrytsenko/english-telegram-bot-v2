@@ -1,0 +1,84 @@
+{
+ "exercises": {
+  "9.1.2": {
+   "prompt": "Что делали эти люди? Дополните предложения в present perfect continuous.\n\n(Раньше: женщина сидела перед телевизором. Теперь: трёт уставшие глаза.) She ___."
+  },
+  "9.1.3": {
+   "prompt": "Что делали эти люди? Дополните предложения в present perfect continuous.\n\n(Раньше: два человека были на теннисном корте. Теперь: им жарко, в руках ракетки.) They ___."
+  },
+  "9.1.4": {
+   "prompt": "Что делали эти люди? Дополните предложения в present perfect continuous.\n\n(Раньше: мужчина бегал в парке. Теперь: он задыхается.) He ___."
+  },
+  "9.2.2": {
+   "prompt": "Составьте вопрос к ситуации.\n\nВы немного опоздали на встречу с Беном, который вас ждёт. Вы говорите:\nИзвини, что опоздал, Бен. (you / wait / long?)"
+  },
+  "9.2.3": {
+   "prompt": "Составьте вопрос к ситуации.\n\nМаленький сын Джейн заходит в дом с очень грязным лицом и руками. Мама говорит:\nПочему ты такой грязный? (what / you / do?)"
+  },
+  "9.2.4": {
+   "prompt": "Составьте вопрос к ситуации.\n\nВы в магазине и видите Анну. Вы не знали, что она здесь работает. Вы говорите:\nПривет, Анна. (how long / you / work / here?)"
+  },
+  "9.2.5": {
+   "prompt": "Составьте вопрос к ситуации.\n\nДруг рассказывает о работе — он продаёт телефоны. Вы говорите:\nТы продаёшь телефоны? (how long / you / do / that?)"
+  },
+  "9.3.2": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nМы ждём автобус. Начали ждать 20 минут назад.\nWe ___ for 20 minutes."
+  },
+  "9.3.3": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ учу японский. Начал занятия в декабре.\nI ___ since December."
+  },
+  "9.3.4": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nДжессика работает в отеле. Начала там работать 18 января.\n… since 18 January."
+  },
+  "9.3.5": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nНаши друзья всегда ездят в отпуск в Италию. Впервые — много лет назад.\n… for years."
+  },
+  "9.4.2": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nПривет, Том. ___ (I / look) тебя. Мне нужно кое-что спросить."
+  },
+  "9.4.3": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nПочему ___ (you / look) на меня так? Прекрати!"
+  },
+  "9.4.4": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nРейчел — учительница. ___ (she / teach) десять лет."
+  },
+  "9.4.5": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\n___ (I / think) над тем, что ты сказал, и решил воспользоваться твоим советом."
+  },
+  "9.4.6": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\n«Пол на этой неделе в отпуске?» — «Нет, ___ (he / work).»"
+  },
+  "9.4.7": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nСара очень устала. ___ (she / work) очень много в последнее время."
+  },
+  "9.4.8": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nОпасно пользоваться телефоном, когда ___ (you / drive)."
+  },
+  "9.4.9": {
+   "prompt": "Поставьте глагол в present continuous (am/is/are + -ing) или present perfect continuous (have/has been + -ing).\n\nЛора ___ (travel) по Южной Америке последние три месяца."
+  }
+ },
+ "theory": [
+  {
+   "body": "Дождь идёт? Нет, но земля мокрая. It's been raining. (= It has been …) — только что шёл дождь.\n\n*have/has been + -ing* — это present perfect continuous:\nI/we/they/you have (= I've и т. п.) been doing / working / learning и т. п.\nhe/she/it has (= he's и т. п.) been doing / working / learning и т. п.\n\nPresent perfect continuous употребляем для действия, которое недавно или только что закончилось (и его последствия видны сейчас):\nWhy are you out of breath? Have you been running?\nPaul is very tired. He's been working hard.\nWhy are you so tired? What have you been doing?\nI've been talking to Amanda and she agrees with me.\nWhere have you been? I've been looking for you.",
+   "title": "Действие, которое недавно закончилось"
+  },
+  {
+   "body": "Дождь начался два часа назад и всё ещё идёт.\nHow long has it been raining? It's been raining for two hours.\n\nТак present perfect continuous употребляем особенно с *how long, for …* и *since …*. Действие ещё длится или только что закончилось:\nHow long have you been learning English? (= ты всё ещё учишь английский)\nBen is watching TV. He's been watching TV all day.\nWhere have you been? I've been looking for you for the last half hour.\nChris hasn't been feeling well recently.\n\nТакже — для повторяющихся действий:\nSilvia is a very good tennis player. She's been playing since she was eight.\nEvery morning they meet in the same cafe. They've been going there for years.",
+   "title": "How long …? for … since …"
+  },
+  {
+   "body": "*I am doing* (present continuous) — сейчас:\nDon't disturb me now. I'm working.\nWe need an umbrella. It's raining.\nHurry up! We're waiting.\n\n*I have been doing* (present perfect continuous) — до настоящего момента или до недавнего времени:\nI've been working hard. Now I'm going to have a break.\nThe ground is wet. It's been raining.\nWe've been waiting for an hour.\n\nСм. также: present perfect continuous и simple — юниты 10–11; present perfect + for/since — 11–12.",
+   "title": "I am doing и I have been doing"
+  },
+  {
+   "body": "*Формула: подлежащее + have/has + been + глагол с -ing*\nI / you / we / they have been (I've been) waiting\nhe / she / it has been (she's been) waiting\n\n*Отрицание*\nI haven't been sleeping well · It hasn't been raining\n\n*Вопрос*\nHave you been waiting long? · How long has she been learning English?\nКраткие ответы: Yes, I have. / No, she hasn't.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Употребление*\n1. Действие, которое недавно прекратилось, и есть результат сейчас:\nYou're out of breath. Have you been running? · It's been raining. (земля мокрая)\n2. Действие началось в прошлом и всё ещё длится, с how long / for / since:\nI've been learning English for three years. · She's been working here since May.\n3. Повторяющиеся действия до этого момента: He's been phoning me all week.\n\n*Слова-маркеры*\nhow long, for, since, all day / all morning, recently, lately\n\n*Типичные ошибки*\n✗ I'm learning English for three years. → ✓ I've been learning English for three years.\n✗ I've been knowing her for years. → ✓ I've known her for years. (глаголы состояния: без continuous)\n✗ How long are you waiting? → ✓ How long have you been waiting?",
+   "title": "Когда употреблять, слова-маркеры, типичные ошибки"
+  }
+ ],
+ "unit": 9
+}
