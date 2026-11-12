@@ -1,0 +1,151 @@
+{
+ "exercises": {
+  "74.1.2": {
+   "prompt": "Дополните предложения: school или the school.\n\nКогда Бен был младше, он ненавидел ___, а теперь ему нравится."
+  },
+  "74.1.3": {
+   "prompt": "Дополните предложения: school или the school.\n\nУ ___ стояли родители, ожидая детей."
+  },
+  "74.1.4": {
+   "prompt": "Дополните предложения: school или the school.\n\nВо сколько утром начинаются ___?"
+  },
+  "74.1.5": {
+   "prompt": "Дополните предложения: school или the school.\n\nКак твои дети добираются до ___ и обратно? Ты их возишь?"
+  },
+  "74.1.6": {
+   "prompt": "Дополните предложения: school или the school.\n\nКак называлась ___, где ты учился?"
+  },
+  "74.1.7": {
+   "prompt": "Дополните предложения: school или the school.\n\nЧто Эмили хочет делать, когда закончит ___?"
+  },
+  "74.1.8a": {
+   "prompt": "Дополните предложения: school или the school.\n\nМои дети ходят в ___ пешком. The school недалеко."
+  },
+  "74.1.8b": {
+   "prompt": "Дополните предложения: school или the school.\n\nМои дети ходят в school пешком. ___ недалеко."
+  },
+  "74.2.1b": {
+   "explanation": "Как студент (общее понятие).",
+   "prompt": "Какой вариант правильный?\n\nНил окончил школу и пошёл работать. Он не хотел идти в ___."
+  },
+  "74.2.1c": {
+   "explanation": "Общее понятие.",
+   "prompt": "Какой вариант правильный?\n\nКакая доля населения в вашей стране учится в ___?"
+  },
+  "74.2.1d": {
+   "explanation": "Конкретный университет.",
+   "prompt": "Какой вариант правильный?\n\nЭто небольшой город, но ___ здесь самый большой в стране."
+  },
+  "74.2.2a": {
+   "explanation": "Как пациент.",
+   "prompt": "Какой вариант правильный?\n\nМой брат всегда был здоров. Он никогда не лежал в ___."
+  },
+  "74.2.2b": {
+   "explanation": "Как посетитель.",
+   "prompt": "Какой вариант правильный?\n\nКогда моя подруга заболела, я пошёл в ___ её навестить."
+  },
+  "74.2.2c": {
+   "explanation": "Конкретное здание.",
+   "prompt": "Какой вариант правильный?\n\nКогда я навещал подругу, я встретил Лизу, которая работает медсестрой в ___."
+  },
+  "74.2.2d": {
+   "explanation": "Как пациентку.",
+   "prompt": "Какой вариант правильный?\n\nЯ видел аварию. Женщину ранило, и её отвезли в ___."
+  },
+  "74.2.3a": {
+   "explanation": "Как заключённая.",
+   "prompt": "Какой вариант правильный?\n\nПочему она в ___? Какое преступление она совершила?"
+  },
+  "74.2.3b": {
+   "explanation": "Конкретное здание.",
+   "prompt": "Какой вариант правильный?\n\nВ ___ случился пожар. Вызвали пожарных."
+  },
+  "74.2.3c": {
+   "explanation": "Общее понятие.",
+   "prompt": "Какой вариант правильный?\n\nКак думаешь, слишком много людей попадает в ___?"
+  },
+  "74.2.4a": {
+   "explanation": "На службу.",
+   "prompt": "Какой вариант правильный?\n\nМама Джона — постоянная прихожанка. Она каждое воскресенье ходит в ___."
+  },
+  "74.2.4b": {
+   "explanation": "Общее понятие.",
+   "prompt": "Какой вариант правильный?\n\nСам Джон в ___ не ходит."
+  },
+  "74.2.4c": {
+   "explanation": "Конкретное здание.",
+   "prompt": "Какой вариант правильный?\n\nДеревня очень красивая. Тебе стоит посмотреть ___. Она интересная."
+  },
+  "74.3.10": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nПутешествовать приятно, но нигде не так хорошо, ___."
+  },
+  "74.3.2": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nКак ты обычно добираешься ___ утром? На автобусе?"
+  },
+  "74.3.3": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nСэм любит рано ложиться ___ и рано вставать."
+  },
+  "74.3.4": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nУ меня нет телефона. Я оставил его ___."
+  },
+  "74.3.5": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\n«Ты не видел моих ключей?» — «Да, они на ___.»"
+  },
+  "74.3.6": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nВстретимся завтра вечером ___?"
+  },
+  "74.3.7": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nЯ люблю читать ___ перед сном."
+  },
+  "74.3.8": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nЭто была долгая утомительная дорога. Мы приехали ___ очень поздно."
+  },
+  "74.3.9": {
+   "prompt": "Дополните предложения. Выберите из: bed, the bed, in bed, home, home, at home, like home, work, to work, after work.\n\nТом обычно заканчивает ___ в пять."
+  },
+  "74.4.2": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nС какого возраста в вашей стране дети должны ходить ___?"
+  },
+  "74.4.3": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nМарк вчера вечером никуда не ходил. Он остался ___."
+  },
+  "74.4.4": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nУтром сильное движение, когда люди едут ___."
+  },
+  "74.4.5": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nПосле школы Софи хочет изучать психологию ___."
+  },
+  "74.4.6": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nБен никогда не встаёт раньше 9. Сейчас 8:30, так что он ещё ___."
+  },
+  "74.4.7": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nАвария была несерьёзной. Никого не пришлось везти ___."
+  },
+  "74.4.8": {
+   "prompt": "Дополните предложения: at/in/to + одно из: bed, home, hospital, hospital, prison, school, university, work.\n\nЕсли люди совершают преступления, они могут оказаться ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Элли десять лет. Каждый день она ходит в школу. Сейчас она в школе. Уроки начинаются в 9 и заканчиваются в 3.\nГоворим, что ребёнок *goes to school* или *is at school* (как ученик). Мы думаем не о конкретной школе, а о школе как *общем понятии* — обучении детей.\n\nСегодня мама Элли хочет поговорить с учительницей дочери. Поэтому она пошла в *the school*. Она сейчас there — at the school.\nМама не ученица. Она не 'at school' и не 'goes to school'. Чтобы увидеть учительницу, она идёт в the school (= школа Элли, *конкретное здание*).",
+   "title": "school и the school"
+  },
+  {
+   "body": "Так же употребляем *prison (или jail), hospital, university, college* и *church*. Без the — когда думаем о *назначении* этих мест:\nWhen I leave school, I plan to go to university / go to college. (учиться)\nJoe had an accident last week. He was taken to hospital. He's still in hospital now. (как пациент)\nKen's brother is in prison for robbery. (как заключённый)\nSarah's father goes to church every Sunday. (на службу)\n\nСравните:\nI went to the university to meet Professor Thomas. (как посетитель, не студент)\nJane has gone to the hospital to visit Joe. She's at the hospital now. (как посетительница, не пациентка)\nKen went to the prison to visit his brother. (как посетитель, не заключённый)\nSome workmen went to the church to repair the roof. (конкретное здание)\n\nС большинством других мест нужен *the*: the station, the cinema (юниты 72C и 73D).",
+   "title": "university, hospital, prison, church"
+  },
+  {
+   "body": "Говорим *go to bed / be in bed* и т. п. (не the bed):\nI'm going to bed now. Goodnight.\nDo you ever have breakfast in bed?\nно: I sat down on the bed. (конкретный предмет мебели)\n\n*go to work / be at work / start work / finish work* и т. п. (не the work):\nChris didn't go to work yesterday.\nWhat time do you usually finish work?\n\n*go home / come home / arrive home / get home / be (at) home / do something at home* и т. п.:\nIt's late. Let's go home.\nI don't go out to work. I work at home.\n\nСм. также: the — юниты 72–73, 75–78; предлоги (at school / in hospital) — 123–125; home — 126C; американский английский — Appendix 7.",
+   "title": "bed, work, home"
+  },
+  {
+   "body": "*Без the: место для его основной цели*\ngo to school / university / college (как ученик) · be at school\ngo to hospital (как пациент) · be in hospital\ngo to prison (как заключённый) · be in prison\ngo to church (на службу)\ngo to bed · be in bed · go to work · be at work · go home · be at home\n\n*the: само здание, с другой целью*\nMy mother went to the school to meet the teacher. (она не ученица)\nI visited Tom in the hospital. (я посетитель)\nThe church is 500 years old.\n\n*Также: the sea, the city, the countryside*\ngo to sea (моряком) vs go to the sea (на отдых)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I go to the work by bus. → ✓ I go to work by bus.\n✗ She's at the home. → ✓ She's at home.\n✗ I'm going to the home. → ✓ I'm going home. (с home без to)\n✗ He's in the bed. (спит) → ✓ He's in bed.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 74
+}

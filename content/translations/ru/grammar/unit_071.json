@@ -1,0 +1,163 @@
+{
+ "exercises": {
+  "71.1.10": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\nHindi, Arabic and Swahili"
+  },
+  "71.1.3": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\ncarrots and onions"
+  },
+  "71.1.4": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\na tulip"
+  },
+  "71.1.5": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\nEarth, Mars and Jupiter"
+  },
+  "71.1.6": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\nchess"
+  },
+  "71.1.7": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\na hammer, a saw and a screwdriver"
+  },
+  "71.1.8": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\nthe Nile, the Rhine and the Mekong"
+  },
+  "71.1.9": {
+   "prompt": "Что это? Выберите из: bird(s), flower(s), game(s), insect(s), language(s), planet(s), river(s), tool(s), vegetable(s). Напишите It's a … или They're … .\n\na mosquito"
+  },
+  "71.2.2": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nГэри работает в ресторане. Он приносит еду к столикам."
+  },
+  "71.2.3": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДжейн пишет статьи для газеты."
+  },
+  "71.2.4": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nКевин работает в больнице. Он оперирует людей."
+  },
+  "71.2.5": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДжонатан готовит в ресторане."
+  },
+  "71.2.6": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nДэйв устанавливает и ремонтирует водопроводные трубы."
+  },
+  "71.2.7": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nАнна показывает гостям свой город и рассказывает о нём."
+  },
+  "71.2.8": {
+   "prompt": "Какая профессия у этого человека? Выберите из: chef, interpreter, journalist, nurse, plumber, surgeon, tour guide, waiter.\n\nЛиза переводит, что говорят люди, с одного языка на другой, чтобы они понимали друг друга."
+  },
+  "71.3.10": {
+   "explanation": "some = некоторые, но не все.",
+   "prompt": "Какой вариант правильный?\n\n___ изучают языки легче других."
+  },
+  "71.3.2": {
+   "explanation": "Единственное число исчисляемого: a.",
+   "prompt": "Какой вариант правильный?\n\nТы ___?"
+  },
+  "71.3.3": {
+   "explanation": "some = несколько (а не книги вообще).",
+   "prompt": "Какой вариант правильный?\n\nЯ пошёл в библиотеку и взял ___."
+  },
+  "71.3.4": {
+   "explanation": "Книги вообще — без some.",
+   "prompt": "Какой вариант правильный?\n\nМарк работает в книжном магазине. Он продаёт ___."
+  },
+  "71.3.5": {
+   "explanation": "Части тела: have sore feet.",
+   "prompt": "Какой вариант правильный?\n\nЯ иду уже несколько часов. У меня ___."
+  },
+  "71.3.6": {
+   "explanation": "Единственное число исчисляемого: a.",
+   "prompt": "Какой вариант правильный?\n\nМне нехорошо. У меня ___."
+  },
+  "71.3.7": {
+   "explanation": "What a + единственное число исчисляемого.",
+   "prompt": "Какой вариант правильный?\n\nКакой ___! Большое спасибо."
+  },
+  "71.3.8": {
+   "explanation": "some = несколько.",
+   "prompt": "Какой вариант правильный?\n\nЯ вчера встретил ___ в кафе. Они были из Китая."
+  },
+  "71.3.9": {
+   "explanation": "Единственное число исчисляемого: an.",
+   "prompt": "Какой вариант правильный?\n\nМожет пойти дождь. Не выходи ___."
+  },
+  "71.4.10": {
+   "explanation": "some = некоторые, не все.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nЗавтра праздник. ___ магазины будут работать, но большинство будет закрыто."
+  },
+  "71.4.11": {
+   "explanation": "Множественное число, что это за вещь — без слова.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nЭто ___ красивые туфли. Где ты их взял?"
+  },
+  "71.4.12a": {
+   "explanation": "Единственное число исчисляемого: a.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nТебе нужна ___ виза, чтобы посетить некоторые страны, но не все."
+  },
+  "71.4.12b": {
+   "explanation": "some = некоторые, не все.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nТебе нужна виза, чтобы посетить ___ страны, но не все."
+  },
+  "71.4.13a": {
+   "explanation": "Профессия: a.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nКейт ___ учительница. Её родители тоже были учителями."
+  },
+  "71.4.13b": {
+   "explanation": "Профессия во множественном — без слова.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nКейт — учительница. Её родители тоже были ___ учителями."
+  },
+  "71.4.14a": {
+   "explanation": "Что за человек: a.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nЯ ему не верю. Он ___ лжец."
+  },
+  "71.4.14b": {
+   "explanation": "Вообще — без слова.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nЯ ему не верю. Он лжец. Он постоянно говорит ___ неправду."
+  },
+  "71.4.4": {
+   "prompt": "Выберите a/an, some или — (без слова).\n\nКогда я был ___ ребёнком, я был очень застенчивым."
+  },
+  "71.4.5": {
+   "explanation": "some = некоторые, не все.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\n___ птицы, например пингвин, не летают."
+  },
+  "71.4.6": {
+   "explanation": "Профессия: a/an (an перед гласным).",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nХотел бы ты быть ___ актёром?"
+  },
+  "71.4.7": {
+   "explanation": "Вообще — без слова.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nВопросы, вопросы, вопросы! Ты постоянно задаёшь ___ вопросы!"
+  },
+  "71.4.8": {
+   "explanation": "What a + единственное число исчисляемого.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nНе ожидал тебя увидеть. Какой ___ сюрприз!"
+  },
+  "71.4.9": {
+   "explanation": "Отели вообще — без слова.",
+   "prompt": "Выберите a/an, some или — (без слова).\n\nТебе нравится останавливаться в ___ отелях?"
+  }
+ },
+ "theory": [
+  {
+   "body": "Исчисляемые существительные имеют единственное и множественное число: a dog / dogs, a child / some children, the evening / the evenings, this party / these parties, an umbrella / two umbrellas.\n\nПеред единственным числом исчисляемых можно употребить *a/an*:\nBye! Have a nice evening.\nDo you need an umbrella?\nЕдинственное число исчисляемого существительного не употребляем *само* (без a/the/my и т. п.):\nShe never wears a hat. (не wears hat)\nBe careful of the dog.\nWhat a beautiful day!\nDid you hurt your leg?",
+   "title": "a/an с единственным числом исчисляемых"
+  },
+  {
+   "body": "*a/an …* употребляем, чтобы сказать, что это за вещь или человек:\nThat's a nice table.\nВо множественном числе существительное без артикля (не some …): Those are nice chairs. (не some nice chairs)\nСравните единственное и множественное:\nA dog is an animal. / Dogs are animals.\nI'm an optimist. / We're optimists.\nMy father is a doctor. / My parents are both doctors.\nJane is a really nice person. / Jane and Ben are really nice people.\nWhat a lovely dress! / What awful shoes!\n\nГоворим, что у кого-то *a long nose / a nice face / blue eyes / long fingers* и т. п.:\nJack has a long nose. (не the long nose) / Jack has blue eyes. (не the blue eyes)\n\na/an употребляем, называя *профессию*:\nSandra is a nurse. (не Sandra is nurse)\nWould you like to be an English teacher?",
+   "title": "a/an — что это за вещь / кто это"
+  },
+  {
+   "body": "*some* употребляем в двух значениях.\n(1) *some* = несколько, пара:\nI've seen some good movies recently. (не I've seen good movies)\nSome friends of mine are coming to stay at the weekend.\nI need some new sunglasses. (= новую пару очков)\nЧасто можно сказать и с some, и без:\nI need (some) new clothes.\nThe room was empty apart from a table and (some) chairs.\nНе употребляем some, когда говорим о вещах *вообще* (юнит 75):\nI love bananas. (не some bananas)\nMy aunt is a writer. She writes books. (не some books)\n\n(2) *some* = некоторые, но не все:\nSome children learn very quickly. (но не все)\nTomorrow there will be rain in some places, but most of the country will be dry.\n\nСм. также: исчисляемые и неисчисляемые — юниты 69–70; a/an и the — 72; some и any — 85.",
+   "title": "some с множественным числом исчисляемых"
+  },
+  {
+   "body": "*a / an + исчисляемое существительное в единственном числе*\na — перед согласным звуком: a car, a university (/j/), a one-way street\nan — перед гласным звуком: an apple, an hour (h не произносится), an MP (/em/)\n\n*a / an — чтобы сказать, кем / чем кто-то или что-то является*\nShe's a doctor. (не She's doctor.) · That's a nice idea. · It's an old house.\nТакже: What a lovely day! · twice a week · 50 km an hour\n\n*some + множественное или неисчисляемое (неопределённое количество)*\nI bought some apples. · Can I have some water?\nВ общих утверждениях без some: Apples are good for you. · I like music.\nС множественным — без a: They are students. · Dogs are loyal.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ My brother is engineer. → ✓ My brother is an engineer.\n✗ an university → ✓ a university · ✗ a hour → ✓ an hour\n✗ They are a teachers. → ✓ They are teachers.\n✗ I like the music. (музыка вообще) → ✓ I like music.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 71
+}

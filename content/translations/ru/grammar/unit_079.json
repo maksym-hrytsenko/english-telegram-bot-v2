@@ -1,0 +1,146 @@
+{
+ "exercises": {
+  "79.1.2": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nБрюки, которые ты мне купил, мне ___ подходят."
+  },
+  "79.1.3": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nКуртка, которую ты мне купил, мне ___ подходит."
+  },
+  "79.1.4": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nМне нужны ___ ножницы, чтобы разрезать эту ткань."
+  },
+  "79.1.5": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nНе могу найти бинокль. Ты не видел ___?"
+  },
+  "79.1.6": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nЯ ходил по магазинам и купил ___ джинсов."
+  },
+  "79.1.7": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nГде ___ мои солнцезащитные очки?"
+  },
+  "79.1.8": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nЯ ходил по магазинам и купил ___ пижаму."
+  },
+  "79.1.9": {
+   "prompt": "Дополните предложения. Выберите из: a, are, them, doesn't, pair, it, glasses, some, don't.\n\nЯ мало знаю о политике. Меня ___ не интересует."
+  },
+  "79.2.2": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nВелосипед — ___ передвижения."
+  },
+  "79.2.3": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nМногие американские ___ показывают в других странах."
+  },
+  "79.2.4": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nТигр — ___, находящийся под угрозой исчезновения."
+  },
+  "79.2.5": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nПройдёт ___ встреч для обсуждения проблемы."
+  },
+  "79.2.6": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nК счастью, ___ были не такими плохими, как мы ожидали."
+  },
+  "79.2.7": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nСколько ___ птиц в мире?"
+  },
+  "79.2.8": {
+   "prompt": "Дополните предложения: news, means, series или species.\n\nУ меня не было телефона, поэтому у меня не было ___ с тобой связаться."
+  },
+  "79.3.10": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nМне нравится это кафе. Персонал здесь ___ очень приветливый и умелый. (is / are)"
+  },
+  "79.3.2": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nМои новые очки ___ очень хорошо подходят. (doesn't / don't)"
+  },
+  "79.3.3": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nПолиция ___ допросить двух мужчин по поводу ограбления. (want / wants)"
+  },
+  "79.3.4": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nФизика ___ моим любимым предметом в школе. (was / were)"
+  },
+  "79.3.5": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nТуда стоит поехать. Люди там ___ очень приветливые. (is / are)"
+  },
+  "79.3.6": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nГермания ___ играет с Испанией завтра вечером. Будешь смотреть? (is / are)"
+  },
+  "79.3.7": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\n___ полиция знает, как произошла авария? (Does / Do)"
+  },
+  "79.3.8": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nГде ___ живёт твоя семья? (do / does)"
+  },
+  "79.3.9": {
+   "prompt": "Выберите правильную форму глагола, единственное или множественное число (иногда возможны обе).\n\nБольшинство людей ___ музыку. (enjoy / enjoys)"
+  },
+  "79.4.2": {
+   "prompt": "Дополните предложения: is или isn't + одно из: a lot to carry, enough money, too hot, long enough.\n\nТридцать градусов ___ для Тома. Он не любит жару."
+  },
+  "79.4.3": {
+   "prompt": "Дополните предложения: is или isn't + одно из: a lot to carry, enough money, too hot, long enough.\n\nДесяти долларов ___. Нам нужно больше."
+  },
+  "79.4.4": {
+   "prompt": "Дополните предложения: is или isn't + одно из: a lot to carry, enough money, too hot, long enough.\n\nЧетырёх дней ___ для отпуска. Нужна как минимум неделя."
+  },
+  "79.4.5": {
+   "prompt": "Дополните предложения: is или isn't + одно из: a lot to carry, enough money, too hot, long enough.\n\nДвадцать килограммов ___. Ты уверен, что справишься?"
+  },
+  "79.5.10": {
+   "explanation": "Промежуток времени: глагол в единственном числе.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nДвенадцать часов — это долго для перелёта."
+  },
+  "79.5.3": {
+   "explanation": "jeans — множественное число: без a.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nНа Сьюзан были чёрные джинсы."
+  },
+  "79.5.4": {
+   "explanation": "Множественное число от person — people.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nМне нравятся Мартин и Джейн. Они очень приятные люди."
+  },
+  "79.5.5": {
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ собираюсь купить новую пижаму."
+  },
+  "79.5.6": {
+   "explanation": "Не a police: a police officer.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nНа улице полицейский регулировал движение."
+  },
+  "79.5.7": {
+   "explanation": "scissors — множественное число.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЭти ножницы не очень острые."
+  },
+  "79.5.8": {
+   "explanation": "С company возможен глагол во множественном числе.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nКомпания решила открыть новую фабрику."
+  },
+  "79.5.9": {
+   "explanation": "a species (единственное число).",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЭто растение — очень редкий вид."
+  }
+ },
+ "theory": [
+  {
+   "body": "Иногда множественным числом называем одну вещь, состоящую из двух частей: *trousers* (две штанины), а также *jeans/tights/shorts/pants*, *pyjamas* (верх и низ), *glasses, binoculars, scissors*.\nЭто множественное число, поэтому глагол тоже во множественном:\nMy trousers are too long. (не My trousers is)\nМожно также *a pair of* + эти слова:\nThose are nice jeans. / That's a nice pair of jeans. (не a nice jeans)\nI need some new glasses. / I need a new pair of glasses.",
+   "title": "Множественное число для одной вещи из двух частей"
+  },
+  {
+   "body": "Некоторые существительные оканчиваются на *-ics*, но обычно не во множественном числе: athletics, gymnastics, economics, politics, physics, electronics, maths (= mathematics):\nGymnastics is my favourite sport. (не Gymnastics are)\n*News* — не множественное число (юнит 70B): I have some news for you. It's good news!\n\nНекоторые слова на -s бывают и *единственным, и множественным числом*:\nmeans: a means of transport / many means of transport\nseries: a TV series / two TV series\nspecies: a species of fish / 200 species of fish",
+   "title": "-ics, news; means, series, species"
+  },
+  {
+   "body": "Некоторые существительные в единственном числе часто употребляются с *глаголом во множественном*: *audience, committee, company, family, firm, government, staff, team*. Это группы людей, и мы часто думаем о них как о нескольких людях (= they), а не одном целом (= it):\nThe government (= they) have decided to increase taxes.\nThe staff at the company (= they) are not happy with their working conditions.\nТак же часто после названия компании или спортивной команды:\nShell have increased the price of petrol.\nItaly are playing Brazil next Sunday.\nМожно и с единственным (The government wants … / Shell has … и т. п.).\n\nС *police* — только множественное число:\nThe police are investigating the crime, but haven't arrested anyone yet. (не The police is … hasn't)\nОб одном человеке: a police officer / a policeman / a policewoman (не a police).\n\n'persons' употребляем редко. Обычно — *people* (множественное число):\nHe's a nice person. но They are nice people. (не nice persons)\nMany people don't have enough to eat. (не Many people doesn't)",
+   "title": "Собирательные существительные; police; people"
+  },
+  {
+   "body": "Сумму денег, промежуток времени, расстояние и т. п. воспринимаем как *одно целое*, поэтому глагол в единственном числе:\nFifty thousand pounds (= it) was stolen in the robbery. (не were stolen)\nThree years (= it) is a long time to be without a job. (не Three years are)\nTwo miles isn't very far to walk.\n\nСм. также: американский английский — Appendix 7.",
+   "title": "Суммы, промежутки времени, расстояния: единственное число"
+  },
+  {
+   "body": "*Существительные только во множественном числе (с глаголом во множественном)*\ntrousers · jeans · shorts · pyjamas · glasses · scissors · binoculars\nMy jeans are too tight. · Where are my glasses?\nЧтобы посчитать: a pair of: a pair of trousers / two pairs of jeans\n\n*Существительные на -s, но в единственном числе*\nnews · maths · physics · economics · athletics · politics (как предмет)\nThe news is on at 9. · Maths is my favourite subject.\n\n*Собирательные существительные: глагол в единственном или множественном (британский английский)*\nthe team · the family · the government · the staff · the police (всегда множественное)\nThe team is / are playing well. · The police are looking for him.\n\n*Суммы денег, время, расстояние: глагол в единственном числе*\nFive hundred euros is a lot. · Two years is a long time.\n\n*Неправильное множественное число*\nperson → people · man → men · woman → women · child → children · foot → feet · tooth → teeth · mouse → mice · sheep → sheep · fish → fish",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ My trousers is dirty. → ✓ My trousers are dirty.\n✗ I bought a new jean. → ✓ I bought new jeans / a new pair of jeans.\n✗ The police is coming. → ✓ The police are coming.\n✗ There were three persons. (возможно, официально) → ✓ There were three people.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 79
+}

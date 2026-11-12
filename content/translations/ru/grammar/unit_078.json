@@ -1,0 +1,129 @@
+{
+ "exercises": {
+  "78.1.2": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'Turner's' (супермаркет) – Carter Road.\nIs there a supermarket near here? Yes, ___ in Carter Road."
+  },
+  "78.1.3": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'Crown Hotel' – Park Road.\nIs there a hotel near here? Yes, ___ in Park Road."
+  },
+  "78.1.4": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'St Peter's' (церковь) – Market Street.\nIs there a church near here? Yes, ___ in Market Street."
+  },
+  "78.1.5": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'City Museum' – George Street.\nIs there a museum near here? Yes, ___ in George Street."
+  },
+  "78.1.6": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'Blackstone's' (книжный магазин) – Forest Avenue.\nIs there a bookshop near here? Yes, ___ in Forest Avenue."
+  },
+  "78.1.7": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'Mario's' (ресторан) – George Street.\nIs there a restaurant near here? Yes, ___ in George Street."
+  },
+  "78.1.8": {
+   "prompt": "Посмотрите на данные карты и ответьте. Где нужно, употребляйте the (на картах the обычно не пишут).\n\nКарта: 'Victoria Park' – в конце Market Street.\nIs there a park near here? Yes, ___ at the end of Market Street."
+  },
+  "78.2.2": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Париже."
+  },
+  "78.2.3": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Лондоне."
+  },
+  "78.2.4": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Вашингтоне."
+  },
+  "78.2.5": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Москве."
+  },
+  "78.2.6": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Нью-Йорке."
+  },
+  "78.2.7": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — в Афинах."
+  },
+  "78.2.8": {
+   "prompt": "Где это? Выберите из: Acropolis, Broadway, Buckingham Palace, Eiffel Tower, Kremlin, White House, Gatwick Airport. Где нужно, употребляйте the.\n\n___ — возле Лондона."
+  },
+  "78.3.10": {
+   "explanation": "Авиалинии: без the.",
+   "prompt": "Какой вариант правильный?\n\nЭнди — бортпроводник. Он работает в ___."
+  },
+  "78.3.11": {
+   "explanation": "Газеты: the.",
+   "prompt": "Какой вариант правильный?\n\n«Какую газету хочешь?» — «___.»"
+  },
+  "78.3.12": {
+   "explanation": "Названия с of: the.",
+   "prompt": "Какой вариант правильный?\n\nМы были в Италии и видели ___ of Pisa."
+  },
+  "78.3.13": {
+   "explanation": "Компании: без the.",
+   "prompt": "Какой вариант правильный?\n\nЭту книгу издало ___."
+  },
+  "78.3.14": {
+   "explanation": "Названия с of: the.",
+   "prompt": "Какой вариант правильный?\n\nЗдание через дорогу — ___."
+  },
+  "78.3.15": {
+   "explanation": "Отели: the; улицы: без the.",
+   "prompt": "Какой вариант правильный?\n\n___ находится на ___."
+  },
+  "78.3.16": {
+   "explanation": "Названия с of: the; название места + Harbor: без the.",
+   "prompt": "Какой вариант правильный?\n\n___ стоит у входа в ___."
+  },
+  "78.3.2": {
+   "explanation": "Имя святого: без the.",
+   "prompt": "Какой вариант правильный?\n\nМногие туристы в Лондоне посещают ___."
+  },
+  "78.3.3": {
+   "explanation": "Парки: без the.",
+   "prompt": "Какой вариант правильный?\n\nСамый большой парк Нью-Йорка — ___."
+  },
+  "78.3.4": {
+   "explanation": "the Great Wall (of China).",
+   "prompt": "Какой вариант правильный?\n\nЯ хотел бы поехать в Китай и увидеть ___."
+  },
+  "78.3.5": {
+   "explanation": "Название места + Airport: без the.",
+   "prompt": "Какой вариант правильный?\n\n___ находится примерно в 12 км от центра города."
+  },
+  "78.3.6": {
+   "explanation": "Кинотеатры: the.",
+   "prompt": "Какой вариант правильный?\n\n«В какой кинотеатр мы идём сегодня?» — «___.»"
+  },
+  "78.3.7": {
+   "explanation": "Название места + University: без the.",
+   "prompt": "Какой вариант правильный?\n\nДжек — студент ___."
+  },
+  "78.3.8": {
+   "explanation": "Музеи: the.",
+   "prompt": "Какой вариант правильный?\n\nТебе стоит сходить в ___. Там очень интересно."
+  },
+  "78.3.9": {
+   "explanation": "Названия с -'s: без the.",
+   "prompt": "Какой вариант правильный?\n\nЕсли ищешь универмаг, советую ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "С названиями большинства *улиц, дорог, площадей, парков* и т. п. the не употребляем:\nUnion Street (не the …), Abbey Road, Fifth Avenue, Broadway, Hyde Park, Times Square\n\nНазвания многих общественных зданий и учреждений (аэропорты, вокзалы, университеты и т. п.), а также некоторые географические названия состоят из двух слов: Manchester Airport, Harvard University.\nПервое слово — название места ('Manchester') или имя человека ('Harvard'). Такие названия обычно *без the*:\nVictoria Station (не the …), Canterbury Cathedral, Edinburgh Castle, Buckingham Palace, Cambridge University, Sydney Harbour\nСравните: Buckingham Palace (не the …), но the Royal Palace ('Royal' — прилагательное, а не название вроде 'Buckingham'.)",
+   "title": "Улицы, парки и названия из двух слов: без the"
+  },
+  {
+   "body": "Большинство других зданий имеют названия с the:\nотели: the Sheraton Hotel, the Holiday Inn\nтеатры/кинотеатры: the Palace Theatre, the Odeon (cinema)\nмузеи: the Guggenheim Museum, the National Gallery\nдругие здания: the Empire State (Building), the White House, the Eiffel Tower\nСуществительное часто опускают: the Sheraton (Hotel), the Palace (Theatre), the Guggenheim (Museum).\nНекоторые названия — только the + существительное: the Acropolis, the Kremlin, the Pentagon.\n\nНазвания с *of* обычно с the: the Bank of England, the Museum of Modern Art, the Great Wall of China, the Tower of London.\nОбратите внимание: the University of Cambridge, но Cambridge University (без the).",
+   "title": "Отели, театры, музеи, другие здания: the"
+  },
+  {
+   "body": "Многие магазины, рестораны, отели и т. п. названы в честь людей — такие названия оканчиваются на *-'s* или *-s*. the не употребляем:\nMcDonald's (не the …), Joe's Diner (ресторан), Barclays (банк), Macy's (универмаг)\nЦеркви часто названы в честь святых: St John's Church (не the …), St Patrick's Cathedral\n\nБольшинство *газет* и многие *организации* имеют названия с the:\nthe Washington Post, the Financial Times, the Sun (газета), the European Union, the BBC, the Red Cross\nНазвания *компаний, авиалиний* и т. п. обычно без the:\nFiat (не the Fiat), Sony, Singapore Airlines, Kodak, IBM, Yale University Press\n\nСм. также: названия с the и без 1 — юнит 77.",
+   "title": "Названия с -'s; газеты, организации, компании"
+  },
+  {
+   "body": "*the: океаны, моря, реки, каналы, пустыни*\nthe Atlantic (Ocean) · the Black Sea · the Dnipro · the Thames · the Suez Canal · the Sahara\n\n*the: отели, музеи, театры, кинотеатры, газеты, организации*\nthe Hilton · the Louvre · the National Theatre · the Guardian · the BBC · the United Nations · the EU\n\n*Без the: улицы, площади, парки, вокзалы, аэропорты, университеты с названием-именем или местом*\nOxford Street · Independence Square · Central Park · Victoria Station · Heathrow Airport · Cambridge University (но the University of Cambridge)\nмагазины и компании с именем человека: McDonald's · Harrods · Tesco\n\n*\"of\" обычно означает the*\nthe Bank of England · the Museum of Modern Art · the Tower of London",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ We swam in Black Sea. → ✓ We swam in the Black Sea.\n✗ I walked along the Oxford Street. → ✓ I walked along Oxford Street.\n✗ She works for BBC. → ✓ She works for the BBC.\n✗ I studied at the Kyiv University. → ✓ … at Kyiv University / the University of Kyiv.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 78
+}

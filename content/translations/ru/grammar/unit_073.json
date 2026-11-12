@@ -1,0 +1,165 @@
+{
+ "exercises": {
+  "73.1.1": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Наша квартира на десятом этаже.\nB: Правда? Надеюсь, там есть ___ лифт."
+  },
+  "73.1.2a": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Ты хорошо провёл ___ отпуск?\nB: Да, это был лучший отпуск в моей жизни."
+  },
+  "73.1.2b": {
+   "explanation": "the + превосходная степень.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Ты хорошо провёл отпуск?\nB: Да, это был ___ лучший отпуск в моей жизни."
+  },
+  "73.1.3a": {
+   "explanation": "the + превосходная степень.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Где ___ ближайший магазин?\nB: Есть один в конце этой улицы."
+  },
+  "73.1.3b": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Где ближайший магазин?\nB: Есть один в ___ конце этой улицы."
+  },
+  "73.1.4a": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: ___ чудесный день, правда?\nB: Да, на небе ни облачка."
+  },
+  "73.1.4b": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Чудесный день, правда?\nB: Да, на небе ни ___ облачка."
+  },
+  "73.1.4c": {
+   "explanation": "the sky.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Чудесный день, правда?\nB: Да, на ___ небе ни облачка."
+  },
+  "73.1.5a": {
+   "explanation": "the + превосходная степень.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Мы потратили все деньги, потому что жили в ___ самом дорогом отеле города.\nB: Почему не в более дешёвом?"
+  },
+  "73.1.5b": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Мы потратили все деньги, потому что жили в самом дорогом отеле города.\nB: Почему не в ___ более дешёвом отеле?"
+  },
+  "73.1.6a": {
+   "explanation": "space (космос) — без the.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Хотел бы ты полететь в ___ космос?\nB: Да, я бы с удовольствием полетел на Луну."
+  },
+  "73.1.6b": {
+   "explanation": "the moon.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Хотел бы ты полететь в космос?\nB: Да, я бы с удовольствием полетел на ___ Луну."
+  },
+  "73.1.7a": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Как тебе ___ фильм вчера вечером?\nB: Неплохой, но концовка, по-моему, странная."
+  },
+  "73.1.7b": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Как тебе фильм вчера вечером?\nB: Неплохой, но ___ концовка, по-моему, странная."
+  },
+  "73.1.8a": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Что такое Юпитер? Это ___ звезда?\nB: Нет, это планета."
+  },
+  "73.1.8b": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Что такое Юпитер? Это звезда?\nB: Нет, это ___ планета. Самая большая в Солнечной системе."
+  },
+  "73.1.8c": {
+   "explanation": "the + превосходная степень.",
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Что такое Юпитер?\nB: Это планета. Это ___ самая большая планета в Солнечной системе."
+  },
+  "73.1.8d": {
+   "prompt": "Выберите the, a или — (без слова).\n\nA: Что такое Юпитер?\nB: Это планета. Самая большая в ___ Солнечной системе."
+  },
+  "73.2.10": {
+   "prompt": "Какой вариант правильный?\n\nЯ лёг на ___ и смотрел в ___."
+  },
+  "73.2.11": {
+   "prompt": "Какой вариант правильный?\n\n___ до Лондона отходит с ___."
+  },
+  "73.2.2": {
+   "prompt": "Какой вариант правильный?\n\nСара большую часть свободного времени смотрит ___."
+  },
+  "73.2.3": {
+   "prompt": "Какой вариант правильный?\n\nТы когда-нибудь слушаешь ___?"
+  },
+  "73.2.4": {
+   "explanation": "the television = прибор.",
+   "prompt": "Какой вариант правильный?\n\n___ был включён, но его никто не смотрел."
+  },
+  "73.2.5": {
+   "prompt": "Какой вариант правильный?\n\nТы уже ___?"
+  },
+  "73.2.6": {
+   "prompt": "Какой вариант правильный?\n\nПутаница, когда у двух людей ___."
+  },
+  "73.2.7": {
+   "prompt": "Какой вариант правильный?\n\nЧто хочешь ___?"
+  },
+  "73.2.8": {
+   "prompt": "Какой вариант правильный?\n\nФрукты — важный источник ___."
+  },
+  "73.2.9": {
+   "prompt": "Какой вариант правильный?\n\nЭтот компьютер не подключён к ___."
+  },
+  "73.3.2": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nI'm fed up with doing same thing every day."
+  },
+  "73.3.3": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nRoom 25 is on second floor."
+  },
+  "73.3.4": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nIt was very hot day. It was hottest day of year."
+  },
+  "73.3.5": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nWe had lunch in nice restaurant by sea."
+  },
+  "73.3.6": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nWhat's on at cinema this week?"
+  },
+  "73.3.7": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nI had big breakfast this morning."
+  },
+  "73.3.8": {
+   "prompt": "Вставьте the или a, где нужно. Напишите исправленное предложение.\n\nYou'll find information you need at top of page 15."
+  },
+  "73.4.2": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\nВетра не было, поэтому ___ было очень спокойным."
+  },
+  "73.4.3": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\nБольшинство вопросов теста были нормальные, но я не смог ответить на ___."
+  },
+  "73.4.4": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\n«Я сегодня иду в ___.» — «Правда? Что будешь смотреть?»"
+  },
+  "73.4.5": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\nИзвините, можете повторить ___?"
+  },
+  "73.4.6": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\nЯ сегодня не ___, потому что спешил."
+  },
+  "73.4.7": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\n(объявление в аэропорту) Посадка на рейс AB123 до Рима — ___."
+  },
+  "73.4.8": {
+   "prompt": "Дополните предложения. Выберите из: breakfast, cinema, gate, Gate 24, lunch, question, question 3, sea. Где нужно, употребляйте the.\n\nЯ забыл закрыть ___. Можешь закрыть?"
+  }
+ },
+ "theory": [
+  {
+   "body": "*the* употребляем, когда что-то *одно-единственное*:\nHave you ever crossed the equator? (экватор один)\nOur apartment is on the tenth floor.\nBuenos Aires is the capital of Argentina.\nI'm going away at the end of this month.\n*the + превосходная степень* (best, oldest и т. п.):\nWhat's the longest river in Europe?\n\nСравните the и a/an (см. также юниты 71–72):\nThe sun is a star. (= одна из многих звёзд)\nThe hotel where we stayed was a very old hotel.\nWe live in an apartment on the tenth floor.\nWhat's the best way to learn a language?\n\nГоворим *'the same'*:\nYour sweater is the same colour as mine. (не is same colour)\n'Are these keys the same?' 'No, they're different.'",
+   "title": "the = существует только один"
+  },
+  {
+   "body": "Говорим: *the world, the universe, the sun, the moon, the earth, the sky, the sea, the ground, the country* (= сельская местность):\nI love to look at the stars in the sky. (не in sky)\nDo you live in a town or in the country?\nThe earth goes round the sun, and the moon goes round the earth.\n*Earth* (без the) — когда думаем о ней как о планете (как Mars, Jupiter):\nWhich is the planet nearest Earth?\n*space* (без the) — космос:\nThere are millions of stars in space. (не in the space)\nно: I tried to park my car, but the space was too small. (конкретное место)",
+   "title": "the world, the sky, the sea … ; space, Earth"
+  },
+  {
+   "body": "Говорим *(go to) the cinema, the theatre*:\nI go to the cinema a lot, but I haven't been to the theatre for ages.\n*TV / television* (без the), но *the radio*:\nI watch TV a lot, but I don't listen to the radio much.\nно: Can you turn off the television, please? (the television = телевизор как прибор)\n*the internet*: The internet has changed the way we live.",
+   "title": "the cinema, the theatre, the radio, the internet; TV"
+  },
+  {
+   "body": "Обычно говорим *breakfast/lunch/dinner* (без the):\nWhat did you have for breakfast?\nWe had lunch in a very nice restaurant.\nНо 'a big lunch', 'a wonderful dinner', 'an early breakfast' и т. п.:\nWe had a very nice lunch. (не We had very nice lunch)\n\nГоворим *size 43, platform 5* и т. п. (без the):\nOur train leaves from platform 5. (не the platform 5)\nDo you have these shoes in size 43? (не the size 43)\nТак же: room 126, page 29, vitamin A, section B и т. п.\n\nСм. также: a/an — юнит 71; a/an и the — 72; the 2–4 — 74–76; названия с the и без — 77–78.",
+   "title": "breakfast/lunch/dinner; platform 5, size 43"
+  },
+  {
+   "body": "*the с уникальными вещами или с очевидным значением*\nthe sun, the sea, the sky, the ground, the environment, the government, the police, the countryside\nthe same: We live in the same street.\nthe + превосходная степень: the best, the tallest, the most expensive\nthe first / second / last / only\n\n*the cinema, the theatre, the radio — но television (TV) без the*\nI went to the cinema. · I heard it on the radio. · What's on TV? (но: Turn off the TV = телевизор как прибор)\n\n*Без the с названиями приёмов пищи и с next / last + время*\nBreakfast is ready. · What did you have for lunch?\nnext week, last year (не the next week, когда считаем от сегодня)\n\n*Устойчивые выражения*\ngo to the doctor / the dentist · play the piano / the guitar (инструменты)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ He's best player in the team. → ✓ He's the best player in the team.\n✗ We had the breakfast at 8. → ✓ We had breakfast at 8.\n✗ I'll see you the next week. → ✓ I'll see you next week.\n✗ She plays piano. (британская норма) → ✓ She plays the piano.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 73
+}

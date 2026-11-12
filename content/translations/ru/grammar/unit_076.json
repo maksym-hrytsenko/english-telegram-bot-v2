@@ -1,0 +1,135 @@
+{
+ "exercises": {
+  "76.1.1b": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакое животное бегает быстрее всех?"
+  },
+  "76.1.1c": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакое из этих животных водится в Австралии?"
+  },
+  "76.1.2a": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакая из этих птиц имеет длинную шею?"
+  },
+  "76.1.2b": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакая из этих птиц не летает?"
+  },
+  "76.1.2c": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакая птица летает ночью?"
+  },
+  "76.1.3a": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакое из этих изобретений самое древнее?"
+  },
+  "76.1.3b": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакое самое новое?"
+  },
+  "76.1.3c": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакое было особенно важным для астрономии?"
+  },
+  "76.1.4a": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакая валюта в Индии?"
+  },
+  "76.1.4b": {
+   "prompt": "Ответьте на вопрос. Не забудьте the.\n\nКакая валюта в Канаде?"
+  },
+  "76.2.10": {
+   "prompt": "Вставьте the или a.\n\nУ тебя есть ___ машина?"
+  },
+  "76.2.2": {
+   "prompt": "Вставьте the или a.\n\nТы играешь на ___ музыкальном инструменте?"
+  },
+  "76.2.3": {
+   "prompt": "Вставьте the или a.\n\nДжессика играет на ___ скрипке в оркестре."
+  },
+  "76.2.4": {
+   "prompt": "Вставьте the или a.\n\nВ углу комнаты стояло ___ пианино."
+  },
+  "76.2.5": {
+   "prompt": "Вставьте the или a.\n\nЖаль, что я не умею играть на ___ пианино."
+  },
+  "76.2.6": {
+   "prompt": "Вставьте the или a.\n\nНаше общество основано на ___ семье."
+  },
+  "76.2.7": {
+   "prompt": "Вставьте the или a.\n\nМартин из ___ большой семьи."
+  },
+  "76.2.8": {
+   "prompt": "Вставьте the или a.\n\n___ компьютер изменил нашу жизнь."
+  },
+  "76.2.9": {
+   "prompt": "Вставьте the или a.\n\nКогда изобрели ___ велосипед?"
+  },
+  "76.3.2": {
+   "prompt": "Дополните предложения: the + одно из прилагательных: elderly, injured, rich, sick, unemployed, young.\n\nХелен — медсестра. Она всю жизнь ухаживает за ___."
+  },
+  "76.3.3": {
+   "prompt": "Дополните предложения: the + одно из прилагательных: elderly, injured, rich, sick, unemployed, young.\n\nЖизнь нормальная, если есть работа, но ___ тяжело."
+  },
+  "76.3.4": {
+   "prompt": "Дополните предложения: the + одно из прилагательных: elderly, injured, rich, sick, unemployed, young.\n\nНа место аварии приехали скорые и отвезли ___ в больницу."
+  },
+  "76.3.5": {
+   "prompt": "Дополните предложения: the + одно из прилагательных: elderly, injured, rich, sick, unemployed, young.\n\nВсё больше людей живёт дольше. Как мы будем заботиться о ___?"
+  },
+  "76.3.6": {
+   "prompt": "Дополните предложения: the + одно из прилагательных: elderly, injured, rich, sick, unemployed, young.\n\nХорошо иметь много денег, но у ___ тоже есть проблемы."
+  },
+  "76.4.2a": {
+   "prompt": "Как называют людей этой страны?\n\nГермания — один человек: ___"
+  },
+  "76.4.2b": {
+   "prompt": "Как называют людей этой страны?\n\nГермания — народ в целом: ___"
+  },
+  "76.4.3a": {
+   "prompt": "Как называют людей этой страны?\n\nФранция — один человек: ___"
+  },
+  "76.4.3b": {
+   "prompt": "Как называют людей этой страны?\n\nФранция — народ в целом: ___"
+  },
+  "76.4.4a": {
+   "prompt": "Как называют людей этой страны?\n\nРоссия — один человек: ___"
+  },
+  "76.4.4b": {
+   "prompt": "Как называют людей этой страны?\n\nРоссия — народ в целом: ___"
+  },
+  "76.4.5a": {
+   "prompt": "Как называют людей этой страны?\n\nЯпония — один человек: ___"
+  },
+  "76.4.5b": {
+   "prompt": "Как называют людей этой страны?\n\nЯпония — народ в целом: ___"
+  },
+  "76.4.6a": {
+   "prompt": "Как называют людей этой страны?\n\nБразилия — один человек: ___"
+  },
+  "76.4.6b": {
+   "prompt": "Как называют людей этой страны?\n\nБразилия — народ в целом: ___"
+  },
+  "76.4.7a": {
+   "prompt": "Как называют людей этой страны?\n\nАнглия — один человек: ___"
+  },
+  "76.4.7b": {
+   "prompt": "Как называют людей этой страны?\n\nАнглия — народ в целом: ___"
+  }
+ },
+ "theory": [
+  {
+   "body": "Рассмотрите предложения:\nThe giraffe is the tallest of all animals.\nThe bicycle is an excellent means of transport.\nWhen was the camera invented?\nThe dollar is the currency of the United States.\nЗдесь the … не означает одну конкретную вещь. *The giraffe* = определённый *вид* животных, а не конкретный жираф. Так the употребляем, говоря о виде животного, машины и т. п.\n\nТак же *the* — с *музыкальными инструментами*:\nCan you play the guitar?\nThe piano is my favourite instrument.\nСравните a и the:\nI'd like to have a piano. но I can't play the piano.\nWe saw a giraffe at the zoo. но The giraffe is my favourite animal.\n\n*man* (без the) = человечество вообще:\nWhat do you know about the origins of man? (не the man)",
+   "title": "the giraffe, the telephone, the guitar (тип)"
+  },
+  {
+   "body": "*the + прилагательное* (без существительного) — о *группах людей*: the old, the elderly, the rich, the poor, the homeless, the unemployed, the sick, the injured.\nthe old = пожилые люди, the rich = богатые и т. п.:\nDo you think the rich should pay higher taxes?\nWe need to do more to help the homeless.\nГоворим the old (не the olds), the poor (не the poors) и т. п.\nThe rich, the homeless и т. п. — *множественное число*. Об одном человеке: a rich man (не a rich), a homeless person (не a homeless).",
+   "title": "the old, the rich, the homeless"
+  },
+  {
+   "body": "*the* + некоторые прилагательные национальности на *-ch* или *-sh*: the French, the Dutch, the British, the English, the Spanish. Значение — множественное число, народ этой страны:\nThe French are famous for their food. (не French are …)\nНе говорим 'a French' или 'an English'. Говорим: I met a French woman / an English guy.\n\nthe также с названиями на *-ese* или *-ss*: the Chinese, the Portuguese, the Swiss. Они бывают и в единственном числе (a Chinese, a Swiss и т. п.).\n\nС другими названиями национальностей множественное число на *-s* (обычно без the): an Italian → Italians, a Mexican → Mexicans, a Thai → Thais:\nItalians / Mexicans / Thais are very friendly.\nВсегда можно сказать *прилагательное + people*: French / Chinese / Mexican people are very friendly.\n\nСм. также: a/an и the — юнит 72; the — 73–75; названия с the и без — 77–78.",
+   "title": "the French, the Chinese, Italians"
+  },
+  {
+   "body": "*the + существительное в единственном числе = целый вид / класс (животные, изобретения, инструменты)*\nThe giraffe is the tallest animal. (= жирафы вообще)\nWho invented the telephone? · The bicycle is an efficient way to travel.\nCan you play the guitar?\n\n*the + прилагательное = группа людей (значение множественного числа)*\nthe rich · the poor · the young · the old / the elderly · the homeless · the unemployed · the sick · the injured · the disabled\nThe rich pay more tax. (не The riches и не the rich pays)\n\n*the + прилагательное национальности = народ этой страны*\nthe French · the English · the Dutch · the Swiss · the Chinese · the Japanese\nДругие национальности: множественное число с -s: the Ukrainians · the Americans · the Italians",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The rich is getting richer. → ✓ The rich are getting richer.\n✗ The unemployeds need help. → ✓ The unemployed need help.\n✗ a French (один человек) → ✓ a Frenchman / a French woman / a French person\n✗ The Ukrainian are friendly. → ✓ Ukrainians / The Ukrainians are friendly.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 76
+}

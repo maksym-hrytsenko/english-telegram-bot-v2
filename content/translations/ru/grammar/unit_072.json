@@ -1,0 +1,172 @@
+{
+ "exercises": {
+  "72.1.1a": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я купил книгу и ___ журнал. The книга в сумке, но не помню, куда положил the журнал."
+  },
+  "72.1.1b": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я купил книгу и a журнал. ___ книга в сумке, но не помню, куда положил the журнал."
+  },
+  "72.1.1c": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я купил книгу и a журнал. The книга в сумке, но не помню, куда положил ___ журнал."
+  },
+  "72.1.2a": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел ___ аварию. A машина врезалась в a дерево. The водитель the машины не пострадал, но the машина сильно повреждена."
+  },
+  "72.1.2b": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел an аварию. ___ машина врезалась в a дерево. The водитель the машины не пострадал, но the машина сильно повреждена."
+  },
+  "72.1.2c": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел an аварию. A машина врезалась в ___ дерево. The водитель the машины не пострадал, но the машина сильно повреждена."
+  },
+  "72.1.2d": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел an аварию. A машина врезалась в a дерево. ___ водитель the машины не пострадал, но the машина сильно повреждена."
+  },
+  "72.1.2e": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел an аварию. A машина врезалась в a дерево. The водитель ___ машины не пострадал, но the машина сильно повреждена."
+  },
+  "72.1.2f": {
+   "prompt": "Вставьте a/an или the.\n\nСегодня утром я видел an аварию. A машина врезалась в a дерево. The водитель the машины не пострадал, но ___ машина сильно повреждена."
+  },
+  "72.1.3a": {
+   "prompt": "Вставьте a/an или the.\n\nНа улице припаркованы две машины: ___ синяя и a серая. The синяя принадлежит моим соседям. Не знаю, кто the владелец the серой."
+  },
+  "72.1.3b": {
+   "prompt": "Вставьте a/an или the.\n\nНа улице припаркованы две машины: a синяя и ___ серая. The синяя принадлежит моим соседям. Не знаю, кто the владелец the серой."
+  },
+  "72.1.3c": {
+   "prompt": "Вставьте a/an или the.\n\nНа улице припаркованы две машины: a синяя и a серая. ___ синяя принадлежит моим соседям. Не знаю, кто the владелец the серой."
+  },
+  "72.1.3d": {
+   "prompt": "Вставьте a/an или the.\n\nНа улице припаркованы две машины: a синяя и a серая. The синяя принадлежит моим соседям. Не знаю, кто ___ владелец the серой."
+  },
+  "72.1.3e": {
+   "prompt": "Вставьте a/an или the.\n\nНа улице припаркованы две машины: a синяя и a серая. The синяя принадлежит моим соседям. Не знаю, кто the владелец ___ серой."
+  },
+  "72.1.4a": {
+   "prompt": "Вставьте a/an или the.\n\nМои друзья живут в ___ старом доме в a маленькой деревне. За a домом есть the красивый сад. Я бы хотел иметь a такой сад."
+  },
+  "72.1.4b": {
+   "prompt": "Вставьте a/an или the.\n\nМои друзья живут в an старом доме в ___ маленькой деревне. За a домом есть the красивый сад. Я бы хотел иметь a такой сад."
+  },
+  "72.1.4c": {
+   "prompt": "Вставьте a/an или the.\n\nМои друзья живут в an старом доме в a маленькой деревне. За ___ домом есть the красивый сад. Я бы хотел иметь a такой сад."
+  },
+  "72.1.4d": {
+   "prompt": "Вставьте a/an или the.\n\nМои друзья живут в an старом доме в a маленькой деревне. За a домом есть ___ красивый сад. Я бы хотел иметь a такой сад."
+  },
+  "72.1.4e": {
+   "prompt": "Вставьте a/an или the.\n\nМои друзья живут в an старом доме в a маленькой деревне. За a домом есть the красивый сад. Я бы хотел иметь ___ такой сад."
+  },
+  "72.2.1a": {
+   "prompt": "Вставьте a/an или the.\n\nЭтот дом очень красивый. В нём есть ___ сад?"
+  },
+  "72.2.1b": {
+   "prompt": "Вставьте a/an или the.\n\nЧудесный день. Давай посидим в ___ саду."
+  },
+  "72.2.1c": {
+   "prompt": "Вставьте a/an или the.\n\nМне нравится жить в этом доме, но жаль, что ___ сад такой маленький."
+  },
+  "72.2.2a": {
+   "prompt": "Вставьте a/an или the.\n\nМожешь посоветовать ___ хороший ресторан?"
+  },
+  "72.2.2b": {
+   "prompt": "Вставьте a/an или the.\n\nМы ужинали в ___ очень хорошем ресторане."
+  },
+  "72.2.2c": {
+   "prompt": "Вставьте a/an или the.\n\nМы ужинали в ___ лучшем ресторане города."
+  },
+  "72.2.3a": {
+   "prompt": "Вставьте a/an или the.\n\nКак ___ зовут того мужчину, которого мы вчера встретили?"
+  },
+  "72.2.3b": {
+   "prompt": "Вставьте a/an или the.\n\nМы останавливались в очень хорошем отеле — не помню сейчас ___ название."
+  },
+  "72.2.3c": {
+   "prompt": "Вставьте a/an или the.\n\nУ моей соседки ___ французское имя, но на самом деле она англичанка."
+  },
+  "72.2.4a": {
+   "prompt": "Вставьте a/an или the.\n\nПола получила ___ работу, на которую подавалась?"
+  },
+  "72.2.4b": {
+   "prompt": "Вставьте a/an или the.\n\nСейчас нелегко найти ___ работу."
+  },
+  "72.2.4c": {
+   "prompt": "Вставьте a/an или the.\n\nТебе нравится твоя работа? Это ___ интересная работа?"
+  },
+  "72.2.5a": {
+   "prompt": "Вставьте a/an или the.\n\n«Ты уезжаешь на следующей неделе?» — «Нет, ___ через неделю.»"
+  },
+  "72.2.5b": {
+   "prompt": "Вставьте a/an или the.\n\nЯ уезжаю на ___ неделю в сентябре."
+  },
+  "72.2.5c": {
+   "prompt": "Вставьте a/an или the.\n\nУ Гэри неполная занятость. Он работает три утра ___ неделю."
+  },
+  "72.3.10": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nThere were no chairs, so we sat on floor."
+  },
+  "72.3.11": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nHave you finished with book I lent you?"
+  },
+  "72.3.12": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nChris has just got job in bank in Zurich."
+  },
+  "72.3.13": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nWe live in small apartment in city centre."
+  },
+  "72.3.14": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nThere's shop at end of street I live in."
+  },
+  "72.3.2": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nHow often do you go to dentist?"
+  },
+  "72.3.3": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nCan you close door, please?"
+  },
+  "72.3.4": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nI have problem. I need your help."
+  },
+  "72.3.5": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nHow far is it from here to station?"
+  },
+  "72.3.6": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nI'm going to post office. I won't be long."
+  },
+  "72.3.7": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nPaul plays tennis. He's very good player."
+  },
+  "72.3.8": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nThere isn't airport near where I live."
+  },
+  "72.3.9": {
+   "prompt": "Вставьте a/an или the, где нужно. Напишите исправленное предложение.\n\nNearest airport is 70 miles away."
+  }
+ },
+ "theory": [
+  {
+   "body": "Джо: 'I had a sandwich and an apple for lunch. The sandwich wasn't very good, but the apple was nice.'\nДжо говорит 'a sandwich', 'an apple', потому что упоминает их *впервые*.\nПотом говорит 'the sandwich', 'the apple', потому что мы уже знаем, *какие именно* — те, что он ел на обед.\n\nСравните a и the:\nA man and a woman were sitting opposite me. The man was American, but I think the woman was British.\nWhen we were on holiday, we stayed at a hotel. Sometimes we ate at the hotel and sometimes we went to a restaurant.",
+   "title": "Сначала a/an, потом the"
+  },
+  {
+   "body": "*the* употребляем, когда думаем о *конкретной* вещи. Сравните:\nTim sat down on a chair. (какой-то стул, один из многих)\nTim sat down on the chair nearest the door. (конкретный стул)\nDo you have a car? (какую-нибудь машину)\nI cleaned the car yesterday. (= мою машину)\n\n*a/an* — когда говорим, *какой тип* вещи или человека:\nWe stayed at a very cheap hotel. (тип отеля)\nThe hotel where we stayed was very cheap. (конкретный отель)",
+   "title": "the = конкретная вещь"
+  },
+  {
+   "body": "the употребляем, когда понятно, о какой вещи или человеке речь. В комнате говорим *the light / the floor / the ceiling / the door / the carpet* и т. п.:\nCan you turn off the light, please? (= свет в этой комнате)\nI took a taxi to the station. (= вокзал в том городе)\n(в магазине) I'd like to speak to the manager, please. (= управляющий этим магазином)\n\nТакже говорим *(go to) the bank / the post office* и *(go to) the doctor / the dentist*:\nI have to go to the bank and then I'm going to the post office.\nClare isn't well. She's gone to the doctor.\nI don't like going to the dentist.\nСравните: I have to go to the bank today. / Is there a bank near here? — I don't like going to the dentist. / My sister is a dentist.",
+   "title": "the, когда понятно, какой именно"
+  },
+  {
+   "body": "Говорим *'once a week / three times a day / £1.50 a kilo'* и т. п. (a = «в», «за»):\nI go to the cinema about once a month.\n'How much are those potatoes?' '£1.50 a kilo.'\nHelen works eight hours a day, six days a week.\n\nСм. также: a/an — юнит 71; the — 73–78; названия с the и без — 77–78.",
+   "title": "once a week, £1.50 a kilo"
+  },
+  {
+   "body": "*a / an = один из многих, не конкретный, упоминается впервые*\nI saw a film yesterday. (слушатель не знает, какой именно)\n*the = конкретный, оба знаем, о каком речь*\nThe film was really good. (тот, о котором я только что сказал)\n\n*the — когда из ситуации понятно, о чём речь*\nCan you close the door? (дверь этой комнаты)\nWhere's the bathroom? · I'm going to the bank. (привычный, свой банк)\n\n*the — когда он единственный*\nthe sun · the moon · the world · the sky · the internet · the capital of France",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I have the car. The car is red. (первое упоминание) → ✓ I have a car. The car is red.\n✗ Sun is shining. → ✓ The sun is shining.\n✗ She's the best student in a class. → ✓ … in the class.\n✗ Can you pass me salt? → ✓ Can you pass me the salt?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 72
+}

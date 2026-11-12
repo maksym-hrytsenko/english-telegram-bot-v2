@@ -1,0 +1,125 @@
+{
+ "exercises": {
+  "75.2.1b": {
+   "explanation": "Конкретные яблоки.",
+   "prompt": "Какой вариант правильный?\n\nПосмотри на ___ на том дереве. Они очень большие."
+  },
+  "75.2.2a": {
+   "explanation": "Конкретные люди.",
+   "prompt": "Какой вариант правильный?\n\nКто ___ на этом фото?"
+  },
+  "75.2.2b": {
+   "explanation": "Люди вообще.",
+   "prompt": "Какой вариант правильный?\n\nМеня раздражает, когда ___ бросают мусор на землю."
+  },
+  "75.2.3a": {
+   "explanation": "Имена вообще.",
+   "prompt": "Какой вариант правильный?\n\nУ меня плохая память. Я плохо запоминаю ___."
+  },
+  "75.2.3b": {
+   "explanation": "Конкретные имена.",
+   "prompt": "Какой вариант правильный?\n\nКак ___ тех людей, которых мы встретили вчера вечером?"
+  },
+  "75.2.4a": {
+   "explanation": "Конкретная война.",
+   "prompt": "Какой вариант правильный?\n\n___ началась в 1914 году и закончилась в 1918-м."
+  },
+  "75.2.4b": {
+   "explanation": "Война вообще.",
+   "prompt": "Какой вариант правильный?\n\nПацифист — человек, который против ___."
+  },
+  "75.2.5a": {
+   "explanation": "Вообще.",
+   "prompt": "Какой вариант правильный?\n\nОн ленивый. Он не любит ___."
+  },
+  "75.2.5b": {
+   "explanation": "Конкретная работа.",
+   "prompt": "Какой вариант правильный?\n\nТы закончил ___, которую делал вчера?"
+  },
+  "75.3.10": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nНе плавай в этом бассейне. ___ не очень чистая."
+  },
+  "75.3.11": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nНе садись на ___. Она мокрая после дождя."
+  },
+  "75.3.12": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nЧтобы учить маленьких детей, нужно ___."
+  },
+  "75.3.3": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nНекоторые люди боятся ___."
+  },
+  "75.3.4": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nВегетарианец — тот, кто не ест ___."
+  },
+  "75.3.5": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nТест был несложный. Я без труда ответил на ___."
+  },
+  "75.3.6": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nТы знаешь ___, которые живут в соседней квартире?"
+  },
+  "75.3.7": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\n___ — наука о растениях и животных."
+  },
+  "75.3.8": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nЛучше говорить правду. ___ часто создаёт проблемы."
+  },
+  "75.3.9": {
+   "prompt": "Дополните предложения одним из вариантов: (the) basketball, (the) grass, (the) patience, (the) people, (the) questions, (the) meat, (the) information, (the) hotels, (the) biology, (the) water, (the) spiders, (the) lies. Где нужно, употребляйте the.\n\nМы не нашли, где остановиться в городе. ___ были все заполнены."
+  },
+  "75.4.1": {
+   "explanation": "Вообще.",
+   "prompt": "Какой вариант правильный?\n\nСтив очень хорошо рассказывает ___."
+  },
+  "75.4.2": {
+   "explanation": "Слова этой песни.",
+   "prompt": "Какой вариант правильный?\n\nЯ не могу спеть эту песню. Не знаю ___."
+  },
+  "75.4.3": {
+   "explanation": "Номера того отеля.",
+   "prompt": "Какой вариант правильный?\n\nНе останавливайся в том отеле. Там шумно, а ___ очень маленькие."
+  },
+  "75.4.4": {
+   "explanation": "Вообще.",
+   "prompt": "Какой вариант правильный?\n\nУ меня нет машины, поэтому я в основном пользуюсь ___."
+  },
+  "75.4.5": {
+   "explanation": "Конкретные книги.",
+   "prompt": "Какой вариант правильный?\n\n___ на верхней полке мои."
+  },
+  "75.4.6": {
+   "explanation": "Вообще.",
+   "prompt": "Какой вариант правильный?\n\n___ иногда странная. Случаются очень странные вещи."
+  },
+  "75.4.7": {
+   "explanation": "Погода во время отпуска.",
+   "prompt": "Какой вариант правильный?\n\nНам понравился отпуск. ___ была хорошая."
+  },
+  "75.4.8": {
+   "explanation": "Вообще.",
+   "prompt": "Какой вариант правильный?\n\nКаждому для жизни нужна ___."
+  },
+  "75.4.9": {
+   "explanation": "Такие фильмы вообще.",
+   "prompt": "Какой вариант правильный?\n\nЯ не люблю ___ с грустным концом."
+  }
+ },
+ "theory": [
+  {
+   "body": "Когда говорим о вещах или людях *вообще*, the не употребляем:\nI'm afraid of dogs. (не the dogs) (dogs = собаки вообще, а не конкретные)\nDoctors are usually paid more than teachers.\nDo you know anybody who collects stamps?\nLife has changed a lot in the last thirty years.\nDo you like classical music / Chinese food / fast cars?\nMy favourite sport is football/skiing/athletics.\nMy favourite subject at school was history/physics/English.\n\nГоворим *'most people / most shops / most big cities'* и т. п. (не the most …):\nMost shops accept credit cards. (не The most shops)",
+   "title": "Вещи и люди вообще: без the"
+  },
+  {
+   "body": "*the* употребляем, когда имеем в виду *конкретные* вещи или людей. Сравните:\nChildren learn from playing. (= дети вообще) / We took the children to the zoo. (= конкретные дети, наверное, наши)\nI couldn't live without music. / The film wasn't very good, but I liked the music. (= музыка в фильме)\nAll cars have wheels. / All the cars in this car park belong to people who work here.\nSugar isn't very good for you. / Can you pass the sugar, please? (= сахар на столе)\nEnglish people drink a lot of tea. (= вообще) / The English people I know drink a lot of tea. (= только те, кого я знаю)\n\nГраница между «общим» и «конкретным» не всегда чёткая:\nI like working with people. (= люди вообще)\nI like working with people who say what they think. (не все люди, но всё же общее понятие)\nI like the people I work with. (= конкретная группа)\nDo you like coffee? / Do you like strong black coffee? (всё ещё общее понятие)\nThe coffee we had after dinner wasn't very good. (= конкретный кофе)\n\nСм. также: the 1–2 — юниты 73–74; the + прилагательное — 76.",
+   "title": "Общее или конкретное?"
+  },
+  {
+   "body": "*Без the, когда говорим о вещах или людях вообще*\nChildren learn quickly. (все дети) · I like dogs. · Life is short.\nMoney doesn't make you happy. · Crime is a big problem.\nТак же с предметами, видами спорта, языками: I study history. · She plays tennis. · English is easy.\n\n*the — когда имеем в виду конкретных*\nThe children next door are noisy. (конкретные дети)\nWhere's the money I gave you?\nThe history of Ukraine is very interesting. (конкретная история)\n\n*Проверка: можно добавить «все» или «вообще»? → без the*\n(All) cats like milk. → Cats like milk.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The life is beautiful. → ✓ Life is beautiful.\n✗ I don't like the cats. (вообще) → ✓ I don't like cats.\n✗ The English is a difficult language. → ✓ English is a difficult language.\n✗ I'm interested in the politics. → ✓ I'm interested in politics.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 75
+}
