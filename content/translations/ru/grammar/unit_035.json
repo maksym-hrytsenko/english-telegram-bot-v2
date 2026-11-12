@@ -1,0 +1,114 @@
+{
+ "exercises": {
+  "35.1.2": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с 'd better или 'd better not. Выберите глагол: check, disturb, go, put, reserve, take.\n\nВы с Кейт планируете пойти в ресторан вечером. Там будет много людей.\nВы говорите Кейт: We …"
+  },
+  "35.1.3": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с 'd better или 'd better not. Выберите глагол: check, disturb, go, put, reserve, take.\n\nОливер только что порезался. Идёт кровь, нужен пластырь.\nВы говорите ему: You … on it."
+  },
+  "35.1.4": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с 'd better или 'd better not. Выберите глагол: check, disturb, go, put, reserve, take.\n\nРебекка сегодня утром плохо выглядит — не настолько хорошо, чтобы идти на работу.\nВы говорите ей: … this morning."
+  },
+  "35.1.5": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с 'd better или 'd better not. Выберите глагол: check, disturb, go, put, reserve, take.\n\nВы идёте в кино, но не знаете точно, во сколько начинается фильм.\nВы говорите: … the film starts."
+  },
+  "35.1.6": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с 'd better или 'd better not. Выберите глагол: check, disturb, go, put, reserve, take.\n\nВам нужно поговорить с начальницей, но она сейчас очень занята.\nВы говорите коллеге: … right now."
+  },
+  "35.2.2": {
+   "explanation": "Конкретная ситуация, и есть проблема, если не сделать.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nЛучше поставь будильник. Тебе завтра рано вставать."
+  },
+  "35.2.3": {
+   "explanation": "Нет опасности или проблемы, просто хорошо бы — should.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nЯ рад, что ты к нам зашёл. Заходи почаще."
+  },
+  "35.2.4": {
+   "explanation": "Конкретная ситуация с проблемой, если не сделать.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nОна расстроится, если мы не пригласим её на вечеринку, так что лучше пригласим."
+  },
+  "35.2.5": {
+   "explanation": "Конкретная ситуация.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nСкоро выходить. Лучше я начну собираться."
+  },
+  "35.2.6": {
+   "explanation": "Вообще, а не конкретная ситуация — should.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nДумаю, каждый должен выучить иностранный язык."
+  },
+  "35.2.7": {
+   "explanation": "Конкретная ситуация.",
+   "prompt": "Уместно ли had better в этом предложении? Если да, напишите OK. Если нет — напишите правильный вариант с should.\n\nМы только что опоздали на последний автобус. Лучше возьмём такси."
+  },
+  "35.3.10": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nПравительство должно ___ что-то с этой проблемой."
+  },
+  "35.3.11": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nIt's time the government ___ что-то с этой проблемой."
+  },
+  "35.3.12": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nIt's time something ___ done с этой проблемой."
+  },
+  "35.3.2": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nБену нужно знать, что случилось. Кому-то ___ better ему рассказать."
+  },
+  "35.3.3": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nWe'd better ___ парковаться здесь. Дорога слишком узкая."
+  },
+  "35.3.4": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nТебе ___ чистить зубы как минимум два раза в день."
+  },
+  "35.3.5": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nЧто будем делать? It's time ___ решать."
+  },
+  "35.3.6": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\n___ better not опаздывать. Это важная встреча."
+  },
+  "35.3.7": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nIt's time they ___ здесь. Они обещали не опаздывать."
+  },
+  "35.3.8": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nОкно открыто. You'd ___ закрыть его, прежде чем уйдёшь."
+  },
+  "35.3.9": {
+   "prompt": "Дополните предложения. Выберите из: better, do, did, had, hadn't, I'd, not, to, take, should, was, were.\n\nWe'd better выехать как можно скорее, ___ we?"
+  },
+  "35.4.2": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с It's time (somebody did something).\n\nУ вас очень давно не было отпуска. Он вам нужен.\n(I / holiday)"
+  },
+  "35.4.3": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с It's time (somebody did something).\n\nУже 10 часов. Детям давно пора спать.\n(children / bed)"
+  },
+  "35.4.4": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с It's time (somebody did something).\n\nВы не заметили, что уже так поздно. Пора браться готовить ужин.\n(start / cook) … dinner."
+  },
+  "35.4.5": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с It's time (somebody did something).\n\nКейт постоянно на всё жалуется. Вы считаете, что это слишком.\n(stop / complaining) … about everything."
+  },
+  "35.4.6": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с It's time (somebody did something).\n\nКомпанией, где вы работаете, давно плохо управляют. Вы считаете, что нужны перемены.\n(changes / make) … in the way the company is run."
+  }
+ },
+ "theory": [
+  {
+   "body": "*I'd better do something* = мне лучше это сделать, иначе будет проблема или опасность:\nI have to meet Amy in ten minutes. I'd better go now or I'll be late.\n'Shall I take an umbrella?' 'Yes, you'd better. It might rain.'\nWe'd better stop for petrol soon. The tank is almost empty.\n\nОтрицание — *I'd better not* (= I had better not):\nA: That jacket looks good on you. Are you going to buy it? B: I'd better not. It's very expensive.\nYou don't look very well. You'd better not go out tonight.\n\nЗапомните:\nI'd better = I had better, you'd better = you had better и т. п.: I'd better phone Chris, hadn't I? / We had better go now.\nhad обычно прошедшее время, но had better относится к *настоящему или будущему*: I'd better go now / tomorrow.\nГоворим 'I'd better *do*' (не to do): It might rain. We'd better take an umbrella. (не We'd better to take)",
+   "title": "had better (I'd better / you'd better)"
+  },
+  {
+   "body": "had better похоже на should, но не совсем то же самое. had better — только для *конкретной ситуации*, а не вообще. should подходит для любых ситуаций, чтобы высказать мнение или дать совет:\nIt's late. You'd better go. / You should go. (конкретная ситуация)\nYou're always at home. You should go out more often. (вообще — не 'had better go')\n\nК тому же с had better всегда есть *опасность или проблема*, если не послушаться. should значит только «это хорошо сделать». Сравните:\nIt's a great film. You should go and see it. (но ничего страшного, если не пойдёшь)\nThe film starts at 8.30. You'd better go now or you'll miss the beginning.",
+   "title": "had better и should"
+  },
+  {
+   "body": "Можно сказать *It's time (for somebody) to …*:\nIt's time to go home. / It's time for us to go home.\nНо можно и так: It's late. *It's time we went* home.\nПосле it's time + прошедшее время ('it's time we went' и т. п.) значение настоящее, не прошедшее:\nIt's time they were here. Why are they so late? (не It's time they are here)\n\n*It's time somebody did something* = это уже давно следовало сделать или начать. Часто так критикуют или жалуются:\nThis situation can't continue. It's time you did something about it.\nHe's very selfish. It's time he realised that he isn't the most important person in the world.\nМожно также *It's about time …* («давно пора»):\nJack is a great talker, but it's about time he did something instead of just talking.\n\nСм. также: should 1 — юнит 33.",
+   "title": "it's time …"
+  },
+  {
+   "body": "*had better ('d better) + базовый глагол = в этой ситуации стоит (иначе будут проблемы)*\nYou'd better take an umbrella. It's going to rain.\nWe'd better not be late. (отрицание: 'd better not + глагол)\nОтносится к настоящему или будущему, а не к прошлому, хоть и похоже на had.\nСильнее, чем should, для конкретных ситуаций: You'd better go now. (иначе опоздаешь на поезд)\n\n*It's time + to do / for somebody to do*\nIt's time to go home. · It's time for us to leave.\n\n*It's (high / about) time + подлежащее + past simple = уже давно пора*\nIt's time you went to bed. (не you go)\nIt's high time the government did something.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ You had better to go. → ✓ You'd better go.\n✗ You'd better don't tell her. → ✓ You'd better not tell her.\n✗ It's time we go. → ✓ It's time we went. / It's time to go.\n✗ You'd better have gone yesterday. (совет о прошлом) → ✓ You should have gone yesterday.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 35
+}

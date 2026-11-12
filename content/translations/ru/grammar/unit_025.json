@@ -1,0 +1,150 @@
+{
+ "exercises": {
+  "25.1.10": {
+   "explanation": "После if — настоящее время.",
+   "prompt": "Какой вариант правильный?\n\nЕсли завтра ___ хорошая погода, мы идём на пляж."
+  },
+  "25.1.11": {
+   "explanation": "Главная часть — will.",
+   "prompt": "Какой вариант правильный?\n\nВики ___ очень расстроена, если не поступит в университет."
+  },
+  "25.1.12": {
+   "explanation": "После after — present (perfect), не will.",
+   "prompt": "Какой вариант правильный?\n\nТебе станет лучше, когда ___ чего-нибудь."
+  },
+  "25.1.2": {
+   "explanation": "Главная часть о будущем — will.",
+   "prompt": "Какой вариант правильный?\n\nКак только получим больше информации, ___ вам знать."
+  },
+  "25.1.3": {
+   "explanation": "После before — настоящее время, не will.",
+   "prompt": "Какой вариант правильный?\n\nЯ хочу попасть в кино до того, как ___ фильм."
+  },
+  "25.1.4": {
+   "explanation": "После until — настоящее время.",
+   "prompt": "Какой вариант правильный?\n\nНе езжай на красный. Подожди, пока ___ на зелёный."
+  },
+  "25.1.5": {
+   "explanation": "Главная часть о будущем — will.",
+   "prompt": "Какой вариант правильный?\n\nСара скоро придёт. ___ кофе, когда она придёт."
+  },
+  "25.1.6": {
+   "explanation": "После when — настоящее время.",
+   "prompt": "Какой вариант правильный?\n\nМне сейчас 20. Интересно, где я буду, когда ___."
+  },
+  "25.1.7": {
+   "explanation": "Главная часть — will.",
+   "prompt": "Какой вариант правильный?\n\n___ тебя, пока ты не будешь готов, но не задерживайся."
+  },
+  "25.1.8": {
+   "explanation": "После when — настоящее время.",
+   "prompt": "Какой вариант правильный?\n\nОливеру пять лет. Он хочет стать телеведущим, когда ___."
+  },
+  "25.1.9": {
+   "explanation": "После if — настоящее время.",
+   "prompt": "Какой вариант правильный?\n\nМы могли бы встретиться за кофе завтра утром, если ___ свободен."
+  },
+  "25.2.2": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nЯ хочу увидеться с Софи до того, как ___ (she / go) на следующей неделе."
+  },
+  "25.2.3": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nПозвони, когда ___ (you / know), во сколько ты сюда доберёшься."
+  },
+  "25.2.4a": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nНе нужно спешить. ___ (I / wait) тебя, пока you're (you / be) готов."
+  },
+  "25.2.4b": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nНе нужно спешить. I'll wait (I / wait) тебя, пока ___ (you / be) готов."
+  },
+  "25.2.5a": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nЯ ухожу примерно на час. ___ (you / still / be) здесь, когда I get (I / get)?"
+  },
+  "25.2.5b": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nЯ ухожу примерно на час. Will you still be (you / still / be) здесь, когда ___ (I / get)?"
+  },
+  "25.2.6a": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nДумаю, всё будет в порядке, но если ___ (there / be) какие-то проблемы, I'll let (I / let) тебе знать, хорошо?"
+  },
+  "25.2.6b": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nДумаю, всё будет в порядке, но если there are (there / be) какие-то проблемы, ___ (I / let) тебе знать, хорошо?"
+  },
+  "25.2.7a": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nКейт теперь совсем другая. ___ (you / not / recognise) её, когда you see (you / see) снова."
+  },
+  "25.2.7b": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nКейт теперь совсем другая. You won't recognise (you / not / recognise) её, когда ___ (you / see) снова."
+  },
+  "25.2.8a": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nМеня не будет несколько дней. Если ___ (you / need) со мной связаться, пока I'm (I / be) в отъезде, можешь позвонить."
+  },
+  "25.2.8b": {
+   "prompt": "Дополните предложения глаголами в скобках. Употребляйте will/won't или настоящее время (see/plays/are и т. п.).\n\nМеня не будет несколько дней. Если you need (you / need) со мной связаться, пока ___ (I / be) в отъезде, можешь позвонить."
+  },
+  "25.3.2": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nВы в гостях у друга. Скоро стемнеет, а вы хотите уйти до этого.\nВы говорите: I'd better go now before ___."
+  },
+  "25.3.3": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nВы хотите продать машину. Марк заинтересован, но ещё не решил.\nВы говорите: Let me know as soon as ___."
+  },
+  "25.3.4": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nВаши друзья скоро едут в Гонконг. Вы хотите знать, где они остановятся.\nВы спрашиваете: Where are you going to stay when ___?"
+  },
+  "25.3.5": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nВ вашем городе ужасные пробки, но собираются строить новую дорогу.\nВы говорите: I think things will be better when they ___."
+  },
+  "25.3.6": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЗнакомая была с вами очень грубой. Вы хотите, чтобы она извинилась.\nВы говорите: I won't speak to her until ___."
+  },
+  "25.4.2": {
+   "explanation": "Возможно, но не наверняка.",
+   "prompt": "Вставьте when или if.\n\nОсторожно. Ты поранишься, ___ упадёшь."
+  },
+  "25.4.3": {
+   "explanation": "Возможно, но не наверняка.",
+   "prompt": "Вставьте when или if.\n\nЯ иду по магазинам. ___ тебе что-то нужно, могу купить."
+  },
+  "25.4.4": {
+   "explanation": "Точно произойдёт.",
+   "prompt": "Вставьте when или if.\n\nЯ уезжаю на несколько дней. Позвоню тебе, ___ вернусь."
+  },
+  "25.4.5": {
+   "explanation": "Возможно, но не наверняка.",
+   "prompt": "Вставьте when или if.\n\n___ я не увижу тебя завтра, когда мы увидимся снова?"
+  },
+  "25.4.6": {
+   "explanation": "Точно произойдёт.",
+   "prompt": "Вставьте when или if.\n\nЯ сейчас смотрю передачу. ___ она закончится, пойду спать."
+  },
+  "25.4.7": {
+   "explanation": "Возможно, но не наверняка.",
+   "prompt": "Вставьте when или if.\n\nМожем поесть дома или, ___ хочешь, пойдём в ресторан."
+  },
+  "25.4.8": {
+   "explanation": "Возможно, но не наверняка.",
+   "prompt": "Вставьте when или if.\n\nНадеюсь, Сара сможет прийти на вечеринку. Будет жаль, ___ не сможет."
+  }
+ },
+ "theory": [
+  {
+   "body": "Эми в поезде, звонит подруге: 'I'll call you again later when I arrive.'\nПредложение состоит из двух частей: главной (I'll call you again later) и when … (when I arrive).\nВремя будущее ('later'), но Эми говорит: … when I arrive (не when I will arrive).\nГоворим *when I do something* (не will do), *when something happens* (не will happen).\n\nЕщё примеры:\nWe'll go out when it stops raining. (не when it will stop)\nWhen you are here again, you must come and see us. (не When you will be)\nDon't forget to lock the door when you go out. (не will go)\n\nТо же после *while / before / after / as soon as / until (till)*:\nWhat are you going to do while I'm away? (не while I will be)\nBefore you go, there's something I want to ask you.\nWait here until I come back. / … till I come back.",
+   "title": "when I do (не will do)"
+  },
+  {
+   "body": "После *when / after / until / as soon as* можно употребить и present perfect (have done):\nCan I have the newspaper when you've finished with it?\nDon't say anything while Ian is here. Wait until he has gone.\n\nPresent perfect показывает, что одно действие *завершится до* другого — они не происходят одновременно:\nWhen I've phoned Kate, we can go out. (= сначала позвоню Кейт, а потом можем идти)\nЕсли действия одновременны, present perfect не употребляем:\nWhen I phone Kate, I'll ask her about the party. (не when I've phoned)\n\nЧасто можно употребить и present simple, и present perfect:\nI'll come as soon as I finish. / I'll come as soon as I've finished.\nYou'll feel better after you have something to eat. / … after you've had something to eat.",
+   "title": "when I've done"
+  },
+  {
+   "body": "После *if* о будущем обычно употребляем настоящее время (if I do / if I see и т. п.):\nI'll be angry if it happens again. (не if it will happen)\nHurry up! If we don't hurry, we'll be late.\n\n*if* (а не when) — для того, что *возможно* произойдёт (или нет):\nIf it is raining this evening, I won't go out. (не when it is raining)\nDon't worry if I'm late tonight. (не when I'm late)\nIf they don't come soon, I'm not going to wait for them.\n\n*when* — для того, что *точно* произойдёт. Сравните:\nI might go out later. (возможно) If I go out, I'll get some bread.\nI'm going out later. (точно) When I go out, I'll get some bread.\n\nСм. также: if — юниты 38–40; even if / even when — 112D; unless — 115.",
+   "title": "if и when"
+  },
+  {
+   "body": "*После слов времени будущее передаём настоящим временем*\nwhen, as soon as, before, after, until / till, while, once + present (не will)\nI'll call you when I get home. (не when I will get home)\nWait here until I come back.\nWe'll start as soon as everybody arrives.\n\n*when I've done = первое действие будет уже завершено*\nI'll lend you the book when I've read it. (когда дочитаю)\nDon't go out until you've finished your homework.\nЧасто возможны оба варианта; have done подчёркивает, что одно завершится раньше другого.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*when = я уверен, что это произойдёт · if = возможно, произойдёт*\nI'll call you when I get home. (домой я точно приду)\nI'll call you if I have time. (может да, а может нет)\nIf it rains, we won't go. (не If it will rain)\n\n*Типичные ошибки*\n✗ I'll tell you when I will know. → ✓ I'll tell you when I know.\n✗ When I'll finish, I'll call you. → ✓ When I finish / When I've finished, I'll call you.\n✗ If I'll see him, I'll tell him. → ✓ If I see him, I'll tell him.\nОбрати внимание: в вопросе when + will — нормально: When will she come?",
+   "title": "if или when? Типичные ошибки"
+  }
+ ],
+ "unit": 25
+}

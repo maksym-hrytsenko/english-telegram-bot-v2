@@ -1,0 +1,110 @@
+{
+ "exercises": {
+  "38.1.2": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nОсторожно с вазой. Если бы ты её ___, она бы разбилась вдребезги."
+  },
+  "38.1.3": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nЭтот блокнот очень для меня важен. Я бы очень расстроился, если бы ___ его."
+  },
+  "38.1.4": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nЯ не думаю, что потеряю работу, но если бы это ___, пришлось бы искать другую."
+  },
+  "38.1.5": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nМы думаем об отпуске в следующем году. Если бы мы ___ в Италию, ты бы поехал с нами?"
+  },
+  "38.1.6": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nНе думаю, что он провалит экзамен. Я бы очень удивился, если бы он это ___."
+  },
+  "38.1.7": {
+   "prompt": "Дополните предложения. Выберите из: did, dropped, found, happened, lost, was, went.\n\nЕсли бы в доме ___ пожар, ты бы знал, как его потушить?"
+  },
+  "38.2.2": {
+   "explanation": "Продавать не собираетесь — воображаемая ситуация, if + past.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nВы не собираетесь продавать машину, потому что она старая и мало стоит."
+  },
+  "38.2.3": {
+   "explanation": "Вы, вероятно, её увидите — реальная возможность.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nВы часто видите Сару. Ваш друг хочет с ней связаться."
+  },
+  "38.2.4": {
+   "explanation": "Не ожидается — if + past.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nВы не ожидаете пожара в доме."
+  },
+  "38.2.5": {
+   "explanation": "Воображаемая ситуация — if + past.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nВы никогда не теряли паспорт. Можете только представить."
+  },
+  "38.2.6": {
+   "explanation": "Реальная возможность — if + present.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nКто-то останавливает вас и спрашивает дорогу к банку."
+  },
+  "38.2.7": {
+   "explanation": "Не произойдёт — if + past.",
+   "prompt": "Что вы скажете в этой ситуации?\n\nВы в лифте. Там есть аварийная кнопка. Никто не собирается её нажимать."
+  },
+  "38.3.2": {
+   "prompt": "Дополните предложения.\n\nЯ не могу позволить себе машину. Если бы ___ (I / buy) машину, пришлось бы занимать деньги."
+  },
+  "38.3.3": {
+   "prompt": "Дополните предложения.\n\nЕсли бы ты устраивал вечеринку, кого ___ (you / invite)?"
+  },
+  "38.3.4": {
+   "prompt": "Дополните предложения.\n\nНе одалживай Джеймсу машину. Если бы ___ (he / ask) меня, я бы ему свою не дал."
+  },
+  "38.3.5": {
+   "prompt": "Дополните предложения.\n\nНе думаю, что Гэри и Эмма поженятся. ___ (I / be) поражён, если бы это произошло."
+  },
+  "38.3.6a": {
+   "prompt": "Дополните предложения.\n\nЕсли бы ___ (somebody / give) мне $20 000, I'd have (I / have) длинный отпуск."
+  },
+  "38.3.6b": {
+   "prompt": "Дополните предложения.\n\nЕсли бы somebody gave (somebody / give) мне $20 000, ___ (I / have) длинный отпуск."
+  },
+  "38.3.7a": {
+   "prompt": "Дополните предложения.\n\n___ (you / be) волноваться, если бы you met (you / meet) известного человека?"
+  },
+  "38.3.7b": {
+   "prompt": "Дополните предложения.\n\nWould you be (you / be) волноваться, если бы ___ (you / meet) известного человека?"
+  },
+  "38.3.8a": {
+   "prompt": "Дополните предложения.\n\nЧто ___ (you / do), если бы you were (you / be) в лифте и it stopped (it / stop) между этажами?"
+  },
+  "38.3.8b": {
+   "prompt": "Дополните предложения.\n\nЧто would you do (you / do), если бы ___ (you / be) в лифте и it stopped (it / stop) между этажами?"
+  },
+  "38.3.8c": {
+   "prompt": "Дополните предложения.\n\nЧто would you do (you / do), если бы you were (you / be) в лифте и ___ (it / stop) между этажами?"
+  },
+  "38.4.2": {
+   "prompt": "Напишите предложение, которое начинается с If … .\n\nМы не собираемся останавливаться в отеле. (it / cost too much)\nIf we …, it …"
+  },
+  "38.4.3": {
+   "prompt": "Напишите предложение, которое начинается с If … .\n\nНет смысла рассказывать тебе, что случилось. (you / not / believe)\nIf I …"
+  },
+  "38.4.4": {
+   "prompt": "Напишите предложение, которое начинается с If … .\n\nСалли не планирует увольняться. (it / hard to find another one)\nIf she …"
+  },
+  "38.4.5": {
+   "prompt": "Напишите предложение, которое начинается с If … .\n\nКевин не собирается подавать заявку на эту должность. (he / not / get it)\nIf he …"
+  }
+ },
+ "theory": [
+  {
+   "body": "Сравните:\n(1) LISA: Shall we take the bus or the train? JESS: If we take the bus, it will be cheaper.\nДля Джесс вполне возможно, что они поедут на автобусе, поэтому она говорит: If we take the bus, it will be …\n(2) Лиза и Джесс решили ехать на поезде. Позже Джесс говорит с Джо.\nJOE: How are you going to travel? JESS: We're going to take the train. If we took the bus, it would be cheaper, but the train is quicker.\nТеперь Джесс знает, что на автобусе они не поедут, поэтому говорит: If we took the bus, it would be …\n\nКогда речь о том, чего не произойдёт или чего мы не ожидаем, употребляем *if + прошедшее время* (if we went / if there was и т. п.). Но значение *не прошедшее*:\nWhat would you do if you won a lot of money? (я не ожидаю, что это произойдёт)\nIf there was an election tomorrow, who would you vote for? (завтра выборов не будет)\nI'd be surprised if they didn't come to the party. (я ожидаю, что они придут)\n\nСравните if I find и if I found:\nI think I left my watch at your house. If you find it, can you call me? (реально возможно)\nно: If you found a wallet in the street, what would you do with it? (воображаемая ситуация)",
+   "title": "if I do … и if I did …"
+  },
+  {
+   "body": "В части с if would обычно не употребляем:\nI'd be very scared if somebody pointed a gun at me. (не if somebody would point)\nIf we went by bus, it would be cheaper. (не If we would go)\n\nВ другой части предложения — *would ('d) / wouldn't*:\nI'd be (= I would be) scared if somebody pointed a gun at me.\nI'm not going to bed yet. I'm not tired. If I went to bed now, I wouldn't sleep.\nWhat would you do if you were bitten by a snake?\n\nВозможны также *could* и *might*:\nIf I won a lot of money, I might buy a house. (= возможно, купил бы)\nIf it stopped raining, we could go out. (= мы смогли бы выйти)\n\nСм. также: will — юниты 21–22; if и when — 25D; would — 36; if I knew — 39; if … was/were — 39C; if I had known — 40.",
+   "title": "would в другой части, не в if-части"
+  },
+  {
+   "body": "*Реальная возможность (первый тип): if + present, will + глагол*\nIf it rains, we'll stay at home. (вполне возможно, что пойдёт дождь)\nIf you don't hurry, you'll miss the bus.\n\n*Воображаемая / маловероятная ситуация (второй тип): if + past, would + глагол*\nIf I won the lottery, I'd buy a house. (я не ожидаю выиграть)\nIf you went to bed earlier, you wouldn't be so tired.\nФорма прошедшего времени здесь значит не прошлое, а «нереальность».\n\n*Часть с if может идти второй (тогда без запятой)*\nWe'll stay at home if it rains. · I'd buy a house if I won the lottery.\n\n*could / might вместо would*\nIf I had more money, I could travel more. · If you asked her, she might agree.",
+   "title": "Структура: реальное и нереальное if"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ If I will see him, I'll tell him. → ✓ If I see him, I'll tell him.\n✗ If I would have money, I would buy it. → ✓ If I had money, I would buy it.\n✗ If I win the lottery, I would buy a yacht. (смешение типов) → ✓ If I won …, I would … / If I win …, I will …\n✗ What will you do if you lost your job? → ✓ What would you do if you lost your job?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 38
+}

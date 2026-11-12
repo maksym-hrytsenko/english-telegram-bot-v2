@@ -1,0 +1,121 @@
+{
+ "exercises": {
+  "27.1.2": {
+   "prompt": "Какое предложение подходит?\n\nМне нужно как-нибудь позвонить Вики."
+  },
+  "27.1.3": {
+   "prompt": "Какое предложение подходит?\n\nЧто подарить Энн на день рождения?"
+  },
+  "27.1.4": {
+   "prompt": "Какое предложение подходит?\n\nКуда повесим эту картину?"
+  },
+  "27.1.5": {
+   "prompt": "Какое предложение подходит?\n\nЧем бы ты хотел заняться на выходных?"
+  },
+  "27.1.6": {
+   "prompt": "Какое предложение подходит?\n\nНе знаю, что надеть на свадьбу."
+  },
+  "27.2.10": {
+   "explanation": "Возможно в этой ситуации.",
+   "prompt": "Вставьте can или could.\n\nОсторожно лезь на то дерево. Ты ___ упасть."
+  },
+  "27.2.2": {
+   "explanation": "Нереально.",
+   "prompt": "Вставьте can или could.\n\nЯ так на него зол. Я ___ его убить!"
+  },
+  "27.2.3": {
+   "explanation": "Сейчас, реально.",
+   "prompt": "Вставьте can или could.\n\nЯ ___ слышать странный шум. Что это?"
+  },
+  "27.2.4": {
+   "explanation": "Нереально.",
+   "prompt": "Вставьте can или could.\n\nЗдесь так красиво. Я ___ сидеть здесь весь день, но, к сожалению, должен идти."
+  },
+  "27.2.5": {
+   "explanation": "Реальная способность сейчас.",
+   "prompt": "Вставьте can или could.\n\nЯ ___ понять твою точку зрения, но не согласен."
+  },
+  "27.2.6": {
+   "explanation": "Умение.",
+   "prompt": "Вставьте can или could.\n\nПитер — увлечённый музыкант. Он играет на флейте, а ещё ___ играть на пианино."
+  },
+  "27.2.7": {
+   "explanation": "Возможно в этой ситуации.",
+   "prompt": "Вставьте can или could.\n\nКомпания, где работает Эми, в трудном положении. Она ___ потерять работу."
+  },
+  "27.2.8": {
+   "explanation": "Вообще.",
+   "prompt": "Вставьте can или could.\n\nНекоторым не везёт. Жизнь ___ быть очень несправедливой."
+  },
+  "27.2.9": {
+   "explanation": "Нереально.",
+   "prompt": "Вставьте can или could.\n\nЯ повёл себя очень глупо. Я ___ сам себе дать пинка."
+  },
+  "27.3.2": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Вчера я провёл очень скучный вечер дома.\nB: Почему ты сидел дома? Ты ___ с нами."
+  },
+  "27.3.3": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Открыть это письмо?\nB: Да. Оно ___ важным."
+  },
+  "27.3.4": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Как экзамен? Было трудно?\nB: Не так уж плохо. ___ и хуже."
+  },
+  "27.3.5": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Я сильно промок, идя домой под дождём.\nB: Почему пешком? Ты ___ взять такси."
+  },
+  "27.3.6": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Где встретимся завтра?\nB: Ну, я ___ к тебе в офис, если хочешь."
+  },
+  "27.3.7": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Том всё ещё живёт там же?\nB: Не уверен. Он could ___."
+  },
+  "27.3.8": {
+   "prompt": "Дополните предложения. Выберите из: gone, could be, could come, could sleep, have moved, could have, could have come, could have been.\n\nA: Ты учился в университете?\nB: Нет. I could have ___, но не хотел."
+  },
+  "27.4.3": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nЯ ___ такую шляпу. Надо мной бы смеялись."
+  },
+  "27.4.4": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nТы очень мне помог. Я ___ без тебя."
+  },
+  "27.4.5": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nПерсонал отеля был замечательный. Они ___ приветливее."
+  },
+  "27.4.6": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nМы никак не можем сейчас купить машину. Мы ___ её."
+  },
+  "27.4.7": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nДжек готовился к экзамену как мог. Он ___ усерднее."
+  },
+  "27.4.8": {
+   "prompt": "Дополните предложения: couldn't или couldn't have + один из глаголов в правильной форме: afford, be, be, live, manage, stand, study, wear.\n\nЯ бы не хотел жить возле автострады. Я ___ шума машин."
+  }
+ },
+ "theory": [
+  {
+   "body": "Иногда *could* — прошедшее время от can (юнит 26):\nListen. I can hear something. (сейчас) / I listened. I could hear something. (прошлое)\n\nНо could не всегда о прошлом. Его употребляем и для возможных действий сейчас или в будущем, особенно в *предложениях*:\nA: What shall we do tonight? B: We could go to the cinema.\nA: When you go to Paris next month, you could stay with Sarah. B: Yes, I suppose I could.\nЗдесь возможно и can ('We can go to the cinema.'), но could менее уверенно.\n\ncould (не can) употребляем также для *нереальных* действий:\nI'm so tired, I could sleep for a week. (не I can sleep for a week)\n\nСравните:\nI can stay with Sarah when I go to Paris. (реально)\nMaybe I could stay with Sarah when I go to Paris. (возможно, но менее уверенно)\nThis is a wonderful place. I could stay here for ever. (нереально)",
+   "title": "could для предложений и нереальных действий"
+  },
+  {
+   "body": "could (не can) употребляем также, чтобы сказать, что что-то *возможно* сейчас или в будущем:\nThe story could be true, but I don't think it is. (не can be true)\nI don't know what time Lisa is coming. She could get here at any time.\n\nСравните:\nThe weather can change very quickly in the mountains. (вообще)\nThe weather is nice now, but it could change later. (конкретная погода сейчас)",
+   "title": "could = что-то возможно"
+  },
+  {
+   "body": "*could have (done)* — о прошлом:\nI'm so tired, I could sleep for a week. (сейчас) / I was so tired, I could have slept for a week. (прошлое)\nThe situation is bad, but it could be worse. (сейчас) / The situation was bad, but it could have been worse. (прошлое)\n\n*Something could have happened* = это было возможно, но не произошло:\nWhy did you stay at a hotel? You could have stayed with me.\nDavid was lucky. He could have hurt himself when he fell, but he's all right.",
+   "title": "could have (done)"
+  },
+  {
+   "body": "*I couldn't do something* = это было бы невозможно:\nI couldn't live in a big city. I'd hate it. (= я не смог бы)\nEverything is fine right now. Things couldn't be better.\nДля прошлого — *couldn't have …* (= было бы невозможно):\nWe had a really good holiday. It couldn't have been better.\n\n'I couldn't do something' имеет два значения:\n(1) не смог бы сейчас: I couldn't run ten kilometres now. I'm not fit enough.\n(2) не мог, не удалось (прошлое): I couldn't run yesterday because I'd hurt my leg.\n\nСм. также: can и could — юнит 26; couldn't have (done) — 28B; could и might — 29C; could I/you …? — 37; could с if — 38C, 39E, 40D; модальные глаголы — Appendix 4.",
+   "title": "couldn't и couldn't have"
+  },
+  {
+   "body": "*could + базовый глагол*\n1. Способность в прошлом: I could swim when I was five.\n2. Возможность сейчас или в будущем (менее уверенно, чем can): It could rain later. · You could be right.\n3. Предложения: We could go to the cinema tonight. · You could ask Tom.\n4. Нереальная способность (это невозможно): I'm so hungry I could eat a horse. · I couldn't live in a big city.\n\n*could have + 3-я форма*\n= что-то было возможно в прошлом, но не произошло:\nYou were lucky. You could have been killed.\nWhy did you walk? You could have taken a taxi.\nI could have gone to university, but I didn't want to.\nТакже возможная ситуация в прошлом: Where's Tom? — He could have gone home. (возможно)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*couldn't have done = это было бы невозможно*\nWe couldn't have done it without your help.\nShe couldn't have seen me — it was too dark.\n\n*Типичные ошибки*\n✗ You could took a taxi. → ✓ You could have taken a taxi.\n✗ I could have went. → ✓ I could have gone.\n✗ It can rain later. (для конкретной возможности в будущем) → ✓ It could / might rain later.\n✗ She could has known. → ✓ She could have known.",
+   "title": "couldn't have done; типичные ошибки"
+  }
+ ],
+ "unit": 27
+}

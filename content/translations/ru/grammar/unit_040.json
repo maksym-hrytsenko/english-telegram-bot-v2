@@ -1,0 +1,126 @@
+{
+ "exercises": {
+  "40.1.2a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСара приехала на вокзал как раз вовремя, чтобы успеть на поезд в аэропорт. Если бы ___ (she / miss) поезд, she'd have missed (she / miss) и самолёт."
+  },
+  "40.1.2b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСара приехала на вокзал как раз вовремя, чтобы успеть на поезд в аэропорт. Если бы she'd missed (she / miss) поезд, ___ (she / miss) и самолёт."
+  },
+  "40.1.3a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСпасибо, что напомнил про день рождения Лизы. ___ (I / forget), если бы you hadn't reminded (you / not / remind) мне."
+  },
+  "40.1.3b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСпасибо, что напомнил про день рождения Лизы. I'd have forgotten (I / forget), если бы ___ (you / not / remind) мне."
+  },
+  "40.1.4a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nУ меня не было твоего адреса, поэтому я не мог связаться. Если бы ___ (I / have) твой адрес, I'd have sent (I / send) тебе письмо."
+  },
+  "40.1.4b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nУ меня не было твоего адреса, поэтому я не мог связаться. Если бы I'd had (I / have) твой адрес, ___ (I / send) тебе письмо."
+  },
+  "40.1.5a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nИх поездка была неплохой, но ___ (they / enjoy) её больше, если бы погода had been (be) лучше."
+  },
+  "40.1.5b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nИх поездка была неплохой, но they'd have enjoyed (they / enjoy) её больше, если бы погода ___ (be) лучше."
+  },
+  "40.1.6a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nИзвините за опоздание. Такси застряло в пробке. ___ (it / be) быстрее, если бы we'd walked (we / walk)."
+  },
+  "40.1.6b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nИзвините за опоздание. Такси застряло в пробке. It would have been (it / be) быстрее, если бы ___ (we / walk)."
+  },
+  "40.1.7a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nПочему ты не рассказал мне о своей проблеме? Если бы ___ (you / tell), I'd have tried (I / try) помочь."
+  },
+  "40.1.7b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nПочему ты не рассказал мне о своей проблеме? Если бы you'd told (you / tell), ___ (I / try) помочь."
+  },
+  "40.1.8": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ не устал. Если бы ___ (I / be) уставшим, пошёл бы домой сейчас."
+  },
+  "40.1.9": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nВчера вечером я не устал. Если бы ___ (I / be) уставшим, пошёл бы домой раньше."
+  },
+  "40.2.2a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nАвария произошла, потому что дорога была скользкой.\nIf the road ___ icy, the accident wouldn't have happened."
+  },
+  "40.2.2b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nАвария произошла, потому что дорога была скользкой.\nIf the road hadn't been icy, the accident ___."
+  },
+  "40.2.3a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nЯ не знал, что тебе нужно рано вставать, поэтому не разбудил.\nIf I ___ that you had to get up early, I 'd have woken you up."
+  },
+  "40.2.3b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nЯ не знал, что тебе нужно рано вставать, поэтому не разбудил.\nIf I 'd known that you had to get up early, I ___ you up."
+  },
+  "40.2.4a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nК сожалению, я потерял телефон, поэтому не смог позвонить.\nIf I ___ my phone, I 'd have called you."
+  },
+  "40.2.4b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nК сожалению, я потерял телефон, поэтому не смог позвонить.\nIf I hadn't lost my phone, I ___ you."
+  },
+  "40.2.5a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nКарен не пострадала в аварии, потому что, к счастью, была пристёгнута.\nIf Karen ___ a seat belt, she 'd have been injured."
+  },
+  "40.2.5b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nКарен не пострадала в аварии, потому что, к счастью, была пристёгнута.\nIf Karen hadn't been wearing a seat belt, she ___ injured."
+  },
+  "40.2.6a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nТы не завтракал — поэтому сейчас голоден.\nIf you ___ breakfast, you wouldn't be hungry now."
+  },
+  "40.2.6b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nТы не завтракал — поэтому сейчас голоден.\nIf you 'd had breakfast, you ___ hungry now."
+  },
+  "40.2.7a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nЯ не взял такси, потому что не хватило денег.\nIf I ___ enough money, I 'd have got a taxi."
+  },
+  "40.2.7b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nЯ не взял такси, потому что не хватило денег.\nIf I 'd had enough money, I ___ a taxi."
+  },
+  "40.2.8a": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nДэн плохо учился в школе, поэтому не смог поступить в университет.\nIf Dan ___ well at school, he could have gone to university."
+  },
+  "40.2.8b": {
+   "prompt": "Дополните предложение, начинающееся с If.\n\nДэн плохо учился в школе, поэтому не смог поступить в университет.\nIf Dan had done well at school, he ___ to university."
+  },
+  "40.3.2": {
+   "prompt": "Представьте, что вы в этой ситуации. Напишите предложение с I wish.\n\nВ молодости вы так и не научились играть на музыкальном инструменте. Теперь жалеете."
+  },
+  "40.3.3": {
+   "prompt": "Представьте, что вы в этой ситуации. Напишите предложение с I wish.\n\nВы покрасили калитку в красный. Теперь думаете, что выглядит плохо. Красный — неудачный цвет."
+  },
+  "40.3.4": {
+   "prompt": "Представьте, что вы в этой ситуации. Напишите предложение с I wish.\n\nВы решили ехать на машине, но дорога была долгой и утомительной. На поезде было бы лучше.\nI wish we …"
+  },
+  "40.3.5": {
+   "prompt": "Представьте, что вы в этой ситуации. Напишите предложение с I wish.\n\nВ прошлом году вы ездили с другом в Нью-Йорк и не успели сделать всё, что хотели."
+  },
+  "40.3.6": {
+   "prompt": "Представьте, что вы в этой ситуации. Напишите предложение с I wish.\n\nНесколько месяцев назад вы переехали в новую квартиру. Теперь она вам не нравится — переезд был плохой идеей."
+  }
+ },
+ "theory": [
+  {
+   "body": "В прошлом месяце Гэри несколько дней лежал в больнице. Рейчел об этом не знала. Несколько дней назад они случайно встретились. Рейчел сказала:\n*If I'd known you were in hospital, I would have gone to visit you.* (= я не знала, поэтому не навестила)\nIf I'd known = If I had known — то есть раньше она не знала.\n\n*if + had ('d) …* употребляем, говоря о прошлом (if I'd known / if you'd done и т. п.):\nI didn't see you when you passed me in the street. If I'd seen you, I would have said hello.\nThey didn't go out last night. They would have gone out if they hadn't been so tired. (но они устали)\nIf you'd been looking where you were going, you wouldn't have walked into the wall. (но ты не смотрел)\nThe view was wonderful. I would have taken some pictures if I'd had (= if I had had) a camera with me.\n\nСравните:\nI'm not hungry. If I was hungry, I would eat something. (сейчас)\nI wasn't hungry. If I had been hungry, I would have eaten something. (прошлое)\n\nНе говорим 'if something would have happened'. would — в другой части предложения:\nIf I had seen you, I would have said hello. (не If I would have seen you)\nСокращение *'d* может значить would или had: If I'd seen you (= I had seen), I'd have said hello (= I would have said).",
+   "title": "if + had done (прошлое)"
+  },
+  {
+   "body": "Так же had done/known/been и т. п. употребляем после *wish*:\nI wish something *had* happened = жаль, что этого не произошло.\nI wish something *hadn't* happened = жаль, что это произошло.\nI wish I'd known that Gary was ill. I would have gone to see him. (но я не знал)\nI feel sick. I wish I hadn't eaten so much. (я переел)\nDo you wish you'd studied science instead of languages? (ты не изучал естественные науки)\n\nСравните:\nI'm glad I saw him. (= я его видел)\nI wish I'd seen him. (= я его не видел)\n\nНе говорим 'wish … would have …':\nThe weather was cold. I wish it had been warmer. (не I wish it would have been)",
+   "title": "wish + had done"
+  },
+  {
+   "body": "Сравните would (do) и would have (done):\nIf I'd gone to the party last night, I would be tired now. (сейчас я не устал — настоящее)\nIf I'd gone to the party last night, I would have met lots of people. (я не познакомился — прошлое)\n\nСравните would have, could have и might have:\nIf the weather hadn't been so bad, we would have gone out. (пошли бы)\n… we could have gone out. (= смогли бы пойти)\n… we might have gone out. (= возможно, пошли бы)\n\nСм. также: had done — юнит 15; if I do / if I did — 38; if I knew / I wish I knew — 39; wish — 41.",
+   "title": "would, could, might have"
+  },
+  {
+   "body": "*Нереальное прошлое (третий тип): if + had + 3-я форма, would have + 3-я форма*\nIf I had known about the party, I would have gone. (но я не знал, поэтому не пошёл)\nIf she hadn't missed the bus, she wouldn't have been late.\nМожно и could have / might have: If we'd left earlier, we could have caught the train.\n\n*wish + had + 3-я форма = сожалею о прошлом*\nI wish I had studied harder. (но не учился)\nI wish I hadn't said that.\nIf only I'd listened to you!\n\n*Сокращение: 'd = had или would*\nIf I'd known, I'd have told you. (= If I had known, I would have told you.)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ If I would have known, I would have come. → ✓ If I had known, I would have come.\n✗ If I knew yesterday, I would come. → ✓ If I had known yesterday, I would have come.\n✗ I wish I didn't say that. (событие в прошлом) → ✓ I wish I hadn't said that.\n✗ I would have went. → ✓ I would have gone.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 40
+}

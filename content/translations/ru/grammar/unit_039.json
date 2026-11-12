@@ -1,0 +1,109 @@
+{
+ "exercises": {
+  "39.1.10a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТы всегда уставший, потому что так поздно ложишься. Если бы ___ (you / not / go) спать так поздно каждый вечер, you wouldn't be (you / not / be) постоянно уставшим."
+  },
+  "39.1.10b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТы всегда уставший, потому что так поздно ложишься. Если бы you didn't go (you / not / go) спать так поздно каждый вечер, ___ (you / not / be) постоянно уставшим."
+  },
+  "39.1.11a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nДумаю, машин слишком много. Если бы ___ (there / not / be) так много машин, there wouldn't be (there / not / be) такого загрязнения."
+  },
+  "39.1.11b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nДумаю, машин слишком много. Если бы there weren't (there / not / be) так много машин, ___ (there / not / be) такого загрязнения."
+  },
+  "39.1.12a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nВсем нужны работа и деньги, но что ___ (you / do), если бы you didn't have (you / not / have) работать?"
+  },
+  "39.1.12b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nВсем нужны работа и деньги, но что would you do (you / do), если бы ___ (you / not / have) работать?"
+  },
+  "39.1.3": {
+   "prompt": "Поставьте глагол в правильную форму.\n\n___ (I / help) тебе, если бы мог, но, к сожалению, не могу."
+  },
+  "39.1.4": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЭтот суп не очень вкусный. ___ (it / taste) лучше, если бы не был таким солёным."
+  },
+  "39.1.5": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nМы живём в городе и машина нам не нужна, но была бы нужна, если бы ___ (we / live) в деревне."
+  },
+  "39.1.6": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЕсли бы у нас был выбор, ___ (we / live) в деревне."
+  },
+  "39.1.7": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ бы многое изменил, если бы ___ (I / be) руководителем компании."
+  },
+  "39.1.8": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ бы не звонил кому-то посреди ночи, если бы ___ (it / not / be) важно."
+  },
+  "39.1.9a": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nНа твоём месте ___ (I / not / wait). I'd go (I / go) сейчас."
+  },
+  "39.1.9b": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nНа твоём месте I wouldn't wait (I / not / wait). ___ (I / go) сейчас."
+  },
+  "39.2.2": {
+   "prompt": "Напишите предложение с if … к ситуации.\n\nМне нравятся эти туфли, но они слишком дорогие, поэтому я их не куплю.\nI … them if … so …"
+  },
+  "39.2.3": {
+   "prompt": "Напишите предложение с if … к ситуации.\n\nМы бы хотели поехать в отпуск, но не можем себе этого позволить.\nWe … if …"
+  },
+  "39.2.4": {
+   "prompt": "Напишите предложение с if … к ситуации.\n\nБыло бы хорошо пообедать на улице, но идёт дождь, так что нельзя.\nWe …"
+  },
+  "39.2.5": {
+   "prompt": "Напишите предложение с if … к ситуации.\n\nМне не нужен его совет, поэтому я не буду просить.\nIf …"
+  },
+  "39.3.2": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nУ меня мало свободного времени (а нужно больше)."
+  },
+  "39.3.3": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nХелен здесь нет (а мне нужно её увидеть)."
+  },
+  "39.3.4": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nХолодно (а я ненавижу холод)."
+  },
+  "39.3.5": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nЯ живу в большом городе (и мне это не нравится)."
+  },
+  "39.3.6": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nЯ не могу найти телефон (а это проблема)."
+  },
+  "39.3.7": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nЯ плохо себя чувствую (а это нехорошо)."
+  },
+  "39.3.8": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nМне завтра рано вставать (а я бы предпочёл поспать)."
+  },
+  "39.3.9": {
+   "prompt": "Напишите предложение, которое начинается с I wish … .\n\nЯ мало знаю о науке (а следовало бы больше)."
+  }
+ },
+ "theory": [
+  {
+   "body": "Сара хочет позвонить Полу, но не может, потому что не знает его номера. Она говорит: *I'd phone him if I knew his number.* (I'd phone = I would phone)\nСара не знает номера, поэтому говорит 'if I knew' — представляет, что бы сделала, если бы знала.\n\nКогда представляем такую ситуацию, употребляем *if + прошедшее время* (if I knew / if you were / if we didn't и т. п.). Но значение *настоящее*, не прошедшее:\nThere are many things I'd like to do if I had more time. (но времени нет)\nIf I didn't want to go to the party, I wouldn't go. (но я хочу пойти)\nIf you were in my position, what would you do?\nIt's a pity he can't drive. It would be useful if he could.",
+   "title": "if + past для воображаемых ситуаций в настоящем"
+  },
+  {
+   "body": "Так же прошедшее время употребляем после *wish* (I wish I knew / I wish you were и т. п.). wish выражает *сожаление*: что-то не так, как нам хотелось бы:\nI wish I had an umbrella.\nI wish I knew Paul's phone number. (= я не знаю номера и жалею об этом)\nDo you ever wish you could fly? (ты не умеешь летать)\nIt's very crowded here. I wish there weren't so many people. (людей много)\nI wish I didn't have to work tomorrow, but unfortunately I do.\n\nСравните:\nI'm glad I live here. (я здесь живу, и это хорошо)\nI wish I lived here. (к сожалению, я здесь не живу)",
+   "title": "I wish + past"
+  },
+  {
+   "body": "После *if* и *wish* вместо was можно употребить *were* (if I were / I wish it were и т. п.). Можно и was:\nIf I were you, I wouldn't buy that coat. / If I was you, …\nI'd go for a walk if it weren't so cold. / … if it wasn't so cold.\nI wish Anna were here. / I wish Anna was here.",
+   "title": "were вместо was"
+  },
+  {
+   "body": "'if … would' обычно не говорим. would ('d) — в другой части предложения:\nIf I were rich, I would travel a lot. (не If I would be rich)\nWho would you ask if you needed help? (не if you would need)\nТак же:\nI wish I had something to read. (не I wish I would have)\nI wish she were here now. (не I wish she would be)\nО 'I wish … would …' — юнит 41.\n\n*Could* иногда значит 'would be able to' (смог бы), а иногда 'was/were able to' (мог):\nShe could get a better job (= смогла бы получить) if she could speak another language (= если бы умела говорить).\nI wish I could help you. (= жаль, что я не могу)\n\nСм. также: could — юниты 26–27; if I do / if I did — 38; if I had known / I wish I had known — 40; wish — 41.",
+   "title": "Не 'if … would'; could"
+  },
+  {
+   "body": "*Нереальное настоящее: if + past simple, would + базовый глагол*\nIf I knew her number, I would call her. (но я его не знаю)\nIf I had a car, I wouldn't take the bus.\n\n*If I were / if I was*\nIf I were you, I'd accept the offer. (совет: всегда \"were you\")\nIf he were / was here, he'd help us. (were — официальнее)\n\n*wish + past simple = хотел бы, чтобы сейчас было иначе*\nI wish I knew the answer. (но не знаю)\nI wish I had more free time. · I wish it wasn't / weren't so cold.\nI wish I could speak Italian. (could = прошедшая форма от can)\n\n*if only = I wish (сильнее)*\nIf only I knew what to do!",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I wish I know the answer. → ✓ I wish I knew the answer.\n✗ I wish I would have a car. → ✓ I wish I had a car.\n✗ If I would be you … → ✓ If I were you …\n✗ I wish I can swim. → ✓ I wish I could swim.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 39
+}

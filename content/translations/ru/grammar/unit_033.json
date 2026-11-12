@@ -1,0 +1,109 @@
+{
+ "exercises": {
+  "33.1.2": {
+   "prompt": "Напишите предложение с should или shouldn't + одно из: go away for a few days, stay up so late, look for another job, put some pictures on the walls, take a picture, worry so much.\n\nУ вас очень низкая зарплата.\nYou …"
+  },
+  "33.1.3": {
+   "prompt": "Напишите предложение с should или shouldn't + одно из: go away for a few days, stay up so late, look for another job, put some pictures on the walls, take a picture, worry so much.\n\nДжеку всегда тяжело вставать.\nHe …"
+  },
+  "33.1.4": {
+   "prompt": "Напишите предложение с should или shouldn't + одно из: go away for a few days, stay up so late, look for another job, put some pictures on the walls, take a picture, worry so much.\n\nКакой красивый вид!\nYou …"
+  },
+  "33.1.5": {
+   "prompt": "Напишите предложение с should или shouldn't + одно из: go away for a few days, stay up so late, look for another job, put some pictures on the walls, take a picture, worry so much.\n\nЛора всегда тревожится.\nShe …"
+  },
+  "33.1.6": {
+   "prompt": "Напишите предложение с should или shouldn't + одно из: go away for a few days, stay up so late, look for another job, put some pictures on the walls, take a picture, worry so much.\n\nКомната Дэна не очень уютная.\nHe …"
+  },
+  "33.2.2": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nДжо ещё не пришёл, но он ___."
+  },
+  "33.2.3": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nТелевизор починили. Теперь он ___."
+  },
+  "33.2.4": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nДо отеля ___. Минут 20."
+  },
+  "33.2.5": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nЯ отправил тебе документы сегодня, так что ты ___ их завтра."
+  },
+  "33.2.6": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nПогода необычно холодная. В это время года ___."
+  },
+  "33.2.7": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nЛучше всего ехать в аэропорт на такси. Это ___ десяти фунтов."
+  },
+  "33.2.8": {
+   "prompt": "Дополните предложения. Выберите из: should solve, should be working OK, shouldn't cost more, shouldn't take long, should receive, should pass the exam, should be much warmer, should be here soon.\n\nЕсли с компьютером проблема, попробуй его перезапустить. Это ___ проблему."
+  },
+  "33.3.3": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nЯ в трудном положении. Как думаешь, что мне ___ теперь? (do)"
+  },
+  "33.3.4": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nЖаль, что я не послушал твоего совета. Я ___, как ты говорил. (do)"
+  },
+  "33.3.5": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nМы проиграли, хотя были сильнее. Мы ___. (win)"
+  },
+  "33.3.6": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nМы тебя редко видим. Тебе ___ к нам чаще. (come)"
+  },
+  "33.3.7": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nМы пошли не туда и заблудились. Нужно было ___ направо, а не налево. (turn)"
+  },
+  "33.3.8": {
+   "prompt": "Дополните предложения: should … или should have … + глагол в скобках.\n\nМои результаты экзамена были так себе. Я ___ лучше. (do)"
+  },
+  "33.4.2": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nКогда мы пришли в ресторан, свободных столиков не было. Мы не бронировали.\nWe …"
+  },
+  "33.4.3": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nЛора сказала мне адрес, но я не записал. Теперь не помню номер дома.\nI …"
+  },
+  "33.4.4": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nМагазин открывается каждый день в 8:30. Сейчас 9:00, а он всё ещё закрыт.\nThe shop …"
+  },
+  "33.4.5": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nЯ смотрел в телефон, а не туда, куда шёл, и врезался в стену.\nI …"
+  },
+  "33.4.6": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nКейт за рулём. Ограничение — 30 миль в час, а она едет 50.\nShe …"
+  },
+  "33.4.7": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nВчера мне было плохо, но я пошёл на работу. Это была ошибка. Теперь мне хуже.\nI …"
+  },
+  "33.4.8": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nЗавтра футбольный матч между командами А и Б. Команда А намного сильнее.\nTeam A …"
+  },
+  "33.4.9": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с should / should have / shouldn't / shouldn't have.\n\nЯ ехал. Машина впереди резко остановилась, и я в неё врезался. Я не виноват.\nThe driver in front …"
+  }
+ },
+ "theory": [
+  {
+   "body": "*You should do something* = это хорошо, правильно сделать. should употребляем, чтобы дать совет или высказать мнение:\nYou look tired. You should go to bed.\nThe government should do more to improve schools.\nA: Should we invite Stephanie to the party? B: Yes, I think we should.\nThe man on the motorbike should be wearing a helmet.\n\n*You shouldn't do something* = этого не стоит делать:\nYou shouldn't believe everything you read in newspapers.\n\nshould часто употребляем с *I think / I don't think / Do you think …?*:\nI think the government should do more to improve schools.\nI don't think you should work so hard.\nA: Do you think I should apply for this job? B: Yes, I think you should.\n\nshould слабее, чем must или have to:\nYou should apologise. (= было бы хорошо извиниться)\nYou must apologise. / You have to apologise. (= другого выхода нет)",
+   "title": "should = совет, мнение"
+  },
+  {
+   "body": "should говорим, когда что-то не так, как должно быть, или не так, как мы ожидаем:\nWhere's Tina? She should be here by now. (= её ещё нет, и это странно)\nThe price on this packet is wrong. It should be £2.50, not £3.50.\n\nshould также значит, что мы *ожидаем*, что что-то произойдёт:\nHelen has been studying hard for the exam, so she should pass. (= я ожидаю, что сдаст)\nThere are plenty of hotels in the town. It shouldn't be hard to find a place to stay. (= думаю, что несложно)",
+   "title": "should = то, чего ожидаем"
+  },
+  {
+   "body": "*You should have done something* = ты этого не сделал, а стоило бы:\nYou missed a great party last night. You should have come. Why didn't you?\nI wonder why they're so late. They should have been here long ago.\n\n*You shouldn't have done something* = ты это сделал, а не стоило:\nI'm feeling sick. I shouldn't have eaten so much. (= я переел)\nShe shouldn't have been listening to our conversation. It was private. (= она подслушивала)\n\nСравните should (do) и should have (done):\nYou look tired. You should go to bed now.\nYou went to bed very late last night. You should have gone to bed earlier.",
+   "title": "should have (done)"
+  },
+  {
+   "body": "В предложениях этого юнита вместо should можно употребить *ought to*. Говорим 'ought *to* do' (с to):\nDo you think I ought to apply for this job? (= Do you think I should apply …?)\nJack ought not to go to bed so late. (= Jack shouldn't go …)\nIt was a great party last night. You ought to have come. (= You should have come)\n\nСм. также: should 2 — юнит 34; should и had better — 35B; модальные глаголы — Appendix 4.",
+   "title": "ought to"
+  },
+  {
+   "body": "*should + базовый глагол = так стоит / правильно сделать (совет, мнение)*\nYou should see a doctor. · You shouldn't eat so much. · Should I call him?\nI think / I don't think … should: I don't think you should go. (естественнее, чем I think you shouldn't)\n\n*should для ожидания (вероятно, так должно быть)*\nShe's been studying hard. She should pass the exam.\nThe parcel should arrive tomorrow.\n\n*should have + 3-я форма = нужно было, но не произошло*\nYou should have told me. (а ты не сказал)\nI shouldn't have eaten so much. (а я съел — теперь плохо)\nThey should have arrived by now. (должны бы уже приехать, но ещё нет)\n\n*ought to = should*\nYou ought to see a doctor. (немного официальнее)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ You should to go. → ✓ You should go.\n✗ You should went. / You should go yesterday. → ✓ You should have gone yesterday.\n✗ He shoulds study. → ✓ He should study.\n✗ Do I should call him? → ✓ Should I call him?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 33
+}

@@ -1,0 +1,116 @@
+{
+ "exercises": {
+  "34.1.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\n«Тебе обязательно нужно ещё немного побыть,» — сказала она мне.\nShe insisted that I ___."
+  },
+  "34.1.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\n«Почему бы вам не сходить в музей после обеда?» — сказал я им.\nI suggested that ___."
+  },
+  "34.1.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\n«Вы должны заплатить за аренду до пятницы,» — сказал нам арендодатель.\nThe landlord demanded that ___."
+  },
+  "34.1.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\n«Пойдём в кино,» — сказал мне Крис.\nChris suggested that ___."
+  },
+  "34.2.2": {
+   "explanation": "suggested that we meet / we should meet — оба правильны.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите правильный вариант ошибочной части.\n\nЯ позвонил Тине и предложил встретиться за кофе."
+  },
+  "34.2.3": {
+   "explanation": "Нельзя suggest somebody to do.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите правильный вариант ошибочной части.\n\nЧто ты мне посоветуешь сделать?"
+  },
+  "34.2.4": {
+   "explanation": "suggest I should buy / suggest I buy — оба правильны.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите правильный вариант ошибочной части.\n\nКакую машину ты советуешь мне купить?"
+  },
+  "34.2.5": {
+   "explanation": "Нельзя suggest somebody to do.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите правильный вариант ошибочной части.\n\nСоветую тебе прочитать эту книгу."
+  },
+  "34.2.6": {
+   "explanation": "Subjunctive (learn) — правильно.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите правильный вариант ошибочной части.\n\nЯ предложил Анне научиться водить."
+  },
+  "34.3.2": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nЗабавно, что ты ___ это. Я думал то же самое."
+  },
+  "34.3.3": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nВполне естественно, что родители ___ за своих детей."
+  },
+  "34.3.4": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nРазве это не типично для Джо — ___, ни с кем не попрощавшись?"
+  },
+  "34.3.5": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nЯ удивился, что они ___ у меня совета. Что я мог им посоветовать?"
+  },
+  "34.3.6": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nЭто демократические выборы, и важно, чтобы вы ___."
+  },
+  "34.3.7": {
+   "prompt": "Дополните предложения: should + один из глаголов: ask, be, be done, leave, say, vote, worry.\n\nМост нужно ремонтировать. Крайне важно, чтобы работы ___ как можно скорее."
+  },
+  "34.4.2": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\nЯ повесил бельё сушиться на балконе. ___, занесёшь его в дом?"
+  },
+  "34.4.3": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\nДумаю, всё будет в порядке. ___, я уверен, мы сможем их решить."
+  },
+  "34.4.4": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\nЯ не хочу, чтобы кто-то знал, куда я еду. ___, скажи, что не знаешь."
+  },
+  "34.4.6": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\n(начните с Should) ___, занесёшь бельё в дом?"
+  },
+  "34.4.7": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\n(начните с Should) ___, я уверен, мы сможем их решить."
+  },
+  "34.4.8": {
+   "prompt": "Дополните предложения с If … should … или Should … . Выберите из: anyone / ask, it / rain, there / any problems.\n\n(начните с Should) ___, куда я еду, скажи, что не знаешь."
+  },
+  "34.5.2": {
+   "prompt": "Дополните предложения: I should + один из глаголов: call, get, keep, wait.\n\n«Выбросить эти вещи?» — «Нет, ___ их. Могут пригодиться.»"
+  },
+  "34.5.3": {
+   "prompt": "Дополните предложения: I should + один из глаголов: call, get, keep, wait.\n\n«Сходить к Полу?» — «Да, но ___ ему сначала.»"
+  },
+  "34.5.4": {
+   "prompt": "Дополните предложения: I should + один из глаголов: call, get, keep, wait.\n\n«Стоит ли ремонтировать этот компьютер?» — «Нет, ___ новый.»"
+  }
+ },
+ "theory": [
+  {
+   "body": "*should* можно употребить после *insist, demand, recommend, suggest, propose*:\nI insisted that he should apologise.\nDoctors recommend that everyone should eat plenty of fruit.\nWhat do you suggest we should do?\nMany people are demanding that something should be done about the problem.\nа также: *It's important/vital/necessary/essential that … should …*:\nIt's essential that everyone should be here on time.",
+   "title": "should после insist, suggest, important и т. п."
+  },
+  {
+   "body": "В этих предложениях should можно опустить:\nIt's essential that everyone be here on time. (= … that everyone should be here …)\nI insisted that he apologise. (= … that he should apologise)\nWhat do you suggest we do?\nMany people are demanding that something be done about the problem.\nЭта форма (be/do/apologise и т. п.) называется *subjunctive* (сослагательное наклонение). Она совпадает с инфинитивом без to.\n\nМожно употребить и обычные формы настоящего и прошедшего времени:\nIt's essential that everyone is here on time.\nI insisted that he apologised.",
+   "title": "Subjunctive"
+  },
+  {
+   "body": "После suggest *to …* не употребляем:\nWhat do you suggest we should do? / What do you suggest we do? (но не What do you suggest us to do?)\nДжейн выиграла в лотерею.\nI suggested that she should buy a car with the money she won. / I suggested that she buy a car. / I suggested that she bought a car. (но не I suggested her to buy)\nПосле suggest можно употребить и -ing (What do you suggest doing?). См. юнит 53.",
+   "title": "suggest без to"
+  },
+  {
+   "body": "should можно употребить после некоторых прилагательных, особенно: *strange, odd, funny, typical, natural, interesting, surprised, surprising*:\nIt's strange that he should be late. He's usually on time.\nI was surprised that he should say such a thing.",
+   "title": "should после strange, surprised и т. п."
+  },
+  {
+   "body": "Можно сказать *'if something should happen …'*:\nWe have no jobs at present, but if the situation should change, we will contact you.\nМожно начать и с should (*Should something happen …*):\nShould the situation change, we will contact you.\nЭто значит то же, что 'If the situation changes, …', но говорящий считает такую возможность меньшей.",
+   "title": "if … should / Should …"
+  },
+  {
+   "body": "*I should … / I shouldn't …* можно употребить как совет:\n'Shall I leave now?' 'No, I should wait a bit.' (= советую подождать)\nЗдесь I should … = 'на твоём месте я бы …', 'советую …':\n'I'm going out now. Is it cold outside?' 'Yes, I should wear a coat.'\nI shouldn't stay up too late. You have to be up early tomorrow.\n\nСм. также: should 1 — юнит 33; американский английский — Appendix 7.",
+   "title": "I should … = советую"
+  },
+  {
+   "body": "*После глаголов предложения и требования: that + подлежащее + базовый глагол (или should + глагол)*\ninsist, suggest, recommend, propose, demand, request\nShe insisted that he (should) apologise. (не apologises / apologised)\nI suggest that you (should) take a taxi.\nIt's important / essential / vital that everyone (should) be on time.\n\n*suggest: другие конструкции*\nI suggest taking a taxi. · I suggest (that) you take a taxi.\n✗ I suggest you to take a taxi.\n\n*should после surprised / strange / funny / typical и т. п.*\nIt's strange that she should say that. (= что она это сказала)\n\n*If … should … (= если вдруг)*\nIf anyone should call, tell them I'm out. = Should anyone call, …",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I suggest you to go. → ✓ I suggest (that) you go. / I suggest going.\n✗ They demanded that he pays. → ✓ They demanded that he pay / should pay.\n✗ He recommended me to buy it. (возможно, но реже) → ✓ He recommended that I buy it.\n✗ It's essential that she is there. (британский английский допускает; стандартная форма:) → ✓ … that she be / should be there.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 34
+}

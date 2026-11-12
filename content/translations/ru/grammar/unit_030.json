@@ -1,0 +1,102 @@
+{
+ "exercises": {
+  "30.1.2": {
+   "explanation": "Он уже решил — going to.",
+   "prompt": "Какой вариант имеет смысл?\n\nA: Ты решил, какую машину хочешь купить?\nB: Да, ___ спортивную."
+  },
+  "30.1.3": {
+   "explanation": "Неизвестно наверняка — might.",
+   "prompt": "Какой вариант имеет смысл?\n\nA: Когда Том к нам приедет?\nB: Он ещё не сказал. ___ в воскресенье."
+  },
+  "30.1.4": {
+   "explanation": "Не решено — might.",
+   "prompt": "Какой вариант имеет смысл?\n\nA: Куда ты повесишь ту картину?\nB: Ещё не знаю. ___ её в спальне."
+  },
+  "30.1.5": {
+   "explanation": "Она решила — present continuous.",
+   "prompt": "Какой вариант имеет смысл?\n\nA: Что Таня будет делать после школы? Она уже знает?\nB: Да, она решила. ___ в университет."
+  },
+  "30.1.6": {
+   "explanation": "Ничего определённого — might.",
+   "prompt": "Какой вариант имеет смысл?\n\nA: Есть планы на выходные?\nB: Ничего определённого. ___."
+  },
+  "30.2.2": {
+   "prompt": "Дополните предложения: might + один из глаголов: hear, need, rain, slip, spill, wake.\n\nНе шуми. Ты ___ ребёнка."
+  },
+  "30.2.3": {
+   "prompt": "Дополните предложения: might + один из глаголов: hear, need, rain, slip, spill, wake.\n\nОсторожно с кофе. Ты ___ его."
+  },
+  "30.2.4": {
+   "prompt": "Дополните предложения: might + один из глаголов: hear, need, rain, slip, spill, wake.\n\nНе забудь телефон. Он тебе ___."
+  },
+  "30.2.5": {
+   "prompt": "Дополните предложения: might + один из глаголов: hear, need, rain, slip, spill, wake.\n\nЛучше не говорить так громко. Кто-нибудь ___ нас."
+  },
+  "30.2.6": {
+   "prompt": "Дополните предложения: might + один из глаголов: hear, need, rain, slip, spill, wake.\n\nОсторожно. Дорожка обледенела. Ты ___."
+  },
+  "30.3.2": {
+   "prompt": "Дополните предложения: might be able to или might have to + один из глаголов: fix, help, leave, meet, pay, wait.\n\nЯ могу прийти на совещание, но ___ уйти до конца."
+  },
+  "30.3.3": {
+   "prompt": "Дополните предложения: might be able to или might have to + один из глаголов: fix, help, leave, meet, pay, wait.\n\nСегодня вечером я занят, но ___ встретиться с тобой завтра вечером."
+  },
+  "30.3.4": {
+   "prompt": "Дополните предложения: might be able to или might have to + один из глаголов: fix, help, leave, meet, pay, wait.\n\nЯ не уверен, бесплатная ли эта парковка. Нам ___ платить."
+  },
+  "30.3.5": {
+   "prompt": "Дополните предложения: might be able to или might have to + один из глаголов: fix, help, leave, meet, pay, wait.\n\nТам длинная очередь. Нам ___ долго ждать."
+  },
+  "30.3.6": {
+   "prompt": "Дополните предложения: might be able to или might have to + один из глаголов: fix, help, leave, meet, pay, wait.\n\n«У меня проблема с велосипедом.» — «Дай посмотрю. Возможно, я ___ его починить.»"
+  },
+  "30.4.2": {
+   "prompt": "Напишите предложение с might not.\n\nЯ давно его не видел. Не знаю, узнаю ли.\nI might …"
+  },
+  "30.4.3": {
+   "prompt": "Напишите предложение с might not.\n\nМы хотим пойти на игру, но не знаю, удастся ли достать билеты.\nWe … for the game."
+  },
+  "30.4.4": {
+   "prompt": "Напишите предложение с might not.\n\nЯ обещал сходить за продуктами, но, возможно, не успею.\nI … to do the shopping."
+  },
+  "30.4.5": {
+   "prompt": "Напишите предложение с might not.\n\nМеня пригласили на свадьбу, но не уверен, что смогу пойти.\nI …"
+  },
+  "30.5.2": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с might as well.\n\nВаш компьютер больше не работает, а ремонт будет стоить дорого.\nВы говорите: It's not worth repairing. I ___ a new one."
+  },
+  "30.5.3": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с might as well.\n\nВы покрасили кухню. Краски ещё много — почему бы не покрасить и ванную?\nВы говорите: I ___ too. There's plenty of paint left."
+  },
+  "30.5.4": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с might as well.\n\nВы с другом дома, вам скучно. Через несколько минут по телевизору начнётся фильм.\nВы говорите: We ___ it. There's nothing else to do."
+  }
+ },
+ "theory": [
+  {
+   "body": "*may* и *might* употребляем для возможных действий или событий в будущем:\nI haven't decided where to go on holiday. I may go to Ireland. (= возможно, поеду)\nTake an umbrella with you. It might rain later. (= возможно, пойдёт дождь)\nThe bus isn't always on time. We might have to wait a few minutes. (= возможно, придётся ждать)\n\nОтрицание — *may not* и *might not (mightn't)*:\nAmy may not go out tonight. She isn't feeling well. (= возможно, не пойдёт)\nThere might not be enough time to discuss everything at the meeting.\n\nСравните:\nI'm going to buy a car. (наверняка)\nI may buy a car. / I might buy a car. (возможно)",
+   "title": "Возможные будущие действия"
+  },
+  {
+   "body": "Обычно можно употребить и may, и might:\nI may go to Ireland. / I might go to Ireland.\nJane might be able to help you. / Jane may be able to help you.\n\nНо в *нереальных* ситуациях — только *might* (не may):\nIf they paid me better, I might work harder. (не I may work)\nСитуация (If they paid me better) нереальна: мне платят мало, так что усерднее работать я не буду.",
+   "title": "may или might; нереальные ситуации"
+  },
+  {
+   "body": "Сравните may/might be -ing и will be -ing:\nDon't phone at 8.30. I'll be watching the football on TV.\nDon't phone at 8.30. I might be watching the football on TV. (= возможно, буду смотреть)\n\nmay/might be -ing — также для возможных планов:\nI'm going to Ireland soon. (наверняка)\nI might be going (или I may be going) to Ireland soon. (возможно)",
+   "title": "may/might be -ing"
+  },
+  {
+   "body": "Хелен и Клэр только что опоздали на автобус. Автобусы ходят раз в час.\nHELEN: What shall we do? Shall we walk? CLARE: We might as well. It's a nice day and I don't want to wait here for an hour.\n\n*We might as well do something* = можно и сделать это, потому что лучшего варианта нет; нет причин не делать. Можно также *may as well*:\nA: What time are you going out? B: Well, I'm ready, so I might as well go now. / … I may as well go now.\nBuses are so expensive these days, you might as well get a taxi. (= такси не хуже и не дороже автобуса)\n\nСм. также: will be -ing — юнит 24; may/might 1 — 29; may I …? — 37; might с if — 38C, 40D.",
+   "title": "might as well"
+  },
+  {
+   "body": "*may / might as well + базовый глагол*\n= так лучше всего сделать, потому что лучшей альтернативы нет:\nThe bus isn't coming. We might as well walk.\nNobody wants this cake. I may as well eat it.\n\n*might = may, но might для менее вероятного или гипотетического*\nIf I had more time, I might learn to play the guitar. (не may)\n\n*might be able to / might have to*\nI might be able to help you. · We might have to leave early.\n\n*may для разрешения (официально)*\nMay I come in? · You may leave now. (официальнее, чем can)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ We might as well to walk. → ✓ We might as well walk.\n✗ If I were rich, I may buy a boat. → ✓ If I were rich, I might buy a boat.\n✗ I might can come. → ✓ I might be able to come.\n✗ May be she's right. → ✓ Maybe she's right. (одним словом — «возможно») / She may be right. (глагол)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 30
+}

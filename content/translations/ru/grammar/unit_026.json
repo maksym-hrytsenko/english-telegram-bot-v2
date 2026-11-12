@@ -1,0 +1,102 @@
+{
+ "exercises": {
+  "26.1.3": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nНиколь ___ водить, но у неё нет машины."
+  },
+  "26.1.4": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nКогда-то я ___ стоять на голове, но теперь не могу."
+  },
+  "26.1.5": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nЯ не понимаю Марка. Я никогда не ___ его понять."
+  },
+  "26.1.6": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nЯ не могу встретиться в пятницу, но ___ встретиться в субботу утром."
+  },
+  "26.1.7": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nСпроси Кэтрин о своей проблеме. Возможно, она ___ помочь."
+  },
+  "26.1.8": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nВ этой части города нужно быть осторожным. Здесь ___ быть опасно."
+  },
+  "26.1.9": {
+   "prompt": "Дополните предложения, употребив can или (be) able to. Если can невозможно, употребляйте (be) able to.\n\nМайкл давно живёт в Италии, так что он должен ___ говорить по-итальянски."
+  },
+  "26.3.2": {
+   "prompt": "Дополните предложения: can/can't/could/couldn't + один из глаголов: believe, come, hear, run, sleep, wait.\n\nКогда Дэну было 16, он ___ 100 метров за 11 секунд."
+  },
+  "26.3.3": {
+   "prompt": "Дополните предложения: can/can't/could/couldn't + один из глаголов: believe, come, hear, run, sleep, wait.\n\n«Ты спешишь?» — «Нет, у меня полно времени. Я ___.»"
+  },
+  "26.3.4": {
+   "prompt": "Дополните предложения: can/can't/could/couldn't + один из глаголов: believe, come, hear, run, sleep, wait.\n\nМне с утра нехорошо. Я ___ этой ночью."
+  },
+  "26.3.5": {
+   "prompt": "Дополните предложения: can/can't/could/couldn't + один из глаголов: believe, come, hear, run, sleep, wait.\n\nМожете говорить немного громче? Я плохо ___ вас."
+  },
+  "26.3.6": {
+   "prompt": "Дополните предложения: can/can't/could/couldn't + один из глаголов: believe, come, hear, run, sleep, wait.\n\nЯ был потрясён, когда услышал новость. Я ___ в это."
+  },
+  "26.4.2": {
+   "prompt": "Дополните ответ на вопрос с was/were able to … .\n\nA: Ты закончил работу сегодня после обеда?\nB: Да, меня никто не отвлекал, так что I ___."
+  },
+  "26.4.3": {
+   "prompt": "Дополните ответ на вопрос с was/were able to … .\n\nA: Вы решили проблему?\nB: Да. Было нелегко, но we ___."
+  },
+  "26.4.4": {
+   "prompt": "Дополните ответ на вопрос с was/were able to … .\n\nA: Вор сбежал?\nB: Да. Никто не понял, что происходит, и вор ___."
+  },
+  "26.5.10": {
+   "explanation": "Успех в конкретной ситуации.",
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nДевочка упала в реку, но люди ___ вытащить её. Теперь с ней всё в порядке."
+  },
+  "26.5.4": {
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nДжессика повредила ногу и ___ нормально ходить."
+  },
+  "26.5.5": {
+   "explanation": "Успех в конкретной ситуации.",
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nНа кухне случился небольшой пожар, но, к счастью, я ___ его потушить."
+  },
+  "26.5.6": {
+   "explanation": "could + hear.",
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nСтены были тонкие, и я ___ слышать, как разговаривают в соседней комнате."
+  },
+  "26.5.7": {
+   "explanation": "Успех в конкретной ситуации.",
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nНедавно я пробежал свой первый марафон. Было очень тяжело, но я ___ финишировать."
+  },
+  "26.5.8": {
+   "explanation": "Общая способность.",
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nМоя бабушка любила музыку. Она ___ очень хорошо играть на пианино."
+  },
+  "26.5.9": {
+   "prompt": "Дополните предложения, употребив could, couldn't или managed to.\n\nМы хотели пойти на концерт, но ___ достать билеты."
+  }
+ },
+ "theory": [
+  {
+   "body": "*can* употребляем, чтобы сказать, что что-то возможно или разрешено или что кто-то умеет/способен что-то сделать. *can + инфинитив* (can do / can see и т. п.):\nWe can see the lake from our hotel.\n'I don't have a pen.' 'You can use mine.'\nCan you speak any foreign languages?\nI can come and see you tomorrow if you like.\nThe word 'dream' can be a noun or a verb.\n\nОтрицание — *can't* (= cannot):\nI'm afraid I can't come to the party on Friday.",
+   "title": "can"
+  },
+  {
+   "body": "Можно сказать, что кто-то *is able to* что-то сделать, но can привычнее:\nWe are able to see the lake from our hotel.\n\nОднако у can только две формы: can (настоящее) и could (прошедшее). Поэтому иногда нужно (be) able to. Сравните:\nI can't sleep. / I haven't been able to sleep recently.\nTom can come tomorrow. / Tom might be able to come tomorrow.\nMaria can speak French, Spanish and English. / Applicants for the job must be able to speak two foreign languages.",
+   "title": "(be) able to"
+  },
+  {
+   "body": "Иногда *could* — прошедшее время от can. Особенно часто с: see, hear, smell, taste, feel, remember, understand:\nWe had a lovely room in the hotel. We could see the lake.\nAs soon as I walked into the room, I could smell gas.\nI was sitting at the back of the theatre and couldn't hear very well.\n\ncould также значит, что кто-то умел что-то делать или имел разрешение:\nMy grandfather could speak five languages.\nWe were totally free. We could do what we wanted. (= нам разрешали)",
+   "title": "could"
+  },
+  {
+   "body": "*could* — для общей способности и с see, hear и т. п.:\nMy grandfather could speak five languages.\nI could see them, but not very clearly.\n\nНо чтобы сказать, что кому-то *удалось* что-то сделать в конкретной ситуации, обычно употребляем *was/were able to* или *managed to* (не could):\nThe fire spread quickly, but everybody was able to escape. (не could escape)\nI didn't know where Max was, but I managed to find him in the end. (не could find)\n\nСравните:\nJack was an excellent tennis player when he was younger. He could beat anybody. (= имел способность)\nно: Jack and Andy played a match yesterday. Andy played well, but Jack managed to beat him. (= в этот раз удалось)\n\nОтрицание *couldn't* возможно во всех ситуациях:\nMy grandfather couldn't swim.\nI looked for Max everywhere, but I couldn't find him.\nAndy played well, but he couldn't beat Jack.\n\nСм. также: could (do) и could have (done) — юнит 27; must и can't — 28; can/could you …? — 37.",
+   "title": "could и was able to"
+  },
+  {
+   "body": "*Модальные глаголы: модальный + базовый глагол, без -s, без do/does*\nShe can swim. (не She cans / can to swim) · Can you help? · I can't (cannot) come.\n\n*can / could / be able to*\nнастоящее: can / am able to: I can speak French.\nпрошлое (общая способность): could: She could read when she was four.\nпрошлое (удалось один раз в конкретной ситуации): was able to / managed to: The fire spread quickly, but everybody was able to escape. (не could escape)\nотрицание в прошлом: couldn't — в обоих случаях: I tried, but I couldn't open the door.\nдругие формы (у can их нет): will be able to · have been able to · to be able to · being able to\nI'll be able to help you tomorrow. · I haven't been able to sleep. · I'd like to be able to drive.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I will can come. → ✓ I will be able to come.\n✗ She can to drive. → ✓ She can drive.\n✗ Do you can swim? → ✓ Can you swim?\n✗ After a long search, I could find my keys. (одна ситуация) → ✓ I was able to / managed to find my keys.\n✗ I have could see him. → ✓ I have been able to see him.\nОбрати внимание: с see, hear, smell, taste, feel, understand, remember could можно употребить и для одной ситуации: I could see the sea from my window.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 26
+}
