@@ -937,8 +937,8 @@ def register(ctx: BotContext) -> dict:
         )
         _ask_add_word(chat_id)
 
-    def _ask_add_word(chat_id: int, text: str = t('Напиши слово:')) -> None:
-        sent = bot.send_message(chat_id, text)
+    def _ask_add_word(chat_id: int, text: str | None = None) -> None:
+        sent = bot.send_message(chat_id, text or t('Напиши слово:'))
         bot.clear_step_handler_by_chat_id(chat_id)  # never two live word handlers
         bot.register_next_step_handler(sent, _handle_add_word)
 
@@ -1006,11 +1006,25 @@ def register(ctx: BotContext) -> dict:
         _ask_add_word(chat_id, t('Наступне слово:'))
 
     def _report_existing(chat_id: int, english: str) -> bool:
-        """Tells the user if `english` is already in their base (it is not
-        added twice); returns whether it was."""
+        """Duplicates are checked in the shared dictionary (SPEC.md 4.3):
+        already among the user's words - they are told so; in the dictionary
+        but not theirs (another user added it) - it is added to their words
+        as it is, without asking the AI again. Returns whether either was the
+        case (nothing more to do)."""
         word = repo.find_word(ctx.user.id, english)
         if word is None:
-            return False
+            known = repo.find_in_dictionary(english, ctx.user.id)
+            if known is None:
+                return False
+            word = repo.add_word(ctx.user.id, known.english, known.translation)
+            lines = [t('✅ Додано: {english} — {translation}', english=word.english, translation=word.translation)]
+            if word.usage_note:
+                lines.append(f"\n💡 {word.usage_note}")
+            bot.send_message(
+                chat_id, "\n".join(lines),
+                reply_markup=keyboards.single_button(t('🔊 Озвучити'), f"v:say:{word.id}"),
+            )
+            return True
         when = t('Ти його вже вивчив 🎓') if word.is_learned else t('Воно ще буде у твоїх пакетах для вивчення 📚')
         bot.send_message(
             chat_id,

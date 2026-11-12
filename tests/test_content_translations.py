@@ -19,7 +19,7 @@ def test_russian_user_gets_russian_translations_and_ukrainian_user_does_not(db, 
     _write(tmp_path, "words.json", {"house": "дом"})
     _write(tmp_path, "sentences.json", {"My ___ is big.": "Мой дом большой."})
 
-    translations.sync_content(repo, 1, tmp_path)
+    translations.sync_content(repo, tmp_path)
 
     assert repo.get_word(w.id).translation == "будинок"
     ru = VocabRepository(db, lang="ru")
@@ -44,7 +44,7 @@ def test_usage_note_translation_and_fallback(db, tmp_path):
     repo.set_usage_note(a.id, "borrow — брати")
     repo.set_usage_note(b.id, "lend — давати")
     _write(tmp_path, "notes.json", {"borrow": "borrow — брать"})
-    translations.sync_content(repo, 1, tmp_path)
+    translations.sync_content(repo, tmp_path)
 
     ru = VocabRepository(db, lang="ru")
     assert ru.get_word(a.id).usage_note == "borrow — брать"
@@ -55,8 +55,8 @@ def test_sync_is_idempotent(db, tmp_path):
     repo = VocabRepository(db)
     repo.add_word(1, "house", "будинок")
     _write(tmp_path, "words.json", {"house": "дом"})
-    assert translations.sync_content(repo, 1, tmp_path)["ru/words"] == 1
-    assert translations.sync_content(repo, 1, tmp_path)["ru/words"] == 0
+    assert translations.sync_content(repo, tmp_path)["ru/words"] == 1
+    assert translations.sync_content(repo, tmp_path)["ru/words"] == 0
 
 
 def test_changing_language_keeps_progress(db, tmp_path):
@@ -64,7 +64,7 @@ def test_changing_language_keeps_progress(db, tmp_path):
     w = repo.add_word(1, "house", "будинок")
     repo.set_learned(w.id, True)
     _write(tmp_path, "words.json", {"house": "дом"})
-    translations.sync_content(repo, 1, tmp_path)
+    translations.sync_content(repo, tmp_path)
 
     repo.lang = "ru"
     assert repo.get_word(w.id).is_learned and repo.count_learned(1) == 1

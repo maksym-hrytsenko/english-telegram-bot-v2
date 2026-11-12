@@ -29,9 +29,19 @@ PROMPT_NAMES: dict[str, str] = {"uk": "українською", "ru": "росі�
 LOCALES_DIR = Path(__file__).resolve().parents[2] / "locales"
 
 _missing_logged: set[tuple[str, str]] = set()
-# The current user's language. One user per bot process, so a module-level
-# provider is enough; BotContext installs it at startup.
-_current_language = lambda: DEFAULT_LANGUAGE  # noqa: E731
+
+
+def _bound_user_language() -> str:
+    from core.common import current_user
+
+    user = current_user.get()
+    return user.language if user is not None else DEFAULT_LANGUAGE
+
+
+# The language of whoever the current work is for (core/common/current_user:
+# the user of the Telegram update being handled). BotContext installs a
+# provider that also covers "no update" (the owner's language).
+_current_language = _bound_user_language
 
 
 def set_current_language_provider(provider) -> None:

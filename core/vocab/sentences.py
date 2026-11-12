@@ -84,8 +84,8 @@ def load_all(content_dir: Path = CONTENT_DIR) -> dict[str, list[PreparedSentence
     return result
 
 
-def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTENT_DIR) -> int:
-    """Stores prepared sentences for every word of `user_id` that has them in
+def sync_content(repo: VocabRepository, content_dir: Path = CONTENT_DIR) -> int:
+    """Stores prepared sentences for every word of the shared dictionary that has them in
     the content files but none in the database yet. Returns how many words
     got sentences. A broken file is logged and skipped, it never stops the
     bot (tests/test_vocab_sentences.py validates every shipped file).
@@ -99,14 +99,14 @@ def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTEN
             logger.exception("Skipping broken sentences file %s", path.name)
     if not prepared:
         return 0
-    words = repo.get_words_by_english(user_id)
+    word_ids = repo.get_word_ids_by_english()
     already = repo.word_ids_with_sentences(SENTENCE_PREPARED)
     added = 0
     for english, items in prepared.items():
-        word = words.get(english)
-        if word is None or word.id in already:
+        word_id = word_ids.get(english)
+        if word_id is None or word_id in already:
             continue
-        repo.add_prepared_sentences(word.id, [(s.sentence, s.answer, s.translation) for s in items])
+        repo.add_prepared_sentences(word_id, [(s.sentence, s.answer, s.translation) for s in items])
         added += 1
     if added:
         logger.info("Loaded prepared fill-blank sentences for %d words", added)

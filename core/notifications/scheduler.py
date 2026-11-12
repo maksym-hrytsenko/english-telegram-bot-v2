@@ -1,11 +1,12 @@
 from core.common.i18n import t
 import logging
 import threading
+from collections.abc import Callable
 from datetime import datetime
 
 import telebot
 
-from core.common import clock
+from core.common import clock, current_user
 from core.common.models import User
 from core.motivation.repository import MotivationRepository
 from core.motivation.streak import compute_streak
@@ -58,18 +59,21 @@ def streak_reminder_text(streak_days: int) -> str:
 
 class NotificationScheduler:
     """Runs in a background daemon thread inside the same bot process (no
-    separate service), checking once a minute per SPEC.md section 9."""
+    separate service), checking once a minute per SPEC.md section 9 - for
+    every user, each with their own settings, words and language (SPEC.md
+    4.3). `users`: one User, or a function returning the current users."""
 
     def __init__(
         self,
         bot,
-        user: User,
+        users: "User | Callable[[], list[User]]",
         notif_repo: NotificationRepository,
         vocab_repo: VocabRepository,
         motivation_repo: MotivationRepository | None = None,
     ):
         self._bot = bot
-        self._user = user
+        self._users = users if callable(users) else (lambda: [users])
+        self._user: User | None = None  # the user being checked by the current tick
         self._notif_repo = notif_repo
         self._vocab_repo = vocab_repo
         self._motivation_repo = motivation_repo
@@ -92,6 +96,18 @@ class NotificationScheduler:
             self._stop_event.wait(CHECK_INTERVAL_SECONDS)
 
     def _tick(self) -> None:
+        for user in self._users():
+            try:
+                # texts in their language, repositories acting for them
+                with current_user.acting_as(user):
+                    self._user = user
+                    self._tick_user()
+            except Exception:
+                logger.exception("Notification check failed for user %s", user.id)
+            finally:
+                self._user = None
+
+    def _tick_user(self) -> None:
         settings = self._notif_repo.get_settings(self._user.id)
         now = clock.now()
         self._maybe_remind_streak(settings, now)

@@ -16,7 +16,24 @@ def _get_int(name: str) -> int | None:
 
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+
+
+def _get_int_list(name: str) -> frozenset[int]:
+    values = set()
+    for part in os.getenv(name, "").replace(";", ",").split(","):
+        part = part.strip()
+        if part.lstrip("-").isdigit():
+            values.add(int(part))
+    return frozenset(values)
+
+
+# The owner: always allowed, approves access requests of other people.
 ALLOWED_TELEGRAM_USER_ID = _get_int("ALLOWED_TELEGRAM_USER_ID")
+# More people allowed without asking (comma-separated Telegram ids). Others
+# can also be let in by the owner from the bot itself (an access request).
+ALLOWED_TELEGRAM_USER_IDS = _get_int_list("ALLOWED_TELEGRAM_USER_IDS")
+# true: anyone who finds the bot can use it (no approval).
+OPEN_ACCESS = os.getenv("OPEN_ACCESS", "false").strip().lower() in ("1", "true", "yes")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "").strip()
 LLM_MODEL = os.getenv("LLM_MODEL", "claude-haiku-4-5-20251001").strip()
 DB_PATH = os.getenv("DB_PATH", "./data/lexi.db").strip()

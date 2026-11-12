@@ -1,12 +1,14 @@
 from core.common.i18n import t
 import functools
 import logging
+import time
 
 import telebot
 from telebot import types
 
 import config
-from core.common import i18n
+from core.common import current_user, i18n
+from core.common.storage import users as user_store
 from core.common.ai.provider import LLMProvider
 from core.common.models import User
 from core.common.storage.db import Database
@@ -22,6 +24,10 @@ logger = logging.getLogger(__name__)
 
 
 class BotContext:
+    """Everything the handlers share. One bot process serves every user
+    (SPEC.md 4.3): `user` is whoever sent the update being handled - bound
+    per update by bind_users() - and the owner outside of any update."""
+
     def __init__(
         self,
         bot: telebot.TeleBot,
@@ -35,7 +41,7 @@ class BotContext:
         motivation_repo: MotivationRepository | None = None,
     ):
         self.bot = bot
-        self.user = user
+        self.owner = user
         self.provider = provider
         self.db = db
         self.vocab_repo = vocab_repo
@@ -44,7 +50,10 @@ class BotContext:
         self.notif_repo = notif_repo
         self.motivation_repo = motivation_repo or MotivationRepository(db)
         self.writing_repo = WritingRepository(db)
-        self._apply_language()
+
+    @property
+    def user(self) -> User:
+        return current_user.get() or self.owner
 
     # --- language (SPEC.md 5.1) ---------------------------------------------
 
@@ -65,15 +74,11 @@ class BotContext:
         from core.common.storage.users import set_language
 
         lang = i18n.normalize(lang)
-        set_language(self.db, self.user.id, lang)
-        self.user.language = lang
-        self._apply_language()
-
-    def _apply_language(self) -> None:
-        """Repositories hand out content (translations, grammar, practice
-        tasks) in the user's language."""
-        for repo in (self.vocab_repo, self.grammar_repo, self.practice_repo):
-            repo.lang = self.lang
+        user = self.user
+        set_language(self.db, user.id, lang)
+        user.language = lang
+        if user.id == self.owner.id:
+            self.owner.language = lang
 
     def record_activity(self, chat_id: int) -> None:
         """Call on every answered task (any mode). The first answer of a day
@@ -106,10 +111,71 @@ def _extract_ids(update: types.Message | types.CallbackQuery) -> tuple[int, int]
     return update.from_user.id, update.chat.id
 
 
-def guard(bot: telebot.TeleBot, telegram_user_id: int, chat_id: int) -> bool:
+# --- access (SPEC.md 4.3) ---------------------------------------------------------
+
+ACCESS_REQUEST_TEXT = (
+    "🔒 Цей бот — особистий. Запит на доступ надіслано власнику; щойно він його підтвердить, "
+    "я напишу.\n🔒 Этот бот — личный. Запрос на доступ отправлен владельцу; как только он его "
+    "подтвердит, я напишу."
+)
+ACCESS_GRANTED_TEXT = "✅ Доступ відкрито! Натисни /start\n✅ Доступ открыт! Нажми /start"
+_REQUEST_COOLDOWN_SECONDS = 6 * 3600
+_last_request: dict[int, float] = {}
+GUEST_USER_ID = -1  # bound for someone without access; owns no rows
+_db: Database | None = None  # set by bind_users; access granted in the bot is stored there
+
+
+def has_access(telegram_user_id: int) -> bool:
+    if config.OPEN_ACCESS:
+        return True
+    if telegram_user_id == config.ALLOWED_TELEGRAM_USER_ID or telegram_user_id in config.ALLOWED_TELEGRAM_USER_IDS:
+        return True
+    return _db is not None and user_store.is_allowed(_db, telegram_user_id)
+
+
+def _display_name(update) -> str:
+    who = update.from_user
+    name = " ".join(p for p in (who.first_name, who.last_name) if p)
+    return f"{name} (@{who.username})" if who.username else name
+
+
+def _request_access(bot: telebot.TeleBot, update, chat_id: int) -> None:
+    """Someone without access wrote: they are told the owner was asked, and
+    the owner gets the request with "allow / decline" buttons - at most once
+    per few hours per person."""
+    telegram_user_id = update.from_user.id
+    now = time.monotonic()
+    if now - _last_request.get(telegram_user_id, -_REQUEST_COOLDOWN_SECONDS) < _REQUEST_COOLDOWN_SECONDS:
+        return
+    _last_request[telegram_user_id] = now
+    logger.info("Access request from telegram user id %s", telegram_user_id)
+    bot.send_message(chat_id, ACCESS_REQUEST_TEXT)
+    owner_language = None
+    if _db is not None:
+        owner = user_store.find_user(_db, config.ALLOWED_TELEGRAM_USER_ID)
+        owner_language = owner.language if owner else None
+    markup = types.InlineKeyboardMarkup()
+    markup.row(
+        types.InlineKeyboardButton(i18n.tr("✅ Дозволити", owner_language), callback_data=f"access:allow:{telegram_user_id}"),
+        types.InlineKeyboardButton(i18n.tr("❌ Відхилити", owner_language), callback_data=f"access:deny:{telegram_user_id}"),
+    )
+    try:
+        bot.send_message(
+            config.ALLOWED_TELEGRAM_USER_ID,
+            i18n.tr("🔔 Запит на доступ до бота: {name}, id {id}.", owner_language).format(
+                name=_display_name(update), id=telegram_user_id),
+            reply_markup=markup,
+        )
+    except telebot.apihelper.ApiTelegramException:
+        logger.exception("Could not send the access request to the owner")
+
+
+def guard(bot: telebot.TeleBot, telegram_user_id: int, chat_id: int, update=None) -> bool:
     """Gate shared by every handler in every module. While
-    ALLOWED_TELEGRAM_USER_ID isn't set yet, tells whoever writes in their own
-    id so it can be copied into .env; afterwards silently ignores anyone else."""
+    ALLOWED_TELEGRAM_USER_ID (the owner) isn't set yet, tells whoever writes
+    in their own id so it can be copied into .env; afterwards lets in the
+    owner and the users with access (has_access), and turns anyone else's
+    message into an access request to the owner."""
     if config.ALLOWED_TELEGRAM_USER_ID is None:
         bot.send_message(
             chat_id,
@@ -117,10 +183,47 @@ def guard(bot: telebot.TeleBot, telegram_user_id: int, chat_id: int) -> bool:
             parse_mode="Markdown",
         )
         return False
-    if telegram_user_id != config.ALLOWED_TELEGRAM_USER_ID:
-        logger.warning("Ignoring update from unauthorized telegram user id %s", telegram_user_id)
+    if not has_access(telegram_user_id):
+        logger.warning("Update from telegram user id %s without access", telegram_user_id)
+        if update is not None and getattr(update, "from_user", None) is not None:
+            _request_access(bot, update, chat_id)
         return False
     return True
+
+
+def bind_users(bot: telebot.TeleBot, db: Database) -> None:
+    """Makes every handler task run as the user who sent its update
+    (core/common/current_user): telebot hands each update - commands,
+    callbacks, next-step handlers alike - to `_exec_task`, so wrapping it
+    binds the user before any handler code (or filter) runs and unbinds it
+    after, in the worker thread that runs it. Users without access get no
+    row and no binding (the handlers' guard turns them away)."""
+    global _db
+    _db = db
+    original = bot._exec_task
+
+    def bound_task(task, update):
+        def run(*args, **kwargs):
+            who = getattr(update, "from_user", None)
+            user = None
+            if who is not None:
+                if config.ALLOWED_TELEGRAM_USER_ID is not None and has_access(who.id):
+                    user = user_store.get_or_create_user(db, who.id, _display_name(update))
+                else:
+                    # never falls back to the owner: no data of anyone is reachable
+                    user = User(id=GUEST_USER_ID, telegram_id=who.id)
+            with current_user.acting_as(user):
+                return task(*args, **kwargs)
+
+        return run
+
+    def exec_task(task, *args, **kwargs):
+        update = args[0] if args else None
+        if isinstance(update, (types.Message, types.CallbackQuery)):
+            task = bound_task(task, update)
+        return original(task, *args, **kwargs)
+
+    bot._exec_task = exec_task
 
 
 def require_access(bot: telebot.TeleBot):
@@ -130,7 +233,7 @@ def require_access(bot: telebot.TeleBot):
         @functools.wraps(handler)
         def wrapper(update, *args, **kwargs):
             user_id, chat_id = _extract_ids(update)
-            if not guard(bot, user_id, chat_id):
+            if not guard(bot, user_id, chat_id, update):
                 if isinstance(update, types.CallbackQuery):
                     bot.answer_callback_query(update.id)
                 return None

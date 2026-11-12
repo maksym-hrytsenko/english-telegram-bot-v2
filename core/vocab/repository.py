@@ -4,6 +4,7 @@ from datetime import date, datetime, timedelta
 from core.common import clock
 from core.common.i18n import DEFAULT_LANGUAGE, pick
 from core.common.storage.db import Database
+from core.common.storage.scoped import UserScopedRepository
 from core.vocab.models import STATUS_LEARNING, STATUS_NEW, STATUS_REVIEW, Session, Word, WordPack, WordSentence
 
 
@@ -15,10 +16,34 @@ def _parse_datetime(value: str | None) -> datetime | None:
     return datetime.fromisoformat(value) if value else None
 
 
-def _row_to_word(row) -> Word:
+# Words are shared by all users (SPEC.md 4.3); a user's SRS state of a word is
+# in user_words (no row: still new). Every query below reads a word through
+# this join, as seen by one user (the first "?" parameter).
+_WORD_SELECT = (
+    "SELECT w.id, w.english, w.translation, w.example, w.usage_note, "
+    "COALESCE(uw.status, 'new') AS status, COALESCE(uw.interval, 0) AS interval, "
+    "COALESCE(uw.ease_factor, 2.5) AS ease_factor, COALESCE(uw.repetitions, 0) AS repetitions, "
+    "uw.due_date, uw.last_reviewed_at, uw.learned_at, COALESCE(uw.added_at, w.created_at) AS created_at "
+    "FROM words w LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? "
+)
+# The words a user learns: the shared base plus the words they added by hand.
+_IN_POOL = "(w.is_base = 1 OR uw.user_id IS NOT NULL)"
+
+_SENTENCE_SELECT = (
+    "SELECT s.id, s.word_id, s.order_index, s.sentence, s.answer, s.translation, s.source, "
+    "COALESCE(v.times_shown, 0) AS times_shown, v.last_shown_at "
+    "FROM word_sentences s LEFT JOIN user_sentence_views v ON v.sentence_id = s.id AND v.user_id = ? "
+)
+
+
+def _norm(english: str) -> str:
+    return " ".join(english.split())
+
+
+def _row_to_word(row, user_id: int) -> Word:
     return Word(
         id=row["id"],
-        user_id=row["user_id"],
+        user_id=user_id,
         english=row["english"],
         translation=row["translation"],
         example=row["example"],
@@ -71,12 +96,26 @@ def _row_to_session(row) -> Session:
     )
 
 
-class VocabRepository:
-    def __init__(self, db: Database, lang: str = "uk"):
-        self.db = db
-        # Language translations are returned in (SPEC.md 5.1). One user per
-        # bot process, so it lives here; BotContext keeps it in sync.
-        self.lang = lang
+class VocabRepository(UserScopedRepository):
+    """Words, sentences and packs. Content (words, sentences, translations)
+    is shared; progress is per user: methods take `user_id` explicitly, or -
+    the ones addressed by a word / sentence id - default to the current user
+    (UserScopedRepository.user_id). Words are returned in `self.lang`."""
+
+    def _uid(self, user_id: int | None) -> int:
+        return user_id if user_id is not None else self.user_id
+
+    def _words(self, conn, user_id: int, where: str, params: tuple = (), tail: str = "") -> list[Word]:
+        rows = conn.execute(f"{_WORD_SELECT} WHERE {where} {tail}", (user_id, *params)).fetchall()
+        return [_row_to_word(r, user_id) for r in rows]
+
+    @staticmethod
+    def _touch_user_word(conn, user_id: int, word_id: int, **fields) -> None:
+        conn.execute("INSERT OR IGNORE INTO user_words (user_id, word_id) VALUES (?, ?)", (user_id, word_id))
+        if fields:
+            sets = ", ".join(f"{k} = ?" for k in fields)
+            conn.execute(f"UPDATE user_words SET {sets} WHERE user_id = ? AND word_id = ?",
+                         (*fields.values(), user_id, word_id))
 
     # --- words: lookup ----------------------------------------------------
 
@@ -84,51 +123,72 @@ class VocabRepository:
         return self.find_word(user_id, english) is not None
 
     def find_word(self, user_id: int, english: str) -> Word | None:
-        """The user's word with this English text (case-insensitive, extra
-        whitespace ignored), if any."""
+        """The word with this English text (case-insensitive, extra whitespace
+        ignored) among the words the user learns, if any."""
         with self.db.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? AND english = ? COLLATE NOCASE",
-                (user_id, " ".join(english.split())),
-            ).fetchone()
-            return self._localize_one(_row_to_word(row) if row else None)
+            words = self._words(conn, user_id, f"w.english = ? COLLATE NOCASE AND {_IN_POOL}", (_norm(english),), "LIMIT 1")
+        return self._localize_one(words[0] if words else None)
 
-    def get_word(self, word_id: int) -> Word | None:
+    def find_in_dictionary(self, english: str, user_id: int | None = None) -> Word | None:
+        """The word anywhere in the shared dictionary - also one another user
+        added by hand - as seen by `user_id`."""
         with self.db.connect() as conn:
-            row = conn.execute("SELECT * FROM words WHERE id = ?", (word_id,)).fetchone()
-            return self._localize_one(_row_to_word(row) if row else None)
+            words = self._words(conn, self._uid(user_id), "w.english = ? COLLATE NOCASE", (_norm(english),),
+                                "ORDER BY w.id LIMIT 1")
+        return self._localize_one(words[0] if words else None)
 
-    def get_words_by_ids(self, word_ids: list[int]) -> list[Word]:
+    def get_word(self, word_id: int, user_id: int | None = None) -> Word | None:
+        with self.db.connect() as conn:
+            words = self._words(conn, self._uid(user_id), "w.id = ?", (word_id,))
+        return self._localize_one(words[0] if words else None)
+
+    def get_words_by_ids(self, word_ids: list[int], user_id: int | None = None) -> list[Word]:
         if not word_ids:
             return []
         with self.db.connect() as conn:
-            placeholders = ",".join("?" for _ in word_ids)
-            rows = conn.execute(
-                f"SELECT * FROM words WHERE id IN ({placeholders})", word_ids
-            ).fetchall()
-        by_id = {w.id: w for w in self._localize([_row_to_word(row) for row in rows])}
+            words = self._words(conn, self._uid(user_id), f"w.id IN ({','.join('?' * len(word_ids))})", tuple(word_ids))
+        by_id = {w.id: w for w in self._localize(words)}
         return [by_id[wid] for wid in word_ids if wid in by_id]
 
     def count_words(self, user_id: int) -> int:
         with self.db.connect() as conn:
             row = conn.execute(
-                "SELECT COUNT(*) AS c FROM words WHERE user_id = ?", (user_id,)
+                f"SELECT COUNT(*) AS c FROM words w LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? "
+                f"WHERE {_IN_POOL}",
+                (user_id,),
             ).fetchone()
             return row["c"]
 
     # --- words: creation / mutation ----------------------------------------
 
     def add_word(self, user_id: int, english: str, translation: str, example: str | None = None) -> Word:
+        """A word the user added by hand. Already in the shared dictionary:
+        that word is put into the user's learning (no duplicate row, the
+        stored translations stay); otherwise it is added to the dictionary
+        (outside the shared base - only who adds it gets it in packs)."""
+        existing = self.find_in_dictionary(english, user_id)
         with self.db.connect() as conn:
-            cur = conn.execute(
-                "INSERT INTO words (user_id, english, translation, example, status) "
-                "VALUES (?, ?, ?, ?, ?)",
-                (user_id, english.strip(), translation.strip(), example, STATUS_NEW),
-            )
-            word_id = cur.lastrowid
+            if existing is not None:
+                word_id = existing.id
+            else:
+                word_id = conn.execute(
+                    "INSERT INTO words (user_id, english, translation, example, status, is_base) "
+                    "VALUES (?, ?, ?, ?, 'new', 0)",
+                    (user_id, _norm(english), translation.strip(), example),
+                ).lastrowid
+            self._touch_user_word(conn, user_id, word_id)
             conn.commit()
-            row = conn.execute("SELECT * FROM words WHERE id = ?", (word_id,)).fetchone()
-            return self._localize_one(_row_to_word(row))
+        return self.get_word(word_id, user_id)
+
+    def add_base_word(self, english: str, translation: str, example: str | None = None) -> Word:
+        """A word of the shared base every user learns (imports, tests)."""
+        with self.db.connect() as conn:
+            word_id = conn.execute(
+                "INSERT INTO words (user_id, english, translation, example, status, is_base) VALUES (?, ?, ?, ?, 'new', 1)",
+                (self.user_id, _norm(english), translation.strip(), example),
+            ).lastrowid
+            conn.commit()
+        return self.get_word(word_id)
 
     def set_example(self, word_id: int, example: str) -> None:
         with self.db.connect() as conn:
@@ -145,20 +205,13 @@ class VocabRepository:
         due_date: date,
         status: str,
         last_reviewed_at: datetime,
+        user_id: int | None = None,
     ) -> None:
         with self.db.connect() as conn:
-            conn.execute(
-                "UPDATE words SET interval = ?, ease_factor = ?, repetitions = ?, "
-                "due_date = ?, status = ?, last_reviewed_at = ? WHERE id = ?",
-                (
-                    interval,
-                    ease_factor,
-                    repetitions,
-                    due_date.isoformat(),
-                    status,
-                    last_reviewed_at.isoformat(),
-                    word_id,
-                ),
+            self._touch_user_word(
+                conn, self._uid(user_id), word_id,
+                interval=interval, ease_factor=ease_factor, repetitions=repetitions,
+                due_date=due_date.isoformat(), status=status, last_reviewed_at=last_reviewed_at.isoformat(),
             )
             conn.commit()
 
@@ -244,7 +297,7 @@ class VocabRepository:
                 )
             conn.commit()
 
-    def sync_word_translations(self, user_id: int, lang: str, field: str, values: dict[str, str]) -> int:
+    def sync_word_translations(self, lang: str, field: str, values: dict[str, str]) -> int:
         """Bulk load from content files: `values` maps lowercased english ->
         text for `field` ("translation" or "usage_note") in `lang` (not
         Ukrainian). Writes only what changed; returns how many rows."""
@@ -252,8 +305,8 @@ class VocabRepository:
         with self.db.connect() as conn:
             rows = conn.execute(
                 f"SELECT w.id, w.english, wt.{field} AS v FROM words w "
-                f"LEFT JOIN word_translations wt ON wt.word_id = w.id AND wt.lang = ? WHERE w.user_id = ?",
-                (lang, user_id),
+                f"LEFT JOIN word_translations wt ON wt.word_id = w.id AND wt.lang = ?",
+                (lang,),
             ).fetchall()
             changes = []
             for row in rows:
@@ -269,16 +322,15 @@ class VocabRepository:
                 conn.commit()
         return len(changes)
 
-    def sync_sentence_translations(self, user_id: int, lang: str, values: dict[str, str]) -> int:
+    def sync_sentence_translations(self, lang: str, values: dict[str, str]) -> int:
         """`values` maps an English sentence (with ___) -> its translation in
         `lang`; applied to every stored sentence with that text."""
         assert lang != DEFAULT_LANGUAGE
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT s.id, s.sentence, st.translation AS v FROM word_sentences s "
-                "JOIN words w ON w.id = s.word_id "
-                "LEFT JOIN sentence_translations st ON st.sentence_id = s.id AND st.lang = ? WHERE w.user_id = ?",
-                (lang, user_id),
+                "LEFT JOIN sentence_translations st ON st.sentence_id = s.id AND st.lang = ?",
+                (lang,),
             ).fetchall()
             changes = [(r["id"], lang, values[r["sentence"]]) for r in rows
                        if values.get(r["sentence"]) and values[r["sentence"]] != r["v"]]
@@ -298,43 +350,43 @@ class VocabRepository:
         order - and it is mostly an alphabetical list, so packs were full of
         rare "a..." words (abate, abduct) long before common ones.
 
-        Order: words without a known frequency first (in practice: added by
-        hand via "Додати слово", so wanted soon), in the order added; then by
-        frequency band (half a Zipf point, high first), and inside a band in a
-        fixed pseudo-random order - not alphabetical, but the same on every
-        call, so the choice is stable and testable."""
+        Order: the words the user added by hand first (wanted soon), in the
+        order added; then words without a known frequency; then by frequency
+        band (half a Zipf point, high first), and inside a band in a fixed
+        pseudo-random order - not alphabetical, but the same on every call,
+        so the choice is stable and testable."""
         if limit <= 0:
             return []
         with self.db.connect() as conn:
-            rows = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? AND learned_at IS NULL "
-                "ORDER BY frequency IS NOT NULL, ROUND(frequency * 2) DESC, "
-                "CASE WHEN frequency IS NULL THEN id ELSE (id * 7919) % 10007 END "
+            words = self._words(
+                conn, user_id, f"{_IN_POOL} AND uw.learned_at IS NULL", (limit,),
+                "ORDER BY w.is_base, w.frequency IS NOT NULL, ROUND(w.frequency * 2) DESC, "
+                "CASE WHEN w.frequency IS NULL OR w.is_base = 0 THEN w.id ELSE (w.id * 7919) % 10007 END "
                 "LIMIT ?",
-                (user_id, limit),
-            ).fetchall()
-            return self._localize([_row_to_word(r) for r in rows])
+            )
+        return self._localize(words)
 
     def set_usage_note(self, word_id: int, note: str | None) -> None:
         with self.db.connect() as conn:
             conn.execute("UPDATE words SET usage_note = ? WHERE id = ?", (note, word_id))
             conn.commit()
 
-    def set_usage_notes(self, user_id: int, notes: dict[str, str]) -> int:
+    def set_usage_notes(self, notes: dict[str, str]) -> int:
         """`notes`: lowercased english -> note. Returns how many words changed."""
-        return self._sync_column(user_id, "usage_note", notes)
+        return self._sync_column("usage_note", notes)
 
-    def set_frequencies(self, user_id: int, frequencies: dict[str, float]) -> int:
+    def set_frequencies(self, frequencies: dict[str, float]) -> int:
         """`frequencies`: lowercased english -> Zipf value. Returns how many
-        of the user's words changed."""
-        return self._sync_column(user_id, "frequency", frequencies)
+        words changed."""
+        return self._sync_column("frequency", frequencies)
 
-    def _sync_column(self, user_id: int, column: str, values: dict) -> int:
-        """Sets `column` from `values` (keyed by lowercased, space-normalised
-        english), touching only rows whose value actually differs - so the
-        startup sync is one table read when nothing changed."""
+    def _sync_column(self, column: str, values: dict) -> int:
+        """Sets `column` of the shared words from `values` (keyed by
+        lowercased, space-normalised english), touching only rows whose value
+        actually differs - so the startup sync is one table read when nothing
+        changed."""
         with self.db.connect() as conn:
-            rows = conn.execute(f"SELECT id, english, {column} AS v FROM words WHERE user_id = ?", (user_id,)).fetchall()
+            rows = conn.execute(f"SELECT id, english, {column} AS v FROM words").fetchall()
             updates = []
             for row in rows:
                 key = " ".join(row["english"].lower().split())
@@ -349,24 +401,19 @@ class VocabRepository:
         if limit <= 0:
             return []
         with self.db.connect() as conn:
-            rows = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? AND learned_at IS NOT NULL "
-                "ORDER BY RANDOM() LIMIT ?",
-                (user_id, limit),
-            ).fetchall()
-            return self._localize([_row_to_word(r) for r in rows])
+            words = self._words(conn, user_id, "uw.learned_at IS NOT NULL", (limit,), "ORDER BY RANDOM() LIMIT ?")
+        return self._localize(words)
 
-    def set_learned(self, word_id: int, learned: bool, when: datetime | None = None) -> None:
+    def set_learned(self, word_id: int, learned: bool, when: datetime | None = None, user_id: int | None = None) -> None:
         learned_at = (when or clock.now()).isoformat() if learned else None
         with self.db.connect() as conn:
-            conn.execute("UPDATE words SET learned_at = ? WHERE id = ?", (learned_at, word_id))
+            self._touch_user_word(conn, self._uid(user_id), word_id, learned_at=learned_at)
             conn.commit()
 
     def count_learned(self, user_id: int) -> int:
         with self.db.connect() as conn:
             row = conn.execute(
-                "SELECT COUNT(*) AS c FROM words WHERE user_id = ? AND learned_at IS NOT NULL",
-                (user_id,),
+                "SELECT COUNT(*) AS c FROM user_words WHERE user_id = ? AND learned_at IS NOT NULL", (user_id,)
             ).fetchone()
             return row["c"]
 
@@ -378,54 +425,51 @@ class VocabRepository:
         synonym counts as correct too (SPEC.md 6.2 #3)."""
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT w.* FROM words w LEFT JOIN word_translations wt ON wt.word_id = w.id AND wt.lang = ? "
-                "WHERE w.user_id = ? AND COALESCE(wt.translation, w.translation) = ? COLLATE NOCASE",
-                (self.lang, user_id, translation.strip()),
+                f"{_WORD_SELECT} LEFT JOIN word_translations wt ON wt.word_id = w.id AND wt.lang = ? "
+                f"WHERE {_IN_POOL} AND COALESCE(wt.translation, w.translation) = ? COLLATE NOCASE",
+                (user_id, self.lang, translation.strip()),
             ).fetchall()
-            return self._localize([_row_to_word(r) for r in rows])
+        return self._localize([_row_to_word(r, user_id) for r in rows])
 
     def get_random_translations(self, user_id: int, exclude_word_id: int, exclude_translation: str, limit: int = 3) -> list[str]:
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT COALESCE(wt.translation, w.translation) AS translation FROM words w "
+                "LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? "
                 "LEFT JOIN word_translations wt ON wt.word_id = w.id AND wt.lang = ? "
-                "WHERE w.user_id = ? AND w.id != ? AND COALESCE(wt.translation, w.translation) != ? COLLATE NOCASE "
+                f"WHERE {_IN_POOL} AND w.id != ? AND COALESCE(wt.translation, w.translation) != ? COLLATE NOCASE "
                 "ORDER BY RANDOM() LIMIT ?",
-                (self.lang, user_id, exclude_word_id, exclude_translation, limit),
+                (user_id, self.lang, exclude_word_id, exclude_translation, limit),
             ).fetchall()
             return [r["translation"] for r in rows]
 
     def get_random_word(self, user_id: int) -> Word | None:
-        with self.db.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? ORDER BY RANDOM() LIMIT 1",
-                (user_id,),
-            ).fetchone()
-            return self._localize_one(_row_to_word(row) if row else None)
+        words = self.get_random_words(user_id, 1)
+        return words[0] if words else None
 
     def get_random_words(self, user_id: int, limit: int) -> list[Word]:
         with self.db.connect() as conn:
-            rows = conn.execute(
-                "SELECT * FROM words WHERE user_id = ? ORDER BY RANDOM() LIMIT ?",
-                (user_id, limit),
-            ).fetchall()
-            return self._localize([_row_to_word(r) for r in rows])
+            words = self._words(conn, user_id, _IN_POOL, (limit,), "ORDER BY RANDOM() LIMIT ?")
+        return self._localize(words)
 
     # --- review logs / stats --------------------------------------------
 
-    def log_review(self, word_id: int, session_date: date, exercise_type: str, quality: int) -> None:
+    def log_review(self, word_id: int, session_date: date, exercise_type: str, quality: int,
+                   user_id: int | None = None) -> None:
         with self.db.connect() as conn:
             conn.execute(
-                "INSERT INTO review_logs (word_id, session_date, exercise_type, quality) "
-                "VALUES (?, ?, ?, ?)",
-                (word_id, session_date.isoformat(), exercise_type, quality),
+                "INSERT INTO review_logs (word_id, user_id, session_date, exercise_type, quality) "
+                "VALUES (?, ?, ?, ?, ?)",
+                (word_id, self._uid(user_id), session_date.isoformat(), exercise_type, quality),
             )
             conn.commit()
 
     def counts_by_status(self, user_id: int) -> dict[str, int]:
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT status, COUNT(*) AS c FROM words WHERE user_id = ? GROUP BY status",
+                "SELECT COALESCE(uw.status, 'new') AS status, COUNT(*) AS c FROM words w "
+                f"LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? WHERE {_IN_POOL} "
+                "GROUP BY COALESCE(uw.status, 'new')",
                 (user_id,),
             ).fetchall()
             return {r["status"]: r["c"] for r in rows}
@@ -433,8 +477,7 @@ class VocabRepository:
     def count_due(self, user_id: int, target_date: date) -> int:
         with self.db.connect() as conn:
             row = conn.execute(
-                "SELECT COUNT(*) AS c FROM words WHERE user_id = ? AND status IN (?, ?) "
-                "AND due_date <= ?",
+                "SELECT COUNT(*) AS c FROM user_words WHERE user_id = ? AND status IN (?, ?) AND due_date <= ?",
                 (user_id, STATUS_LEARNING, STATUS_REVIEW, target_date.isoformat()),
             ).fetchone()
             return row["c"]
@@ -442,9 +485,7 @@ class VocabRepository:
     def recent_accuracy(self, user_id: int, last_n: int) -> float | None:
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT review_logs.quality AS quality FROM review_logs "
-                "JOIN words ON words.id = review_logs.word_id "
-                "WHERE words.user_id = ? ORDER BY review_logs.created_at DESC LIMIT ?",
+                "SELECT quality FROM review_logs WHERE user_id = ? ORDER BY created_at DESC, id DESC LIMIT ?",
                 (user_id, last_n),
             ).fetchall()
         if not rows:
@@ -514,42 +555,48 @@ class VocabRepository:
             )
             conn.commit()
 
-    def mark_words_learned(self, word_ids: list[int], when: datetime | None = None) -> None:
+    def mark_words_learned(self, word_ids: list[int], when: datetime | None = None,
+                           user_id: int | None = None) -> None:
         """"✅ Пакет вивчено": the whole pack's words become `learned_at` in
         one shot. Words already learned (the pack's "вивчені" half) are just
         re-stamped - harmless, keeps this a single uniform statement."""
         if not word_ids:
             return
+        uid = self._uid(user_id)
         with self.db.connect() as conn:
             timestamp = (when or clock.now()).isoformat()
-            placeholders = ",".join("?" for _ in word_ids)
-            conn.execute(
-                f"UPDATE words SET learned_at = ? WHERE id IN ({placeholders})",
-                [timestamp, *word_ids],
-            )
+            for word_id in word_ids:
+                self._touch_user_word(conn, uid, word_id, learned_at=timestamp)
             conn.commit()
 
     # --- fill-the-blank sentences -----------------------------------------
 
-    def get_sentences(self, word_id: int) -> list[WordSentence]:
+    def get_sentences(self, word_id: int, user_id: int | None = None) -> list[WordSentence]:
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT * FROM word_sentences WHERE word_id = ? ORDER BY order_index", (word_id,)
+                f"{_SENTENCE_SELECT} WHERE s.word_id = ? ORDER BY s.order_index", (self._uid(user_id), word_id)
             ).fetchall()
             return self._localize_sentences([_row_to_sentence(r) for r in rows])
 
-    def mark_sentence_shown(self, sentence_id: int, when: datetime | None = None) -> None:
+    def mark_sentence_shown(self, sentence_id: int, when: datetime | None = None, user_id: int | None = None) -> None:
+        """Rotation is per user: one user seeing a sentence doesn't push it
+        back for the others."""
         with self.db.connect() as conn:
             conn.execute(
-                "UPDATE word_sentences SET times_shown = times_shown + 1, last_shown_at = ? WHERE id = ?",
-                ((when or clock.now()).isoformat(), sentence_id),
+                "INSERT INTO user_sentence_views (user_id, sentence_id, times_shown, last_shown_at) VALUES (?, ?, 1, ?) "
+                "ON CONFLICT(user_id, sentence_id) DO UPDATE SET times_shown = times_shown + 1, "
+                "last_shown_at = excluded.last_shown_at",
+                (self._uid(user_id), sentence_id, (when or clock.now()).isoformat()),
             )
             conn.commit()
 
+    def _sentence_by_id(self, conn, sentence_id: int) -> WordSentence | None:
+        row = conn.execute(f"{_SENTENCE_SELECT} WHERE s.id = ?", (self.user_id, sentence_id)).fetchone()
+        return self._localize_sentences([_row_to_sentence(row)])[0] if row else None
+
     def get_sentence(self, sentence_id: int) -> WordSentence | None:
         with self.db.connect() as conn:
-            row = conn.execute("SELECT * FROM word_sentences WHERE id = ?", (sentence_id,)).fetchone()
-            return self._localize_sentences([_row_to_sentence(row)])[0] if row else None
+            return self._sentence_by_id(conn, sentence_id)
 
     def add_sentence(self, word_id: int, sentence: str, answer: str, translation: str, source: str) -> WordSentence:
         """Appended after the word's existing sentences."""
@@ -564,8 +611,7 @@ class VocabRepository:
                 (word_id, next_index, sentence, answer, translation, source),
             )
             conn.commit()
-            row = conn.execute("SELECT * FROM word_sentences WHERE id = ?", (cur.lastrowid,)).fetchone()
-            return self._localize_sentences([_row_to_sentence(row)])[0]
+            return self._sentence_by_id(conn, cur.lastrowid)
 
     def add_prepared_sentences(self, word_id: int, items: list[tuple[str, str, str]]) -> None:
         """Puts (sentence, answer, translation) items first in the word's
@@ -585,11 +631,11 @@ class VocabRepository:
 
     def delete_sentences_by_source(self, source: str) -> None:
         with self.db.connect() as conn:
-            conn.execute(
-                "DELETE FROM sentence_translations WHERE sentence_id IN "
-                "(SELECT id FROM word_sentences WHERE source = ?)",
-                (source,),
-            )
+            for table in ("sentence_translations", "user_sentence_views"):
+                conn.execute(
+                    f"DELETE FROM {table} WHERE sentence_id IN (SELECT id FROM word_sentences WHERE source = ?)",
+                    (source,),
+                )
             conn.execute("DELETE FROM word_sentences WHERE source = ?", (source,))
             conn.commit()
 
@@ -600,11 +646,15 @@ class VocabRepository:
             ).fetchall()
             return {r["word_id"] for r in rows}
 
-    def get_words_by_english(self, user_id: int) -> dict[str, Word]:
-        """All the user's words keyed by lowercased English text."""
+    def get_word_ids_by_english(self) -> dict[str, int]:
+        """Every word of the shared dictionary: lowercased English -> id
+        (content syncs)."""
         with self.db.connect() as conn:
-            rows = conn.execute("SELECT * FROM words WHERE user_id = ?", (user_id,)).fetchall()
-            return {r["english"].strip().lower(): _row_to_word(r) for r in rows}  # sync only: Ukrainian
+            rows = conn.execute("SELECT id, english FROM words ORDER BY id").fetchall()
+        ids: dict[str, int] = {}
+        for r in rows:
+            ids.setdefault(r["english"].strip().lower(), r["id"])
+        return ids
 
     # --- sessions ---------------------------------------------------------
 

@@ -13,6 +13,7 @@ from core.common.ai.claude_provider import ClaudeProvider
 from core.common.ai.fake_provider import FakeProvider
 from core.common.ai.provider import LLMProvider
 from core.common.storage.db import Database
+from core.common.storage import users as user_store
 from core.common.storage.users import get_or_create_singleton_user
 from core.grammar.content import sync_content as sync_grammar_content
 from core.grammar.translations import sync_content as sync_grammar_translations
@@ -32,7 +33,7 @@ from core.terms.repository import TermsRepository
 from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
-from interfaces.telegram.context import BotContext, require_access
+from interfaces.telegram.context import ACCESS_GRANTED_TEXT, BotContext, bind_users, require_access
 from interfaces.telegram.handlers import grammar, notifications, practice, terms, vocab, writing
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
@@ -93,15 +94,16 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     sync_grammar_content(grammar_repo)
     sync_grammar_translations(grammar_repo)
     vocab_repo = VocabRepository(db)
-    sync_vocab_sentences(vocab_repo, user.id)
-    sync_word_frequency(vocab_repo, user.id)
-    sync_usage_notes(vocab_repo, user.id)
-    sync_word_base_translations(vocab_repo, user.id)
+    sync_vocab_sentences(vocab_repo)
+    sync_word_frequency(vocab_repo)
+    sync_usage_notes(vocab_repo)
+    sync_word_base_translations(vocab_repo)
     practice_repo = PracticeRepository(db)
     sync_practice_content(practice_repo)
     sync_practice_translations(practice_repo)
     sync_professional_terms(TermsRepository(db))
 
+    bind_users(bot, db)
     return BotContext(
         bot=bot,
         user=user,
@@ -213,6 +215,54 @@ def register_core_commands(ctx: BotContext) -> dict:
             reply_markup=menu.keyboard(menu.SETTINGS_MENU),
         )
 
+    # --- access to the bot (SPEC.md 4.3): the owner lets other people in ----
+
+    def _is_owner() -> bool:
+        return ctx.user.telegram_id == config.ALLOWED_TELEGRAM_USER_ID
+
+    @bot.callback_query_handler(func=lambda c: c.data.startswith("access:"))
+    @guarded
+    def handle_access_decision(call):
+        bot.answer_callback_query(call.id)
+        if not _is_owner():
+            return
+        _, decision, raw_id = call.data.split(":", 2)
+        telegram_id = int(raw_id)
+        if decision == "allow":
+            user_store.allow(ctx.db, telegram_id)
+            text = ctx.t("✅ Доступ надано (id {id}).", id=telegram_id)
+            try:
+                bot.send_message(telegram_id, ACCESS_GRANTED_TEXT)
+            except telebot.apihelper.ApiTelegramException:
+                logger.exception("Could not tell user %s about the access", telegram_id)
+        elif decision == "revoke":
+            user_store.disallow(ctx.db, telegram_id)
+            text = ctx.t("🚫 Доступ закрито (id {id}). Прогрес користувача збережено.", id=telegram_id)
+        else:
+            text = ctx.t("❌ Запит відхилено (id {id}).", id=telegram_id)
+        bot.edit_message_text(text, chat_id=call.message.chat.id, message_id=call.message.message_id)
+
+    @bot.message_handler(commands=["users"])
+    @guarded
+    def handle_users(message):
+        """Owner only: who uses the bot, and closing someone's access."""
+        if not _is_owner():
+            return
+        allowed = dict(user_store.allowed_list(ctx.db))
+        lines = [ctx.t("👥 *Користувачі бота:*")]
+        for user in user_store.list_users(ctx.db):
+            learned = ctx.vocab_repo.count_learned(user.id)
+            language = i18n.LANGUAGES.get(user.language or "", "—")
+            lines.append(ctx.t("• id {id} · {language} · вивчено слів: {learned}",
+                               id=user.telegram_id, language=language, learned=learned))
+        markup = types.InlineKeyboardMarkup()
+        for telegram_id, name in allowed.items():
+            markup.add(types.InlineKeyboardButton(
+                ctx.t("🚫 Закрити доступ: {name}", name=name or telegram_id),
+                callback_data=f"access:revoke:{telegram_id}"))
+        bot.send_message(message.chat.id, "\n".join(lines), parse_mode="Markdown",
+                         reply_markup=markup if allowed else None)
+
     @bot.message_handler(commands=["help"])
     @guarded
     def handle_help(message):
@@ -269,10 +319,12 @@ def main() -> None:
     ctx = build_context(bot, db_path=resolve_db_path())
     register_all_handlers(ctx)
 
-    scheduler = NotificationScheduler(bot, ctx.user, ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo)
+    scheduler = NotificationScheduler(
+        bot, lambda: user_store.list_users(ctx.db), ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo
+    )
     scheduler.start()
 
-    logger.info("Bot started (user_id=%s, telegram_id=%s)", ctx.user.id, ctx.user.telegram_id)
+    logger.info("Bot started (owner user_id=%s, telegram_id=%s)", ctx.owner.id, ctx.owner.telegram_id)
     bot.infinity_polling()
 
 

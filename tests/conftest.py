@@ -16,7 +16,7 @@ def db(tmp_path):
 
 @pytest.fixture(autouse=True)
 def reset_language():
-    """The current-language provider is process-global (one user per bot);
-    a test that switched it must not leak the language into the next one."""
+    """The current-language provider is process-global (BotContext installs
+    one); a test that switched it must not leak the language into the next one."""
     yield
-    i18n.set_current_language_provider(lambda: i18n.DEFAULT_LANGUAGE)
+    i18n.set_current_language_provider(i18n._bound_user_language)

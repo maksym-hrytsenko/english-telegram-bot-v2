@@ -268,6 +268,77 @@ CREATE TABLE IF NOT EXISTS writing_submissions (
     created_at DATETIME NOT NULL
 );
 
+-- Several users (SPEC.md 4.3): the content tables above (words,
+-- word_sentences, grammar_*, practice_tasks, professional_terms) are shared
+-- by everybody; what each user did with them lives in the user_* tables
+-- below. The progress columns still present on the content tables
+-- (words.status/interval/..., grammar_topics.status/..., professional_terms.status,
+-- word_sentences.times_shown/...) are the pre-multi-user copies: migrated into
+-- these tables once (db._migrate_to_per_user_progress) and no longer read.
+
+-- A user's SRS state of a word. No row = the word is still new for them.
+CREATE TABLE IF NOT EXISTS user_words (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    word_id INTEGER NOT NULL REFERENCES words(id),
+    status TEXT NOT NULL DEFAULT 'new',
+    interval INTEGER NOT NULL DEFAULT 0,
+    ease_factor REAL NOT NULL DEFAULT 2.5,
+    repetitions INTEGER NOT NULL DEFAULT 0,
+    due_date DATE,
+    last_reviewed_at DATETIME,
+    learned_at DATETIME,
+    added_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY (user_id, word_id)
+);
+
+CREATE INDEX IF NOT EXISTS idx_user_words_user_status ON user_words(user_id, status);
+
+-- How often a user saw a "fill the blank" sentence (rotation, core/vocab/sentences.py).
+CREATE TABLE IF NOT EXISTS user_sentence_views (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    sentence_id INTEGER NOT NULL REFERENCES word_sentences(id),
+    times_shown INTEGER NOT NULL DEFAULT 0,
+    last_shown_at DATETIME,
+    PRIMARY KEY (user_id, sentence_id)
+);
+
+-- A user's progress in a grammar unit. No row = not started.
+CREATE TABLE IF NOT EXISTS user_grammar_topics (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    topic_id INTEGER NOT NULL REFERENCES grammar_topics(id),
+    status TEXT NOT NULL DEFAULT 'not_started',
+    correct_streak INTEGER NOT NULL DEFAULT 0,
+    last_practiced_at DATETIME,
+    completed_at DATETIME,
+    repeat_queue TEXT,  -- JSON list of refs left in a repeat pass, NULL: none
+    PRIMARY KEY (user_id, topic_id)
+);
+
+-- Per-user "🔁 Повторення" queue (replaces grammar_review_queue).
+CREATE TABLE IF NOT EXISTS user_grammar_review_queue (
+    id INTEGER PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    topic_id INTEGER NOT NULL REFERENCES grammar_topics(id),
+    added_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE(user_id, topic_id)
+);
+
+-- "💼 Терміни": terms a user marked "✅ Знаю". No row = new.
+CREATE TABLE IF NOT EXISTS user_terms (
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    term_id INTEGER NOT NULL REFERENCES professional_terms(id),
+    status TEXT NOT NULL,
+    PRIMARY KEY (user_id, term_id)
+);
+
+-- People the owner let in from the bot (an access request, SPEC.md 4.3);
+-- besides them: the owner and ALLOWED_TELEGRAM_USER_IDS from .env.
+CREATE TABLE IF NOT EXISTS allowed_users (
+    telegram_id INTEGER PRIMARY KEY,
+    name TEXT,
+    added_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
 CREATE TABLE IF NOT EXISTS achievements (
     user_id INTEGER NOT NULL REFERENCES users(id),
     code TEXT NOT NULL,
@@ -281,6 +352,12 @@ CREATE TABLE IF NOT EXISTS achievements (
 # data/lexi.db) get these via ALTER TABLE in init_schema.
 _ADDED_COLUMNS = [
     ("users", "language", "TEXT"),
+    ("users", "name", "TEXT"),  # Telegram name, for the owner's user list
+    # 1: the shared word base everybody learns; 0: a word somebody added by
+    # hand - in the dictionary for everyone, in the packs only of who added it
+    ("words", "is_base", "INTEGER NOT NULL DEFAULT 1"),
+    ("review_logs", "user_id", "INTEGER"),
+    ("grammar_attempts", "user_id", "INTEGER"),
     ("words", "learned_at", "DATETIME"),
     ("words", "frequency", "REAL"),
     ("words", "usage_note", "TEXT"),
@@ -303,7 +380,7 @@ _ADDED_COLUMNS = [
     # JSON {lang: {field: text}} - the *_uk fields in other languages (SPEC.md 5.1)
     ("grammar_theory", "translations", "TEXT"),
     ("grammar_exercises", "translations", "TEXT"),
-    ("practice_tasks", "translations", "TEXT"),  # JSON {lang: {field: text}}, see core/practice/translations.py  # JSON list of refs left in a repeat pass, NULL: none
+    ("practice_tasks", "translations", "TEXT"),  # JSON {lang: {field: text}}, see core/practice/translations.py
 ]
 
 
@@ -325,6 +402,7 @@ class Database:
 
     def init_schema(self) -> None:
         with self.connect() as conn:
+            tables = {r["name"] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
             conn.executescript(SCHEMA_SQL)
             for table, column, column_type in _ADDED_COLUMNS:
                 existing = {row["name"] for row in conn.execute(f"PRAGMA table_info({table})")}
@@ -333,4 +411,51 @@ class Database:
                     if (table, column) == ("users", "language"):
                         # users from before languages existed learned from Ukrainian
                         conn.execute("UPDATE users SET language = 'uk'")
+            if "users" in tables and "user_words" not in tables:  # a database from before SPEC.md 4.3
+                _migrate_to_per_user_progress(conn)
             conn.commit()
+
+
+def _migrate_to_per_user_progress(conn) -> None:
+    """One-time move of a single-user database to per-user progress (SPEC.md
+    4.3): everything learned so far belongs to the user who owned the words
+    (the only user there was). The old columns are left as they were."""
+    conn.execute(
+        "INSERT OR IGNORE INTO user_words (user_id, word_id, status, interval, ease_factor, repetitions, "
+        "due_date, last_reviewed_at, learned_at, added_at) "
+        "SELECT user_id, id, status, interval, ease_factor, repetitions, due_date, last_reviewed_at, "
+        "learned_at, created_at FROM words "
+        "WHERE status != 'new' OR learned_at IS NOT NULL OR repetitions > 0 OR due_date IS NOT NULL "
+        "OR last_reviewed_at IS NOT NULL"
+    )
+    conn.execute(
+        "UPDATE review_logs SET user_id = (SELECT user_id FROM words WHERE words.id = review_logs.word_id) "
+        "WHERE user_id IS NULL"
+    )
+    conn.execute(
+        "INSERT OR IGNORE INTO user_sentence_views (user_id, sentence_id, times_shown, last_shown_at) "
+        "SELECT w.user_id, s.id, s.times_shown, s.last_shown_at FROM word_sentences s "
+        "JOIN words w ON w.id = s.word_id WHERE s.times_shown > 0 OR s.last_shown_at IS NOT NULL"
+    )
+    owner = conn.execute("SELECT MIN(id) AS id FROM users").fetchone()["id"]
+    if owner is None:
+        return
+    conn.execute(
+        "INSERT OR IGNORE INTO user_grammar_topics (user_id, topic_id, status, correct_streak, "
+        "last_practiced_at, completed_at, repeat_queue) "
+        "SELECT ?, id, status, correct_streak, last_practiced_at, completed_at, repeat_queue FROM grammar_topics "
+        "WHERE status != 'not_started' OR correct_streak > 0 OR last_practiced_at IS NOT NULL "
+        "OR completed_at IS NOT NULL OR repeat_queue IS NOT NULL",
+        (owner,),
+    )
+    conn.execute("UPDATE grammar_attempts SET user_id = ? WHERE user_id IS NULL", (owner,))
+    conn.execute(
+        "INSERT OR IGNORE INTO user_grammar_review_queue (id, user_id, topic_id, added_at) "
+        "SELECT id, ?, topic_id, added_at FROM grammar_review_queue",
+        (owner,),
+    )
+    conn.execute(
+        "INSERT OR IGNORE INTO user_terms (user_id, term_id, status) "
+        "SELECT ?, id, status FROM professional_terms WHERE status != 'new'",
+        (owner,),
+    )

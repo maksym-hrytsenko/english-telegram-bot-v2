@@ -26,15 +26,15 @@ def test_sync_sets_notes_case_insensitively_and_is_idempotent(db, tmp_path):
     repo.add_word(1, "house", "дім")
     path = _write(tmp_path, [{"word": "say", "note": "say — сказати щось; tell — сказати комусь."}])
 
-    assert notes.sync_content(repo, 1, path) == 1
-    assert notes.sync_content(repo, 1, path) == 0
+    assert notes.sync_content(repo, path) == 1
+    assert notes.sync_content(repo, path) == 0
     assert repo.get_word(w.id).usage_note.startswith("say —")
 
 
 def test_bad_notes_file_is_rejected_but_does_not_stop_the_bot(db, tmp_path):
     with pytest.raises(notes.ContentError):
         notes.load_file(_write(tmp_path, [{"word": "say"}]) / "a.json")
-    assert notes.sync_content(VocabRepository(db), 1, tmp_path) == 0
+    assert notes.sync_content(VocabRepository(db), tmp_path) == 0
 
 
 def test_duplicate_word_in_a_file_is_rejected(tmp_path):

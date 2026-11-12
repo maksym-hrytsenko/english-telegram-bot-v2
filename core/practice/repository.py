@@ -4,6 +4,7 @@ from datetime import datetime
 
 from core.common.i18n import DEFAULT_LANGUAGE, log_missing
 from core.common.storage.db import Database
+from core.common.storage.scoped import UserScopedRepository
 from core.practice.models import PracticeStats, PracticeTask
 
 # A task leaves "Робота над помилками" after this many correct answers in a row.
@@ -52,10 +53,9 @@ def _placeholders(values) -> str:
     return ",".join("?" * len(values))
 
 
-class PracticeRepository:
-    def __init__(self, db: Database, lang: str = DEFAULT_LANGUAGE):
-        self.db = db
-        self.lang = lang  # tasks are handed out in this language (SPEC.md 5.1)
+class PracticeRepository(UserScopedRepository):
+    """Tasks are shared and handed out in `self.lang` (SPEC.md 5.1);
+    progress and stats are per user (explicit `user_id`)."""
 
     # --- tasks ---------------------------------------------------------
 

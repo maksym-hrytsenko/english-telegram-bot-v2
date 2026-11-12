@@ -25,13 +25,13 @@ def load(path: Path = FREQUENCY_FILE) -> dict[str, float]:
     return {" ".join(str(k).lower().split()): float(v) for k, v in data.items()}
 
 
-def sync_content(repo: VocabRepository, user_id: int, path: Path = FREQUENCY_FILE) -> int:
+def sync_content(repo: VocabRepository, path: Path = FREQUENCY_FILE) -> int:
     try:
         frequencies = load(path)
     except (OSError, ValueError):
         logger.exception("Could not read word frequencies from %s", path)
         return 0
-    changed = repo.set_frequencies(user_id, frequencies)
+    changed = repo.set_frequencies(frequencies)
     if changed:
         logger.info("Updated frequency for %d words", changed)
     return changed

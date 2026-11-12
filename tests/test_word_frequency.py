@@ -20,7 +20,7 @@ def test_pack_takes_common_words_before_rare_alphabetical_ones(db, tmp_path):
         repo.add_word(1, english, "x")
     path = tmp_path / "freq.json"
     path.write_text(json.dumps({"abate": 2.7, "abduct": 2.5, "abide": 2.9, "house": 5.6, "water": 5.5, "patience": 4.2}))
-    frequency.sync_content(repo, 1, path)
+    frequency.sync_content(repo, path)
 
     new_words, _ = build_daily_pack(repo, 1)
 
@@ -36,7 +36,7 @@ def test_hand_added_words_without_frequency_come_first_in_order_added(db, tmp_pa
     mine2 = repo.add_word(1, "gaslight", "газлайтити")
     path = tmp_path / "freq.json"
     path.write_text(json.dumps({"house": 5.6}))
-    frequency.sync_content(repo, 1, path)
+    frequency.sync_content(repo, path)
 
     new_words, _ = build_daily_pack(repo, 1)
 
@@ -45,10 +45,10 @@ def test_hand_added_words_without_frequency_come_first_in_order_added(db, tmp_pa
 
 def test_order_inside_a_frequency_band_is_not_alphabetical_but_stable(db, tmp_path):
     repo = VocabRepository(db)
-    words = [repo.add_word(1, f"w{i:03d}", "x") for i in range(60)]
+    words = [repo.add_base_word(f"w{i:03d}", "x") for i in range(60)]
     path = tmp_path / "freq.json"
     path.write_text(json.dumps({w.english: 3.0 for w in words}))
-    frequency.sync_content(repo, 1, path)
+    frequency.sync_content(repo, path)
 
     first, _ = build_daily_pack(repo, 1)
     second, _ = build_daily_pack(repo, 1)
@@ -62,14 +62,14 @@ def test_sync_is_idempotent_and_matches_case_insensitively(db, tmp_path):
     repo.add_word(1, "House", "дім")
     path = tmp_path / "freq.json"
     path.write_text(json.dumps({"house": 5.6}))
-    assert frequency.sync_content(repo, 1, path) == 1
-    assert frequency.sync_content(repo, 1, path) == 0
+    assert frequency.sync_content(repo, path) == 1
+    assert frequency.sync_content(repo, path) == 0
 
 
 def test_broken_frequency_file_does_not_stop_the_bot(db, tmp_path):
     path = tmp_path / "freq.json"
     path.write_text("{not json")
-    assert frequency.sync_content(VocabRepository(db), 1, path) == 0
+    assert frequency.sync_content(VocabRepository(db), path) == 0
 
 
 def test_old_database_gets_the_frequency_column(tmp_path):

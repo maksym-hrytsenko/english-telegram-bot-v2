@@ -59,8 +59,8 @@ def test_sync_matches_words_case_insensitively_and_is_idempotent(repo, tmp_path)
     word = repo.add_word(1, "Response", "відповідь")
     _write(tmp_path, "a.json", [_item("response"), _item("not in the base")])
 
-    assert sentences.sync_content(repo, 1, tmp_path) == 1
-    assert sentences.sync_content(repo, 1, tmp_path) == 0
+    assert sentences.sync_content(repo, tmp_path) == 1
+    assert sentences.sync_content(repo, tmp_path) == 0
     stored = repo.get_sentences(word.id)
     assert [s.sentence for s in stored] == ["Sentence 1 with ___.", "Sentence 2 with ___.", "Sentence 3 with ___."]
     assert {s.source for s in stored} == {"prepared"}
@@ -71,7 +71,7 @@ def test_prepared_sentences_go_before_earlier_ai_ones(repo, tmp_path):
     repo.add_sentence(word.id, "AI ___.", "go", "ШІ.", "ai")
     _write(tmp_path, "a.json", [_item("go")])
 
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
 
     assert [s.source for s in repo.get_sentences(word.id)] == ["prepared", "prepared", "prepared", "ai"]
 
@@ -81,13 +81,13 @@ def test_broken_file_is_skipped_not_fatal(repo, tmp_path):
     (tmp_path / "broken.json").write_text("{", encoding="utf-8")
     _write(tmp_path, "ok.json", [_item("go")])
 
-    assert sentences.sync_content(repo, 1, tmp_path) == 1
+    assert sentences.sync_content(repo, tmp_path) == 1
 
 
 def test_next_sentence_walks_the_stored_ones_within_a_run_then_generates(repo, tmp_path):
     word = repo.add_word(1, "go", "йти")
     _write(tmp_path, "a.json", [_item("go")])
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
     provider = FakeProvider()
 
     used = set()
@@ -107,7 +107,7 @@ def test_a_new_run_does_not_start_with_the_sentence_shown_last_time(repo, tmp_pa
     # which they already remembered for that word.
     word = repo.add_word(1, "go", "йти")
     _write(tmp_path, "a.json", [_item("go")])
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
     provider = FakeProvider()
 
     firsts = [sentences.next_sentence(repo, provider, word).sentence for _ in range(3)]
@@ -118,7 +118,7 @@ def test_a_new_run_does_not_start_with_the_sentence_shown_last_time(repo, tmp_pa
 def test_ai_is_asked_only_once_every_stored_sentence_was_shown_twice(repo, tmp_path):
     word = repo.add_word(1, "go", "йти")
     _write(tmp_path, "a.json", [_item("go")])
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
     provider = FakeProvider()
 
     shown = [sentences.next_sentence(repo, provider, word).sentence for _ in range(6)]
@@ -168,7 +168,7 @@ def test_real_ai_sentences_are_kept_fake_ones_are_dropped_on_sync(repo, tmp_path
     sentences.next_sentence(repo, FakeProvider(), word, {first.id})
     assert [s.source for s in repo.get_sentences(word.id)] == ["ai", "fake"]
 
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
 
     assert [s.source for s in repo.get_sentences(word.id)] == ["ai"]
 
@@ -231,7 +231,7 @@ def test_ai_failure_falls_back_to_a_stored_sentence_or_none(repo, tmp_path):
     word = repo.add_word(1, "go", "йти")
     lonely = repo.add_word(1, "run", "бігти")
     _write(tmp_path, "a.json", [_item("go")])
-    sentences.sync_content(repo, 1, tmp_path)
+    sentences.sync_content(repo, tmp_path)
 
     all_ids = {s.id for s in repo.get_sentences(word.id)}
     first_id = min(all_ids)

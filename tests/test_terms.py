@@ -48,9 +48,7 @@ def test_sync_adds_terms_with_new_status(db, tmp_path):
 def test_resync_updates_content_and_keeps_status(db, tmp_path):
     repo = TermsRepository(db)
     sync_content(repo, _write(tmp_path, [_term()]))
-    with db.connect() as conn:
-        conn.execute("UPDATE professional_terms SET status = 'learned'")
-        conn.commit()
+    repo.set_status(repo.get_all()[0].id, "learned")
 
     sync_content(repo, _write(tmp_path, [_term(en="func")]))
 
@@ -96,6 +94,8 @@ def test_old_database_gets_term_uk_and_sync_fills_it(tmp_path):
     path = str(tmp_path / "legacy.db")
     conn = sqlite3.connect(path)
     conn.executescript(
+        "CREATE TABLE users (id INTEGER PRIMARY KEY, telegram_id INTEGER UNIQUE NOT NULL);"
+        "INSERT INTO users (telegram_id) VALUES (42);"
         "CREATE TABLE professional_terms (id INTEGER PRIMARY KEY, term_ru TEXT NOT NULL UNIQUE, "
         "term_en TEXT NOT NULL, context TEXT, source TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'new', "
         "created_at DATETIME DEFAULT CURRENT_TIMESTAMP);"

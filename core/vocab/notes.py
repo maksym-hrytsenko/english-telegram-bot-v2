@@ -46,13 +46,13 @@ def load_all(content_dir: Path = CONTENT_DIR) -> dict[str, str]:
     return notes
 
 
-def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTENT_DIR) -> int:
+def sync_content(repo: VocabRepository, content_dir: Path = CONTENT_DIR) -> int:
     try:
         notes = load_all(content_dir)
     except (OSError, ValueError):
         logger.exception("Could not read usage notes from %s", content_dir)
         return 0
-    changed = repo.set_usage_notes(user_id, notes) if notes else 0
+    changed = repo.set_usage_notes(notes) if notes else 0
     if changed:
         logger.info("Updated usage notes for %d words", changed)
     return changed

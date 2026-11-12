@@ -5,6 +5,7 @@ from typing import TYPE_CHECKING
 
 from core.common.i18n import DEFAULT_LANGUAGE, pick
 from core.common.storage.db import Database
+from core.common.storage.scoped import UserScopedRepository
 from core.grammar.models import (
     STATUS_COMPLETED,
     STATUS_LEARNING,
@@ -71,14 +72,34 @@ def _matching_json(ex: GrammarExercise) -> str | None:
     return json.dumps(data, ensure_ascii=False)
 
 
-def _load_queue(conn, topic_id: int) -> list[str] | None:
-    row = conn.execute("SELECT repeat_queue FROM grammar_topics WHERE id = ?", (topic_id,)).fetchone()
+# Units are shared; a user's progress in one is in user_grammar_topics (no
+# row: not started). Topics are always read through this join, for one user
+# (the "?" parameter).
+_TOPIC_SELECT = (
+    "SELECT t.id, t.title, t.rule_text, t.examples, t.order_index, t.content_version, "
+    "COALESCE(u.status, 'not_started') AS status, COALESCE(u.correct_streak, 0) AS correct_streak, "
+    "u.last_practiced_at, u.completed_at "
+    "FROM grammar_topics t LEFT JOIN user_grammar_topics u ON u.topic_id = t.id AND u.user_id = ? "
+)
+
+
+def _touch_progress(conn, user_id: int, topic_id: int, **fields) -> None:
+    conn.execute("INSERT OR IGNORE INTO user_grammar_topics (user_id, topic_id) VALUES (?, ?)", (user_id, topic_id))
+    if fields:
+        sets = ", ".join(f"{k} = ?" for k in fields)
+        conn.execute(f"UPDATE user_grammar_topics SET {sets} WHERE user_id = ? AND topic_id = ?",
+                     (*fields.values(), user_id, topic_id))
+
+
+def _load_queue(conn, user_id: int, topic_id: int) -> list[str] | None:
+    row = conn.execute(
+        "SELECT repeat_queue FROM user_grammar_topics WHERE user_id = ? AND topic_id = ?", (user_id, topic_id)
+    ).fetchone()
     return json.loads(row["repeat_queue"]) if row and row["repeat_queue"] else None
 
 
-def _store_queue(conn, topic_id: int, queue: list[str] | None) -> None:
-    value = json.dumps(queue, ensure_ascii=False) if queue else None
-    conn.execute("UPDATE grammar_topics SET repeat_queue = ? WHERE id = ?", (value, topic_id))
+def _store_queue(conn, user_id: int, topic_id: int, queue: list[str] | None) -> None:
+    _touch_progress(conn, user_id, topic_id, repeat_queue=json.dumps(queue, ensure_ascii=False) if queue else None)
 
 
 @dataclass
@@ -90,10 +111,14 @@ class ExerciseResult:
     given_answer: str | None  # None: "не знаю"
 
 
-class GrammarRepository:
-    def __init__(self, db: Database, lang: str = DEFAULT_LANGUAGE):
-        self.db = db
-        self.lang = lang  # language the *_uk fields are returned in (SPEC.md 5.1)
+class GrammarRepository(UserScopedRepository):
+    """Units (theory, exercises) are shared; progress, attempts and the
+    review queue belong to `self.user_id` - the current user (SPEC.md 4.3).
+    The *_uk fields are returned in `self.lang` (SPEC.md 5.1)."""
+
+    def _topic(self, conn, where: str, params: tuple = ()) -> GrammarTopic | None:
+        row = conn.execute(f"{_TOPIC_SELECT} WHERE {where}", (self.user_id, *params)).fetchone()
+        return _row_to_topic(row) if row else None
 
     def seed_if_empty(self, titles: list[str]) -> None:
         with self.db.connect() as conn:
@@ -108,18 +133,16 @@ class GrammarRepository:
 
     def get_topic(self, topic_id: int) -> GrammarTopic | None:
         with self.db.connect() as conn:
-            row = conn.execute("SELECT * FROM grammar_topics WHERE id = ?", (topic_id,)).fetchone()
-            return _row_to_topic(row) if row else None
+            return self._topic(conn, "t.id = ?", (topic_id,))
 
     def get_topic_by_unit(self, unit: int) -> GrammarTopic | None:
         """The topic for curriculum unit `unit` (its order_index)."""
         with self.db.connect() as conn:
-            row = conn.execute("SELECT * FROM grammar_topics WHERE order_index = ?", (unit,)).fetchone()
-            return _row_to_topic(row) if row else None
+            return self._topic(conn, "t.order_index = ?", (unit,))
 
     def list_topics(self) -> list[GrammarTopic]:
         with self.db.connect() as conn:
-            rows = conn.execute("SELECT * FROM grammar_topics ORDER BY order_index").fetchall()
+            rows = conn.execute(f"{_TOPIC_SELECT} ORDER BY t.order_index", (self.user_id,)).fetchall()
             return [_row_to_topic(r) for r in rows]
 
     # ------------------------------------------------------------------
@@ -129,19 +152,24 @@ class GrammarRepository:
     def add_to_review(self, topic_id: int) -> None:
         """Puts the topic at the front of the plan (moved there if already queued)."""
         with self.db.connect() as conn:
-            conn.execute("DELETE FROM grammar_review_queue WHERE topic_id = ?", (topic_id,))
-            conn.execute("INSERT INTO grammar_review_queue (topic_id) VALUES (?)", (topic_id,))
+            conn.execute("DELETE FROM user_grammar_review_queue WHERE user_id = ? AND topic_id = ?",
+                         (self.user_id, topic_id))
+            conn.execute("INSERT INTO user_grammar_review_queue (user_id, topic_id) VALUES (?, ?)",
+                         (self.user_id, topic_id))
             conn.commit()
 
     def remove_from_review(self, topic_id: int) -> None:
         with self.db.connect() as conn:
-            conn.execute("DELETE FROM grammar_review_queue WHERE topic_id = ?", (topic_id,))
+            conn.execute("DELETE FROM user_grammar_review_queue WHERE user_id = ? AND topic_id = ?",
+                         (self.user_id, topic_id))
             conn.commit()
 
     def review_queue(self) -> list[int]:
         """Topic ids queued for review, front of the plan first."""
         with self.db.connect() as conn:
-            rows = conn.execute("SELECT topic_id FROM grammar_review_queue ORDER BY id DESC").fetchall()
+            rows = conn.execute(
+                "SELECT topic_id FROM user_grammar_review_queue WHERE user_id = ? ORDER BY id DESC", (self.user_id,)
+            ).fetchall()
             return [r["topic_id"] for r in rows]
 
     def next_program_topic(self) -> GrammarTopic | None:
@@ -151,25 +179,15 @@ class GrammarRepository:
         if queue:
             return self.get_topic(queue[0])
         with self.db.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM grammar_topics WHERE status != ? ORDER BY order_index LIMIT 1", (STATUS_COMPLETED,)
-            ).fetchone()
-            return _row_to_topic(row) if row else None
+            return self._topic(conn, "COALESCE(u.status, 'not_started') != ? ORDER BY t.order_index LIMIT 1",
+                               (STATUS_COMPLETED,))
 
     def get_current_topic(self) -> GrammarTopic | None:
         """The topic currently being learned, if any, else the next
         not-yet-started topic by curriculum order."""
         with self.db.connect() as conn:
-            row = conn.execute(
-                "SELECT * FROM grammar_topics WHERE status = ? ORDER BY order_index ASC LIMIT 1",
-                (STATUS_LEARNING,),
-            ).fetchone()
-            if row is None:
-                row = conn.execute(
-                    "SELECT * FROM grammar_topics WHERE status = ? ORDER BY order_index ASC LIMIT 1",
-                    (STATUS_NOT_STARTED,),
-                ).fetchone()
-            return _row_to_topic(row) if row else None
+            where = "COALESCE(u.status, 'not_started') = ? ORDER BY t.order_index ASC LIMIT 1"
+            return self._topic(conn, where, (STATUS_LEARNING,)) or self._topic(conn, where, (STATUS_NOT_STARTED,))
 
     def set_rule_cache(self, topic_id: int, rule_text: str, examples: str) -> None:
         with self.db.connect() as conn:
@@ -195,34 +213,31 @@ class GrammarRepository:
         also leaves the repeat pass, if one is running. `given_answer` is None
         when the user gave up ("не знаю")."""
         with self.db.connect() as conn:
+            user_id = self.user_id
             conn.execute(
-                "INSERT INTO grammar_attempts (topic_id, exercise_type, is_correct, exercise_ref, given_answer) "
-                "VALUES (?, ?, ?, ?, ?)",
-                (topic_id, exercise_type, int(is_correct), exercise_ref, given_answer),
+                "INSERT INTO grammar_attempts (user_id, topic_id, exercise_type, is_correct, exercise_ref, given_answer) "
+                "VALUES (?, ?, ?, ?, ?, ?)",
+                (user_id, topic_id, exercise_type, int(is_correct), exercise_ref, given_answer),
             )
-            queue = _load_queue(conn, topic_id)
+            queue = _load_queue(conn, user_id, topic_id)
             if queue is not None and exercise_ref in queue:
                 queue.remove(exercise_ref)
-                _store_queue(conn, topic_id, queue or None)
+                _store_queue(conn, user_id, topic_id, queue or None)
+            _touch_progress(conn, user_id, topic_id, last_practiced_at=practiced_at.isoformat())
             conn.execute(
-                "UPDATE grammar_topics SET status = CASE WHEN status = ? THEN status ELSE ? END, "
-                "last_practiced_at = ? WHERE id = ?",
-                (STATUS_COMPLETED, STATUS_LEARNING, practiced_at.isoformat(), topic_id),
+                "UPDATE user_grammar_topics SET status = ? WHERE user_id = ? AND topic_id = ? AND status != ?",
+                (STATUS_LEARNING, user_id, topic_id, STATUS_COMPLETED),
             )
             conn.commit()
-            row = conn.execute("SELECT * FROM grammar_topics WHERE id = ?", (topic_id,)).fetchone()
-            return _row_to_topic(row)
+            return self._topic(conn, "t.id = ?", (topic_id,))
 
     def complete_topic(self, topic_id: int, completed_at: datetime) -> GrammarTopic:
         """The user confirms the unit is finished; the curriculum moves on."""
         with self.db.connect() as conn:
-            conn.execute(
-                "UPDATE grammar_topics SET status = ?, completed_at = ? WHERE id = ?",
-                (STATUS_COMPLETED, completed_at.isoformat(), topic_id),
-            )
+            _touch_progress(conn, self.user_id, topic_id, status=STATUS_COMPLETED,
+                            completed_at=completed_at.isoformat())
             conn.commit()
-            row = conn.execute("SELECT * FROM grammar_topics WHERE id = ?", (topic_id,)).fetchone()
-            return _row_to_topic(row)
+            return self._topic(conn, "t.id = ?", (topic_id,))
 
     def can_complete(self, topic_id: int) -> bool:
         """A curated unit can be completed once every one of its exercises has
@@ -234,7 +249,8 @@ class GrammarRepository:
             ).fetchone()["c"]
             if total == 0:
                 attempts = conn.execute(
-                    "SELECT COUNT(*) AS c FROM grammar_attempts WHERE topic_id = ?", (topic_id,)
+                    "SELECT COUNT(*) AS c FROM grammar_attempts WHERE user_id = ? AND topic_id = ?",
+                    (self.user_id, topic_id),
                 ).fetchone()["c"]
                 return attempts > 0
         return len(self.attempted_refs(topic_id)) >= total
@@ -242,7 +258,10 @@ class GrammarRepository:
     def counts_by_status(self) -> dict[str, int]:
         with self.db.connect() as conn:
             rows = conn.execute(
-                "SELECT status, COUNT(*) AS c FROM grammar_topics GROUP BY status"
+                "SELECT COALESCE(u.status, 'not_started') AS status, COUNT(*) AS c FROM grammar_topics t "
+                "LEFT JOIN user_grammar_topics u ON u.topic_id = t.id AND u.user_id = ? "
+                "GROUP BY COALESCE(u.status, 'not_started')",
+                (self.user_id,),
             ).fetchall()
             return {r["status"]: r["c"] for r in rows}
 
@@ -409,9 +428,9 @@ class GrammarRepository:
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT DISTINCT exercise_ref FROM grammar_attempts "
-                "WHERE topic_id = ? AND is_correct = 1 AND exercise_ref IN "
+                "WHERE user_id = ? AND topic_id = ? AND is_correct = 1 AND exercise_ref IN "
                 "(SELECT ref FROM grammar_exercises WHERE topic_id = ?)",
-                (topic_id, topic_id),
+                (self.user_id, topic_id, topic_id),
             ).fetchall()
             return {r["exercise_ref"] for r in rows}
 
@@ -420,9 +439,9 @@ class GrammarRepository:
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT DISTINCT exercise_ref FROM grammar_attempts "
-                "WHERE topic_id = ? AND exercise_ref IN "
+                "WHERE user_id = ? AND topic_id = ? AND exercise_ref IN "
                 "(SELECT ref FROM grammar_exercises WHERE topic_id = ?)",
-                (topic_id, topic_id),
+                (self.user_id, topic_id, topic_id),
             ).fetchall()
             return {r["exercise_ref"] for r in rows}
 
@@ -431,12 +450,12 @@ class GrammarRepository:
         order = [e.ref for e in self.get_exercises(topic_id)]
         queue = [ref for ref in order if ref in set(refs)]
         with self.db.connect() as conn:
-            _store_queue(conn, topic_id, queue or None)
+            _store_queue(conn, self.user_id, topic_id, queue or None)
             conn.commit()
 
     def repeat_queue(self, topic_id: int) -> list[str] | None:
         with self.db.connect() as conn:
-            return _load_queue(conn, topic_id)
+            return _load_queue(conn, self.user_id, topic_id)
 
     def latest_results(self, topic_id: int) -> list[ExerciseResult]:
         """The latest answer to each of the unit's exercises that has been
@@ -444,8 +463,8 @@ class GrammarRepository:
         with self.db.connect() as conn:
             rows = conn.execute(
                 "SELECT exercise_ref, is_correct, given_answer FROM grammar_attempts "
-                "WHERE topic_id = ? AND exercise_ref IS NOT NULL ORDER BY id",
-                (topic_id,),
+                "WHERE user_id = ? AND topic_id = ? AND exercise_ref IS NOT NULL ORDER BY id",
+                (self.user_id, topic_id),
             ).fetchall()
         latest = {r["exercise_ref"]: r for r in rows}
         return [

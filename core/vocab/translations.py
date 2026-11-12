@@ -35,7 +35,7 @@ def _by_word(values: dict[str, str]) -> dict[str, str]:
     return {" ".join(k.lower().split()): v for k, v in values.items()}
 
 
-def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTENT_DIR) -> dict[str, int]:
+def sync_content(repo: VocabRepository, content_dir: Path = CONTENT_DIR) -> dict[str, int]:
     changed = {}
     for lang in LANGUAGES:
         if lang == DEFAULT_LANGUAGE:
@@ -43,13 +43,13 @@ def sync_content(repo: VocabRepository, user_id: int, content_dir: Path = CONTEN
         folder = content_dir / lang
         try:
             changed[f"{lang}/words"] = repo.sync_word_translations(
-                user_id, lang, "translation", _by_word(_load(folder / "words.json"))
+                lang, "translation", _by_word(_load(folder / "words.json"))
             )
             changed[f"{lang}/notes"] = repo.sync_word_translations(
-                user_id, lang, "usage_note", _by_word(_load(folder / "notes.json"))
+                lang, "usage_note", _by_word(_load(folder / "notes.json"))
             )
             changed[f"{lang}/sentences"] = repo.sync_sentence_translations(
-                user_id, lang, _load(folder / "sentences.json")
+                lang, _load(folder / "sentences.json")
             )
         except (OSError, ValueError):
             logger.exception("Could not load %s translations of the word base", lang)
