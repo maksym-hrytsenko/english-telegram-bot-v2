@@ -1,0 +1,97 @@
+{
+ "exercises": {
+  "103.1.10": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМы не можем все одновременно пить кофе. У нас не хватает ___."
+  },
+  "103.1.3": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nОбщественный транспорт здесь плохой. Не хватает ___."
+  },
+  "103.1.4": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nЯ не могу здесь припарковаться. Место недостаточно ___."
+  },
+  "103.1.5": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМне всегда приходится спешить. Никогда не хватает ___."
+  },
+  "103.1.6": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nТебе нужно изменить питание. Ты ешь недостаточно ___."
+  },
+  "103.1.7": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nЯ плохо играю в баскетбол. Я недостаточно ___."
+  },
+  "103.1.8": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nМашина довольно маленькая. Думаешь, там хватит ___ на пятерых?"
+  },
+  "103.1.9": {
+   "prompt": "Дополните предложения: enough + одно из слов: buses, cups, room, tall, time, vegetables, warm, wide.\n\nТебе достаточно ___? Или включить отопление?"
+  },
+  "103.2.2": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Мне нужно кое-что с тобой обсудить.\nB: Боюсь, я сейчас ___ с тобой. (busy)"
+  },
+  "103.2.3": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Пойдём в кино.\nB: Нет, уже ___ в кино. (late)"
+  },
+  "103.2.4": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Может, посидим на улице?\nB: Не достаточно ___ на улице. (warm)"
+  },
+  "103.2.5": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Ты хотел бы быть политиком?\nB: Нет, я ___ политиком. (shy)"
+  },
+  "103.2.6": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Ты хотел бы быть учителем?\nB: Нет, у меня не хватит ___ учителем. (patience)"
+  },
+  "103.2.7": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Ты слышал, что он говорил?\nB: Нет, мы были ___, что он говорил. (far away)"
+  },
+  "103.2.8": {
+   "prompt": "Дополните ответ: too или enough + слово в скобках.\n\nA: Он может читать газету на английском?\nB: Нет, он не знает ___ газету. (English)"
+  },
+  "103.3.2": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nЯ не могу пить этот кофе. Он слишком горячий.\nThis coffee is …"
+  },
+  "103.3.3": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nНикто не смог передвинуть пианино. Оно было слишком тяжёлым.\nThe piano …"
+  },
+  "103.3.4": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nНе ешь эти яблоки. Они незрелые.\nThese apples …"
+  },
+  "103.3.5": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nЯ не могу объяснить ситуацию. Она слишком сложная.\nThe situation …"
+  },
+  "103.3.6": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nМы не смогли перелезть через стену. Она была слишком высокой.\nThe wall …"
+  },
+  "103.3.7": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nТри человека не поместятся на этом диване. Он слишком маленький.\nThis sofa …"
+  },
+  "103.3.8": {
+   "prompt": "Объедините два предложения. Дополните новое предложение: too или enough + to … .\n\nНекоторые вещи не видно без микроскопа. Они слишком маленькие.\nSome …"
+  }
+ },
+ "theory": [
+  {
+   "body": "*Enough* стоит *после* прилагательных и наречий:\nI can't run very far. I'm not fit enough. (не enough fit)\nLet's go. We've waited long enough.\nПеред существительными enough обычно стоит *перед* ними:\nWe have enough money. We don't need any more.\nThere weren't enough chairs. Some of us had to sit on the floor.\nМожно и отдельно: We don't need more money. We have enough.",
+   "title": "enough"
+  },
+  {
+   "body": "Сравните *too …* (слишком) и *not … enough* (недостаточно):\nYou never stop working. You work too hard. (= больше, чем нужно)\nYou're lazy. You don't work hard enough. (= меньше, чем нужно)\nСравните *too much/many* и *enough*:\nThere's too much furniture in this room. There's not enough space.\nThere were too many people and not enough chairs.",
+   "title": "too и enough"
+  },
+  {
+   "body": "Говорим *enough/too … for somebody/something*:\nDoes Joe have enough experience for the job?\nThis bag isn't big enough for all my clothes.\nThat shirt is too small for you. You need a larger size.\nГоворим *enough/too … to do something*:\nDoes Joe have enough experience to do the job?\nLet's get a taxi. It's too far to walk home from here.\nShe's not old enough to have a driving licence.\nИ for …, и to …: The bridge is just wide enough for two cars to pass one another.",
+   "title": "enough/too + for … и to …"
+  },
+  {
+   "body": "Говорим:\nThe food was very hot. We couldn't eat it. / The food was so hot that we couldn't eat it.\nно: The food was too hot to eat. (не to eat it)\nТак же:\nThese boxes are too heavy to carry. (не to carry them)\nThe wallet was too big to put in my pocket. (не to put it)\nThis chair isn't strong enough to stand on. (не to stand on it)\n\nСм. также: to … и for … (цель) — юнит 64; прилагательное + to … — 65.",
+   "title": "too hot to eat (не to eat it)"
+  },
+  {
+   "body": "*enough: после прилагательного / наречия, перед существительным*\nHe isn't old enough. · You didn't run fast enough.\nHave we got enough time? · There aren't enough chairs.\nenough of + the / my / местоимение: I've had enough of this.\n\n*too + прилагательное / наречие = больше, чем нужно (проблема)*\nIt's too expensive. · You're driving too fast.\ntoo much / too many + существительное: too much sugar, too many people\n\n*Конструкции с to и for*\ntoo / enough + (for somebody) + to do:\nIt's too cold to swim. · She's old enough to vote.\nThe box was too heavy for me to carry. (не to carry it)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ He isn't enough old. → ✓ He isn't old enough.\n✗ There isn't time enough. (возможно, устарело) → ✓ There isn't enough time.\n✗ It's very expensive, I can't buy it. (о невозможности) → ✓ It's too expensive to buy.\n✗ The tea is too hot to drink it. → ✓ The tea is too hot to drink.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 103
+}
