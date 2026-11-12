@@ -1,0 +1,105 @@
+{
+ "exercises": {
+  "97.1.2": {
+   "prompt": "Объедините два предложения. Дополните предложение -ing-оборотом.\n\nТакси везло нас в аэропорт. Оно сломалось.\nThe ___ broke down."
+  },
+  "97.1.3": {
+   "prompt": "Объедините два предложения. Дополните предложение -ing-оборотом.\n\nВ конце этой улицы есть тропинка. Она ведёт к реке.\nAt the end of the street there's ___."
+  },
+  "97.1.4": {
+   "prompt": "Объедините два предложения. Дополните предложение -ing-оборотом.\n\nВ городе только что открылась фабрика. На ней работает 500 человек.\n___ has just opened in the town."
+  },
+  "97.1.5": {
+   "prompt": "Объедините два предложения. Дополните предложение -ing-оборотом.\n\nВ самолёте рядом со мной сидел мужчина. Он почти всё время спал.\nThe ___ was asleep most of the time."
+  },
+  "97.1.6": {
+   "prompt": "Объедините два предложения. Дополните предложение -ing-оборотом.\n\nКомпания прислала мне брошюру. В ней была нужная мне информация.\nThe company sent me a ___."
+  },
+  "97.2.2": {
+   "prompt": "Дополните предложения -ed-оборотом. Выберите из: damaged in the storm, made at the meeting, involved in the project, stolen from the museum, surrounded by trees.\n\nКартины, ___, до сих пор не нашли."
+  },
+  "97.2.3": {
+   "prompt": "Дополните предложения -ed-оборотом. Выберите из: damaged in the storm, made at the meeting, involved in the project, stolen from the museum, surrounded by trees.\n\nМы починили калитку, ___."
+  },
+  "97.2.4": {
+   "prompt": "Дополните предложения -ed-оборотом. Выберите из: damaged in the storm, made at the meeting, involved in the project, stolen from the museum, surrounded by trees.\n\nБольшинство предложений, ___, были непрактичными."
+  },
+  "97.2.5": {
+   "prompt": "Дополните предложения -ed-оборотом. Выберите из: damaged in the storm, made at the meeting, involved in the project, stolen from the museum, surrounded by trees.\n\nНаши друзья живут в красивом доме, ___."
+  },
+  "97.2.6": {
+   "prompt": "Дополните предложения -ed-оборотом. Выберите из: damaged in the storm, made at the meeting, involved in the project, stolen from the museum, surrounded by trees.\n\nВсе, ___, работали очень хорошо."
+  },
+  "97.3.10a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nУ Иэна есть брат, который ___ в банке в Лондоне, и сестра, которая studying экономику в университете в Манчестере."
+  },
+  "97.3.10b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nУ Иэна есть брат, который working в банке в Лондоне, и сестра, которая ___ экономику в университете в Манчестере."
+  },
+  "97.3.3": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nНекоторые из ___ на вечеринку не смогут прийти."
+  },
+  "97.3.4": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nПока тебя не было, звонил кто-то по имени Джек (___ Jack)."
+  },
+  "97.3.5": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nЖизнь, наверное, очень неприятна для людей, ___ возле оживлённых аэропортов."
+  },
+  "97.3.6": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nЧерез несколько дней после собеседования я получил письмо, ___ мне работу."
+  },
+  "97.3.7": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nЗдание сильно пострадало от пожара, ___ неисправностью проводки."
+  },
+  "97.3.8": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nТы видел фото деревьев, ___ бурей?"
+  },
+  "97.3.9a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nВ зале ожидания никого не было, кроме старика, который ___ в углу и reading журнал."
+  },
+  "97.3.9b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: blow, call, cause, invite, live, offer, read, sit, study, work.\n\nВ зале ожидания никого не было, кроме старика, который sitting в углу и ___ журнал."
+  },
+  "97.4.3": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nЯ слышу шаги. (somebody / come)"
+  },
+  "97.4.4": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nЯ потратил все деньги. (nothing / leave)"
+  },
+  "97.4.5": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nПоезд был переполнен. (a lot of people / travel)"
+  },
+  "97.4.6": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nМы были единственными гостями отеля. (nobody else / stay there)"
+  },
+  "97.4.7": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nЛист был чистый. (nothing / write / on it)"
+  },
+  "97.4.8": {
+   "prompt": "Составьте предложение с There is / There was и т. п. из слов в скобках.\n\nКолледж предлагает вечерние курсы английского. (a course / begin / next Monday)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Клауза — часть предложения. Некоторые начинаются с *-ing*:\nWho is the woman talking to Tom?\n-ing-обороты говорят, что кто-то (что-то) *делает (делал)* в определённый момент:\nWho is the woman talking to Tom? (женщина разговаривает с Томом)\nPolice investigating the crime are looking for three men. (полиция расследует преступление)\nWho were those people waiting outside? (они ждали)\nI was woken up by a bell ringing. (звонил звонок)\n\n-ing-оборот может значить и то, что происходит *постоянно*, а не только в определённый момент:\nThe road connecting the two villages is very narrow. (дорога соединяет две деревни)\nI have a large room overlooking the garden. (окна комнаты выходят в сад)\nCan you think of the name of a flower beginning with T? (название начинается на T)",
+   "title": "-ing-обороты: the woman talking to Tom"
+  },
+  {
+   "body": "Некоторые обороты начинаются с -ed (injured, painted и т. п.). *-ed-обороты имеют пассивное значение*:\nThe boy injured in the accident was taken to hospital. (мальчик пострадал в аварии)\nGeorge showed me some pictures painted by his father. (картины нарисовал его отец)\nThe gun used in the robbery has been found. (пистолет использовали при ограблении)\nInjured/painted/used — причастия прошедшего времени. Большинство оканчивается на -ed, но многие неправильные (stolen/made/built и т. п.):\nThe police never found the money stolen in the robbery.\nMost of the goods made in this factory are exported.",
+   "title": "-ed-обороты: the boy injured in the accident"
+  },
+  {
+   "body": "Можно употреблять *there is / there was* (и т. п.) + -ing и -ed-обороты:\nThere were some children swimming in the river.\nIs there anybody waiting?\nThere was a big red car parked outside the house.\n*left* так же — в значении «что осталось»:\nWe've eaten nearly all the chocolates. There are only a few left.\n\nСм. также: see/hear somebody doing — юнит 67; -ing-обороты — 68; there (is) — 84; неправильные причастия — Appendix 1.",
+   "title": "there is + -ing/-ed; left"
+  },
+  {
+   "body": "*-ing-оборот = активное значение (кто-то / что-то делает)*\nThe woman talking to Tom is my boss. (= которая разговаривает с Томом)\nAnyone wanting to leave early should tell me. (= кто хочет)\nТакже для постоянных признаков: a road joining two villages\n\n*-ed-оборот (3-я форма) = пассивное значение*\nThe boy injured in the accident is in hospital. (= которого травмировали)\nMost of the goods made in this factory are exported. (= которые производят)\nнеправильные: the money stolen from the bank · a book written in 1900\n\n*there is / there was + существительное + -ing / -ed*\nThere's somebody waiting for you. · There were three people killed in the crash.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The man stood at the door is my uncle. → ✓ The man standing at the door is my uncle.\n✗ The car stealing yesterday was found. → ✓ The car stolen yesterday was found.\n✗ The people invite to the party … → ✓ The people invited to the party …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 97
+}

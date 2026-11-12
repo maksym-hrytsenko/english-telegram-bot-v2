@@ -1,0 +1,147 @@
+{
+ "exercises": {
+  "99.1.10": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nan ugly dress (yellow)"
+  },
+  "99.1.11": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na wide avenue (long)"
+  },
+  "99.1.12": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nimportant ideas (new)"
+  },
+  "99.1.13": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na new sweater (green / nice)"
+  },
+  "99.1.14": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na metal box (black / small)"
+  },
+  "99.1.15": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nlong hair (black / beautiful)"
+  },
+  "99.1.16": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nan old painting (interesting / French)"
+  },
+  "99.1.17": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na large umbrella (red / yellow)"
+  },
+  "99.1.18": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na big cat (black / white / fat)"
+  },
+  "99.1.2": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nan unusual ring (gold)"
+  },
+  "99.1.3": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nan old house (beautiful)"
+  },
+  "99.1.4": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nred gloves (leather)"
+  },
+  "99.1.5": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nan American film (old)"
+  },
+  "99.1.6": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\npink flowers (tiny)"
+  },
+  "99.1.7": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na long face (thin)"
+  },
+  "99.1.8": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\nbig clouds (black)"
+  },
+  "99.1.9": {
+   "prompt": "Поставьте прилагательные в скобках на правильное место. Напишите всю фразу.\n\na sunny day (lovely)"
+  },
+  "99.2.2": {
+   "prompt": "Дополните предложения глаголом в правильной форме (feel, look, seem, smell, sound, taste) и прилагательным (awful, nervous, interesting, nice, upset, wet).\n\nЯ не могу это есть. Только что попробовал — ___."
+  },
+  "99.2.3": {
+   "prompt": "Дополните предложения глаголом в правильной форме (feel, look, seem, smell, sound, taste) и прилагательным (awful, nervous, interesting, nice, upset, wet).\n\nНормально ___ перед экзаменом или собеседованием."
+  },
+  "99.2.4": {
+   "prompt": "Дополните предложения глаголом в правильной форме (feel, look, seem, smell, sound, taste) и прилагательным (awful, nervous, interesting, nice, upset, wet).\n\nКакие красивые цветы! Они ещё и ___."
+  },
+  "99.2.5": {
+   "prompt": "Дополните предложения глаголом в правильной форме (feel, look, seem, smell, sound, taste) и прилагательным (awful, nervous, interesting, nice, upset, wet).\n\nТы ___. Попал под дождь?"
+  },
+  "99.2.6": {
+   "prompt": "Дополните предложения глаголом в правильной форме (feel, look, seem, smell, sound, taste) и прилагательным (awful, nervous, interesting, nice, upset, wet).\n\nДжеймс рассказал мне о новой работе. Она ___ — гораздо лучше старой."
+  },
+  "99.3.2": {
+   "explanation": "feel + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nЯ обычно чувствую себя ___, когда светит солнце."
+  },
+  "99.3.3": {
+   "explanation": "Как играли — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nДети ___ играли в саду."
+  },
+  "99.3.4": {
+   "explanation": "look + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nТы ___ выглядишь! Ты в порядке?"
+  },
+  "99.3.5": {
+   "explanation": "Как делаешь — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nНет смысла браться за работу, если не делаешь её ___."
+  },
+  "99.3.6": {
+   "explanation": "taste + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nСуп ___ на вкус. Дашь рецепт?"
+  },
+  "99.3.7": {
+   "explanation": "be + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nПожалуйста, быстрее! Ты всегда такой ___."
+  },
+  "99.3.8": {
+   "explanation": "Как вёл себя — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nПосетитель ресторана вёл себя ___."
+  },
+  "99.3.9": {
+   "explanation": "become + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nПосетитель стал ___, когда менеджер попросил его уйти."
+  },
+  "99.4.3": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nвчера и позавчера → ___"
+  },
+  "99.4.4": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nпервая и вторая неделя мая → ___"
+  },
+  "99.4.5": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nзавтра и несколько дней после этого → ___"
+  },
+  "99.4.6": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nвопросы 1, 2 и 3 на экзамене → ___"
+  },
+  "99.4.7": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nследующий год и год после него → ___"
+  },
+  "99.4.8": {
+   "prompt": "Напишите иначе, употребив the first … / the next … / the last … .\n\nпоследний день отпуска и два дня перед ним → ___"
+  }
+ },
+ "theory": [
+  {
+   "body": "Иногда употребляем два или больше прилагательных подряд:\nMy brother lives in a nice new house.\nIn the kitchen there was a beautiful large round wooden table.\nnew/large/round/wooden — *фактические* прилагательные: возраст, размер, цвет и т. п.\nnice/beautiful — *оценочные*: что думает говорящий.\n*Оценочные прилагательные обычно стоят перед фактическими*:\na nice long summer holiday, an interesting young man, a delicious hot vegetable soup, a beautiful large round wooden table",
+   "title": "Оценочные прилагательные перед фактическими"
+  },
+  {
+   "body": "Обычно (не всегда) фактические прилагательные стоят в таком порядке: 1 размер → 2 возраст → 3 цвет → 4 происхождение → 5 материал → СУЩЕСТВИТЕЛЬНОЕ:\na tall young man (1 → 2), big blue eyes (1 → 3), a small black plastic bag (1 → 3 → 5), a large wooden table (1 → 5), an old Russian song (2 → 4), an old white cotton shirt (2 → 3 → 5)\nПрилагательные размера и длины (big/small/tall/short/long) обычно перед прилагательными формы и ширины (round/fat/thin/slim/wide):\na large round table, a tall thin girl, a long narrow street\nНесколько цветов соединяем *and*:\na black and white dress, a red, white and green flag\nС другими прилагательными and обычно не ставим: a long black dress (не a long and black dress)",
+   "title": "Порядок фактических прилагательных"
+  },
+  {
+   "body": "Прилагательные употребляем после *be/get/become/seem*:\nBe careful!\nI'm tired and I'm getting hungry.\nAs the film went on, it became more and more boring.\nYour friend seems very nice.\nТакже — чтобы сказать, как кто-то/что-то *выглядит, чувствует себя, звучит, имеет вкус, пахнет*:\nYou look tired. / I feel tired. / She sounds tired.\nThe dinner smells good.\nThis tea tastes a bit strange.\nНо чтобы сказать, как кто-то *делает* что-то, нужно *наречие* (юниты 100–101):\nDrive carefully! (не Drive careful)\nSuzanne plays the piano very well. (не plays … very good)",
+   "title": "Прилагательные после be/get/look/feel/sound/taste/smell"
+  },
+  {
+   "body": "Говорим 'the first two days', 'the next few weeks', 'the last ten minutes' и т. п.:\nI didn't enjoy the first two days of the course. (не the two first days)\nThey'll be away for the next few weeks. (не the few next weeks)\n\nСм. также: наречия — юниты 100–101; сравнительная степень — 105–107; превосходная степень — 108.",
+   "title": "the first two days, the next few weeks"
+  },
+  {
+   "body": "*Порядок прилагательных перед существительным: оценка перед фактами*\nоценка (nice, beautiful, delicious) → размер → возраст → форма → цвет → происхождение → материал → назначение + СУЩЕСТВИТЕЛЬНОЕ\na nice new house · a beautiful large old wooden table · a small black leather bag · an old Italian car\nОбычно вместе 2–3 прилагательных.\n\n*Прилагательные не изменяются: без множественного числа*\nnice people (не nices) · two big houses\n\n*После be / look / feel / sound / taste / smell / seem / get / become — прилагательное (не наречие)*\nYou look tired. · This soup tastes good. · She seems happy. · It's getting dark.\nНо: He looked at me carefully. (looked at = действие → наречие)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ a wooden old table → ✓ an old wooden table\n✗ a red big car → ✓ a big red car\n✗ You look happily. → ✓ You look happy.\n✗ This tastes well. → ✓ This tastes good.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 99
+}

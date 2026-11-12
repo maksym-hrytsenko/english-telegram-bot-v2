@@ -1,0 +1,143 @@
+{
+ "exercises": {
+  "100.1.2": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nЯ без проблем нашёл жильё. Нашёл квартиру довольно ea___. (напишите всё слово)"
+  },
+  "100.1.3": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nПришлось долго ждать, но мы не жаловались. Ждали pat___. (напишите всё слово)"
+  },
+  "100.1.4": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nНикто не знал, что Саймон приедет. Он приехал unex___. (напишите всё слово)"
+  },
+  "100.1.5": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nМайк поддерживает форму, reg___ играя в теннис. (напишите всё слово)"
+  },
+  "100.1.6a": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nЯ не очень хорошо говорю по-французски, но могу per___ понимать, если говорят slslowly и clclearly. (напишите все слова)"
+  },
+  "100.1.6b": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nЯ не очень хорошо говорю по-французски, но могу perperfectly понимать, если говорят sl___ и clclearly. (напишите все слова)"
+  },
+  "100.1.6c": {
+   "prompt": "Дополните предложения наречием. Первые буквы даны.\n\nЯ не очень хорошо говорю по-французски, но могу perperfectly понимать, если говорят slslowly и cl___. (напишите все слова)"
+  },
+  "100.2.10": {
+   "explanation": "look + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nОсторожно с той лестницей. Она не выглядит очень ___."
+  },
+  "100.2.11": {
+   "explanation": "Перед существительным — прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nХорошей поездки, надеюсь, она будет ___."
+  },
+  "100.2.12": {
+   "explanation": "Как добрался — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nРад, что ты хорошо съездил и ___ добрался домой."
+  },
+  "100.2.2": {
+   "explanation": "Как вёл себя — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nДумаю, ты вёл себя очень ___."
+  },
+  "100.2.3": {
+   "explanation": "Как изменилась — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nПогода ___ изменилась."
+  },
+  "100.2.4": {
+   "explanation": "Перед существительным — прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nПроизошло ___ изменение погоды."
+  },
+  "100.2.5": {
+   "explanation": "наречие.",
+   "prompt": "Вставьте правильное слово.\n\nЛиз упала и ___ ушиблась."
+  },
+  "100.2.6": {
+   "explanation": "feel + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nКажется, у меня грипп. Чувствую себя ___."
+  },
+  "100.2.7": {
+   "explanation": "Перед прилагательным — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nТаня ___ расстроена из-за потери работы."
+  },
+  "100.2.8": {
+   "explanation": "be + прилагательное.",
+   "prompt": "Вставьте правильное слово.\n\nЯ мог бы сидеть в этом кресле весь день. Оно очень ___."
+  },
+  "100.2.9": {
+   "explanation": "Как объяснил — наречие.",
+   "prompt": "Вставьте правильное слово.\n\nЯ объяснил всё как можно ___."
+  },
+  "100.3.10": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nДэн любит рисковать. Он живёт ___."
+  },
+  "100.3.2": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nОн иногда опаздывает, но не ___."
+  },
+  "100.3.3": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nАнглийский Марии очень ___, хотя она делает немало ошибок."
+  },
+  "100.3.4": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nЯ приготовил это ___ для тебя, так что надеюсь, тебе понравится."
+  },
+  "100.3.5": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nВсё было очень тихо. Стояла ___ тишина."
+  },
+  "100.3.6": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nЯ примерил туфли, и они ___ подошли."
+  },
+  "100.3.7": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nЯ бы хотел купить машину, но сейчас это ___ невозможно."
+  },
+  "100.3.8": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nЯ здесь всего на несколько недель. Жить здесь ___ не буду."
+  },
+  "100.3.9": {
+   "prompt": "Дополните предложения словом из: careful(ly), complete(ly), dangerous(ly), financial(ly), fluent(ly), frequent(ly), nervous(ly), perfect(ly), permanent(ly), special(ly). Иногда нужно прилагательное, иногда наречие.\n\nТы обычно ___ перед экзаменами?"
+  },
+  "100.4.2": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nМама Уилла ___ в больнице."
+  },
+  "100.4.3": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nЭтот дом такой большой! Он ___."
+  },
+  "100.4.4": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nАвария была несерьёзная. Машину лишь ___."
+  },
+  "100.4.5": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nНаши дети обычно очень шумные, но сегодня ___."
+  },
+  "100.4.6": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nКогда я вернулся домой через 20 лет, всё ___."
+  },
+  "100.4.7": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nФильм был ___. Мог быть гораздо короче."
+  },
+  "100.4.8": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nЯ удивлён, что Эми и Джо расстались. Думал, они ___."
+  },
+  "100.4.9": {
+   "prompt": "Выберите два слова (по одному из каждого списка), чтобы дополнить предложение.\\nСписок 1: absolutely, badly, completely, happily, seriously, slightly, unnecessarily, unusually\\nСписок 2: changed, damaged, enormous, ill, long, married, planned, quiet\n\nВо время отпуска многое пошло не так, потому что его ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Можно сказать:\nOur holiday was too short – the time passed very quickly.\nTwo people were seriously injured in the accident.\n*Quickly* и *seriously* — наречия. Многие наречия = *прилагательное + -ly*:\nquick → quickly, serious → seriously, careful → carefully, bad → badly, heavy → heavily, terrible → terribly\nПравописание — Appendix 6.\nНе все слова на -ly — наречия. Некоторые *прилагательные* тоже оканчиваются на -ly: friendly, lively, elderly, lonely, lovely:\nIt was a lovely day.",
+   "title": "Наречия: прилагательное + -ly"
+  },
+  {
+   "body": "*Прилагательные* (quick/careful и т. п.) описывают *существительное* (кого-то или что-то). Стоят перед существительным:\nSam is a careful driver. (не a carefully driver)\nWe didn't go out because of the heavy rain.\n*Наречия* (quickly/carefully и т. п.) описывают *глагол* (как кто-то что-то делает или как что-то происходит):\nSam drove carefully along the narrow road. (не drove careful)\nWe didn't go out because it was raining heavily. (не raining heavy)\nСравните: She speaks perfect English. (прилагательное + существительное) / She speaks English perfectly. (глагол + существительное + наречие)\n\nПрилагательные употребляем после некоторых глаголов, особенно *be*, а также *look/feel/sound* и т. п.:\nPlease be quiet. / Please speak quietly.\nMy exam results were really bad. / I did really badly in the exam.\nWhy do you always look so serious? / Why do you never take me seriously?\nI feel happy. / The children were playing happily.",
+   "title": "Прилагательное или наречие?"
+  },
+  {
+   "body": "Наречия можно ставить *перед прилагательными и другими наречиями*:\nreasonably cheap (наречие + прилагательное), terribly sorry (наречие + прилагательное), incredibly quickly (наречие + наречие)\nIt's a reasonably cheap restaurant and the food is extremely good.\nI'm terribly sorry. I didn't mean to push you.\nMaria learns languages incredibly quickly.\nThe exam was surprisingly easy.\nНаречие может стоять и перед *причастием* (injured/organised/written и т. п.):\nTwo people were seriously injured in the accident. (не serious injured)\nThe conference was badly organised.\n\nСм. также: прилагательные после be/look/feel — юнит 99C; прилагательные и наречия 2 — 101.",
+   "title": "Наречия перед прилагательными, наречиями и причастиями"
+  },
+  {
+   "body": "*Прилагательное описывает существительное; наречие — глагол (как?), прилагательное или другое наречие*\nShe is a careful driver. (прилагательное + существительное)\nShe drives carefully. (глагол + наречие)\nIt's extremely cold. (наречие + прилагательное) · He speaks very quickly.\n\n*Образование наречий: прилагательное + -ly*\nquick → quickly · careful → carefully · easy → easily (y → ily) · terrible → terribly (-le → -ly) · automatic → automatically (-ic → -ically)\n\n*Прилагательные на -ly — НЕ наречия*\nfriendly · lovely · lonely · silly · ugly · likely\nShe spoke in a friendly way. (не friendlily)\n\n*Место наречия: обычно после дополнения*\nHe speaks English well. (не He speaks well English)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ She sings beautiful. → ✓ She sings beautifully.\n✗ He drives very careful. → ✓ He drives very carefully.\n✗ It was terrible expensive. → ✓ It was terribly expensive.\n✗ I speak good English and I speak it good. → ✓ … I speak it well.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 100
+}
