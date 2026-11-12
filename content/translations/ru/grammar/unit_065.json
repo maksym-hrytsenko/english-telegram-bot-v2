@@ -1,0 +1,103 @@
+{
+ "exercises": {
+  "65.1.2": {
+   "prompt": "Перепишите предложения иначе, начиная так, как указано.\n\nОкно было трудно открыть.\nThe window …"
+  },
+  "65.1.3": {
+   "prompt": "Перепишите предложения иначе, начиная так, как указано.\n\nНекоторые слова невозможно перевести.\nSome words …"
+  },
+  "65.1.4": {
+   "prompt": "Перепишите предложения иначе, начиная так, как указано.\n\nСодержать машину дорого.\nA …"
+  },
+  "65.1.5": {
+   "prompt": "Перепишите предложения иначе, начиная так, как указано.\n\nЕсть это мясо опасно.\nThis …"
+  },
+  "65.1.6": {
+   "prompt": "Перепишите предложения иначе, начиная так, как указано.\n\nОтсюда легко добраться до моего дома.\nMy …"
+  },
+  "65.2.2": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nЭто очень распространённая ошибка.\n(easy mistake / make) It's …"
+  },
+  "65.2.3": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nМне нравится жить в этом городе.\n(great place / live)"
+  },
+  "65.2.4": {
+   "prompt": "Составьте предложения из слов в скобках.\n\nИнтересно, почему она так сказала.\n(strange thing / say)"
+  },
+  "65.3.2": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nЯ долго путешествовал. Теперь ___ вернуться домой."
+  },
+  "65.3.3": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nЯ слышал об аварии Тома. Мне стало легче, когда ___, что с ним всё в порядке."
+  },
+  "65.3.4": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nОчень мило ___ помнить о моём дне рождения."
+  },
+  "65.3.5": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nСкажи, если нужна помощь. Я буду рад ___ тебе."
+  },
+  "65.3.6": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nЯ думал, что Джеймсу лет 25. Я был ___, узнав, что ему 40."
+  },
+  "65.3.7": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nНаши соседи поступили невежливо, ___ столько шума."
+  },
+  "65.3.8": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\nСобеседование прошло хорошо. Я был разочарован, что мне ___ предложили работу."
+  },
+  "65.3.9": {
+   "prompt": "Дополните предложения. Выберите из: to hear, to help, to invite, to make, not, of you, silly, amazed, glad.\n\n___ с моей стороны так волноваться из-за неважных вещей."
+  },
+  "65.4.2": {
+   "prompt": "Дополните предложения. Употребляйте: the first, the second, the last, the only.\n\nВсе пришли раньше Пола.\nPaul was …"
+  },
+  "65.4.3": {
+   "prompt": "Дополните предложения. Употребляйте: the first, the second, the last, the only.\n\nЭмили сдала экзамен. Все остальные студенты провалили.\nEmily …"
+  },
+  "65.4.4": {
+   "prompt": "Дополните предложения. Употребляйте: the first, the second, the last, the only.\n\nЯ пожаловался менеджеру. Другой клиент уже жаловался до меня.\nI …"
+  },
+  "65.4.5": {
+   "prompt": "Дополните предложения. Употребляйте: the first, the second, the last, the only.\n\nНил Армстронг ступил на Луну в 1969 году. До него этого никто не делал.\nNeil Armstrong …"
+  },
+  "65.5.2": {
+   "prompt": "Дополните предложения словами в скобках и подходящим глаголом.\n\nНеудивительно, что ты устал после поездки.\n(you / bound / tired) ___ after such a long journey."
+  },
+  "65.5.3": {
+   "prompt": "Дополните предложения словами в скобках и подходящим глаголом.\n\nУ Энди очень плохая память.\n(he / sure / forget) ___ anything you tell him."
+  },
+  "65.5.4": {
+   "prompt": "Дополните предложения словами в скобках и подходящим глаголом.\n\nНе думаю, что тебе понадобится зонт.\n(it / not / likely / rain) ___."
+  },
+  "65.5.5": {
+   "prompt": "Дополните предложения словами в скобках и подходящим глаголом.\n\nВ эти выходные начинаются каникулы.\n(there / sure / be) ___ a lot of traffic on the roads."
+  }
+ },
+ "theory": [
+  {
+   "body": "Джеймс говорит неразборчиво. Сравните:\n(a) It is hard to understand him. (b) He is hard to understand.\nПредложения (a) и (b) значат одно и то же. Обратите внимание: He is hard to understand. (не He is hard to understand him)\n\nТак же с другими прилагательными: *easy, nice, safe, cheap, exciting, impossible, difficult, good, dangerous, expensive, interesting*:\nDo you think it is safe to drink this water? / Do you think this water is safe to drink? (не to drink it)\nThe exam questions were very hard. It was impossible to answer them. / They were impossible to answer. (не to answer them)\nNicola has lots of interesting ideas. It's interesting to talk to her. / Nicola is interesting to talk to. (не to talk to her)\n\nТак же с прилагательным + существительным:\nThis is a difficult question to answer. (не to answer it)",
+   "title": "hard to understand, interesting to talk to"
+  },
+  {
+   "body": "Говорим *'It's nice of somebody to …'* («мило с твоей стороны …»):\nIt was nice of you to take me to the airport. Thank you very much.\nТак же: *kind, generous, careless, silly, stupid, inconsiderate, unfair, typical*:\nIt's silly of Ruth to give up her job when she needs the money.\nI think it was unfair of him to criticise me.",
+   "title": "nice of (you) to …"
+  },
+  {
+   "body": "*Прилагательное + to …* описывает, как кто-то *реагирует* на что-то:\nI'm sorry to hear that your mother isn't well.\nДругие прилагательные: *glad, pleased, relieved, surprised, amazed, sad, disappointed*:\nWas Julia surprised to see you?\nIt was a long and tiring journey. We were glad to get home.",
+   "title": "sorry to … / surprised to …"
+  },
+  {
+   "body": "to … можно употребить после *the next / the last / the only / the first / the second* (и т. п.):\nThe next train to arrive at platform 4 will be the 10.50 to Liverpool.\nEverybody was late except me. I was the only one to arrive on time.\nIf I have any more news, you will be the first to know.\n\nМожно сказать, что что-то *sure/likely/bound to* произойти («наверняка / вероятно»):\nCarla is a very good student. She's bound to pass the exam. (= точно сдаст)\nIt's possible I'll win the lottery one day, but it's not likely to happen. (= маловероятно)\n\nСм. также: afraid/interested/sorry — юнит 66; it … — 84C; enough и too + прилагательное — 103.",
+   "title": "the first to …, the only to … ; bound/sure/likely to …"
+  },
+  {
+   "body": "*It is + прилагательное + (for somebody) + to + глагол*\nIt's easy to learn. · It's difficult for me to understand him. · It's nice to meet you.\n= с подлежащим: He is difficult to understand. (не He is difficult to understand him.)\nТакже: nice / kind / stupid / careless / silly of somebody to do (поведение):\nIt was kind of you to help. (не for you)\n\n*прилагательное + to после человека*\nI'm glad / pleased / sorry / surprised / disappointed / relieved to hear that.\nShe was the first / last / only person to arrive.\n\n*sure / certain / likely / bound + to*\nHe's sure to be late. (= я уверен, что он опоздает) · It's likely to rain.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ This book is easy to read it. → ✓ This book is easy to read.\n✗ It was kind for you to help. → ✓ It was kind of you to help.\n✗ I'm glad to hearing that. → ✓ I'm glad to hear that.\n✗ She was the first who arrived. (возможно) → ✓ She was the first to arrive. (естественнее)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 65
+}

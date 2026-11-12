@@ -1,0 +1,99 @@
+{
+ "exercises": {
+  "67.1.1b": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nУ Тома нет ключей. Я видел, как он ___ их Лизе. (give)"
+  },
+  "67.1.2a": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nВозле нашего дома ___ машина, а потом снова уехала. (stop)"
+  },
+  "67.1.2b": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nМы слышали, как возле нашего дома ___ машина, а потом снова уехала. (stop)"
+  },
+  "67.1.3a": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nБен дал мне конверт и смотрел, как я ___ его. (open)"
+  },
+  "67.1.3b": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nБен дал мне конверт, и я ___ его. (open)"
+  },
+  "67.1.4a": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nСара — канадка. Я слышал, как она ___, что она из Торонто. (say)"
+  },
+  "67.1.4b": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nСара — канадка. Она ___, что она из Торонто. (say)"
+  },
+  "67.1.5a": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nМужчина ___ на улице, поэтому мы пошли ему помочь. (fall)"
+  },
+  "67.1.5b": {
+   "prompt": "Дополните предложения глаголом в правильной форме.\n\nМы видели, как мужчина ___ на улице, поэтому пошли ему помочь. (fall)"
+  },
+  "67.2.2": {
+   "prompt": "Вы с другом что-то увидели, услышали или почувствовали запах. Дополните предложение.\n\n(Картинка: 'Look! There's Clare.' Клэр сидит за столиком в ресторане и ест.)\nWe saw Clare ___ in a restaurant."
+  },
+  "67.2.3": {
+   "prompt": "Вы с другом что-то увидели, услышали или почувствовали запах. Дополните предложение.\n\n(Картинка: 'Look! There's David and Helen.' Они на теннисном корте с ракетками.)\nWe saw David and Helen ___."
+  },
+  "67.2.4": {
+   "prompt": "Вы с другом что-то увидели, услышали или почувствовали запах. Дополните предложение.\n\n(Картинка: 'What's that smell?' С кухни идёт дым.)\nWe could smell something ___."
+  },
+  "67.2.5": {
+   "prompt": "Вы с другом что-то увидели, услышали или почувствовали запах. Дополните предложение.\n\n(Картинка: 'Listen. That's Bill.' Билл играет на гитаре в соседней комнате.)\nWe could hear ___."
+  },
+  "67.2.6": {
+   "prompt": "Вы с другом что-то увидели, услышали или почувствовали запах. Дополните предложение.\n\n(Картинка: 'Look! There's Linda.' Линда бегает в парке в спортивной одежде.)\nWe saw Linda ___."
+  },
+  "67.3.10": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ выглянул в окно и увидел, как Дэн ___ на велосипеде по дороге."
+  },
+  "67.3.11": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ слышал, как кто-то ___ дверью посреди ночи. Это меня разбудило."
+  },
+  "67.3.12": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nКогда я пришёл домой, то увидел, что на кухонном столе ___ кот."
+  },
+  "67.3.3": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nМне показалось, что кто-то ___ 'Hi', поэтому я обернулся."
+  },
+  "67.3.4": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nВозле моего дома произошла авария, но я не видел, как это ___."
+  },
+  "67.3.5": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nПослушай. Слышишь, как ___ ребёнок?"
+  },
+  "67.3.6": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nЯ знаю, что ты взял ключ. Я видел, как ты ___ его в карман."
+  },
+  "67.3.7": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nМы слушали, как старик ___ свою историю от начала до конца."
+  },
+  "67.3.8": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nВсе слышали, как ___ бомба. Грохот был ужасный."
+  },
+  "67.3.9": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме: crawl, cry, explode, get, happen, lie, put, ride, say, slam, stand, tell.\n\nОй! Я чувствую, как что-то ___ по ноге. Наверное, насекомое."
+  }
+ },
+ "theory": [
+  {
+   "body": "Том сел в машину и уехал. Вы это видели. Можно сказать: *I saw Tom get into his car and drive off.*\n'I saw him do something' = он это сделал, и я это видел. Так же: *hear / listen to / watch / feel + somebody do something / something happen*:\nI didn't hear you come in. (ты вошёл — я не слышал)\nLisa suddenly felt somebody touch her on the shoulder.",
+   "title": "see somebody do"
+  },
+  {
+   "body": "Вчера вы видели Кейт. Она ждала автобус. Можно сказать: *I saw Kate waiting for a bus.*\n'I saw her doing something' = она это делала (была в процессе), и я это видел. Так же: *hear / listen to / watch / feel / smell / find + somebody doing something / something happening*:\nI could hear it raining. (шёл дождь — я слышал)\nListen to the birds singing!\nCan you smell something burning?\nWe looked for Paul and finally we found him sitting under a tree eating an apple.",
+   "title": "see somebody doing"
+  },
+  {
+   "body": "*I saw him do something* = он сделал что-то, и я это видел — *всё действие* от начала до конца:\nHe jumped over the wall and ran away. I saw this. → I saw him jump over the wall and run away.\nThey went out. I heard this. → I heard them go out.\n\n*I saw him doing something* = он что-то делал, и я это видел — *посреди действия* (не от начала до конца):\nI saw Tom as I drove past in my car. He was walking along the street. → I saw Tom walking along the street.\nI heard them. They were talking. → I heard them talking.\n\nИногда разница неважна, и можно употребить любую форму:\nI've never seen her dance. / I've never seen her dancing.\n\nСм. также: past continuous — юнит 6.",
+   "title": "Разница в значении"
+  },
+  {
+   "body": "*see / hear / watch / notice / feel + дополнение + базовый глагол = всё действие от начала до конца*\nI saw him cross the road. (от начала до конца)\nI heard somebody shout. · We watched them play.\n\n*see / hear / watch / notice / feel + дополнение + -ing = в процессе действия*\nI saw him crossing the road. (он как раз переходил, когда я увидел)\nI could smell something burning. · I heard her singing.\n\n*Короткие действия: возможны обе формы, но базовая подчёркивает однократность*\nI heard a bomb explode. · I felt something touch my leg.\n\n*Пассив — с to*\nHe was seen to leave. (активный: They saw him leave)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I saw him to leave. → ✓ I saw him leave / leaving.\n✗ I heard that she sang. (восприятие) → ✓ I heard her sing / singing.\n✗ I saw she was crossing the road. (возможно) → ✓ I saw her crossing the road. (естественнее)\n✗ Did you see the man takes the bag? → ✓ Did you see the man take the bag?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 67
+}

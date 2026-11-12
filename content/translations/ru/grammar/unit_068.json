@@ -1,0 +1,90 @@
+{
+ "exercises": {
+  "68.1.2": {
+   "prompt": "Объедините два предложения, употребив -ing.\n\nЭми сидела в кресле. Она читала книгу.\nAmy was sitting in an armchair ___."
+  },
+  "68.1.3": {
+   "prompt": "Объедините два предложения, употребив -ing.\n\nНикола осторожно открыла дверь. Она старалась не шуметь.\nNicola opened the door carefully ___."
+  },
+  "68.1.4": {
+   "prompt": "Объедините два предложения, употребив -ing.\n\nСара вышла. Она сказала, что вернётся через час.\nSarah went out ___."
+  },
+  "68.1.5": {
+   "prompt": "Объедините два предложения, употребив -ing.\n\nЛиза два года работала в Риме. Она преподавала английский.\nLisa worked in Rome for two years ___."
+  },
+  "68.1.6": {
+   "prompt": "Объедините два предложения, употребив -ing.\n\nАнна гуляла по городу. Она осматривала достопримечательности и фотографировала.\nAnna walked around the town ___."
+  },
+  "68.2.2": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nI (in the rain / wet / got / very / walking)"
+  },
+  "68.2.3": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nLaura (to work / had / driving / an accident)"
+  },
+  "68.2.4": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nMy friend (off / slipped / a bus / getting / and fell)"
+  },
+  "68.2.5": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nEmily (trying / her back / a heavy box / to lift / hurt)"
+  },
+  "68.2.6": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nTwo people were (to put out / by smoke / the fire / overcome / trying)"
+  },
+  "68.3.2": {
+   "prompt": "Дополните предложения: Having + подходящий глагол.\n\n___ билеты, мы вошли в театр и сели на свои места."
+  },
+  "68.3.3": {
+   "prompt": "Дополните предложения: Having + подходящий глагол.\n\n___ проблему, думаю, мы сможем найти решение."
+  },
+  "68.3.4": {
+   "prompt": "Дополните предложения: Having + подходящий глагол.\n\n___, что голоден, Джо теперь говорит, что не хочет ничего есть."
+  },
+  "68.3.5": {
+   "prompt": "Дополните предложения: Having + подходящий глагол.\n\nНедавно ___ работу, Джеймс теперь безработный."
+  },
+  "68.3.6": {
+   "prompt": "Дополните предложения: Having + подходящий глагол.\n\n___ большую часть жизни в Лондоне, Сэм теперь переехал жить в маленькую деревню."
+  },
+  "68.4.2": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nЯ подумал, что они, наверное, голодны. Поэтому предложил им поесть.\n___, I offered them something to eat."
+  },
+  "68.4.3": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nРоберт вегетарианец. Поэтому он не ест никакого мяса.\n___, Robert doesn't eat any kind of meat."
+  },
+  "68.4.4": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nУ меня не было телефона. Поэтому я не мог ни с кем связаться.\n___, I had no way of contacting anyone."
+  },
+  "68.4.5": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nСара много путешествовала. Поэтому она много знает о других странах.\n___, Sarah knows a lot about other countries."
+  },
+  "68.4.6": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nЯ не умел говорить на местном языке. Поэтому мне было трудно общаться.\n___, I had trouble communicating."
+  },
+  "68.4.7": {
+   "prompt": "Объедините два предложения в одно. Начните с -ing или Not -ing. Иногда нужно начать с Having … .\n\nМы потратили почти все деньги. Поэтому не могли позволить себе отель.\n___, we couldn't afford to stay at a hotel."
+  }
+ },
+ "theory": [
+  {
+   "body": "Кейт на кухне. Она варит кофе. Можно сказать: *Kate is in the kitchen making coffee.*\n-ing так употребляем, когда два действия происходят *одновременно*:\nA man ran out of the house shouting. (= выбежал и кричал)\nDo something! Don't just stand there doing nothing!\nBe careful crossing the road.\n\n-ing употребляем также, когда одно действие происходит *во время* другого:\nJoe hurt his knee playing football. (= во время игры)\nDid you cut yourself shaving? (= пока брился)\nМожно также 'while doing something' и 'when doing something':\nJoe hurt his knee while playing football.\nBe careful when crossing the road. (= когда переходишь)",
+   "title": "-ing-оборот: два действия одновременно"
+  },
+  {
+   "body": "Когда одно действие происходит *перед* другим, для первого употребляем *having (done)*:\nHaving found a hotel, we looked for somewhere to eat.\nHaving finished her work, she went home.\nМожно также *after -ing*:\nAfter finishing her work, she went home.\nЭти конструкции чаще встречаются в письменной речи, чем в устной. Если предложение начинается с 'Having (done something)' или 'After (doing something)', после этой части ставим запятую.",
+   "title": "Having (done) … : одно действие перед другим"
+  },
+  {
+   "body": "-ing также объясняет что-то или говорит, *почему* кто-то что-то делает. Предложение обычно начинается с -ing:\nFeeling tired, I went to bed early. (= потому что устал)\nBeing unemployed, he doesn't have much money. (= потому что безработный)\nNot having a car, she finds it difficult to get around. (= потому что нет машины)\n*having (done)* — для того, что завершилось раньше:\nHaving seen the film twice, I didn't want to see it again. (= потому что уже дважды видел)\nЕсли предложение начинается с -ing (Feeling tired … / Not knowing … / Having seen … и т. п.), после этой части ставим запятую:\nNot knowing what to do, I called my friend to ask her advice.",
+   "title": "-ing, чтобы объяснить причину"
+  },
+  {
+   "body": "*-ing-оборот = два действия одновременно (то же подлежащее)*\nShe was sitting in an armchair reading a book. (= сидела и читала)\nHe hurt his knee playing football. (= когда играл)\n\n*-ing-оборот = одно действие сразу после другого*\nTaking a key out of her pocket, she opened the door.\n\n*having + 3-я форма = одно действие завершилось до другого*\nHaving finished her work, she went home. (= после того как закончила)\n\n*-ing-оборот = причина (потому что)*\nFeeling tired, I went to bed early. (= потому что чувствовал себя уставшим)\nBeing unemployed, he doesn't have much money.\nNot having a car, we took the bus.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Walking home, it started to rain. (дождь ведь не шёл домой!) → ✓ Walking home, I got caught in the rain. / While I was walking home, it started to rain.\n✗ Having finish, she left. → ✓ Having finished, she left.\n✗ Don't having money, … → ✓ Not having money, …\nПодлежащее -ing-оборота должно совпадать с подлежащим главного предложения.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 68
+}

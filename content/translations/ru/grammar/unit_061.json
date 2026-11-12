@@ -1,0 +1,96 @@
+{
+ "exercises": {
+  "61.1.2": {
+   "prompt": "Дополните предложения: used to + подходящий глагол.\n\nМне плохо. Я не спал до трёх. Я не ___ спать так поздно."
+  },
+  "61.1.3": {
+   "prompt": "Дополните предложения: used to + подходящий глагол.\n\nЗавтра я начинаю новую работу. Придётся ___ с новыми людьми."
+  },
+  "61.1.4": {
+   "prompt": "Дополните предложения: used to + подходящий глагол.\n\nНоги болят. Я не могу идти дальше. Я не ___ так далеко."
+  },
+  "61.1.5": {
+   "prompt": "Дополните предложения: used to + подходящий глагол.\n\nМне нравится этот район. Я здесь давно, так что ___ здесь."
+  },
+  "61.2.1a": {
+   "prompt": "Дополните предложения, употребив used to.\n\nСара — медсестра. Год назад она начала работать в ночные смены. Сначала ей было тяжело.\nIt took her a few months to ___ it."
+  },
+  "61.2.1b": {
+   "prompt": "Дополните предложения, употребив used to.\n\nСара — медсестра. Год назад она начала работать по ночам. Теперь, через год, для неё это норма.\nShe ___ nights."
+  },
+  "61.2.2a": {
+   "prompt": "Дополните предложения, употребив used to.\n\nДжеку каждое утро приходится ехать на работу два часа. Сначала ему было тяжело.\nWhen Jack started working in this job, he ___ driving two hours to work every morning."
+  },
+  "61.2.2b": {
+   "prompt": "Дополните предложения, употребив used to.\n\nДжеку каждое утро приходится ехать на работу два часа. Сначала было тяжело, но со временем he ___ it."
+  },
+  "61.2.2c": {
+   "prompt": "Дополните предложения, употребив used to.\n\nДжеку каждое утро приходится ехать на работу два часа. Теперь для него это не проблема.\nHe ___ two hours every morning."
+  },
+  "61.3.2": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте I'm (not) used to … .\n\nВы спите на полу — вам так нормально, вы всегда так спали.\nДРУГ: Может, лучше на кровати?\nВЫ: No, I …"
+  },
+  "61.3.3": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте I'm (not) used to … .\n\nВам приходится долго работать — это не проблема, так было всегда.\nДРУГ: Ты же долго работаешь?\nВЫ: Yes, but I don't mind that. I …"
+  },
+  "61.3.4": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте I'm (not) used to … .\n\nВы только что переехали из деревни в большой город. Здесь людно, и вам не нравятся толпы.\nДРУГ: Как тебе здесь?\nВЫ: It's different from living in a village. I …"
+  },
+  "61.4.2": {
+   "prompt": "Прочитайте ситуацию и дополните предложение с get/got used to.\n\nУ детей новая учительница. Она не такая, как прежняя, но для детей это не проблема.\nThey soon …"
+  },
+  "61.4.3": {
+   "prompt": "Прочитайте ситуацию и дополните предложение с get/got used to.\n\nКейт переехала из большого дома в гораздо меньший. Сначала это было странно.\nShe had to … in a much smaller house."
+  },
+  "61.4.4": {
+   "prompt": "Прочитайте ситуацию и дополните предложение с get/got used to.\n\nАнна живёт в Британии десять лет. Ей не понравилась погода, когда она приехала, и до сих пор не нравится.\nShe can't …"
+  },
+  "61.4.5": {
+   "prompt": "Прочитайте ситуацию и дополните предложение с get/got used to.\n\nЛи получил новую работу, но зарплата была гораздо меньше. Денег стало меньше.\nHe had to …"
+  },
+  "61.5.2": {
+   "prompt": "Дополните предложения только одним словом.\n\nДэниел когда-то ___ много кофе. Теперь предпочитает чай."
+  },
+  "61.5.3": {
+   "prompt": "Дополните предложения только одним словом.\n\nЯ очень наелся. Я не привык ___ так много."
+  },
+  "61.5.4": {
+   "prompt": "Дополните предложения только одним словом.\n\nЯ бы не хотел делить комнату. Я привык ___ собственную комнату."
+  },
+  "61.5.5": {
+   "prompt": "Дополните предложения только одним словом.\n\nУ меня когда-то ___ машина, но я продал её несколько месяцев назад."
+  },
+  "61.5.6": {
+   "prompt": "Дополните предложения только одним словом.\n\nВ детстве мы очень часто ___ плавать."
+  },
+  "61.5.7": {
+   "prompt": "Дополните предложения только одним словом.\n\nЗдесь когда-то ___ школа, но её снесли несколько лет назад."
+  },
+  "61.5.8": {
+   "prompt": "Дополните предложения только одним словом.\n\nЯ здесь начальник! Я не привык, чтобы мне ___ указывали, что делать."
+  }
+ },
+ "theory": [
+  {
+   "body": "Лиза — американка, но живёт в Британии. Когда она впервые села за руль в Британии, левостороннее движение было для неё проблемой:\nShe wasn't used to it. She wasn't used to driving on the left. (в Америке ездят справа)\nНо со временем стало легче: She got used to driving on the left. (привыкла)\nТеперь для Лизы это не проблема: She is used to driving on the left. (привычно)\n\n*I'm used to something* = для меня это не ново и не странно. Можно сказать *be/get used to something* или *be/get used to doing something*:\nPaul lives alone. He has lived alone for a long time, so it is not strange for him. He's used to it. He is used to living alone.\nI bought some new shoes. They felt a little strange at first because I wasn't used to them.\nOur new apartment is on a busy street. I expect we'll get used to the noise, but at the moment it's very disturbing.\nHelen has a new job. She has to get up much earlier now – at 6.30. She finds this difficult because she isn't used to getting up so early.\nKatherine's husband is often away from home. She doesn't mind this. She's used to him being away.",
+   "title": "be used to / get used to"
+  },
+  {
+   "body": "Говорим *'be/get used to doing something'* (не I'm used to do):\nLisa is used to driving on the left. (не is used to drive)\nI'm used to living alone. (не I'm used to live)\nВ 'I am used to …' *to* — предлог:\nWe're not used to the noise / it / living here. (не live here)\nСравните с to + инфинитив: We don't want to live here.",
+   "title": "used to + -ing (to — предлог)"
+  },
+  {
+   "body": "*I am used to (doing) something* = мне это привычно:\nI'm used to the weather here.\nI'm used to driving on the left because I've lived in Britain a long time.\n\n*I used to do something* = когда-то я регулярно это делал, а теперь нет. Только о прошлом (I used …). См. юнит 18.\nI used to drive to work every day, but these days I usually go by bike.\nWe used to live just outside the town, but now we live near the centre.\n\nСм. также: used to (do) — юнит 18; to + -ing — 60C.",
+   "title": "I am used to doing и I used to do"
+  },
+  {
+   "body": "*be used to + существительное / -ing = привык, это не ново и не странно*\nI'm used to the cold. · She's used to working at night. (не used to work)\nОтрицание: I'm not used to driving on the left.\n\n*get used to + существительное / -ing = привыкать (процесс)*\nIt took me a month to get used to the new job.\nYou'll soon get used to living here.\n\n*Сравните с used to do (привычка в прошлом, юнит 18)*\nI used to live alone. (= раньше, не сейчас)\nI'm used to living alone. (= для меня это теперь привычно)\nI'm getting used to living alone. (= постепенно привыкаю)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I'm used to get up early. → ✓ I'm used to getting up early.\n✗ I used to living here. → ✓ I'm used to living here.\n✗ You'll soon get use to it. → ✓ You'll soon get used to it.\n✓ I'm not used to this weather yet. — правильно (be used to + существительное)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 61
+}

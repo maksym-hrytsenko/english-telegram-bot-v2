@@ -1,0 +1,92 @@
+{
+ "exercises": {
+  "62.1.2": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nМне лень. Не хочется ___ никакой работы."
+  },
+  "62.1.3": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЯ хотел пойти один, но Джо настоял, что ___ со мной."
+  },
+  "62.1.4": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nМне надоела моя работа. Думаю ___ что-то другое."
+  },
+  "62.1.5": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nМы сейчас не можем себе позволить машину, поэтому решили не ___."
+  },
+  "62.1.6": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЭто заняло много времени, но нам наконец удалось ___ проблему."
+  },
+  "62.1.7": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЯ всегда мечтал ___ небольшой домик у моря."
+  },
+  "62.1.8": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЗдорово, что Эми и Сэм приедут к нам. Жду не дождусь, когда снова ___ их."
+  },
+  "62.2.10": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЗадержанного подозревают в том, что он ___ поддельный паспорт."
+  },
+  "62.2.11a": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЯ сделал всё возможное. Никто не может обвинить меня ___ not trying."
+  },
+  "62.2.11b": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЯ сделал всё возможное. Никто не может обвинить меня of not ___."
+  },
+  "62.2.2": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nПолиция остановила машину, потому что подозревала водителя в том, что он ___ её."
+  },
+  "62.2.3": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nНаш рейс задержали. Плохая погода помешала самолёту ___."
+  },
+  "62.2.4": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nМой телефон очень старый. Думаю ___ новый."
+  },
+  "62.2.5": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЯ не хотел слушать ту историю, но Дэн настоял, чтобы ___ мне."
+  },
+  "62.2.6": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЯ проголодался. Очень жду, когда ___ что-нибудь."
+  },
+  "62.2.7": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nДумаю, тебе следует извиниться перед Сарой за то, что ___ таким грубым."
+  },
+  "62.2.8": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nВокруг газона забор, чтобы люди не ___ по траве."
+  },
+  "62.2.9": {
+   "prompt": "Дополните предложения: предлог + один из глаголов в правильной форме: be, eat, get, go out, invite, steal, take off, tell, try, use, walk.\n\nЖаль, что не смогу прийти на твою вечеринку, но большое спасибо, что ___ меня."
+  },
+  "62.3.2": {
+   "prompt": "Прочитайте, что было сказано, и дополните предложение.\n\nТОМ (Энн): Я отвезу тебя на вокзал. Я настаиваю.\nTom insisted ___."
+  },
+  "62.3.3": {
+   "prompt": "Прочитайте, что было сказано, и дополните предложение.\n\nДЭН (вам): Слышал, ты женился. Поздравляю!\nDan congratulated me ___."
+  },
+  "62.3.4": {
+   "prompt": "Прочитайте, что было сказано, и дополните предложение.\n\nДЖЕН (Сью): Очень мило, что ты пришла меня навестить. Спасибо.\nJen thanked ___."
+  },
+  "62.3.5": {
+   "prompt": "Прочитайте, что было сказано, и дополните предложение.\n\nКЕЙТ (вам): Извини, что опоздала.\nKate apologised ___."
+  },
+  "62.3.6": {
+   "prompt": "Прочитайте, что было сказано, и дополните предложение.\n\nДЖЕЙН (вам): Тебе безразличны другие люди.\nJane accused ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Некоторые глаголы употребляются с предлогом + дополнение:\nWe talked about the problem. / I apologised for what I said.\nЕсли дополнение — другой глагол, он имеет форму *-ing*:\nWe talked about going to South America. / You should apologise for not telling the truth.\n\nТак же употребляются: *approve of, decide against, dream of, feel like, insist on, look forward to, succeed in, think of/about*:\nHe doesn't approve of swearing.\nWe have decided against moving to London.\nI wouldn't dream of asking them for money.\nI don't feel like going out tonight.\nThey insisted on paying for the meal.\nAre you looking forward to going away?\nHas Paul succeeded in finding a job yet?\nI'm thinking of/about buying a house.\n\nМожно также 'approve of somebody doing something', 'look forward to somebody doing something' и т. п.:\nI don't approve of people killing animals as a sport.\nWe are all looking forward to Andy coming home next week.",
+   "title": "глагол + предлог + -ing"
+  },
+  {
+   "body": "Некоторые глаголы имеют структуру *глагол + дополнение + предлог + -ing*: *accuse … of, congratulate … on, prevent … from, stop … from, suspect … of, thank … for*:\nHe accused me of telling lies.\nWe congratulated Lisa on winning the first prize.\nWhat prevented you from coming to see us?\nThe rain didn't stop us from enjoying our holiday.\nNobody suspected the general of being a spy.\nI thanked everyone for helping me.\n\nМожно 'stop somebody doing' или 'stop somebody from doing':\nYou can't stop me doing what I want. / You can't stop me from doing …\nОбратите внимание: He accused me of not telling the truth.\n\nНекоторые из этих глаголов часто употребляются в пассиве:\nWe were accused of telling lies. (или … accused of lying.)\nThe general was suspected of being a spy.\nГоворим *'apologise to somebody for …'*:\nI apologised to them for keeping them waiting. (не I apologised them)\n\nСм. также: decide to … — юнит 54A; предлог + -ing — 60; глагол + предлог — 132–136.",
+   "title": "глагол + дополнение + предлог + -ing"
+  },
+  {
+   "body": "*глагол + предлог + -ing*\napprove of · decide against · dream of · think of / about · insist on · succeed in · feel like · look forward to · object to · apologise for · believe in · complain about · talk about · concentrate on · keep on\nShe insisted on paying. · I don't feel like going out. · He succeeded in finding a job.\n\n*глагол + дополнение + предлог + -ing*\naccuse somebody of · congratulate somebody on · prevent / stop somebody from · thank somebody for · forgive somebody for · warn somebody against · blame somebody for · suspect somebody of\nThey accused him of lying. · Thank you for coming. · The rain prevented us from playing.\nПассив: He was accused of lying.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ She insisted to pay. → ✓ She insisted on paying.\n✗ I succeeded to find it. → ✓ I succeeded in finding it. / I managed to find it.\n✗ I don't feel like to go out. → ✓ I don't feel like going out.\n✗ They congratulated me for passing. → ✓ They congratulated me on passing.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 62
+}

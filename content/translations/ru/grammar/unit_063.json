@@ -1,0 +1,112 @@
+{
+ "exercises": {
+  "63.1.2": {
+   "prompt": "Какое предложение подходит к этому?\n\nИнтересная идея."
+  },
+  "63.1.3": {
+   "prompt": "Какое предложение подходит к этому?\n\nБесполезно стоять здесь и болтать."
+  },
+  "63.1.4": {
+   "prompt": "Какое предложение подходит к этому?\n\nЭто неважно."
+  },
+  "63.1.5": {
+   "prompt": "Какое предложение подходит к этому?\n\nНет смысла его искать."
+  },
+  "63.1.6": {
+   "prompt": "Какое предложение подходит к этому?\n\nБесполезно передо мной извиняться."
+  },
+  "63.1.7": {
+   "prompt": "Какое предложение подходит к этому?\n\nНе стоит с ним спорить."
+  },
+  "63.1.8": {
+   "prompt": "Какое предложение подходит к этому?\n\nОтель совсем недалеко отсюда пешком."
+  },
+  "63.2.2": {
+   "prompt": "Напишите предложение, которое начинается с There's no point … .\n\nЗачем работать, если тебе не нужны деньги?"
+  },
+  "63.2.3": {
+   "prompt": "Напишите предложение, которое начинается с There's no point … .\n\nНе пытайся заниматься, если устал."
+  },
+  "63.2.4": {
+   "prompt": "Напишите предложение, которое начинается с There's no point … .\n\nЗачем спешить, если у тебя полно времени?"
+  },
+  "63.3.2": {
+   "prompt": "Дополните предложения.\n\nМне трудно запоминать имена людей.\nI have a problem ___."
+  },
+  "63.3.3": {
+   "prompt": "Дополните предложения.\n\nЛюси легко нашла работу. Проблем не было.\nShe had no trouble ___."
+  },
+  "63.3.4": {
+   "prompt": "Дополните предложения.\n\nБилет на игру будет легко достать.\nYou won't have any problems ___."
+  },
+  "63.3.5": {
+   "prompt": "Дополните предложения.\n\nНам было легко понять друг друга.\nWe had no difficulty ___."
+  },
+  "63.4.10": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nБесполезно ___ сбежать. Отсюда не выбраться."
+  },
+  "63.4.2": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nСколько времени ты каждый день тратишь, чтобы ___ на работу и обратно?"
+  },
+  "63.4.3": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nКарен завтра уезжает в отпуск, поэтому она занята — ___ вещи."
+  },
+  "63.4.4": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЯ трачу слишком много времени, ___ телевизор."
+  },
+  "63.4.5": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nС холма открывался чудесный вид. Стоило ___ на вершину."
+  },
+  "63.4.6": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nНужно сохранять спокойствие. Нет смысла ___."
+  },
+  "63.4.7": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЭми учится играть на гитаре. Она много времени ___."
+  },
+  "63.4.8": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nГэри нравится новая работа. Он занят — ___ над новым проектом."
+  },
+  "63.4.9": {
+   "prompt": "Дополните предложения. Только одно слово.\n\nЯ решил, что не стоит ___ на эту должность. Шансов не было."
+  },
+  "63.5.2": {
+   "prompt": "Дополните предложения. Выберите из: go riding, go sailing, go shopping, go skiing, go swimming. Поставьте глагол в правильную форму.\n\nБыл очень жаркий день, поэтому мы ___ в озере."
+  },
+  "63.5.3": {
+   "prompt": "Дополните предложения. Выберите из: go riding, go sailing, go shopping, go skiing, go swimming. Поставьте глагол в правильную форму.\n\nВ горах много снега, так что мы сможем ___."
+  },
+  "63.5.4": {
+   "prompt": "Дополните предложения. Выберите из: go riding, go sailing, go shopping, go skiing, go swimming. Поставьте глагол в правильную форму.\n\nУ Хелен две лошади. Она регулярно ___."
+  },
+  "63.5.5": {
+   "prompt": "Дополните предложения. Выберите из: go riding, go sailing, go shopping, go skiing, go swimming. Поставьте глагол в правильную форму.\n\nДэна нет. Он ___. Ему нужно было кое-что купить."
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим *there's no point in / it's no use / it's no good + doing something* («нет смысла / бесполезно»):\nThere's no point in having a car if you never use it.\nThere was no point in waiting any longer, so we left.\nIt's no use worrying about what happened. There's nothing you can do about it.\nIt's no good trying to persuade me. You won't succeed.\n\nГоворим 'no point *in* …', но 'the point *of* …':\nThere's no point in having a car.\nWhat's the point of having a car if you never use it?",
+   "title": "there's no point in / it's no use / it's no good -ing"
+  },
+  {
+   "body": "Говорим *it's worth / it's not worth + doing something* («стоит / не стоит»):\nIt's a nice town. It's worth spending a few days there.\nOur flight was very early in the morning, so it wasn't worth going to bed.\n\nМожно сказать, что что-то *worth it* или *not worth it*:\nYou should spend a couple of days here. It's worth it.\nWe didn't go to bed. It wasn't worth it.\n\nТакже: something is worth doing, a movie is worth seeing и т. п.:\nIt's a great movie. It's worth seeing.\nThieves broke into the house, but didn't take anything. There was nothing worth stealing.\nIt's an interesting idea. It's worth thinking about.",
+   "title": "it's worth / it's not worth -ing"
+  },
+  {
+   "body": "Говорим *have trouble / difficulty / a problem + doing something* («иметь трудности с …»):\nI had no trouble finding a place to stay. (не trouble to find)\nDid you have a problem getting a visa?\nPeople sometimes have difficulty reading my writing.\n\nГоворим *spend / waste (time) + doing something* («тратить время на …»):\nHe spent hours trying to repair the clock.\nI waste a lot of time doing nothing.\nА также *'(be) busy doing something'* («быть занятым чем-то»):\nShe said she couldn't meet me. She was too busy doing other things.",
+   "title": "have trouble / difficulty / a problem -ing; spend / waste time -ing; busy -ing"
+  },
+  {
+   "body": "*go -ing* — для видов спорта и других занятий: go sailing, go swimming, go fishing, go riding, go hiking, go surfing, go scuba diving, go skiing, go jogging, go camping (а также go shopping):\nHow often do you go swimming?\nWe went skiing last year.\nTom isn't here. He's gone shopping.\nI've never been sailing. (gone и been — юнит 7B)",
+   "title": "go -ing (спорт и занятия)"
+  },
+  {
+   "body": "*Выражения + -ing*\nThere's no point in -ing: There's no point in waiting. (= бесполезно)\nIt's no use / It's no good -ing: It's no use complaining.\nIt's (not) worth -ing: The film is worth seeing. · It's not worth repairing.\nhave difficulty / trouble / a problem (in) -ing: I had difficulty finding the hotel.\nspend / waste (time / money) -ing: I spent two hours cleaning. · Don't waste time arguing.\nbe busy -ing: She's busy packing.\ngo -ing (занятия): go swimming / shopping / skiing / fishing / jogging\n\n*a waste of time / money + -ing*\nIt's a waste of time reading that.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ There's no point to wait. → ✓ There's no point in waiting.\n✗ The museum is worth to visit. → ✓ The museum is worth visiting.\n✗ I have difficulty to understand him. → ✓ I have difficulty understanding him.\n✗ I spent an hour to do it. → ✓ I spent an hour doing it.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 63
+}

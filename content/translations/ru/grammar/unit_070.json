@@ -1,0 +1,137 @@
+{
+ "exercises": {
+  "70.1.1b": {
+   "explanation": "Шум вообще — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nМы живём возле оживлённой дороги, поэтому ___."
+  },
+  "70.1.2a": {
+   "explanation": "Свет вообще — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\n___ идёт от солнца."
+  },
+  "70.1.2b": {
+   "explanation": "Лампа — исчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nЯ подумал, что в доме кто-то есть, потому что внутри горел ___."
+  },
+  "70.1.3a": {
+   "explanation": "Время вообще — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nУтром я спешил. У меня не было ___ на завтрак."
+  },
+  "70.1.3b": {
+   "explanation": "have a great time — исчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nНам очень понравился отпуск. Мы ___."
+  },
+  "70.1.4a": {
+   "explanation": "Стакан — исчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nМожно мне ___, пожалуйста?"
+  },
+  "70.1.4b": {
+   "explanation": "Стекло (материал) — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nОсторожно. Окно разбито, на полу ___."
+  },
+  "70.1.5a": {
+   "explanation": "Комната — исчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nМы остановились в отеле. У нас был ___."
+  },
+  "70.1.5b": {
+   "explanation": "room = место — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nУ нас большой гараж. Там ___ для двух машин."
+  },
+  "70.2.10": {
+   "explanation": "Все волосы — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\n___ слишком длинные. Тебе стоит ___ подстричь."
+  },
+  "70.2.2": {
+   "explanation": "luck — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nНам очень не повезло. У нас ___."
+  },
+  "70.2.3": {
+   "explanation": "Не 'a travel' о конкретной поездке.",
+   "prompt": "Какой вариант правильный?\n\nНаша ___ из Парижа в Москву на поезде была очень утомительной."
+  },
+  "70.2.4": {
+   "explanation": "chaos — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nКогда сработала пожарная сигнализация, начался ___."
+  },
+  "70.2.5": {
+   "explanation": "news — неисчисляемое (глагол в единственном числе).",
+   "prompt": "Какой вариант правильный?\n\nПлохие новости не ___ людей счастливыми."
+  },
+  "70.2.6": {
+   "explanation": "scenery — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nВ этой части страны ___."
+  },
+  "70.2.7": {
+   "explanation": "work — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nМне нравится моя работа, но это ___."
+  },
+  "70.2.8": {
+   "explanation": "Бумага (материал) — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nХочу распечатать документы, но в принтере закончилась ___."
+  },
+  "70.2.9": {
+   "explanation": "traffic — неисчисляемое.",
+   "prompt": "Какой вариант правильный?\n\nПоездка заняла много времени. Было ___."
+  },
+  "70.3.10": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\n___ от бури будет дорого чинить."
+  },
+  "70.3.2": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nУ нас нет ___, даже кровати или стола."
+  },
+  "70.3.3": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nВсем есть где сесть. ___ хватает."
+  },
+  "70.3.4": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nКто та женщина с короткими ___? Ты её знаешь?"
+  },
+  "70.3.5": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nАнглийский Карлы лучше, чем был. Она делает хороший ___."
+  },
+  "70.3.6": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nЕсли хочешь здесь фотографировать, нужно спросить ___."
+  },
+  "70.3.7": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nЯ не знал, что делать, поэтому попросил у Криса ___."
+  },
+  "70.3.8": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nНе думаю, что Дэн должен получить эту работу. У него недостаточно ___."
+  },
+  "70.3.9": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте множественное число (-s): advice, chair, damage, experience, experience, furniture, hair, luggage, permission, progress.\n\nКейт многое интересное пережила. Она могла бы написать книгу о своих ___."
+  },
+  "70.4.2": {
+   "prompt": "Что вы скажете в этой ситуации? Употребите слово в скобках.\n\nВы в туристическом центре. Хотите узнать, какие места посетить в городе.\n(information) I'd like …"
+  },
+  "70.4.3": {
+   "prompt": "Что вы скажете в этой ситуации? Употребите слово в скобках.\n\nВы студент. Хотите, чтобы преподаватель посоветовал, какие курсы выбрать.\n(advice) Can you give … ?"
+  },
+  "70.4.4": {
+   "prompt": "Что вы скажете в этой ситуации? Употребите слово в скобках.\n\nВы подавались на работу и только что узнали, что вас взяли. Звоните Тому.\n(good news) Hi, Tom. I … I got the job!"
+  },
+  "70.4.5": {
+   "prompt": "Что вы скажете в этой ситуации? Употребите слово в скобках.\n\nВы на вершине горы. Видно очень далеко. Красиво.\n(view) It … , isn't it?"
+  },
+  "70.4.6": {
+   "prompt": "Что вы скажете в этой ситуации? Употребите слово в скобках.\n\nВы смотрите в окно. Погода ужасная: холодно, мокро и ветрено.\n(weather) What … !"
+  }
+ },
+ "theory": [
+  {
+   "body": "Многие существительные бывают то исчисляемыми, то неисчисляемыми — обычно с изменением значения:\nDid you hear a noise just now? (= конкретный звук) / I can't work here. There's too much noise. (= шум вообще)\nI bought a paper to read. (= газету) / I need some paper to write on. (= бумага как материал)\nThere's a hair in my soup! (= один волос) / You've got very long hair. (не hairs) (= все волосы)\nThis is a nice room. (= комната) / You can't sit here. There isn't room. (= места)\nI had some interesting experiences while I was travelling. (= события, приключения) / I was offered the job because I had a lot of experience. (= опыт; не experiences)\nEnjoy your trip. Have a great time! / I can't wait. I don't have time.\n\nCoffee/tea/juice/beer и т. п. (напитки) обычно неисчисляемые: I don't like coffee very much.\nНо можно сказать *a coffee* (= чашка кофе), *two coffees* и т. п.: Two coffees and an orange juice, please.",
+   "title": "Существительные, которые бывают и исчисляемыми, и неисчисляемыми"
+  },
+  {
+   "body": "Эти существительные обычно неисчисляемые: *accommodation, advice, baggage, behaviour, bread, chaos, damage, furniture, information, luck, luggage, news, permission, progress, scenery, traffic, weather, work*.\n\nОбычно без a/an:\nI'm going to buy some bread. / … a loaf of bread. (не a bread)\nEnjoy your holiday! I hope you have good weather. (не a good weather)\nОбычно без множественного числа:\nWhere are you going to put all your furniture? (не furnitures)\nLet me know if you need more information. (не informations)\n*News* — неисчисляемое, не множественное число: The news was unexpected. (не The news were)\n*Travel* (существительное) — «путешествия вообще». Не говорим 'a travel' о конкретной поездке:\nThey spend a lot of money on travel. / We had a very good trip/journey. (не a good travel)\n\nСравните исчисляемые и неисчисляемые:\nI'm looking for a job. / I'm looking for work. (не a work)\nWhat a beautiful view! / What beautiful scenery!\nIt's a nice day today. / It's nice weather today.\nWe had a lot of bags. / We had a lot of baggage/luggage.\nThese chairs are mine. / This furniture is mine.\nThat's a good suggestion. / That's good advice.\nThere were a lot of cars. / There was a lot of traffic.\n\nСм. также: исчисляемые и неисчисляемые 1 — юнит 69; американский английский — Appendix 7.",
+   "title": "Обычно неисчисляемые существительные"
+  },
+  {
+   "body": "*То же существительное: исчисляемое = одна вещь / вид; неисчисляемое = вещество / общее понятие*\na chicken (животное) / some chicken (мясо)\na paper (газета) / some paper (бумага как материал)\na glass (стакан) / glass (стекло)\na hair (один волос) / hair (волосы): She has long hair.\na room (комната) / room (место): Is there room for me?\nan experience (случай, приключение) / experience (опыт): She has a lot of experience.\na time (раз) / time (время вообще): I've been there three times. / I don't have time.\na coffee (чашка кофе) / coffee (кофе вообще)\n\n*Travel и journey / trip; work и job*\ntravel (неисчисляемое, вообще) / a journey, a trip (исчисляемые)\nwork (неисчисляемое) / a job (исчисляемое)",
+   "title": "Структура: существительные, которые бывают и такими, и такими"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ She has long hairs. → ✓ She has long hair.\n✗ Have a good travel! → ✓ Have a good trip / journey!\n✗ I'm looking for a work. → ✓ I'm looking for work / a job.\n✗ There's no place in the car. (о свободном месте) → ✓ There's no room in the car.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 70
+}

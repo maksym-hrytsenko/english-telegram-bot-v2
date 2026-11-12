@@ -1,0 +1,124 @@
+{
+ "exercises": {
+  "64.1.2": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ открыл коробку. Я хотел посмотреть, что внутри."
+  },
+  "64.1.3": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ переехал в новую квартиру. Я хотел быть ближе к друзьям."
+  },
+  "64.1.4": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ не мог найти нож. Я хотел нарезать лук."
+  },
+  "64.1.5": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ позвонил в полицию. Я хотел сообщить об аварии."
+  },
+  "64.1.6": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ позвонил в отель. Хотел узнать, есть ли свободные номера."
+  },
+  "64.1.7": {
+   "prompt": "Составьте одно предложение с to … из двух частей.\n\nЯ нанял помощника. Мне был нужен кто-то, кто помогал бы с работой."
+  },
+  "64.2.10": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nОни сдали экзамены. Устроят вечеринку, чтобы ___."
+  },
+  "64.2.11": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nЯ не справлюсь со всей работой сам. Мне нужен кто-то, чтобы ___ мне."
+  },
+  "64.2.12": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nПочему ты так напуган? Здесь нечего ___ бояться."
+  },
+  "64.2.2": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nУ меня не хватает времени ___ всё, что нужно."
+  },
+  "64.2.3": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nЯ приехал домой на такси. У меня не было сил ___."
+  },
+  "64.2.4": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nХотите чего-нибудь ___? Кофе? Чай?"
+  },
+  "64.2.5": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nМожешь дать мне сумку, ___ эти вещи?"
+  },
+  "64.2.6": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nНа следующей неделе будет совещание, чтобы ___ проблему."
+  },
+  "64.2.7": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nНужна ли виза, чтобы ___ в США?"
+  },
+  "64.2.8": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nЯ видел Хелен на вечеринке, но не было возможности ___ с ней."
+  },
+  "64.2.9": {
+   "prompt": "Дополните предложения: to + подходящий глагол.\n\nМне нужна новая одежда. У меня нет ничего красивого, чтобы ___."
+  },
+  "64.3.2": {
+   "prompt": "Вставьте to или for.\n\nНам понадобится время, ___ принять решение."
+  },
+  "64.3.3": {
+   "prompt": "Вставьте to или for.\n\nЯ пошёл к стоматологу ___ осмотр."
+  },
+  "64.3.4": {
+   "prompt": "Вставьте to или for.\n\nОн очень старый. Ему нужен кто-то, ___ ухаживать за ним."
+  },
+  "64.3.5": {
+   "prompt": "Вставьте to или for.\n\nМожешь одолжить мне деньги ___ такси?"
+  },
+  "64.3.6": {
+   "prompt": "Вставьте to или for.\n\nТы носишь очки ___ чтения?"
+  },
+  "64.3.7": {
+   "prompt": "Вставьте to или for.\n\nЯ надел очки, ___ прочитать письмо."
+  },
+  "64.3.8a": {
+   "prompt": "Вставьте to или for.\n\nЖаль, что у нас нет сада, ___ дети to играть."
+  },
+  "64.3.8b": {
+   "prompt": "Вставьте to или for.\n\nЖаль, что у нас нет сада, for дети ___ играть."
+  },
+  "64.4.2": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nЯ тепло оделся. Не хотел замёрзнуть.\nI wore warm clothes ___."
+  },
+  "64.4.3": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nЯ дал Марку свой номер. Хотел, чтобы он мог со мной связаться.\nI gave Mark my phone number ___."
+  },
+  "64.4.4": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nМы говорили очень тихо. Не хотели, чтобы нас кто-то услышал.\nWe spoke very quietly ___."
+  },
+  "64.4.5": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nПожалуйста, приходите пораньше. Мы хотим начать совещание вовремя.\nPlease arrive early ___."
+  },
+  "64.4.6": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nМы составили список дел. Не хотели ничего забыть.\nWe made a list of things to do ___."
+  },
+  "64.4.7": {
+   "prompt": "Объедините два предложения в одно с помощью so that.\n\nЯ притормозил. Хотел, чтобы машина сзади могла обогнать.\nI slowed down ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим:\nI called the restaurant to reserve a table.\nWhat do you need to make bread?\nWe shouted to warn everybody of the danger.\nThis letter is to confirm the decisions we made at our meeting last week.\nThe president has a team of bodyguards to protect him.\nЗдесь *to …* выражает *цель* («чтобы …»): зачем кто-то что-то делает, имеет, нуждается или зачем что-то существует.",
+   "title": "to … для цели"
+  },
+  {
+   "body": "Говорим 'a place to park', 'something to eat', 'work to do' и т. п.:\nIt's hard to find a place to park in the city centre. (= место, где можно припарковаться)\nWould you like something to eat? (= что-нибудь, что можно съесть)\nDo you have much work to do? (= работы, которую нужно сделать)\n\nИногда после глагола стоит предлог (on, with и т. п.):\nIs there a chair to sit on? (= стул, на который можно сесть)\nI get lonely if there's nobody to talk to.\nI need something to open this bottle with.\n\nТакже *money/time/chance/opportunity/energy/courage (и т. п.) to do something*:\nThey gave us money to buy food.\nDo you have much opportunity to practise your English?\nI need a few days to think about your proposal.",
+   "title": "a place to park, something to eat"
+  },
+  {
+   "body": "*for + существительное*: We stopped for petrol. / I had to run for the bus.\n*to + глагол*: We stopped to get petrol. / I had to run to catch the bus.\n\nМожно сказать 'for somebody to do something':\nThere weren't any chairs for us to sit on, so we sat on the floor.\n\n*for (do)ing* — для чего *используется* вещь:\nThis brush is for washing the dishes.\nНо не для того, чтобы сказать, *зачем кто-то* что-то делает:\nI went into the kitchen to wash the dishes. (не for washing)\n\nО цели можно спрашивать *What … for?*:\nWhat is this switch for? (= для чего этот выключатель?)\nWhat did you do that for? (= зачем ты это сделал?)",
+   "title": "for … и to …"
+  },
+  {
+   "body": "*so that* (а не to …) употребляем особенно с *can/could* и *will/would*:\nShe's learning English so that she can study in Canada.\nWe moved to London so that we could see our friends more often.\nI hurried so that I wouldn't be late. (= потому что не хотел опоздать)\n*that* можно опустить: I hurried so that I wouldn't be late. / I hurried so I wouldn't be late.",
+   "title": "so that"
+  },
+  {
+   "body": "*to + глагол = цель (зачем кто-то что-то делает)*\nI went to the shop to buy bread. (не for buy / for buying)\nShe's saving money to buy a car.\nТакже: in order to / so as to (официальнее): We left early in order to avoid the traffic.\nОтрицание: in order not to / so as not to: I wrote it down so as not to forget.\n\n*for + существительное = цель*\nI went to the shop for some bread. · Let's go out for a walk.\nfor + -ing = для чего предназначена вещь: This knife is for cutting bread.\n\n*so that + придаточное (с can / could / will / would)*\nI'll give you my number so that you can call me.\nShe spoke slowly so that everyone would understand.\nso that — для отрицания или другого подлежащего: I left early so that I wouldn't be late.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I came here for learn English. → ✓ I came here to learn English.\n✗ I went out for buying food. → ✓ I went out to buy food.\n✗ I left early for not being late. → ✓ I left early so that I wouldn't be late / so as not to be late.\n✗ I'll call you so that tell you. → ✓ I'll call you to tell you.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 64
+}

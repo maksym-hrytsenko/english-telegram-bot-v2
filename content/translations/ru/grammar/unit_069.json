@@ -1,0 +1,146 @@
+{
+ "exercises": {
+  "69.1.10": {
+   "explanation": "problem — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЕсли у тебя будет проблема, я постараюсь помочь."
+  },
+  "69.1.11": {
+   "explanation": "idea — исчисляемое в единственном числе: an.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nМне нравится твоё предложение. Это интересная идея."
+  },
+  "69.1.12": {
+   "explanation": "paint (вещество) — неисчисляемое.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЧувствуешь запах краски?"
+  },
+  "69.1.13": {
+   "explanation": "game — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЯ люблю волейбол. Это хорошая игра."
+  },
+  "69.1.14": {
+   "explanation": "jewellery — неисчисляемое.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЛиза обычно не носит украшений."
+  },
+  "69.1.15": {
+   "explanation": "necklace — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nНа Джейн было красивое ожерелье."
+  },
+  "69.1.16": {
+   "explanation": "airport — исчисляемое в единственном числе: an.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nВ этом городе есть аэропорт?"
+  },
+  "69.1.3": {
+   "explanation": "restaurant — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nВ прошлые выходные мы ходили в очень хороший ресторан."
+  },
+  "69.1.4": {
+   "explanation": "toothpaste — неисчисляемое.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЯ чищу зубы зубной пастой."
+  },
+  "69.1.5": {
+   "explanation": "toothbrush — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЯ чищу зубы зубной щёткой."
+  },
+  "69.1.6": {
+   "explanation": "bank — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nСкажите, пожалуйста, здесь поблизости есть банк?"
+  },
+  "69.1.7": {
+   "explanation": "company — исчисляемое в единственном числе: an (перед гласным звуком).",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nМой брат работает в страховой компании."
+  },
+  "69.1.8": {
+   "explanation": "violence — неисчисляемое.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nЯ не люблю насилие."
+  },
+  "69.1.9": {
+   "explanation": "hotel — исчисляемое в единственном числе: a.",
+   "prompt": "Нужен ли в предложении a/an? Если предложение правильное, напишите OK. Если нет — напишите исправленную фразу.\n\nКогда мы были в Риме, мы остановились в большом отеле."
+  },
+  "69.2.10": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nСердце гонит ___ по телу."
+  },
+  "69.2.11": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nМы не можем дольше тянуть. Нужно скоро принять ___."
+  },
+  "69.2.12": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nВчера у меня было ___ на работу. Прошло довольно хорошо."
+  },
+  "69.2.3": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nЯ не мог попасть в дом. У меня не было ___."
+  },
+  "69.2.4": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nСегодня очень тепло. Почему ты в ___?"
+  },
+  "69.2.5": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nХочешь ___ в напиток?"
+  },
+  "69.2.6": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nГолоден? Съешь ___!"
+  },
+  "69.2.7": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nНаша жизнь была бы очень трудной без ___."
+  },
+  "69.2.8": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nИзвините, можно задать вам ___?"
+  },
+  "69.2.9": {
+   "prompt": "Дополните предложения одним из слов. Где нужно, употребляйте a/an: accident, biscuit, blood, coat, decision, electricity, ice, interview, key, moment, music, question.\n\nЯ ещё не готов. Можешь подождать ___?"
+  },
+  "69.3.10": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nКажется, будет дождь. У тебя есть ___, который можно одолжить?"
+  },
+  "69.3.11": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nНа скольких ___ ты говоришь?"
+  },
+  "69.3.12": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nНаша квартира очень маленькая. У нас мало ___."
+  },
+  "69.3.2": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nВ неделе семь ___."
+  },
+  "69.3.3": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nВегетарианец — человек, который не ест ___."
+  },
+  "69.3.4": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nВозле кинотеатра стояла ___ людей, которые ждали фильм."
+  },
+  "69.3.5": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nЯ не умею рассказывать ___."
+  },
+  "69.3.6": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nВчера вечером я ходил гулять с несколькими своими ___."
+  },
+  "69.3.7": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nСегодня в городе было очень мало ___. Улицы почти пустые."
+  },
+  "69.3.8": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nПойду прогуляюсь. Мне нужен свежий ___."
+  },
+  "69.3.9": {
+   "prompt": "Дополните предложения одним из слов: air, day, friend, joke, language, meat, patience, people, picture, queue, space, umbrella. Иногда нужно множественное число (-s), иногда — a/an.\n\nПол всегда хочет всё быстро. У него не так много ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Существительное бывает *исчисляемым* или *неисчисляемым*.\n\n*Исчисляемое*: I eat a banana every day. I like bananas.\nBanana — исчисляемое существительное. Оно имеет единственное (banana) и множественное число (bananas). С ним можно употреблять числа: one banana, two bananas и т. п.\nОбычно исчисляемые:\nKate was singing a song. / There's a nice beach near here. / Do you have a ten-pound note? / It wasn't your fault. It was an accident. / There are no batteries in the radio. / We don't have enough cups.\n\n*Неисчисляемое*: I eat rice every day. I like rice.\nRice — неисчисляемое существительное. Оно имеет только одну форму (rice), множественного числа нет. Числа с ним не употребляем: не 'one rice', 'two rices'.\nОбычно неисчисляемые:\nKate was listening to music. / There's sand in my shoes. / Do you have any money? / It wasn't your fault. It was bad luck. / There is no electricity in this house. / We don't have enough water.",
+   "title": "Исчисляемые и неисчисляемые существительные"
+  },
+  {
+   "body": "*Исчисляемые*: с единственным числом употребляем *a/an*: a beach, a student, an umbrella.\nИсчисляемое существительное в единственном числе не употребляется *само* (без a/the/my и т. п.):\nDo you want a banana? (не want banana)\nThere's been an accident. (не There's been accident)\nВо множественном — можно без артикля:\nI like bananas. (= бананы вообще)\nAccidents can be prevented.\n\n*Неисчисляемые*: a/an не употребляем. Не говорим 'a sand', 'a music', 'a rice'. Но часто можно *a … of*: a bowl / a packet / a grain of rice.\nНеисчисляемые можно употреблять сами (без the/my/some и т. п.):\nI eat rice every day.\nThere's blood on your shirt.\nCan you hear music?",
+   "title": "a/an с исчисляемыми; без a/an с неисчисляемыми"
+  },
+  {
+   "body": "*some* и *any* употребляем и с множественным числом исчисляемых, и с неисчисляемыми:\nWe sang some songs. / Did you buy any apples?\nWe listened to some music. / Did you buy any apple juice?\n\n*many* и *few* — с множественным числом исчисляемых:\nWe didn't take many pictures. / I have a few things to do.\n*much* и *little* — с неисчисляемыми:\nWe didn't do much shopping. / I have a little work to do.\n\nСм. также: исчисляемые и неисчисляемые 2 — юнит 70; children / the children — 75; some и any — 85; many/much/few/little — 87.",
+   "title": "some/any, many/few, much/little"
+  },
+  {
+   "body": "*Исчисляемые существительные: можно посчитать, есть множественное число*\na car / two cars · a job / jobs · an idea / ideas\nВ единственном числе нужно a / an / the / my и т. п.: I've got a car. (не I've got car.)\n\n*Неисчисляемые существительные: без множественного числа, без a / an*\nwater · money · music · rice · advice · information · news · furniture · luggage · equipment · work · travel · weather · bread · traffic · progress · homework · knowledge\nI need some advice. (не an advice / advices)\nНеисчисляемые — с глаголом в единственном числе: The news is good. · Your luggage is heavy.\n\n*Чтобы посчитать: a piece of / a bit of / a glass of …*\na piece of advice · a piece of furniture · a loaf of bread · a bottle of water · an item of news",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Can you give me an advice? → ✓ Can you give me some advice / a piece of advice?\n✗ The news are bad. → ✓ The news is bad.\n✗ We bought new furnitures. → ✓ We bought new furniture.\n✗ I have a good job and a lot of works. → ✓ … and a lot of work.\n✗ What a beautiful weather! → ✓ What beautiful weather!",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 69
+}
