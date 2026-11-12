@@ -1,0 +1,133 @@
+{
+ "exercises": {
+  "82.1.2": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nБен упал с лестницы, но, к счастью, не ___."
+  },
+  "82.1.3": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nСью не виновата. Ей не стоит ___."
+  },
+  "82.1.4": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nПопробуй понять, что я чувствую. Тебе нужно ___ на моё место."
+  },
+  "82.1.5": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nДети отлично провели время на пляже. Они правда ___."
+  },
+  "82.1.6": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nОсторожно! Сковорода горячая. Не ___."
+  },
+  "82.1.7": {
+   "prompt": "Дополните предложения: myself/yourself и т. п. + один из глаголов в правильной форме: blame, burn, enjoy, express, hurt, introduce, put.\n\nИногда я не могу точно сказать, что имею в виду. Хотел бы лучше ___."
+  },
+  "82.2.2": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nЭто не моя вина. Ты не можешь обвинять ___."
+  },
+  "82.2.3": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nТо, что я сделал, было очень плохо. Мне стыдно за ___."
+  },
+  "82.2.4": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nУ нас проблема. Надеюсь, ты сможешь помочь ___."
+  },
+  "82.2.5": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\n«Можно ещё печенье?» — «Конечно. Угощайся!» (Help ___)"
+  },
+  "82.2.6": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nХочу познакомить тебя с Сарой. Я представлю ___ ей."
+  },
+  "82.2.7": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nНе волнуйся за нас. Мы позаботимся о ___."
+  },
+  "82.2.8": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nНе волнуйся за детей. Я позабочусь о ___."
+  },
+  "82.2.9": {
+   "prompt": "Вставьте myself/yourself/ourselves и т. п. или me/you/us и т. п.\n\nЯ дал им ключ от нашего дома, чтобы они могли ___ войти (let ___ in)."
+  },
+  "82.3.3": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nВчера мне было плохо, но сегодня я ___ гораздо лучше."
+  },
+  "82.3.4": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nЯ вылез из бассейна и ___ полотенцем."
+  },
+  "82.3.5": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nЯ пытался заниматься, но не мог ___."
+  },
+  "82.3.6": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nЕсли на тебя нападут, ты имеешь право ___."
+  },
+  "82.3.7": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nСегодня вечером я иду гулять с Крисом. Мы ___ в 7:30."
+  },
+  "82.3.8": {
+   "prompt": "Дополните предложения. Где нужно, употребляйте myself/yourself и т. п. Выберите из: concentrate, defend, dry, enjoy, feel, meet, relax, shave.\n\nТы постоянно спешишь. Почему бы тебе не сесть и не ___?"
+  },
+  "82.4.2": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nЕсли люди слишком много работают, они могут довести ___ до болезни."
+  },
+  "82.4.3": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nТы нужен мне, а я тебе. Мы нужны ___."
+  },
+  "82.4.4": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nВ Британии друзья часто дарят ___ подарки на Рождество."
+  },
+  "82.4.5": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nНекоторые люди эгоисты. Они думают только о ___."
+  },
+  "82.4.6": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nМы с Трейси теперь редко видим ___."
+  },
+  "82.4.7": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nМы не могли попасть в дом. Мы заперли ___ снаружи."
+  },
+  "82.4.8": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nОни поссорились. Теперь не разговаривают ___."
+  },
+  "82.4.9a": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nМы раньше никогда не встречались, поэтому представили ___ each other."
+  },
+  "82.4.9b": {
+   "prompt": "Дополните предложения: ourselves/themselves или each other.\n\nМы раньше никогда не встречались, поэтому представили ourselves ___."
+  },
+  "82.5.2": {
+   "prompt": "Дополните предложения с myself/yourself и т. п. Употребляйте глагол в скобках.\n\nЯ не покупал этот торт в магазине. I ___. (make)"
+  },
+  "82.5.3": {
+   "prompt": "Дополните предложения с myself/yourself и т. п. Употребляйте глагол в скобках.\n\n«Кто тебе сказал, что Лора уезжает?» — «Laura ___.» (tell)"
+  },
+  "82.5.4": {
+   "prompt": "Дополните предложения с myself/yourself и т. п. Употребляйте глагол в скобках.\n\nЯ не знаю, что они будут делать. Думаю, они и сами ___. (know)"
+  },
+  "82.5.5": {
+   "prompt": "Дополните предложения с myself/yourself и т. п. Употребляйте глагол в скобках.\n\n«Кто стрижёт Пола?» — «Никто. He ___.» (cut)"
+  },
+  "82.5.6": {
+   "prompt": "Дополните предложения с myself/yourself и т. п. Употребляйте глагол в скобках.\n\n«Можешь позвонить Сэму вместо меня?» — «Почему ты не можешь ___?» (do)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Возвратные местоимения:\nединственное число (-self): myself, yourself (к одному человеку), himself/herself/itself\nмножественное число (-selves): ourselves, yourselves (к нескольким), themselves\n\nСравните:\nLisa introduced me to the other guests. / I introduced myself to the other guests.\nSteve introduced himself to the other guests. ('Hi, I'm Steve.')\nmyself/yourself/himself и т. п. употребляем, когда *подлежащее и дополнение — одно и то же лицо* («себя»):\nI don't want you to pay for me. I'll pay for myself. (не I'll pay for me)\nAmy had a great holiday. She really enjoyed herself.\nDo you talk to yourself sometimes? (к одному человеку)\nIf you want more to eat, help yourselves. (к нескольким)",
+   "title": "Возвратные местоимения"
+  },
+  {
+   "body": "После *feel/relax/concentrate/meet* myself и т. п. не употребляем:\nI feel nervous. I can't relax.\nYou need to concentrate. (не concentrate yourself)\nWhat time shall we meet tomorrow?\nОбычно не употребляем и после *wash/shave/dress*:\nHe got up, washed, shaved and dressed. (не washed himself и т. п.)\nМожно также get dressed (He got dressed).",
+   "title": "Не после feel, relax, concentrate, meet, wash, shave, dress"
+  },
+  {
+   "body": "Kate and Joe stood in front of the mirror and looked at *themselves*. (= каждый смотрел на себя, оба вместе)\nKate looked at Joe, and Joe looked at Kate. They looked at *each other*. (= друг на друга)\nВместо each other можно *one another*:\nHow long have you and Ben known each other? / … known one another?\nSue and Alice don't like each other. / … don't like one another.\nDo they live near each other? / … near one another?",
+   "title": "-selves и each other"
+  },
+  {
+   "body": "myself/yourself и т. п. употребляем также для *усиления* («сам»):\n'Who repaired your bike?' 'I repaired it myself.' (= сам, а не кто-то другой)\nI'm not going to do your work for you. You can do it yourself. (= ты сам, а не я)\nLet's paint the house ourselves. It will be much cheaper.\nThe film itself wasn't very good, but I loved the music.\nI don't think Lisa will get the job she applied for. Lisa doesn't think so herself. / Lisa herself doesn't think so.\n\nСм. также: get dressed / get married — юнит 44D; by myself / by yourself — 83D.",
+   "title": "myself = именно я (усиление)"
+  },
+  {
+   "body": "*Возвратные местоимения*\nI → myself · you → yourself (один человек) / yourselves (несколько) · he → himself · she → herself · it → itself · we → ourselves · they → themselves\n\n*Когда подлежащее и дополнение — одно и то же лицо*\nI cut myself. · She taught herself Spanish. · Help yourself!\nНе употребляются с wash, shave, dress, feel, relax, concentrate, meet (обычно): I got dressed. · I feel good. · Try to relax.\n\n*each other = one another (двое делают друг другу)*\nThey looked at themselves. (каждый в зеркало на себя)\nThey looked at each other. (A на B, B на A)\n\n*myself для подчёркивания = именно я, а не кто-то другой*\nI painted the house myself. · Did you make it yourself?\nThe film itself was good, but the cinema was cold.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I feel myself tired. → ✓ I feel tired.\n✗ We met ourselves at the station. → ✓ We met at the station.\n✗ They love themselves. (имея в виду друг друга) → ✓ They love each other.\n✗ He hurt him. (тот же человек) → ✓ He hurt himself.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 82
+}

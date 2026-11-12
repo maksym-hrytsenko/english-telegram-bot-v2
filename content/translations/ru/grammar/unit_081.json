@@ -1,0 +1,140 @@
+{
+ "exercises": {
+  "81.1.10": {
+   "explanation": "Вещь: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nСколько стоит новая стиральная машина?\nCheck: the cost of a new washing machine"
+  },
+  "81.1.11": {
+   "explanation": "Множественное на -s: neighbours'.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nСад наших соседей очень маленький.\nCheck: The garden of our neighbours"
+  },
+  "81.1.12": {
+   "explanation": "Человек: -'s.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nУ Дэвида очень длинные волосы.\nCheck: The hair of David"
+  },
+  "81.1.13": {
+   "explanation": "Вещь: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЯ работаю на первом этаже здания.\nCheck: the ground floor of the building"
+  },
+  "81.1.14": {
+   "explanation": "Человек: -'s.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЯ не смог пойти на вечеринку своего лучшего друга.\nCheck: the party of my best friend"
+  },
+  "81.1.15": {
+   "explanation": "Длинная группа слов: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nДжордж — брат человека, которого я знал в колледже.\nCheck: the brother of somebody I knew at college"
+  },
+  "81.1.16": {
+   "explanation": "Ben's parents' car.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nТы видел машину родителей Бена?\nCheck: the car of the parents of Ben"
+  },
+  "81.1.17": {
+   "explanation": "Вещь: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЧто значит это выражение?\nCheck: the meaning of this expression"
+  },
+  "81.1.18": {
+   "explanation": "Организация: of или -'s.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nТы согласен с политикой правительства?\nCheck: the policy of the government"
+  },
+  "81.1.3": {
+   "explanation": "Человек: -'s.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЭто зонт твоего друга?\nCheck: the umbrella of your friend"
+  },
+  "81.1.4": {
+   "explanation": "the top of …",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nНапишите своё имя вверху страницы.\nCheck: the top of the page"
+  },
+  "81.1.5": {
+   "explanation": "Человек: -'s.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЯ никогда не видел дочь Джеймса.\nCheck: the daughter of James"
+  },
+  "81.1.6": {
+   "explanation": "-'s после последнего имени.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nСколько лет сыну Хелен и Энди?\nCheck: the son of Helen and Andy"
+  },
+  "81.1.7": {
+   "explanation": "Вещь: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nМы не знаем причины проблемы.\nCheck: the cause of the problem"
+  },
+  "81.1.8": {
+   "explanation": "Вещь: of.",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nЯ не знаю слов этой песни.\nCheck: the words of this song"
+  },
+  "81.1.9": {
+   "explanation": "children's (множественное без -s).",
+   "prompt": "Естественнее ли здесь -'s или -'? Если фраза после 'Check:' правильная, напишите OK. Если нет — напишите лучший вариант.\n\nДрузья твоих детей пришли.\nCheck: The friends of your children"
+  },
+  "81.2.2": {
+   "prompt": "Какой вариант правильный?\n\nЗавтра день рождения моего ___."
+  },
+  "81.2.3": {
+   "prompt": "Какой вариант правильный?\n\nТе ___ красивые. Купим немного?"
+  },
+  "81.2.4": {
+   "prompt": "Какой вариант правильный?\n\n___ одежда дорогая."
+  },
+  "81.2.5": {
+   "prompt": "Какой вариант правильный?\n\nЦюрих — самый большой город ___."
+  },
+  "81.2.6": {
+   "prompt": "Какой вариант правильный?\n\nРодители твоих ___ — это твои бабушки и дедушки."
+  },
+  "81.2.7": {
+   "prompt": "Какой вариант правильный?\n\nЯ сделал много ___ в отпуске."
+  },
+  "81.2.8": {
+   "prompt": "Какой вариант правильный?\n\nЭто не моё пальто. Оно ___."
+  },
+  "81.2.9": {
+   "prompt": "Какой вариант правильный?\n\nТы читал какие-нибудь стихи ___?"
+  },
+  "81.3.2": {
+   "prompt": "Напишите новое предложение, начиная с указанных слов.\n\nБуря на прошлой неделе нанесла большой ущерб.\nLast …"
+  },
+  "81.3.3": {
+   "prompt": "Напишите новое предложение, начиная с указанных слов.\n\nЕдинственный кинотеатр в городе закрылся.\nThe town's …"
+  },
+  "81.3.4": {
+   "prompt": "Напишите новое предложение, начиная с указанных слов.\n\nПогода в Британии очень переменчивая.\nBritain's …"
+  },
+  "81.3.5": {
+   "prompt": "Напишите новое предложение, начиная с указанных слов.\n\nТуризм — главная отрасль региона.\nThe region's …"
+  },
+  "81.4.2": {
+   "prompt": "Дополните предложения, воспользовавшись информацией.\n\nЕсли я выхожу из дома в 8:40 и иду пешком в центр, я там в 9:00.\nSo it's ___ from my house to the centre. (walk)"
+  },
+  "81.4.3": {
+   "prompt": "Дополните предложения, воспользовавшись информацией.\n\nЯ ухожу в отпуск 12-го. На работу нужно вернуться 26-го.\nSo I've got ___. (holiday)"
+  },
+  "81.4.4": {
+   "prompt": "Дополните предложения, воспользовавшись информацией.\n\nЯ уснул в 3 часа ночи и проснулся через час. Потом не мог уснуть.\nSo last night I only had ___. (sleep)"
+  }
+ },
+ "theory": [
+  {
+   "body": "*-'s* (апостроф + s) употребляем в основном для *людей и животных*:\nTom's computer isn't working. (не the computer of Tom)\nHow old are Chris's children? (не the children of Chris)\nWhat's your sister's name?\nWhat's Tom's sister's name?\nBe careful. Don't step on the cat's tail.\n\n-'s можно употребить и без существительного после него:\nThis isn't my book. It's my sister's. (= книга сестры)\nПосле длинной группы слов -'s не употребляем:\nmy friend's mother, но the mother of the man we met yesterday (не the man we met yesterday's mother)\nОбратите внимание: a woman's hat (= женская шляпа), a boy's name (= мужское имя), a bird's egg (= птичье яйцо).",
+   "title": "-'s для людей и животных"
+  },
+  {
+   "body": "С *единственным числом* — *-'s*:\nmy sister's room (= комната сестры — одна сестра), Mr Carter's house (= его дом)\nС *множественным* (sisters, friends и т. п.) апостроф ставим *после s*:\nmy sisters' room (= комната сестёр — две или больше), the Carters' house (= дом супругов Картер)\nЕсли множественное число не оканчивается на -s (men/women/children/people) — *-'s*:\nthe men's changing room, a children's book (= книга для детей)\n-'s можно поставить после нескольких существительных:\nJack and Karen's children, Mr and Mrs Carter's house",
+   "title": "sister's / sisters' / children's"
+  },
+  {
+   "body": "Для вещей, понятий и т. п. обычно употребляем *of*:\nthe temperature of the water (не the water's temperature)\nthe name of the book, the owner of the restaurant\nГоворим *the beginning/end/middle of … / the top/bottom of … / the front/back/side of …*:\nthe beginning of the month (не the month's beginning), the top of the hill, the back of the car",
+   "title": "of … для вещей и понятий"
+  },
+  {
+   "body": "Для *организаций* (группы людей) обычно можно и -'s, и of …:\nthe government's decision / the decision of the government\nthe company's success / the success of the company\n-'s употребляем и для *мест*: the city's streets, the world's population, Italy's prime minister\n\n-'s — со *словами времени* (yesterday / next week и т. п.):\nDo you still have yesterday's newspaper?\nNext week's meeting has been cancelled.\nТак же: today's / tomorrow's / this evening's / Monday's и т. п.\n-'s (или -s' во множественном) — и с *промежутками времени*:\nI've got a week's holiday starting on Monday.\nJulia has got three weeks' holiday.\nI live near the station – it's only ten minutes' walk.\n\nСм. также: существительное + существительное — юнит 80; a three-hour journey — 80E; -'s (= is или has) в сокращениях — Appendix 5.2.",
+   "title": "Организации, места, время: -'s"
+  },
+  {
+   "body": "*-'s для людей и животных (а также организаций, мест)*\nmy sister's name · the cat's tail · the company's success · Kyiv's parks\nмножественное на -s: только апостроф: my parents' house · the students' books\nнеправильное множественное: -'s: the children's toys · women's rights\n\n*of для вещей, понятий, начала / конца и т. п.*\nthe name of the book (the book's name возможно, но реже) · the end of the film · the top of the page · the cause of the problem\n\n*-'s с выражениями времени*\ntoday's newspaper · yesterday's meeting · next week's party · a week's holiday · two hours' drive\n\n*-'s без существительного = чей-то дом / магазин*\nI'm staying at my aunt's. · She's at the doctor's.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ the car of my brother → ✓ my brother's car\n✗ my parent's house (двое родителей) → ✓ my parents' house\n✗ the childrens' toys → ✓ the children's toys\n✗ the page's top → ✓ the top of the page",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 81
+}

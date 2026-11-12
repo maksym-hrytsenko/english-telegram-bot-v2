@@ -1,0 +1,148 @@
+{
+ "exercises": {
+  "84.1.10a": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nЗдесь ___ часто очень холодно, но there isn't много снега."
+  },
+  "84.1.10b": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nЗдесь It's часто очень холодно, но ___ много снега."
+  },
+  "84.1.11": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nЯ ничего не видел. ___ совсем темно."
+  },
+  "84.1.12a": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\n«___ здесь поблизости книжный магазин?» — «Да, there's один на Хадсон-стрит.»"
+  },
+  "84.1.12b": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\n«Is there здесь поблизости книжный магазин?» — «Да, ___ один на Хадсон-стрит.»"
+  },
+  "84.1.13a": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nСейчас ___ трудно найти работу. There's высокая безработица."
+  },
+  "84.1.13b": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nСейчас It's трудно найти работу. ___ высокая безработица."
+  },
+  "84.1.14a": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nКогда мы пришли в кино, ___ очередь. It was очень длинная, поэтому мы решили не ждать."
+  },
+  "84.1.14b": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nКогда мы пришли в кино, there was очередь. ___ очень длинная, поэтому мы решили не ждать."
+  },
+  "84.1.3": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\n___ что-то не так со стиральной машиной. Она плохо работает."
+  },
+  "84.1.4": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nВчера я хотел сходить в музей, но ___ времени."
+  },
+  "84.1.5": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nЧто это за новое здание? ___ отель?"
+  },
+  "84.1.6": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nКак нам перейти реку? ___ мост?"
+  },
+  "84.1.7": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nНесколько дней назад ___ сильная буря, которая нанесла большой ущерб."
+  },
+  "84.1.8": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\nНе могу найти телефон. ___ в сумке — я только что смотрел."
+  },
+  "84.1.9": {
+   "prompt": "Вставьте there is/was или it is/was (утверждение, отрицание или вопрос).\n\n___ ничего интересного по телевизору, поэтому я выключил."
+  },
+  "84.2.2": {
+   "prompt": "Прочитайте первое предложение и напишите предложение, которое начинается с There … .\n\nЭтот суп очень солёный.\nThere … in the soup."
+  },
+  "84.2.3": {
+   "prompt": "Прочитайте первое предложение и напишите предложение, которое начинается с There … .\n\nКоробка была пустая.\n… in the box."
+  },
+  "84.2.4": {
+   "prompt": "Прочитайте первое предложение и напишите предложение, которое начинается с There … .\n\nНа встречу пришло около 50 человек.\n… at the meeting."
+  },
+  "84.2.5": {
+   "prompt": "Прочитайте первое предложение и напишите предложение, которое начинается с There … .\n\nФильм очень жестокий."
+  },
+  "84.2.6": {
+   "prompt": "Прочитайте первое предложение и напишите предложение, которое начинается с There … .\n\nМне нравится этот город — здесь оживлённо."
+  },
+  "84.3.2": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\n«У нас есть яйца?» — «Не уверен. ___ несколько в холодильнике.»"
+  },
+  "84.3.3": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\nДумаю, всё будет в порядке. ___ никаких проблем."
+  },
+  "84.3.4": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\nПосмотри на те тучи. ___ гроза. Я уверен."
+  },
+  "84.3.5": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\nВ деревне нет школы. ___, но её закрыли несколько лет назад."
+  },
+  "84.3.6": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\nНа этой дороге ездят слишком быстро. Думаю, ___ ограничение скорости."
+  },
+  "84.3.7": {
+   "prompt": "Дополните предложения: there would be, there used to be и т. п. Выберите из: won't, may, would, wouldn't, should, used to, is going to.\n\nЕсли бы люди не были такими агрессивными, ___ войн."
+  },
+  "84.4.10": {
+   "explanation": "Что-то есть: there.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nПроблем с парковкой не будет. Где-то наверняка есть парковка."
+  },
+  "84.4.11": {
+   "explanation": "Конкретная ситуация: it.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nИзвини за то, что случилось. Это была моя вина."
+  },
+  "84.4.12": {
+   "explanation": "Кто-то есть: there (дважды).",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nМне сказали, что на вокзале меня кто-то встретит, но никого не было."
+  },
+  "84.4.3": {
+   "explanation": "Что-то есть (существует): there.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nПосле лекции будет возможность задать вопросы."
+  },
+  "84.4.4": {
+   "explanation": "Что-то есть: there.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nПочему она была такой неприветливой? Наверное, была причина."
+  },
+  "84.4.5": {
+   "explanation": "It … to live — правильно.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nМне нравится, где я живу, но у моря было бы лучше."
+  },
+  "84.4.6": {
+   "explanation": "Время: it.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nСколько времени прошло с тех пор, как ты в последний раз был в театре?"
+  },
+  "84.4.7": {
+   "explanation": "Что-то существовало: there.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nКогда-то здесь было много туристов, а теперь мало приезжает."
+  },
+  "84.4.8": {
+   "explanation": "Чего-то нет: there.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nМой телефон здесь не работает. Нет сигнала."
+  },
+  "84.4.9": {
+   "explanation": "Факт/время: it.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — замените it на there и напишите исправленную часть.\n\nВчера был день рождения Кена. Мы устроили вечеринку."
+  }
+ },
+ "theory": [
+  {
+   "body": "A: There's a new restaurant in Hill Street. B: Yes, I know. I've heard it's very good.\n*there …* говорим, когда упоминаем что-то *впервые*, чтобы сказать, что оно *существует* («есть»):\nThere's a new restaurant in Hill Street.\nI'm sorry I'm late. There was a lot of traffic. (не It was a lot of traffic)\nThings are very expensive now. There has been a big rise in the cost of living.\n\n*It* = конкретная вещь, место, факт, ситуация:\nWe went to the new restaurant. It's very good. (It = ресторан)\nI wasn't expecting her to call me. It was a complete surprise. (It = то, что она позвонила)\n\nСравните: I like this town. There's a lot to do here. It's an interesting place.\n*There* также значит «туда, там»:\nThe house is unoccupied. There's nobody living there. (= в доме)",
+   "title": "there … и it …"
+  },
+  {
+   "body": "Можно сказать: *there will be / there must be / there might be / there must have been / there should have been / there would have been / there is sure to be / there is bound to be / there is going to be / there is likely to be / there is supposed to be / there used to be* и т. п.:\n'Is there a flight to Rome tonight?' 'There might be. I'll check online.'\nIf people drove more carefully, there wouldn't be so many accidents.\nI could hear music coming from the house. There must have been somebody at home.\nThere's bound to be a cafe somewhere near here. (= наверняка есть)\n\nСравните there и it:\nThey live on a busy road. There must be a lot of noise from the traffic. / It must be very noisy. (It = жизнь у дороги)\nThere used to be a cinema here, but it closed a few years ago. / That building is now a supermarket. It used to be a cinema.\nThere's sure to be a flight to Rome tonight. / There's a flight to Rome tonight, but it's sure to be full. (it = рейс)",
+   "title": "there will be, there must have been, there used to be"
+  },
+  {
+   "body": "Говорим: *It's dangerous to walk in the road.* (не To walk in the road is dangerous)\nВ таких предложениях обычно в начале ставим It …:\nIt didn't take us long to get here.\nIt's a shame (that) you can't come to the party.\nIt's not worth waiting any longer. Let's go.\nit также употребляем, говоря о *расстоянии, времени и погоде*:\nHow far is it from here to the airport?\nIt's a long time since we last saw you.\nСравните: It was windy. но There was a cold wind.\n\nСм. также: supposed to — юнит 45B; it's worth / there's no point — 63A; sure to / bound to — 65E; there is + -ing/-ed — 97.",
+   "title": "It's dangerous to …; расстояние, время, погода"
+  },
+  {
+   "body": "*there is / there are = что-то существует, есть (упоминается впервые)*\nThere's a new restaurant in our street. · There are two problems.\nОтрицание: there isn't / there aren't · Вопрос: Is there … ? Are there … ?\nВсе времена: there was / there were · there will be · there has been · there must be · there used to be\nThere's going to be a storm. · There might be a problem.\n\n*it = конкретная вещь, о которой уже шла речь*\nThere's a new restaurant. It's very good.\n\n*it для времени, погоды, расстояния и в начале предложения*\nIt's 5 o'clock. · It's raining. · It's 10 km to the centre.\nIt's difficult to understand. · It's a pity that you can't come.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ It is a new shop near my house. → ✓ There is a new shop near my house.\n✗ There is many people. → ✓ There are many people.\n✗ Is raining. → ✓ It's raining.\n✗ There will have a party. → ✓ There will be a party.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 84
+}
