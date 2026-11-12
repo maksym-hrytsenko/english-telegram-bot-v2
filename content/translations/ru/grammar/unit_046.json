@@ -1,0 +1,97 @@
+{
+ "exercises": {
+  "46.1.1": {
+   "prompt": "Какое предложение правильно описывает картинку?\n\n(Картинка: Сара сидит в кресле в парикмахерской; парикмахер её стрижёт.)"
+  },
+  "46.1.2": {
+   "prompt": "Какое предложение правильно описывает картинку?\n\n(Картинка: Дэн стоит перед зеркалом с ножницами и сам себя стрижёт.)"
+  },
+  "46.1.3": {
+   "prompt": "Какое предложение правильно описывает картинку?\n\n(Картинка: Кейт держит кисть и красит калитку.)"
+  },
+  "46.1.4": {
+   "prompt": "Какое предложение правильно описывает картинку?\n\n(Картинка: Сью стоит и улыбается; фотограф её фотографирует.)"
+  },
+  "46.2.2": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(serviced / car / once a year / her / has)\nSarah …"
+  },
+  "46.2.3": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(had / your / recently / tested / eyes / you?)\nHave …"
+  },
+  "46.2.4": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(like / cut / my / having / don't / hair)\nI …"
+  },
+  "46.2.5": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(fifteen pounds / have / cleaned / my suit / cost / to)\nIt …"
+  },
+  "46.2.6": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(as soon as possible / need / translated / to get / this document)\nYou …"
+  },
+  "46.3.2": {
+   "prompt": "Дополните предложения по образцу: Lisa didn't repair the roof herself. She had it repaired.\n\nЯ не стригся сам. I ___."
+  },
+  "46.3.3": {
+   "prompt": "Дополните предложения по образцу: Lisa didn't repair the roof herself. She had it repaired.\n\nМы не чистили ковры сами. We ___."
+  },
+  "46.3.4": {
+   "prompt": "Дополните предложения по образцу: Lisa didn't repair the roof herself. She had it repaired.\n\nБен не строил ту стену сам. He ___."
+  },
+  "46.3.5": {
+   "prompt": "Дополните предложения по образцу: Lisa didn't repair the roof herself. She had it repaired.\n\nЯ не доставлял цветы сам. I ___."
+  },
+  "46.3.6": {
+   "prompt": "Дополните предложения по образцу: Lisa didn't repair the roof herself. She had it repaired.\n\nСара не чинила туфли сама. She ___."
+  },
+  "46.4.2": {
+   "prompt": "Какое предложение подходит к этому?\n\nМне очень нравится эта картина."
+  },
+  "46.4.3": {
+   "prompt": "Какое предложение подходит к этому?\n\nСтиральная машина сломалась."
+  },
+  "46.4.4": {
+   "prompt": "Какое предложение подходит к этому?\n\nЯ хочу носить серьги."
+  },
+  "46.4.5": {
+   "prompt": "Какое предложение подходит к этому?\n\nМожешь посоветовать стоматолога?"
+  },
+  "46.4.6": {
+   "prompt": "Какое предложение подходит к этому?\n\nЯ потерял ключ."
+  },
+  "46.5.2": {
+   "prompt": "Дополните предложения словами в скобках.\n\nВ аэропорту была строгая проверка.\n(We / our bags / search)"
+  },
+  "46.5.3": {
+   "prompt": "Дополните предложения словами в скобках.\n\nУ меня хорошие новости!\n(I / my salary / increase) I …"
+  },
+  "46.5.4": {
+   "prompt": "Дополните предложения словами в скобках.\n\nДжо не может получить визу.\n(He / his application / refuse)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Крыша дома Лизы повредилась. Она вызвала строителя, и вчера он пришёл и починил её.\n*Lisa had the roof repaired yesterday.* То есть Лиза договорилась, чтобы крышу починил кто-то другой, а не сама.\n\n*have something done* = договориться, чтобы кто-то сделал это для тебя. Сравните:\nLisa repaired the roof. (= сама починила)\nLisa had the roof repaired. (= ей починили по её заказу)\nA: Did you make those curtains yourself? B: Yes, I like making things.\nA: Did you have those curtains made? B: No, I made them myself.",
+   "title": "have something done"
+  },
+  {
+   "body": "*have + дополнение + past participle*:\nLisa had the roof repaired.\nWhere did you have your hair cut?\nWe are having the house painted.\nI think you should have that coat cleaned.\nI don't like having my picture taken.\n\nHow often do you have your car serviced? (не have serviced your car)\nOur neighbour is having a garage built. (не having built a garage)\nYour hair looks nice. Did you have it cut?",
+   "title": "Порядок слов: have + дополнение + past participle"
+  },
+  {
+   "body": "Вместо 'have something done' можно сказать *'get something done'*:\nWhen are you going to get the roof repaired? (= have the roof repaired)\nI think you should get your hair cut really short.",
+   "title": "get something done"
+  },
+  {
+   "body": "have something done имеет и другое значение:\nPaul and Karen had their bags stolen while they were travelling.\nЭто не значит, что они договорились, чтобы их сумки украли. 'They had their bags stolen' значит просто 'Their bags were stolen' (у них украли сумки).\nВ этом значении have something done говорит, что что-то случилось с человеком или его вещами:\nGary had his nose broken in a fight. (= ему сломали нос)\nHave you ever had your bike stolen?",
+   "title": "have something done = что-то случается с тобой"
+  },
+  {
+   "body": "*have something done = договориться, чтобы кто-то другой сделал это для тебя*\nhave + дополнение + 3-я форма\nI had my hair cut. (подстриг парикмахер, а не я)\nWe're having the house painted. · How often do you have your car serviced?\nСравните: I cut my hair. (я сам)\n\n*Все времена: меняется форма have*\nI have my car washed every week. · I'm having my car washed. · I had my car washed. · I've had my car washed. · I'm going to have my car washed.\nВопросы и отрицания с do / did: Did you have your hair cut? · I didn't have it done.\n\n*get something done (разговорное) = have something done*\nI must get my phone repaired.\n\n*have something + 3-я форма для неприятных событий*\nShe had her bag stolen. (= у неё украли сумку)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I had cut my hair. (= я сам когда-то подстригся) → ✓ I had my hair cut.\n✗ I have repaired my car at the garage. → ✓ I had my car repaired at the garage.\n✗ She had stolen her bag. → ✓ She had her bag stolen.\n✗ Did you have cut your hair? → ✓ Did you have your hair cut?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 46
+}

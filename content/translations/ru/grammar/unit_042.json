@@ -1,0 +1,137 @@
+{
+ "exercises": {
+  "42.1.10": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nС дороги дом не видно. Он ___ деревьями."
+  },
+  "42.1.11": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nЯ так и не получил письмо. Его ___ не по тому адресу."
+  },
+  "42.1.12": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nКомпания, где я работаю, ___ гораздо более крупной компании."
+  },
+  "42.1.2": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nСыр ___ из молока."
+  },
+  "42.1.3": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nКрыша здания ___ во время бури несколько дней назад."
+  },
+  "42.1.4": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nКинотеатр — место, где ___ фильмы."
+  },
+  "42.1.5": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nТебя ___ на вечеринку. Почему ты не пошёл?"
+  },
+  "42.1.6": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nЭто растение очень редкое. Оно ___ лишь в нескольких местах."
+  },
+  "42.1.7": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nХотя мы ехали быстро, нас ___ много других машин."
+  },
+  "42.1.8": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nВ США президентские выборы ___ каждые четыре года."
+  },
+  "42.1.9": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме, present или past: cause, damage, find, hold, injure, invite, make, overtake, own, send, show, surround.\n\nВчера вечером была авария, но, к счастью, никто не ___."
+  },
+  "42.2.2": {
+   "prompt": "Составьте вопросы в пассиве.\n\nСпросите о телевидении. (when / invent?)"
+  },
+  "42.2.3": {
+   "prompt": "Составьте вопросы в пассиве.\n\nСпросите о горах. (how / form?)"
+  },
+  "42.2.4": {
+   "prompt": "Составьте вопросы в пассиве.\n\nСпросите о ДНК. (when / discover?)"
+  },
+  "42.2.5": {
+   "prompt": "Составьте вопросы в пассиве.\n\nСпросите о серебре. (what / use for?)"
+  },
+  "42.3.2a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nВода ___ (cover) большую часть поверхности Земли."
+  },
+  "42.3.2b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nКакая часть поверхности Земли ___ (cover) водой?"
+  },
+  "42.3.3a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nПока я был в отпуске, мой фотоаппарат ___ (steal) из гостиничного номера."
+  },
+  "42.3.3b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nПока я был в отпуске, мой фотоаппарат ___ (disappear) из гостиничного номера."
+  },
+  "42.3.4a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nРодители Роберта ___ (die), когда он был совсем маленьким."
+  },
+  "42.3.4b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nРоберта и его сестру ___ (bring up) бабушка с дедушкой."
+  },
+  "42.3.5a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nЛодка налетела на скалу и быстро ___ (sink)."
+  },
+  "42.3.5b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nК счастью, всех ___ (rescue)."
+  },
+  "42.3.6a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nБилла ___ (fire) с работы. У него не очень получалось."
+  },
+  "42.3.6b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nСью ___ (resign) с работы, потому что она ей больше не нравилась."
+  },
+  "42.3.7a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nЗдесь бывает шумно, но это меня ___ (not / bother)."
+  },
+  "42.3.7b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nЗдесь бывает шумно, но я ___ (not / bother) этим."
+  },
+  "42.3.8a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nМария попала в аварию. Её ___ (knock) с велосипеда."
+  },
+  "42.3.8b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nМария попала в аварию. Она ___ (fall) с велосипеда."
+  },
+  "42.3.9a": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nЯ не видел этих цветов раньше. Как ___ (they / call)?"
+  },
+  "42.3.9b": {
+   "prompt": "Поставьте глагол в правильную форму: present или past, активный или пассивный залог.\n\nЯ не видел этих цветов раньше. Как ___ (you / call) их?"
+  },
+  "42.4.2": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nИз-за тумана отменили все рейсы.\nAll …"
+  },
+  "42.4.3": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nМеня обвинили в краже денег.\n… money."
+  },
+  "42.4.4": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nКак употребляется это слово?\nHow … used?"
+  },
+  "42.4.5": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nЦена включает все налоги.\nAll … in the price."
+  },
+  "42.4.6": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nНас предупредили не выходить одним.\nWe …"
+  },
+  "42.4.7": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nЭтим кабинетом больше не пользуются.\nThis …"
+  },
+  "42.4.8": {
+   "prompt": "Вместо somebody, they, people и т. п. напишите предложение в пассиве.\n\nНа свадьбу пригласили пятьсот человек.\nFive hundred …"
+  }
+ },
+ "theory": [
+  {
+   "body": "This house was built in 1981. 'This house was built' — это *пассив* (пассивный залог).\n\n*Активный* глагол говорит, что делает подлежащее:\nMy grandfather was a builder. He built this house in 1981.\nIt's a big company. It employs two hundred people.\n*Пассивный* глагол говорит, что происходит с подлежащим:\n'How old is this house?' 'It was built in 1981.'\nTwo hundred people are employed by the company.\n\nСравните: Somebody built this house in 1981. (актив) / This house was built in 1981. (пассив)\n\nВ пассиве исполнитель действия часто *неизвестен или неважен*:\nA lot of money was stolen in the robbery. (кто-то украл, но неизвестно кто)\nIs this room cleaned every day? (кто-то убирает? — неважно кто)\nЧтобы назвать исполнителя, употребляем *by*:\nThis house was built by my grandfather.\nTwo hundred people are employed by the company.",
+   "title": "Активный и пассивный залог"
+  },
+  {
+   "body": "Пассив = *be (is/was и т. п.) + past participle* (done/cleaned/seen и т. п.): (be) done, (be) cleaned, (be) damaged, (be) built, (be) seen и т. п.\nPast participle часто оканчивается на -ed (cleaned/damaged), но многие важные глаголы неправильные (built/done/stolen). См. Appendix 1.\n\n*Present simple*: актив clean(s) / see(s) — пассив *am/is/are + cleaned/seen*:\nSomebody cleans this room every day. / This room is cleaned every day.\nMany accidents are caused by careless driving.\nI'm not invited to parties very often.\nHow is this word pronounced?\n\n*Past simple*: актив cleaned/saw — пассив *was/were + cleaned/seen*:\nSomebody cleaned this room yesterday. / This room was cleaned yesterday.\nWe were woken up by a loud noise during the night.\n'Did you go to the party?' 'No, I wasn't invited.'\nHow much money was stolen in the robbery?\n\nСм. также: пассив 2–3 — юниты 43–44; by — 128.",
+   "title": "Форма: be + past participle"
+  },
+  {
+   "body": "*Формула: be (в нужном времени) + 3-я форма*\npresent simple: is / are done: English is spoken here.\npast simple: was / were done: The house was built in 1900.\nОтрицание: isn't / wasn't done · Вопрос: Is it made …? Was it built …?\n\n*Активный → пассивный*\nSomebody cleans the room every day. → The room is cleaned every day.\nSomebody stole my bike. → My bike was stolen.\n\n*by + исполнитель (только когда важно, кто это сделал)*\nThis picture was painted by Picasso.\nMy bike was stolen. (неизвестно / неважно, кто)\n\n*Когда употреблять пассив*\nКогда действие или объект важнее исполнителя:\nPaper is made from wood. · The museum was opened in 1995.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The house built in 1900. → ✓ The house was built in 1900.\n✗ English is speak here. → ✓ English is spoken here.\n✗ I born in 1998. → ✓ I was born in 1998. (born всегда в пассиве)\n✗ The accident was happened. → ✓ The accident happened. (непереходные глаголы не имеют пассива: happen, arrive, die, seem)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 42
+}

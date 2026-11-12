@@ -1,0 +1,102 @@
+{
+ "exercises": {
+  "48.1.2": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'I don't like fish.'\nТеперь Сара говорит: 'Let's have fish for dinner.'"
+  },
+  "48.1.3": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'I can't drive.'\nТеперь Сара говорит: 'I'm going to buy a car.'"
+  },
+  "48.1.4": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'Jane has a very well-paid job.'\nТеперь Сара говорит: 'Jane is always short of money.'"
+  },
+  "48.1.5": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'I don't have any brothers or sisters.'\nТеперь Сара говорит: 'My sister lives in Paris.'"
+  },
+  "48.1.6": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'I've never been to the United States.'\nТеперь Сара говорит: 'I think New York is a great place.'"
+  },
+  "48.1.7": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'I'm working tomorrow evening.'\nТеперь Сара говорит: 'Let's go out tomorrow evening.'"
+  },
+  "48.1.8": {
+   "prompt": "Раньше Сара сказала вам одно. Теперь она говорит другое. Дайте ответ: 'But you said …'.\n\nРаньше Сара сказала: 'Jane is a friend of mine.'\nТеперь Сара говорит: 'I've never spoken to Jane.'"
+  },
+  "48.2.10a": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\n«Кейт ___ тебе, что случилось?» — «Нет, она мне ничего не say.»"
+  },
+  "48.2.10b": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\n«Кейт tell тебе, что случилось?» — «Нет, она мне ничего не ___.»"
+  },
+  "48.2.2": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\n___ нам об отпуске. Хорошо провели время?"
+  },
+  "48.2.3": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nНе стой просто так! ___ что-нибудь!"
+  },
+  "48.2.4": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nИнтересно, где Сью. Она ___, что будет здесь в 8."
+  },
+  "48.2.5": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nДэн ___ мне, что ему надоела работа."
+  },
+  "48.2.6": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nВрач ___, что мне нужно отдохнуть как минимум неделю."
+  },
+  "48.2.7": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nГэри не смог мне помочь. Он ___ мне спросить Криса."
+  },
+  "48.2.8": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nГэри не смог мне помочь. Он ___ спросить Криса."
+  },
+  "48.2.9a": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nНе ___ никому, что я said. Это секрет между нами."
+  },
+  "48.2.9b": {
+   "prompt": "Дополните предложения формой say или tell. Только одно слово.\n\nНе tell никому, что я ___. Это секрет между нами."
+  },
+  "48.3.2": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nСара ехала слишком быстро, поэтому я попросил ___."
+  },
+  "48.3.3": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nСью нервничала из-за ситуации. Я сказал ___."
+  },
+  "48.3.4": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nЯ не мог сам передвинуть пианино, поэтому ___."
+  },
+  "48.3.5": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nОхранник подозрительно посмотрел на меня и ___."
+  },
+  "48.3.6": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nМужчина начал задавать мне личные вопросы, поэтому я ___."
+  },
+  "48.3.7": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nКарл был влюблён в Марию, поэтому ___."
+  },
+  "48.3.8": {
+   "prompt": "Дополните предложения косвенной речью. Воспользуйтесь одним из высказываний (прямая речь): 'Don't wait for me if I'm late.' 'Please slow down!' 'Hurry up!' 'Will you marry me?' 'Mind your own business.' 'Don't worry, Sue.' 'Do you think you could give me a hand, Tom?' 'Can you open your bag, please?'\n\nЯ не хотел задерживать Хелен, поэтому ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "В косвенной речи глагол меняем не всегда. Если ситуация *всё ещё та же*, переводить в прошедшее не обязательно:\nпрямая: Paul said, 'My new job is boring.'\nкосвенная: Paul said that his new job is boring. (работа всё ещё скучная)\nпрямая: Helen said, 'I want to go to Canada next year.'\nкосвенная: Helen told me that she wants to go to Canada next year. (всё ещё хочет)\nМожно и изменить на прошедшее:\nPaul said that his new job was boring.\nHelen told me that she wanted to go to Canada next year.\n\nНо если ситуация *изменилась или закончилась*, нужно прошедшее время:\nPaul left the room suddenly. He said, 'I have to go.' → He said (that) he had to go. (не has to go)\n\nПрошедшее время нужно и тогда, когда сказанное *не соответствует действительности*:\nНесколько дней назад Рейчел сказала вам: 'Have you heard? Joe is in hospital.'\nВ тот же день вы встречаете Джо на улице и говорите: 'Joe, this is a surprise. Rachel said you were in hospital.' (не 'you are in hospital' — очевидно, что он не там)",
+   "title": "Менять глагол или нет"
+  },
+  {
+   "body": "Если называем, *кому* говорят, — *tell*:\nRachel told me that you were in hospital. (не Rachel said me)\nWhat did you tell the police? (не say the police)\nИначе — *say*:\nRachel said that you were in hospital. (не Rachel told that …)\nWhat did you say?\nМожно *'say something to somebody'*:\nAnna said goodbye to me and left. (не Anna said me goodbye)\nWhat did you say to the police?",
+   "title": "say и tell"
+  },
+  {
+   "body": "Говорим *'tell somebody to …'* (приказ, совет) и *'ask somebody to …'* (просьба):\n'Drink plenty of water,' the doctor said to me. → The doctor told me to drink plenty of water.\n'Don't work too hard,' I said to Joe. → I told Joe not to work too hard.\n'Can you help me, please,' Jackie said to me. → Jackie asked me to help her.\nМожно также *'Somebody said (not) to do something'*:\nPaul said not to worry about him. (но не Paul said me)\n\nСм. также: косвенная речь 1 — юнит 47; косвенные вопросы — 50B.",
+   "title": "tell/ask somebody to …"
+  },
+  {
+   "body": "*Время можно не менять, если ситуация всё ещё актуальна*\n\"I live in Kyiv.\" → She said she lives / lived in Kyiv. (она и сейчас там живёт)\nТак же когда вводим пересказ в настоящем: He says he's hungry.\n\n*Но если сказанное отличается от реальности — время меняем*\n\"Anna is ill.\" — But I saw her yesterday and she looked fine. → You said she was ill.\n\n*say и tell*\ntell + человек: She told me (that) … · tell somebody something\nsay + (to somebody): She said (to me) that …\ntell somebody to do / not to do (приказы, советы):\n\"Wait here.\" → He told me to wait there.\n\"Don't be late.\" → She told us not to be late.\nТакже: ask somebody to do: He asked me to help him.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ He told me don't worry. → ✓ He told me not to worry.\n✗ She said me to wait. → ✓ She told me to wait.\n✗ He asked me that I help him. → ✓ He asked me to help him.\n✗ She told to us the news. → ✓ She told us the news.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 48
+}

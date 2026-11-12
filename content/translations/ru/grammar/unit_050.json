@@ -1,0 +1,93 @@
+{
+ "exercises": {
+  "50.1.2": {
+   "explanation": "Прямой вопрос: does + подлежащее + глагол.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильный вопрос."
+  },
+  "50.1.3": {
+   "explanation": "Внутри более длинного предложения — прямой порядок слов, без does.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильное предложение."
+  },
+  "50.1.4": {
+   "explanation": "Внутри более длинного предложения — без did.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильное предложение."
+  },
+  "50.1.5": {
+   "explanation": "Прямой вопрос: вспомогательный глагол перед подлежащим.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильный вопрос."
+  },
+  "50.1.6": {
+   "explanation": "После Do you know — прямой порядок, без does.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильный вопрос."
+  },
+  "50.1.7": {
+   "explanation": "Прямой вопрос: does + подлежащее + глагол.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильный вопрос."
+  },
+  "50.1.8": {
+   "explanation": "Внутри более длинного предложения — прямой порядок.",
+   "prompt": "Какой вариант правильный?\n\nВыберите правильное предложение."
+  },
+  "50.2.2": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(is / to the airport / far / it)\nHow … ?"
+  },
+  "50.2.3": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(wonder / is / how / old / Tom)\nI …"
+  },
+  "50.2.4": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(they / married / been / have)\nHow long … ?"
+  },
+  "50.2.5": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(they / married / how long / been / have / know)\nDo you … ?"
+  },
+  "50.2.6": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(tell / the station / you / me / is / where)\nCould … ?"
+  },
+  "50.2.7": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(in the accident / injured / anyone / don't / whether / know / was)\nI …"
+  },
+  "50.2.8": {
+   "prompt": "Расставьте слова в правильном порядке.\n\n(what / tomorrow / know / time / will / arrive / you / you)\nDo … ?"
+  },
+  "50.3.2": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nЖенщина спросила: 'How long have you been in London?'\nShe asked me ___."
+  },
+  "50.3.3": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nНесколько человек спросили: 'Have you been to London before?'\nThey asked me ___."
+  },
+  "50.3.4": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nЖенщина спросила: 'Do you like London?'\nShe asked me ___."
+  },
+  "50.3.5": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nМужчина спросил: 'Where are you staying?'\nHe asked me ___."
+  },
+  "50.3.6": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nЖенщина спросила: 'How long are you going to stay?'\nShe asked me ___."
+  },
+  "50.3.7": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nЖенщина спросила: 'Do you think London is expensive?'\nShe asked me ___."
+  },
+  "50.3.8": {
+   "prompt": "Вы были в Лондоне, и люди задавали вам вопросы. Теперь вы пересказываете их другу косвенной речью.\n\nНесколько человек спросили: 'Why did you come to London?'\nThey asked me ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим: Where has Tom gone? но: Do you know where Tom has gone? (не has Tom gone)\nКогда вопрос — *часть более длинного предложения* (Do you know …? / I don't know … / Can you tell me …? и т. п.), порядок слов меняется на прямой:\nWhat time is it? → Do you know what time it is?\nWho are those people? → I don't know who those people are.\nWhere can I find Louise? → Can you tell me where I can find Louise?\nHow much will it cost? → Do you have any idea how much it will cost?\n\nОсторожно с вопросами с do/does/did — они исчезают:\nWhat time does the film start? → Do you know what time the film starts? (не does the film start)\nWhat do you mean? → Please explain what you mean.\nWhy did she leave early? → I wonder why she left early.\n\nЕсли вопросительного слова (what, why и т. п.) нет — *if* или *whether*:\nDid anybody see you? → I don't know if anybody saw me. / … whether anybody saw me.",
+   "title": "Do you know where …? / I don't know why …"
+  },
+  {
+   "body": "Такие же изменения порядка слов — в косвенных вопросах:\nпрямая: The police officer said to us, 'Where are you going?'\nкосвенная: The police officer asked us where we were going.\nпрямая: Clare asked, 'What time do the shops close?'\nкосвенная: Clare wanted to know what time the shops closed.\nВ косвенной речи глагол обычно переходит в прошедшее время (were, closed и т. п.). См. юнит 47.\n\nУ вас было собеседование. Позже вы пересказываете другу, о чём спрашивала интервьюер:\n'Are you willing to travel?' → She asked if (или whether) I was willing to travel.\n'What do you do in your spare time?' → She wanted to know what I did in my spare time.\n'How long have you been working in your present job?' → She asked how long I had been working in my present job.\n'Why did you apply for the job?' → She asked why I had applied for the job. / … why I applied …\n'Can you speak any other languages?' → She wanted to know if (или whether) I could speak any other languages.\n'Do you have a driving licence?' → She asked if (или whether) I had a driving licence.\n\nСм. также: косвенная речь — юниты 47–48.",
+   "title": "He asked me where … (косвенные вопросы)"
+  },
+  {
+   "body": "*Косвенные вопросы: прямой порядок слов (подлежащее + глагол), без do/does/did*\nWhere is the station? → Do you know where the station is?\nWhat time does it start? → Can you tell me what time it starts?\nWhere did she go? → I wonder where she went.\nОбщие вопросы → if / whether: Is he coming? → Do you know if he's coming?\n\n*Вопросы в косвенной речи: ask + вопросительное слово / if + прямой порядок, время сдвигается*\n\"Where do you live?\" → She asked me where I lived.\n\"Are you hungry?\" → He asked if / whether I was hungry.\nВ конце косвенного вопроса вопросительного знака нет.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Do you know where is the station? → ✓ Do you know where the station is?\n✗ Can you tell me what time does it start? → ✓ Can you tell me what time it starts?\n✗ She asked me where did I live. → ✓ She asked me where I lived.\n✗ He asked me was I hungry. → ✓ He asked me if I was hungry.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 50
+}

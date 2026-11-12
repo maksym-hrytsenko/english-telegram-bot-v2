@@ -1,0 +1,124 @@
+{
+ "exercises": {
+  "41.1.2": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nХорошего отдыха. ___, ты отлично проведёшь время."
+  },
+  "41.1.3": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nДо свидания. ___ тебе всего наилучшего."
+  },
+  "41.1.4": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nМы попрощались и ___ друг другу удачи."
+  },
+  "41.1.5": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nЗавтра у нас пикник, так что ___, погода будет хорошая."
+  },
+  "41.1.6": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nПоздравляю с новой работой. ___ тебе успехов."
+  },
+  "41.1.7": {
+   "prompt": "Вставьте wish(ed) или hope(d).\n\nУспехов на новой работе. ___, у тебя всё получится."
+  },
+  "41.2.2": {
+   "prompt": "Дополните предложения.\n\nЯ очень устал, а у меня столько дел. Жаль, что я ___ такой уставший."
+  },
+  "41.2.3": {
+   "prompt": "Дополните предложения.\n\nТы не говорил мне, что болел. Почему? Жаль, что ты ___ мне."
+  },
+  "41.2.4": {
+   "prompt": "Дополните предложения.\n\nУ меня мало свободного времени. Жаль, что у меня ___ больше свободного времени."
+  },
+  "41.2.5": {
+   "prompt": "Дополните предложения.\n\nНе могу решить, что делать. Жаль, что я ___ решить."
+  },
+  "41.2.6": {
+   "prompt": "Дополните предложения.\n\nЯ купил эти туфли, а теперь они мне не нравятся. Жаль, что я ___ их."
+  },
+  "41.2.7": {
+   "prompt": "Дополните предложения.\n\nНам нужно сейчас выходить, а я не хочу. Жаль, что нам ___ выходить сейчас."
+  },
+  "41.2.8": {
+   "prompt": "Дополните предложения.\n\nК сожалению, я не смог пойти на свадьбу в прошлом месяце. I wish I could ___."
+  },
+  "41.3.2": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nВы ждёте Джейн. Она опаздывает, и вы теряете терпение.\nВы говорите себе: I wish she …"
+  },
+  "41.3.3": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nВы ищете работу — пока безуспешно. Никто не берёт.\nВы говорите: I wish somebody …"
+  },
+  "41.3.4": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nВы слышите, как лает собака. Она лает уже давно, а вы пытаетесь учиться.\nВы говорите:"
+  },
+  "41.3.5": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nВаша подруга едет очень быстро. Она всегда так ездит, и вам это не нравится.\nВы говорите ей: I wish you …"
+  },
+  "41.3.6": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nДжо постоянно оставляет дверь открытой. Это вас раздражает.\nВы говорите Джо:"
+  },
+  "41.3.7": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с I wish … would … или I wish … wouldn't … .\n\nМногие люди мусорят на улице. Вам это не нравится.\nВы говорите: I wish people …"
+  },
+  "41.4.10": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТы постоянно жалуешься. Хоть бы ___ всё время. (you / not / complain)"
+  },
+  "41.4.11": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСегодня мороз. Жаль, что ___ так холодно. Ненавижу холод. (it / not / be)"
+  },
+  "41.4.12": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nХоть бы ___. Она ужасная! (the weather / change)"
+  },
+  "41.4.13": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЖаль, что ___ пианино. Я бы очень хотел его иметь. (I / have)"
+  },
+  "41.4.14": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nВ прошлом году в Лондоне мы не успели увидеть всё, что хотели. Жаль, что ___ там дольше. (we / can / stay)"
+  },
+  "41.4.3": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТрудный вопрос. Жаль, что ___ ответа. (I / know)"
+  },
+  "41.4.4": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nМне совсем не понравилась вечеринка. Жаль, что ___. (we / not / go)"
+  },
+  "41.4.5": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nПоскорее бы ___. Мы ждём уже 20 минут. (the bus / come)"
+  },
+  "41.4.6": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТебе повезло, что ты едешь. Жаль, что ___ с тобой. (I / can / come)"
+  },
+  "41.4.7": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nНаша квартира маленькая. Жаль, что ___ немного больше. (it / be)"
+  },
+  "41.4.8": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nМне следовало тебя послушать. Жаль, что ___ твоего совета. (I / take)"
+  },
+  "41.4.9": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТы постоянно меня перебиваешь! Хоть бы ___. (you / listen)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим *'wish somebody luck / all the best / success'* и т. п. (пожелать кому-то чего-то):\nI wish you all the best in the future.\nI saw Mark before the exam and he wished me luck.\n\n'wish somebody something' — да, но не 'I wish something happens'. В таком случае — *hope*:\nI'm sorry you're not well. I hope you feel better soon. (не I wish you feel)\nСравните:\nI wish you a pleasant stay at this hotel.\nI hope you enjoy your stay at this hotel. (не I wish you enjoy)",
+   "title": "wish somebody luck; wish и hope"
+  },
+  {
+   "body": "wish употребляем также, чтобы выразить *сожаление*: что-то не так, как хотелось бы. Употребляем прошедшее время (knew/lived и т. п.), но значение настоящее:\nI wish I knew what to do about the problem. (но не знаю)\nI wish you didn't have to go so soon. (но тебе нужно уходить)\nDo you wish you lived near the sea? (ты не живёшь у моря)\nJack's going on a trip to Mexico soon. I wish I was going too. (а я не еду)\n\nЧтобы пожалеть о том, что уже произошло, — *wish + had known / had said* и т. п.:\nI wish I'd known about the party. I'd have gone if I'd known. (но не знал)\nIt was a stupid thing to say. I wish I hadn't said it. (но сказал)\nСм. также юниты 39 и 40.",
+   "title": "wish = сожаление"
+  },
+  {
+   "body": "*I wish I could (do something)* = жаль, что я не могу:\nI'm sorry you have to go. I wish you could stay longer. (но не можешь)\nI've met that man before. I wish I could remember his name. (но не могу)\n\n*I wish I could have (done something)* = жаль, что я не смог:\nI hear the party was great. I wish I could have gone. (но не смог пойти)",
+   "title": "I wish I could / could have"
+  },
+  {
+   "body": "Весь день идёт дождь. Тане это не нравится. Она говорит: *I wish it would stop raining.*\nТаня хочет, чтобы дождь прекратился, но, наверное, этого не произойдёт. *I wish … would* говорим, когда хотим, чтобы что-то произошло или изменилось.\n\nI wish … would часто употребляем, чтобы *пожаловаться*:\nThe phone has been ringing for five minutes. I wish somebody would answer it.\nI wish you'd do (= you would do) something instead of just sitting and doing nothing.\n*I wish … wouldn't …* — жалоба на то, что люди постоянно делают:\nI wish you wouldn't keep interrupting me. (= пожалуйста, перестань перебивать)\n\nI wish … would … — когда хотим, чтобы что-то *произошло*. Но не для того, какими мы хотели бы видеть вещи:\nI wish Sarah would come. (= хочу, чтобы она пришла)\nно: I wish Sarah was (или were) here now. (не I wish Sarah would be)\nI wish somebody would buy me a car.\nно: I wish I had a car. (не I wish I would have)\n\nСм. также: would — юнит 36; I wish I knew — 39; I wish I was / were — 39C; I wish I had known — 40.",
+   "title": "I wish … would …"
+  },
+  {
+   "body": "*wish + would = хочу, чтобы кто-то / что-то изменилось (жалоба, раздражение)*\nI wish you would stop talking. · I wish it would stop raining.\nНе о себе: ✗ I wish I would … → ✓ I wish I could …\n\n*wish + past = настоящее не такое, как хочется*\nI wish I lived nearer. · I wish I didn't have to work today.\n\n*wish + had done = сожаление о прошлом*\nI wish I'd taken that job.\n\n*wish somebody something (пожелание) — без придаточного*\nI wish you a happy birthday. · We wish you good luck.\nДля реальных будущих возможностей — hope, а не wish: I hope you pass the exam. (не I wish you'll pass)",
+   "title": "Структура: все формы wish"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I wish you will come. → ✓ I hope you'll come. / I wish you would come.\n✗ I wish I would be taller. → ✓ I wish I were / was taller.\n✗ I wish you have a nice trip. → ✓ I hope you have a nice trip. / Have a nice trip!\n✗ I wish it stops raining. → ✓ I wish it would stop raining.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 41
+}
