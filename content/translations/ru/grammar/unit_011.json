@@ -1,0 +1,128 @@
+{
+ "exercises": {
+  "11.1.10": {
+   "explanation": "all day (до настоящего) — present perfect continuous.",
+   "prompt": "Какой вариант правильный?\n\nМне нехорошо. ___ плохо весь день."
+  },
+  "11.1.2": {
+   "explanation": "Началось в прошлом и длится до сих пор — present perfect.",
+   "prompt": "Какой вариант правильный?\n\nМне нравится твой дом. Сколько ___ здесь?"
+  },
+  "11.1.3": {
+   "explanation": "Происходит сейчас — present continuous.",
+   "prompt": "Какой вариант правильный?\n\nТебе понадобится зонт, если сейчас выйдешь. ___."
+  },
+  "11.1.4": {
+   "explanation": "since … — present perfect.",
+   "prompt": "Какой вариант правильный?\n\nПогода ___ ужасная с тех пор, как я сюда приехал."
+  },
+  "11.1.5": {
+   "explanation": "Как долго до настоящего момента — present perfect continuous.",
+   "prompt": "Какой вариант правильный?\n\nИзвини, что опоздал. ___ долго?"
+  },
+  "11.1.6": {
+   "explanation": "Ситуация сейчас — present continuous.",
+   "prompt": "Какой вариант правильный?\n\nМы переехали. ___ теперь на Нью-стрит."
+  },
+  "11.1.7": {
+   "explanation": "Как долго до настоящего — present perfect (know без continuous).",
+   "prompt": "Какой вариант правильный?\n\nЯ познакомился с Марией совсем недавно. ___ её очень долго."
+  },
+  "11.1.8": {
+   "explanation": "Здесь нет «как долго» — только ситуация в настоящем.",
+   "prompt": "Какой вариант правильный?\n\nЛиза в Германии. ___ там в командировке."
+  },
+  "11.1.9": {
+   "explanation": "How long …? — present perfect.",
+   "prompt": "Какой вариант правильный?\n\nЭто очень старый велосипед. Сколько ___ он у тебя?"
+  },
+  "11.2.2": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nВы знаете, что Джейн — хорошая подруга Кэтрин. Вы спрашиваете Джейн:\n(how long / you / know / Katherine?)"
+  },
+  "11.2.3": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nСестра вашего друга уехала в Австралию некоторое время назад и всё ещё там. Вы спрашиваете друга:\n(how long / sister / in Australia?)"
+  },
+  "11.2.4": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nВы знакомитесь с женщиной, которая преподаёт английский. Вы спрашиваете её:\n(how long / you / teach / English?)"
+  },
+  "11.2.5": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nТом всегда носит одну и ту же куртку. Она очень старая. Вы спрашиваете его:\n(how long / you / have / that jacket?)"
+  },
+  "11.2.6": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nВы говорите с другом о Джо, который теперь работает в аэропорту. Вы спрашиваете друга:\n(how long / Joe / work / airport?)"
+  },
+  "11.2.7": {
+   "prompt": "Прочитайте ситуацию и составьте вопрос из слов в скобках.\n\nВ самолёте вы знакомитесь с женщиной. Она говорит, что живёт в Чикаго. Вы спрашиваете её:\n(you / always / live / in Chicago?)"
+  },
+  "11.3.10": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Сью живёт в Берлине, да?\nB: Да, она ___ в Берлине уже много лет."
+  },
+  "11.3.11": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Джо смотрит телевизор?\nB: Да, он ___ телевизор весь вечер."
+  },
+  "11.3.12": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Ты много смотришь телевизор?\nB: Нет, я ___ телевизор с прошлых выходных."
+  },
+  "11.3.13": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: У тебя болит голова?\nB: Да, у меня ___ голова всё утро."
+  },
+  "11.3.14": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Ты часто ходишь в кино?\nB: Нет, я ___ в кино целую вечность."
+  },
+  "11.3.15": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Хотел бы когда-нибудь поехать в Нью-Йорк?\nB: Да, я ___ поехать в Нью-Йорк. (use always / want)"
+  },
+  "11.3.3": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Пол женат?\nB: Да, он ___ женат десять лет."
+  },
+  "11.3.4": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Эми замужем?\nB: Да, она ___ замужем за немцем."
+  },
+  "11.3.5": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Ты ещё играешь в теннис?\nB: Нет, я ___ в теннис уже много лет."
+  },
+  "11.3.6": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Ты ждёшь автобус?\nB: Да, я ___ минут двадцать."
+  },
+  "11.3.7": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Ты ведь знаешь Мел?\nB: Да, мы ___ друг друга давно."
+  },
+  "11.3.8": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Джек никогда не болеет, да?\nB: Нет, он ___ ни разу, с тех пор как я его знаю."
+  },
+  "11.3.9": {
+   "prompt": "Дополните ответ B на вопрос A.\n\nA: Мартин живёт в Италии, да?\nB: Да, он ___ в Милане."
+  }
+ },
+ "theory": [
+  {
+   "body": "Present perfect употребляем для того, что началось в прошлом и длится до сих пор.\nСравните present и present perfect:\nPaul is in hospital. но He's been in hospital since Monday. (не Paul is in hospital since Monday)\nWe know each other very well. но We've known each other for a long time. (не We know)\nDo they have a car? но How long have they had their car?\nShe's waiting for somebody. но She hasn't been waiting very long.\n\npresent: he is / we know / do they have / she is waiting\npresent perfect: he has been / we have known / have they had / she has been waiting",
+   "title": "Present и present perfect"
+  },
+  {
+   "body": "I've known / I've had / I've lived и т. п. — present perfect simple.\nI've been learning / I've been waiting и т. п. — present perfect continuous.\n\nКогда спрашиваем или говорим «как долго», чаще употребляется continuous (см. юнит 10):\nI've been learning English since January.\nIt's been raining all morning.\nRichard has been doing the same job for 20 years.\n'How long have you been driving?' 'Since I was 17.'\n\nНекоторые глаголы (например, know и like) обычно не употребляются в continuous:\nHow long have you known Jane? (не have you been knowing)\nI've had these shoes for ages. (не I've been having)\nСм. также юниты 4A и 10C; о have — юнит 17.",
+   "title": "Simple или continuous с how long"
+  },
+  {
+   "body": "Дэн и Кейт поженились ровно 20 лет назад, сегодня их 20-я годовщина.\nThey are married. (present)\nно: How long have they been married? (не How long are they married?)\nThey have been married for 20 years. (не They are married for 20 years)",
+   "title": "How long have they been married?"
+  },
+  {
+   "body": "С *live* и *work* можно употреблять и continuous, и simple:\nJulia has been living in this house for a long time. / Julia has lived …\nHow long have you been working here? / How long have you worked here?\nНо с *always* — только simple (have lived и т. п.):\nI've always lived in the country. (не always been living)",
+   "title": "live, work, always"
+  },
+  {
+   "body": "Говорим 'I haven't (done something) since/for …' (present perfect simple):\nI haven't seen Tom since Monday. (= в последний раз я видел его в понедельник)\nSarah hasn't phoned for ages. (= в последний раз она звонила очень давно)\n\nСм. также: юнит 8B; present perfect continuous — 9–10; for и since — 12A.",
+   "title": "I haven't … since / for …"
+  },
+  {
+   "body": "*Ситуация началась в прошлом и длится сейчас → present perfect, а не present*\nI've known her for ten years. (не I know her for ten years)\nWe've been waiting for an hour. (не We are waiting for an hour)\nHow long have you been married? (не How long are you married?)\n\n*Сравните*\nAre you married? (present) → How long have you been married? (present perfect)\nI'm learning English. → I've been learning English for two years.\n\n*Отрицание: I haven't … for / since*\nI haven't seen him for two years. (= в последний раз два года назад)\nShe hasn't eaten anything since breakfast.",
+   "title": "Структура: how long + present perfect"
+  },
+  {
+   "body": "*Continuous — для действий, simple — для состояний*\nI've been working here since May. (действие)\nI've had this phone for a year. (состояние: have = иметь)\nI've always lived in this town. (с always обычно simple)\n\n*Типичные ошибки*\n✗ I live here since 2015. → ✓ I've lived / I've been living here since 2015.\n✗ How long do you know Tom? → ✓ How long have you known Tom?\n✗ I've been knowing her since school. → ✓ I've known her since school.\n✗ I don't see her for years. → ✓ I haven't seen her for years.",
+   "title": "Continuous или simple? Типичные ошибки"
+  }
+ ],
+ "unit": 11
+}

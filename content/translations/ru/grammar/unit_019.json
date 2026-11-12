@@ -1,0 +1,104 @@
+{
+ "exercises": {
+  "19.1.2": {
+   "prompt": "Расспросите Анну о планах на отпуск. Составьте вопросы.\n\n(how long / go for?)\nАННА: Десять дней."
+  },
+  "19.1.3": {
+   "prompt": "Расспросите Анну о планах на отпуск. Составьте вопросы.\n\n(when / leave?)\nАННА: В следующую пятницу."
+  },
+  "19.1.4": {
+   "prompt": "Расспросите Анну о планах на отпуск. Составьте вопросы.\n\n(go / alone?)\nАННА: Нет, с подругой."
+  },
+  "19.1.5": {
+   "prompt": "Расспросите Анну о планах на отпуск. Составьте вопросы.\n\n(travel / by car?)\nАННА: Нет, на поезде."
+  },
+  "19.1.6": {
+   "prompt": "Расспросите Анну о планах на отпуск. Составьте вопросы.\n\n(where / stay?)\nАННА: В отеле."
+  },
+  "19.2.2": {
+   "prompt": "Дополните предложения.\n\n___ (we / have) вечеринку на следующей неделе. Мы пригласили всех друзей."
+  },
+  "19.2.3": {
+   "prompt": "Дополните предложения.\n\n___ (I / not / work) завтра. Это государственный праздник."
+  },
+  "19.2.4": {
+   "prompt": "Дополните предложения.\n\n___ (I / leave) сейчас. Я пришёл попрощаться."
+  },
+  "19.2.5": {
+   "prompt": "Дополните предложения.\n\n«Во сколько ___ (you / go) сегодня вечером?» — «В семь.»"
+  },
+  "19.2.6": {
+   "prompt": "Дополните предложения.\n\n___ (Laura / not / come) завтра на вечеринку. Ей нехорошо."
+  },
+  "19.2.7": {
+   "prompt": "Дополните предложения.\n\nЯ обожаю Нью-Йорк. ___ (I / go) туда скоро."
+  },
+  "19.2.8": {
+   "prompt": "Дополните предложения.\n\nБен не сможет встретиться с нами в понедельник. ___ (he / work) допоздна."
+  },
+  "19.4.10a": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Во сколько завтра твой поезд?\nB: Он ___ (leave) в 9:35 и arrives (arrive) в 12:47."
+  },
+  "19.4.10b": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Во сколько завтра твой поезд?\nB: Он leaves (leave) в 9:35 и ___ (arrive) в 12:47."
+  },
+  "19.4.11": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Хочу сходить на выставку в музей. Сколько она продлится?\nB: ___ (it / finish) на следующей неделе."
+  },
+  "19.4.12": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Тебе нужна машина сегодня вечером?\nB: Нет, бери. ___ (I / not / use) её."
+  },
+  "19.4.2": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: ___ (you / go) на вечеринку к Сэму в субботу?\nB: Нет, меня не пригласили."
+  },
+  "19.4.3": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Джек уже переехал в новую квартиру?\nB: Ещё нет, но ___ (he / move) скоро — наверное, в конце месяца."
+  },
+  "19.4.4a": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: ___ (I / go) на концерт сегодня вечером.\nB: Отлично. Во сколько does it start (it / start)?"
+  },
+  "19.4.4b": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: I'm going (I / go) на концерт сегодня вечером.\nB: Отлично. Во сколько ___ (it / start)?"
+  },
+  "19.4.5": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Ты видел Криса в последнее время?\nB: Нет, но ___ (we / meet) за обедом на следующей неделе."
+  },
+  "19.4.6": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: ___ (you / do) что-нибудь завтра утром?\nB: Нет, я свободен. А что?"
+  },
+  "19.4.7a": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Когда ___ (this term / end)?\nB: В следующую пятницу. А следующий семестр starts (start) через четыре недели после этого."
+  },
+  "19.4.7b": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Когда does this term end (this term / end)?\nB: В следующую пятницу. А следующий семестр ___ (start) через четыре недели после этого."
+  },
+  "19.4.8a": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: ___ (we / go) на свадьбу на выходных.\nB: Правда? Who's getting (who / get) женится?"
+  },
+  "19.4.8b": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: We're going (we / go) на свадьбу на выходных.\nB: Правда? ___ (who / get) женится?"
+  },
+  "19.4.9": {
+   "prompt": "Дополните предложения. Употребляйте present continuous или present simple.\n\nA: Сегодня позже футбол по телевизору. ___ (you / watch) его?\nB: Нет, мне неинтересно."
+  }
+ },
+ "theory": [
+  {
+   "body": "Ежедневник Бена на следующую неделю: He is playing tennis on Monday afternoon. He is going to the dentist on Tuesday morning. He is meeting Kate on Friday. Бен уже решил и договорился обо всём этом.\n\n*I'm doing something (tomorrow и т. п.)* = я уже решил и договорился это сделать:\nA: What are you doing on Saturday evening? (не What do you do)\nB: I'm going to the cinema. (не I go)\nA: What time is Katherine arriving tomorrow?\nB: Half past ten. We're meeting her at the station.\nI'm not working tomorrow, so we can go out somewhere.\nSteve isn't playing football next Saturday. He's hurt his leg.\n\nО договорённостях обычно не говорим с *will*:\nWhat are you doing tonight? (не What will you do)\nAlex is getting married next month. (не will get)\n\nPresent continuous употребляем также для действия, которое вот-вот начнём, особенно с глаголами движения (go/come/leave и т. п.):\nI'm tired. I'm going to bed now. Goodnight. (не I go to bed now)\n'Tina, are you ready yet?' 'Yes, I'm coming.' (не I come)",
+   "title": "Present continuous для договорённостей"
+  },
+  {
+   "body": "Present simple употребляем для *расписаний и программ* (транспорт, сеансы в кино и т. п.):\nI have to go. My train leaves at 11.30.\nWhat time does the film start tonight?\nThe meeting is at nine o'clock tomorrow.\n\nPresent simple можно употребить и о людях, если их планы постоянны, как расписание:\nI start my new job on Monday.\nWhat time do you finish work tomorrow?\nНо для других личных договорённостей привычнее continuous:\nWhat time are you meeting Kate tomorrow? (не do you meet)\n\nСравните:\npresent continuous: What time are you arriving? / I'm going to the cinema this evening.\npresent simple: What time does the train arrive? / The film starts at 8.15.\n\nО встречах, уроках, экзаменах и т. п. можно говорить *I have* или *I've got*:\nI have an exam next week. / I've got an exam next week.\n\nСм. также: I'm going to — юниты 20, 23; will — 21–22; present simple после when и if — 25.",
+   "title": "Present simple для расписаний"
+  },
+  {
+   "body": "*Present continuous для договорённостей (решено и организовано)*\nam/is/are + глагол с -ing + время в будущем\nI'm meeting Anna tomorrow. · We're flying to Rome on Friday. · What are you doing tonight?\n(= всё определено: есть билет, встреча, договорённость)\n\n*Present simple для расписаний и программ*\nThe train leaves at 7.30. · The film starts at 8. · What time does the concert begin?\n(публичные расписания: транспорт, кино, занятия, события)\n\n*Сравните*\nI'm going to the cinema tonight. (мой личный план, договорено)\nThe film starts at 8.15. (расписание кинотеатра)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Не употребляй will для определённой договорённости*\n✗ I will see the dentist tomorrow at 10. → ✓ I'm seeing the dentist tomorrow at 10.\n\n*Не употребляй present simple для личных договорённостей*\n✗ I meet Tom tonight. → ✓ I'm meeting Tom tonight.\n\n*Present simple после when / as soon as / before / after / until (значение будущего)*\nI'll call you when I arrive. (не when I will arrive) — см. юнит 25\n\n*Другие ошибки*\n✗ What do you do tonight? → ✓ What are you doing tonight?\n✗ The bus is leaving at 6 every day. → ✓ The bus leaves at 6 every day.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 19
+}

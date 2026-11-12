@@ -1,0 +1,145 @@
+{
+ "exercises": {
+  "17.1.2": {
+   "prompt": "Какое предложение подходит к этому?\n\nРейчел — единственный ребёнок в семье."
+  },
+  "17.1.3": {
+   "prompt": "Какое предложение подходит к этому?\n\nУ нас полно времени."
+  },
+  "17.1.4": {
+   "prompt": "Какое предложение подходит к этому?\n\nУ тебя очень красивый голос."
+  },
+  "17.1.5": {
+   "prompt": "Какое предложение подходит к этому?\n\nЯ сегодня утром плохо себя чувствую."
+  },
+  "17.1.6": {
+   "prompt": "Какое предложение подходит к этому?\n\nЛора училась в университете."
+  },
+  "17.1.7": {
+   "prompt": "Какое предложение подходит к этому?\n\nУ меня есть вопрос."
+  },
+  "17.1.8": {
+   "prompt": "Какое предложение подходит к этому?\n\nУ Джеймса большой опыт."
+  },
+  "17.2.10": {
+   "prompt": "Дополните предложения, употребив have.\n\n«Где пульт?» — «Не знаю. У меня ___ его.»"
+  },
+  "17.2.11a": {
+   "prompt": "Дополните предложения, употребив have.\n\n«У Тома ___ мотоцикл, didn't?» — «Да, верно. Очень давно.»"
+  },
+  "17.2.11b": {
+   "prompt": "Дополните предложения, употребив have.\n\n«У Тома had мотоцикл, ___?» — «Да, верно. Очень давно.»"
+  },
+  "17.2.3": {
+   "prompt": "Дополните предложения, употребив have.\n\nОни не могут оплатить счета. У них ___ денег."
+  },
+  "17.2.4": {
+   "prompt": "Дополните предложения, употребив have.\n\nМы вчера промокли под дождём. У нас ___ зонта."
+  },
+  "17.2.5": {
+   "prompt": "Дополните предложения, употребив have.\n\nУ Джека ___ машины. Он не может её себе позволить, да и водить не умеет."
+  },
+  "17.2.6": {
+   "prompt": "Дополните предложения, употребив have.\n\n«Извините, ___ ручка, которую можно одолжить?» — «Да, конечно. Держите.»"
+  },
+  "17.2.7": {
+   "prompt": "Дополните предложения, употребив have.\n\nВчера я был очень занят. У меня ___ времени сходить в магазин."
+  },
+  "17.2.8": {
+   "prompt": "Дополните предложения, употребив have.\n\n«Расскажи о Джеке. ___ работу?» — «Да, он работает в больнице.»"
+  },
+  "17.2.9": {
+   "prompt": "Дополните предложения, употребив have.\n\nКогда ты работал на предыдущей работе, ___ собственный кабинет?"
+  },
+  "17.3.10": {
+   "explanation": "Обладание — без continuous.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nКогда я в последний раз видел Стива, у него была борода.\nCheck: he was having a beard"
+  },
+  "17.3.11": {
+   "explanation": "Можно и have, и have got.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nНам не нужно спешить. У нас полно времени.\nCheck: We have"
+  },
+  "17.3.12": {
+   "explanation": "have a shower — действие: вопрос с do.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nКак часто ты принимаешь душ?\nCheck: have you a shower"
+  },
+  "17.3.3": {
+   "explanation": "В прошедшем отрицании — didn't have.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ не мог с тобой связаться, потому что у меня не было телефона.\nCheck: I hadn't my phone"
+  },
+  "17.3.4": {
+   "explanation": "Болезнь — значение «иметь»: без continuous.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\n«Ты хорошо себя чувствуешь?» — «Нет, я простудился.»\nCheck: I'm having a cold"
+  },
+  "17.3.5": {
+   "explanation": "have a break — действие: continuous возможен.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ сейчас не работаю. У меня перерыв.\nCheck: I'm having a break"
+  },
+  "17.3.6": {
+   "explanation": "Прошедшее отрицание — didn't have.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ чувствовал себя очень уставшим. У меня не было сил.\nCheck: I hadn't any energy"
+  },
+  "17.3.7": {
+   "explanation": "Правильно и doesn't have, и hasn't got.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЭто маленький город. В нём немного магазинов.\nCheck: It doesn't have"
+  },
+  "17.3.8": {
+   "explanation": "Прошедшие вопросы — did you have.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nПоездка удалась? Были какие-нибудь проблемы?\nCheck: Had you any problems"
+  },
+  "17.3.9": {
+   "explanation": "have breakfast — действие: continuous возможен.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nДруг позвонил, когда я завтракал.\nCheck: I was having breakfast"
+  },
+  "17.4.10": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nХочу куда-нибудь поехать. У меня ___ давно."
+  },
+  "17.4.2": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nДэвид начинает работу в 8 и ___ в 10:30."
+  },
+  "17.4.3": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nНа прошлой неделе мы ___. Пригласили много людей."
+  },
+  "17.4.4": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nС моим велосипедом что-то не так. Можешь ___ на него?"
+  },
+  "17.4.5": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nДжо сейчас в отпуске. Надеюсь, он ___."
+  },
+  "17.4.6": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nВчера я встретил друзей в супермаркете. Мы остановились и ___."
+  },
+  "17.4.7": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\n«___ с поиском нужной книги?» — «Нет, я легко её нашёл.»"
+  },
+  "17.4.8": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nСюзанна ___ несколько недель назад. Это её второй ребёнок."
+  },
+  "17.4.9": {
+   "prompt": "Дополните предложения выражением с have в правильной форме. Выберите из: have a baby, have a break, have a chat, have trouble, have a shower, have a look, have lunch, have a party, have a nice time, have a holiday.\n\nЯ ___, когда вдруг погас свет."
+  }
+ },
+ "theory": [
+  {
+   "body": "*have* и *have got* (обладание, отношения, болезни, договорённости и т. п.). Разницы в значении нет:\nThey have a new car. / They've got a new car.\nLisa has two brothers. / Lisa has got two brothers.\nI have a headache. / I've got a headache.\nOur house has a small garden. / Our house has got a small garden.\nHe has a few problems. / He's got a few problems.\nI have a driving lesson tomorrow. / I've got a driving lesson tomorrow.\n\nВ этих значениях формы continuous (I'm having и т. п.) не употребляем:\nWe're enjoying our holiday. We have / We've got a nice room in the hotel. (не We're having a nice room)\n\nВ прошедшем — *had* (обычно без got):\nLisa had long hair when she was a child. (не Lisa had got)",
+   "title": "have и have got: обладание и т. п."
+  },
+  {
+   "body": "В вопросах и отрицаниях возможны три формы:\nDo you have any questions? / Have you got any questions? / Have you any questions? (реже)\nDoes she have a car? / Has she got a car? / Has she a car? (реже)\nI don't have any questions. / I haven't got any questions. / I haven't any questions. (реже)\nShe doesn't have a car. / She hasn't got a car. / She hasn't a car. (реже)\n\nВ прошедшем в вопросах и отрицаниях — *did/didn't*:\nDid you have a car when you were living in Paris?\nI didn't have my phone, so I couldn't call you.\nLisa had long hair, didn't she?",
+   "title": "Вопросы и отрицания"
+  },
+  {
+   "body": "*have* (но не have got) употребляем и для того, что мы делаем или переживаем:\nhave breakfast / dinner / a cup of coffee / something to eat\nhave a bath / a shower / a swim / a break / a rest / a party / a holiday\nhave an accident / an experience / a dream\nhave a look (at something)\nhave a chat / a discussion / a conversation (with somebody)\nhave trouble / difficulty / fun / a good time\nhave a baby (= родить ребёнка)\n\nВ этих выражениях have got невозможно. Сравните:\nSometimes I have (= ем) a sandwich for my lunch. (не I've got)\nно: I've got / I have some sandwiches. Would you like one?\n\nС этими выражениями можно употреблять continuous:\nWe're enjoying our holiday. We're having a great time.\n'Where's Mark?' 'He's having a shower.'\n\nВ вопросах и отрицаниях — do/does/did:\nI don't usually have a big breakfast. (не I usually haven't)\nWhere does Chris usually have lunch?\nDid you have trouble finding somewhere to stay? (не Had you)\n\nСм. также: have (got) to … — юнит 31; американский английский — Appendix 7.",
+   "title": "have breakfast / have a shower / have a good time"
+  },
+  {
+   "body": "*have got (в основном британский, разговорный) = have (обладание, отношения, болезни)*\nУтверждение: I've got / she's got a car\nОтрицание: I haven't got / she hasn't got a car\nВопрос: Have you got a car? — Yes, I have. / No, I haven't.\n\n*have (с do/does)*\nУтверждение: I have / she has a car\nОтрицание: I don't have / she doesn't have a car\nВопрос: Do you have a car? — Yes, I do. / No, I don't.\n\n✗ Have you a car? (устаревшее, редко) · ✗ I haven't a car.\n\n*Прошедшее время: только had (без \"had got\" в этом значении)*\nI had a bike when I was a child. · Did you have a bike? · I didn't have a bike.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*have для действий (have got здесь НЕЛЬЗЯ)*\nhave breakfast / lunch / dinner / a coffee · have a shower / a bath / a rest / a break · have a party / a good time / a nice day · have a look · have a baby · have a chat / an argument\nI'm having lunch now. (continuous можно: это действие)\nDo you have lunch at home? (не Have you got lunch at home?)\n\n*Типичные ошибки*\n✗ I'm having a car. → ✓ I have / I've got a car.\n✗ I've got a shower every morning. → ✓ I have a shower every morning.\n✗ Do you have got a pen? → ✓ Have you got a pen? / Do you have a pen?\n✗ She hasn't any money. → ✓ She hasn't got any money. / She doesn't have any money.",
+   "title": "have для действий; типичные ошибки"
+  }
+ ],
+ "unit": 17
+}

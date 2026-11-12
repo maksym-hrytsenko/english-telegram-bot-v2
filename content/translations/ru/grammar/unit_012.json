@@ -1,0 +1,115 @@
+{
+ "exercises": {
+  "12.1.2": {
+   "explanation": "for + промежуток времени.",
+   "prompt": "Вставьте for или since.\n\nПол живёт в Бразилии ___ десять лет."
+  },
+  "12.1.3": {
+   "explanation": "for + промежуток времени.",
+   "prompt": "Вставьте for или since.\n\nЯ устал ждать. Мы сидим здесь ___ час."
+  },
+  "12.1.4": {
+   "explanation": "since + начало периода.",
+   "prompt": "Вставьте for или since.\n\nКевин ищет работу, ___ окончил школу."
+  },
+  "12.1.5": {
+   "explanation": "for + промежуток времени.",
+   "prompt": "Вставьте for или since.\n\nЯ не был на вечеринке ___ целую вечность."
+  },
+  "12.1.6": {
+   "explanation": "since + начало периода.",
+   "prompt": "Вставьте for или since.\n\nИнтересно, где Джо. Я не видел его ___ прошлой недели."
+  },
+  "12.1.7": {
+   "explanation": "since + начало периода.",
+   "prompt": "Вставьте for или since.\n\nДжейн в отпуске. Её нет ___ пятницы."
+  },
+  "12.1.8": {
+   "explanation": "for + промежуток времени.",
+   "prompt": "Вставьте for или since.\n\nПогода сухая. Дождя не было ___ несколько недель."
+  },
+  "12.2.2": {
+   "explanation": "Ответ — промежуток времени до настоящего.",
+   "prompt": "Посмотрите на ответ и выберите правильный вопрос.\n\nA: … ?\nB: Примерно пять лет."
+  },
+  "12.2.3": {
+   "explanation": "Ответ — промежуток времени до настоящего.",
+   "prompt": "Посмотрите на ответ и выберите правильный вопрос.\n\nA: … ?\nB: Всего несколько минут."
+  },
+  "12.2.4": {
+   "explanation": "Ответ — момент в прошлом.",
+   "prompt": "Посмотрите на ответ и выберите правильный вопрос.\n\nA: … ?\nB: В сентябре."
+  },
+  "12.2.5": {
+   "explanation": "Ответ — момент в прошлом.",
+   "prompt": "Посмотрите на ответ и выберите правильный вопрос.\n\nA: … ?\nB: На прошлой неделе."
+  },
+  "12.2.6": {
+   "explanation": "Ответ — промежуток времени до настоящего.",
+   "prompt": "Посмотрите на ответ и выберите правильный вопрос.\n\nA: … ?\nB: Очень давно (долгое время)."
+  },
+  "12.3.3": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nМарку плохо. Он заболел в воскресенье.\nHe has … Sunday."
+  },
+  "12.3.4": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nСара замужем. Она замужем уже год.\nShe got …"
+  },
+  "12.3.5": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nУ вас болит голова. Началось, как только вы проснулись.\nI've … I woke up."
+  },
+  "12.3.6": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nСью на совещании. Совещание идёт с 9 часов.\nThe meeting … at 9 o'clock."
+  },
+  "12.3.7": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nВы работаете в отеле. Начали шесть месяцев назад.\nI've been …"
+  },
+  "12.3.8": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nКейт изучает японский. Она делает это уже давно.\nKate started …"
+  },
+  "12.4.2": {
+   "prompt": "Дополните ответ B.\n\nA: Ты видел Лизу в последнее время?\nB: Нет, я … about a month."
+  },
+  "12.4.3": {
+   "prompt": "Дополните ответ B.\n\nA: Ты всё ещё регулярно плаваешь?\nB: Нет, я … a long time."
+  },
+  "12.4.4": {
+   "prompt": "Дополните ответ B.\n\nA: Ты ещё ездишь на велосипеде?\nB: Нет, я … ages."
+  },
+  "12.4.6": {
+   "prompt": "Дополните ответ B.\n\nA: Ты видел Лизу в последнее время?\nB: (use It's … since …) Нет, it's …"
+  },
+  "12.4.7": {
+   "prompt": "Дополните ответ B.\n\nA: Ты всё ещё регулярно плаваешь?\nB: (use It's … since …) Нет, …"
+  },
+  "12.4.8": {
+   "prompt": "Дополните ответ B.\n\nA: Ты ещё ездишь на велосипеде?\nB: (use It's … since …) Нет, …"
+  }
+ },
+ "theory": [
+  {
+   "body": "*for* и *since* употребляем, чтобы сказать, как долго что-то происходит.\n\n*for + промежуток времени* (two hours, 20 minutes, five days, a long time, six months, 50 years, a week, ages, years):\nWe've been waiting for two hours.\nSally has been working here for six months. (не since six months)\nI haven't seen Tom for three days.\n\n*since + начало периода* (8 o'clock, Monday, 12 May, April, 2001, Christmas, lunchtime, we arrived, I got up):\nWe've been waiting since 8 o'clock.\nSally has been working here since April. (= с апреля до сих пор)\nI haven't seen Tom since Monday.",
+   "title": "for и since"
+  },
+  {
+   "body": "*for* часто опускаем (но обычно не в отрицаниях):\nThey've been married for ten years. / They've been married ten years.\nThey haven't had a holiday for ten years. (здесь for нужен)\n\nВ отрицаниях вместо for можно употребить *in*:\nThey haven't had a holiday in ten years. (= for ten years)\n\nfor не употребляем с all … (all day / all my life и т. п.):\nI've lived here all my life. (не for all my life)",
+   "title": "Пропуск for; in; all …"
+  },
+  {
+   "body": "Сравните *when …?* (+ past simple) и *how long …?* (+ present perfect):\nA: When did it start raining? B: It started raining an hour ago / at 1 o'clock.\nA: How long has it been raining? B: It's been raining for an hour / since 1 o'clock.\nA: When did Joe and Kate first meet? B: They first met a long time ago / when they were at school.\nA: How long have they known each other? B: They've known each other for a long time / since they were at school.",
+   "title": "when …? и how long …?"
+  },
+  {
+   "body": "Говорим: *it's* (= it is) или *it's been* (= it has been) *a long time / six months и т. п. since something happened* — «прошло столько-то времени с тех пор, как …»:\nIt's two years since I last saw Joe. / It's been two years since … (= я не видел Джо два года)\nIt's ages since we went to the cinema. / It's been ages since … (= мы очень давно не были в кино)\nHow long is it since Mrs Hill died? / How long has it been since … (= когда она умерла?)\n\nСм. также: how long have you (been) …? — юнит 11.",
+   "title": "It's … since …"
+  },
+  {
+   "body": "*for + продолжительность (сколько времени)*\nfor two hours · for ten minutes · for three days · for a week · for years · for a long time · for ages\n*since + начальная точка (когда началось)*\nsince 8 o'clock · since Monday · since 2019 · since April · since I was a child · since lunch\n\nWe've been waiting for two hours. = We've been waiting since 10 o'clock.\n\n*Другие конструкции*\nIt's (= it has been) two years since I last saw her.\nHow long is it since you started? — It's six months.\nPresent perfect + for: I've lived here for a year. (всё ещё здесь)\nPast simple + for: I lived there for a year. (завершено, теперь не там)",
+   "title": "Структура: for и since"
+  },
+  {
+   "body": "*When … ? + past simple (момент)*\nWhen did you start your job? — In March. / Two years ago.\n*How long … ? + present perfect (период до этого момента)*\nHow long have you had your job? — Since March. / For two years.\n\n*ago = назад (от сегодня в прошлое)*\nI started two years ago. (past simple, не present perfect)\n\n*Типичные ошибки*\n✗ I've been here since two hours. → ✓ I've been here for two hours.\n✗ I work here for five years. → ✓ I've worked here for five years.\n✗ I started this job since two years. → ✓ I started this job two years ago.\n✗ When have you arrived? → ✓ When did you arrive?",
+   "title": "When …? или how long …? Типичные ошибки"
+  }
+ ],
+ "unit": 12
+}

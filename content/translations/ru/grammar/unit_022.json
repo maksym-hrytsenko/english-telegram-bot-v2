@@ -1,0 +1,119 @@
+{
+ "exercises": {
+  "22.1.2": {
+   "prompt": "Вставьте will ('ll) или won't.\n\nНет смысла спрашивать совета у Аманды. Она ___ знать, что делать."
+  },
+  "22.1.3": {
+   "prompt": "Вставьте will ('ll) или won't.\n\nЯ рад, что завтра встречаюсь с Эммой. ___ хорошо снова её увидеть."
+  },
+  "22.1.4": {
+   "prompt": "Вставьте will ('ll) или won't.\n\nИзвини за то, что случилось вчера. Это ___ повторится."
+  },
+  "22.1.5": {
+   "prompt": "Вставьте will ('ll) или won't.\n\nНе нужно брать зонт. Не думаю, что ___ дождь."
+  },
+  "22.1.6": {
+   "prompt": "Вставьте will ('ll) или won't.\n\nУ меня невероятные новости! Ты ___ поверишь."
+  },
+  "22.2.10": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nСейчас я еду на работу час. Когда достроят новую дорогу, ___ гораздо быстрее."
+  },
+  "22.2.2": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nПочему бы тебе не примерить эту куртку? ___ на тебе хорошо."
+  },
+  "22.2.3": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nТебе нужно как-нибудь познакомиться с Максом. Думаю, ___ он тебе."
+  },
+  "22.2.4": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nЭто очень хороший отель. ___ там."
+  },
+  "22.2.5": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nИдёт сильный дождь. Не выходи. ___ до нитки."
+  },
+  "22.2.6": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nКак думаешь, в будущем ___ дольше?"
+  },
+  "22.2.7": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nДо свидания! Я уверен, что скоро ___ снова."
+  },
+  "22.2.8": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nЯ пригласил Анну на вечеринку, но не думаю, что ___."
+  },
+  "22.2.9": {
+   "prompt": "Дополните предложения с will ('ll). Выберите из: it/be, she/come, you/get, you/like, you/enjoy, people/live, it/look, we/meet, you/pass, she/mind.\n\nМожешь взять зонт Эми. Не думаю, что ___."
+  },
+  "22.3.2": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\nПогода не слишком хорошая. Do you … ?"
+  },
+  "22.3.3": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\nСовещание ещё идёт. When do you … ?"
+  },
+  "22.3.4": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\nМою машину нужно ремонтировать. How much … ?"
+  },
+  "22.3.5": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\nСалли и Дэвид влюблены. Do … ?"
+  },
+  "22.3.6": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\n«Я сейчас ухожу.» — «Хорошо. What time … ?»"
+  },
+  "22.3.7": {
+   "prompt": "Составьте вопросы с do you think … will …? + один из глаголов: be back, cost, end, get married, happen, like, rain.\n\nБудущее неопределённо. What … ?"
+  },
+  "22.5.2": {
+   "explanation": "Прогноз на будущее.",
+   "prompt": "Какой вариант лучше?\n\nЭто был невероятный опыт. ___"
+  },
+  "22.5.3": {
+   "explanation": "Прогноз.",
+   "prompt": "Какой вариант лучше?\n\nСлучилось кое-что очень смешное. ___, когда я расскажу."
+  },
+  "22.5.4": {
+   "explanation": "Уже договорено — present continuous.",
+   "prompt": "Какой вариант лучше?\n\n___ на вечеринку завтра вечером. Хочешь пойти со мной?"
+  },
+  "22.5.5": {
+   "explanation": "Прогноз.",
+   "prompt": "Какой вариант лучше?\n\nКто, по-твоему, ___ игру завтра?"
+  },
+  "22.5.6": {
+   "explanation": "Уже договорено — present continuous.",
+   "prompt": "Какой вариант лучше?\n\nЯ не могу встретиться с тобой сегодня вечером. Ко мне ___ друг."
+  },
+  "22.5.7": {
+   "explanation": "Прогноз.",
+   "prompt": "Какой вариант лучше?\n\nНе бойся собаки. ___ тебя."
+  },
+  "22.5.8": {
+   "explanation": "Прогноз результата.",
+   "prompt": "Какой вариант лучше?\n\n___, если я нажму эту кнопку?"
+  },
+  "22.5.9": {
+   "explanation": "Уже решено — present continuous.",
+   "prompt": "Какой вариант лучше?\n\nA: Вы решили, куда поедете в отпуск?\nB: Да, ___ в Италию."
+  }
+ },
+ "theory": [
+  {
+   "body": "*will* употребляем, чтобы сказать, что мы знаем или думаем о будущем (а не то, что кто-то уже решил).\nНа следующей неделе у Кейт экзамен по вождению. Крис и Джо говорят об этом.\nCHRIS: Do you think Kate will pass? JOE: Yes, she's a good driver. She'll pass easily.\nДжо считает, что Кейт сдаст экзамен, — он *прогнозирует*. Для прогнозов употребляем *will/won't*.\n\nЕщё примеры:\nThey've been away a long time. When they return, they'll find a lot of changes here.\n'Where will you be this time next year?' 'I'll be in Japan.'\nThat plate is hot. If you touch it, you'll burn yourself.\nAnna looks completely different now. You won't recognise her.\nWhen will you get your exam results?\n\nwill не употребляем для того, что уже договорено или решено (см. юниты 19–20):\nLisa is working next week. (не Lisa will work)\nAre you going to watch TV this evening? (не will you watch)\nСравните:\nI think James is going to the party on Friday. (= думаю, он уже решил пойти)\nI think James will go to the party on Friday. (= думаю, он решит пойти)",
+   "title": "Прогноз будущего с will"
+  },
+  {
+   "body": "will ('ll) часто употребляем с *probably, I'm sure, I think, I don't think, I wonder*:\nI'll probably be home late tonight.\nDon't worry about the exam. I'm sure you'll pass.\nDo you think Sarah will like the present we bought her?\nI don't think the exam will be very difficult.\nI wonder what will happen.\n\nПосле *I hope* обычно употребляем настоящее время:\nI hope Kate passes the driving test.\nI hope it doesn't rain tomorrow.\n\nИногда will относится к *настоящему*:\nDon't phone Amy now. She'll be busy. (= она, наверное, сейчас занята)",
+   "title": "probably, I'm sure, I think, I wonder; I hope"
+  },
+  {
+   "body": "Обычно shall употребляем только с *I* и *we*: I shall или I will (I'll), we shall или we will (we'll):\nI shall be late this evening. (или I will be)\nWe shall probably go to France in June. (или We will probably go)\nВ разговорной речи обычно говорим I'll и we'll: We'll probably go to France.\nОтрицание от shall — *shall not* или *shan't*: I shan't be here tomorrow. (или I won't be)\nС he/she/it/you/they shall обычно не употребляем: She will be very angry. (не She shall be)\n\nСм. также: will и shall 1 — юнит 21; I will и I'm going to — 23; will be doing и will have done — 24; will have to — 31A; будущее — Appendix 3; американский английский — Appendix 7.",
+   "title": "shall с I и we"
+  },
+  {
+   "body": "*will = то, что, по-моему, произойдёт*\nI think it'll rain tomorrow. · Kate will probably get the job. · You'll love this film.\n\n*Типичные выражения с will*\nI think / I don't think … will: I don't think she'll come. (естественнее, чем I think she won't come)\nI'm sure / I expect / I suppose / probably / I bet … will\nDo you think … will … ? · I wonder if … will …\n\n*will be + прилагательное / существительное, will have*\nDon't phone at 6. We'll be at dinner. · She'll have a great time.\n\n*shall = will (только с I / we, официальный британский)*\nI shall be late. = I will be late.",
+   "title": "Структура: will для прогнозов"
+  },
+  {
+   "body": "*will — для прогнозов, не для договорённостей или расписаний*\n✓ I think Tom will call. (прогноз)\n✓ Tom is coming at 7. (договорено)\n✓ The meeting starts at 9. (расписание)\n\n*Порядок слов с probably*\n✓ It will probably rain. · ✓ It probably won't rain. (probably перед won't)\n\n*Типичные ошибки*\n✗ I think she will not come. (возможно, но редко) → ✓ I don't think she'll come.\n✗ Will you go out tonight? (спрашиваем о планах) → ✓ Are you going out tonight?\n✗ It won't probably rain. → ✓ It probably won't rain.",
+   "title": "will или настоящее время? Типичные ошибки"
+  }
+ ],
+ "unit": 22
+}

@@ -1,0 +1,115 @@
+{
+ "exercises": {
+  "13.1.2": {
+   "explanation": "Их сейчас здесь нет — present perfect.",
+   "prompt": "Дополните предложения. Где возможно — present perfect, иначе — past simple.\n\nОфис теперь пуст. Все ___ (go) домой."
+  },
+  "13.1.3": {
+   "explanation": "last night — завершённое время — past simple.",
+   "prompt": "Дополните предложения. Где возможно — present perfect, иначе — past simple.\n\nЯ собирался позвонить тебе вчера вечером, но ___ (forget)."
+  },
+  "13.1.4": {
+   "explanation": "Сейчас она уже дома, поэтому не 'has gone'.",
+   "prompt": "Дополните предложения. Где возможно — present perfect, иначе — past simple.\n\nХелен ___ (go) в Нью-Йорк в отпуск, но теперь она снова дома в Лондоне."
+  },
+  "13.1.5": {
+   "explanation": "Головной боли уже нет — past simple.",
+   "prompt": "Дополните предложения. Где возможно — present perfect, иначе — past simple.\n\nA: Ты в порядке?\nB: Да, у меня ___ (have) голова, но уже прошло."
+  },
+  "13.1.6": {
+   "explanation": "Результат сейчас (машина не едет) — present perfect.",
+   "prompt": "Дополните предложения. Где возможно — present perfect, иначе — past simple.\n\nМожете нам помочь? Наша машина ___ (break)."
+  },
+  "13.2.10": {
+   "explanation": "Не недавнее событие — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nАльберт Эйнштейн был учёным, который разработал теорию относительности.\nCheck: has been … has developed"
+  },
+  "13.2.3": {
+   "explanation": "Не новое и не недавнее (он давно умер) — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nСколько пьес написал Уильям Шекспир?\nCheck: has William Shakespeare written"
+  },
+  "13.2.4": {
+   "explanation": "Сейчас не помню — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ забыл его имя. Джо или Джек?\nCheck: I've forgotten"
+  },
+  "13.2.5": {
+   "explanation": "Не недавнее событие — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nКто изобрёл бумагу?\nCheck: Who has invented"
+  },
+  "13.2.6": {
+   "explanation": "Ситуация сейчас — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nНаркотики стали большой проблемой повсюду.\nCheck: have become"
+  },
+  "13.2.7": {
+   "explanation": "Результата уже нет — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nМы помыли машину, но теперь она снова грязная.\nCheck: We've washed"
+  },
+  "13.2.8": {
+   "explanation": "Не недавнее событие — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nГде ты родился?\nCheck: have you been born"
+  },
+  "13.2.9": {
+   "explanation": "Её сейчас нет — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЭлли ушла по магазинам. Вернётся примерно через час.\nCheck: has gone"
+  },
+  "13.3.10a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Я нашёл телефон.\nB: О, хорошо. Где ___ его? (you / find)\nA: It was на дне сумки. (it / be)"
+  },
+  "13.3.10b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Я нашёл телефон.\nB: О, хорошо. Где did you find его? (you / find)\nA: ___ на дне сумки. (it / be)"
+  },
+  "13.3.11a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Бен какое-то время не сможет играть в теннис. ___ руку. (he / break)\nB: Ой. Как did that happen? (that / happen)\nA: He fell с лестницы. (he / fall)"
+  },
+  "13.3.11b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Бен какое-то время не сможет играть в теннис. He's broken руку. (he / break)\nB: Ой. Как ___? (that / happen)\nA: He fell с лестницы. (he / fall)"
+  },
+  "13.3.11c": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Бен какое-то время не сможет играть в теннис. He's broken руку. (he / break)\nB: Ой. Как did that happen? (that / happen)\nA: ___ с лестницы. (he / fall)"
+  },
+  "13.3.3": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЯ учил немецкий в школе, но ___ большую часть. (I / forget)"
+  },
+  "13.3.4": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nПолиция ___ трёх человек, но потом их отпустила. (arrest)"
+  },
+  "13.3.5": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЧто скажешь о моём английском? Думаешь, ___? (it / improve)"
+  },
+  "13.3.6": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nТы готов идти? ___ кофе? (you / finish)"
+  },
+  "13.3.7": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\n___ на должность гида, но безуспешно. (I / apply)"
+  },
+  "13.3.8": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nГде мой велосипед? ___ возле дома, но сейчас его там нет. (it / be)"
+  },
+  "13.3.9": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nБыстро! Надо вызвать скорую. ___ авария. (there / be)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Том ищет ключ и не может найти.\nHe has lost his key. (present perfect) — сейчас ключа у него нет.\nЧерез десять минут Том нашёл ключ — теперь он у него есть.\nHas he lost his key? No, he has found it.\nDid he lose his key? Yes, he did.\nHe lost his key (past simple) but now he has found it (present perfect).\n\n*Present perfect* (something has happened) — это настоящее время: оно рассказывает о ситуации сейчас. 'Tom has lost his key' = сейчас ключа нет (юнит 7).\n*Past simple* (something happened) рассказывает только о прошлом. Если говорят 'Tom lost his key', мы не знаем, есть ли у него ключ сейчас.\n\nСравните:\nThey've gone away. They'll be back on Friday. (их сейчас нет)\nThey went away, but I think they're back at home now. (не They've gone away)\nIt has stopped raining now, so we don't need the umbrella. (сейчас дождя нет)\nIt stopped raining for a while, but now it's raining again. (не It has stopped)",
+   "title": "Present perfect = ситуация сейчас"
+  },
+  {
+   "body": "Present perfect можно употреблять для новых или недавних событий:\nI've repaired the washing machine. It's working OK now.\n'Hannah has had a baby! It's a boy.' 'That's great news.'\nОбычно можно употребить и past simple:\nI repaired the washing machine. It's working OK now.\n\nДля того, что *не новое и не недавнее*, употребляем past simple (не present perfect):\nMozart was a composer. He wrote more than 600 pieces of music. (не has been … has written)\nMy mother grew up in Italy. (не has grown)\nСравните:\nSomebody has invented a new type of washing machine.\nWho invented the telephone? (не has invented)",
+   "title": "Новые или недавние события"
+  },
+  {
+   "body": "Present perfect употребляем, чтобы сообщить новую информацию (юнит 7). Но когда разговор об этом продолжается, обычно переходим на past simple:\nA: Ow! I've burnt myself.\nB: How did you do that? (не have you done)\nA: I picked up a hot dish. (не have picked)\n\nA: Look! Somebody has spilt something on the sofa.\nB: Well, it wasn't me. I didn't do it. (не hasn't been … haven't done)\n\nСм. также: past simple — юнит 5; present perfect — 7–8; present perfect и past 2 — 14; американский английский — Appendix 7.",
+   "title": "Продолжение разговора: past simple"
+  },
+  {
+   "body": "*Present perfect (have done): прошлое + сейчас, время не названо или не завершено*\nI've lost my key. (до сих пор нет)\nTom has gone to Spain. (он сейчас там)\nHave you ever been to Paris? (за жизнь до этого момента)\n\n*Past simple (did): завершённое прошлое, время прошло или известно*\nI lost my key yesterday. (возможно, потом нашёл)\nTom went to Spain in May. (возможно, уже вернулся)\nDid you go to Paris last year?\n\n*Проверка: ситуация всё ещё связана с настоящим?*\nДа → present perfect: The lift is broken. Someone has broken it.\nНет, это история → past simple: Shakespeare wrote many plays. (не has written: его уже нет)",
+   "title": "Структура: present perfect или past simple?"
+  },
+  {
+   "body": "*Сначала новость (perfect), потом подробности (past)*\nA: I've had an accident! B: Oh no! What happened? A: I crashed into a wall. It happened this morning.\nThe police have arrested a man. He was arrested in the city centre last night.\n\n*Типичные ошибки*\n✗ I've finished work at 5 yesterday. → ✓ I finished work at 5 yesterday.\n✗ When have you bought it? → ✓ When did you buy it?\n✗ Einstein has explained relativity. → ✓ Einstein explained relativity.\n✗ Did you see my keys? I can't find them. (британская норма) → ✓ Have you seen my keys?",
+   "title": "Новость и подробности; типичные ошибки"
+  }
+ ],
+ "unit": 13
+}

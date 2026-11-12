@@ -1,0 +1,97 @@
+{
+ "exercises": {
+  "20.1.2": {
+   "prompt": "Составьте вопросы с going to.\n\nВаш друг идёт на свадьбу на следующей неделе. Вы спрашиваете:\n(what / wear?)"
+  },
+  "20.1.3": {
+   "prompt": "Составьте вопросы с going to.\n\nВаш друг только что купил новый стол. Вы спрашиваете:\n(where / put?)"
+  },
+  "20.1.4": {
+   "prompt": "Составьте вопросы с going to.\n\nВаш друг решил устроить вечеринку. Вы спрашиваете:\n(who / invite?)"
+  },
+  "20.1.5": {
+   "prompt": "Составьте вопросы с going to.\n\nВаш друг купил рыбу на ужин. Вы спрашиваете:\n(how / cook?)"
+  },
+  "20.2.2": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nЯ недостаточно старался. Отныне ___ больше."
+  },
+  "20.2.3": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nЗавтра я должен выступать с речью, но не знаю, что ___."
+  },
+  "20.2.4": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\n«Машина очень грязная.» — «Знаю. ___ её.»"
+  },
+  "20.2.5": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nМне предложили работу, но ___ её. Зарплата слишком низкая."
+  },
+  "20.2.6": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\n___ язык, но ещё не решил какой."
+  },
+  "20.2.7": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nКогда-нибудь ___ марафон. Это моя мечта."
+  },
+  "20.2.8": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nЕда в этом ресторане ужасная. ___."
+  },
+  "20.2.9": {
+   "prompt": "Дополните предложения, употребив I'm going to … / I'm not going to … . Выберите из: complain, learn, run, say, try, wash, not/accept, not/eat, not/tell.\n\nБену не нужно знать, что случилось, поэтому ___ ему."
+  },
+  "20.3.2": {
+   "prompt": "Что произойдёт в этой ситуации? Употребите слова в скобках.\n\nСейчас 8:30. Том выходит из дома. На работе он должен быть в 8:45, а дорога занимает 30 минут.\n(late) He …"
+  },
+  "20.3.3": {
+   "prompt": "Что произойдёт в этой ситуации? Употребите слова в скобках.\n\nВ дне лодки дыра, через неё набирается много воды.\n(sink) The boat …"
+  },
+  "20.3.4": {
+   "prompt": "Что произойдёт в этой ситуации? Употребите слова в скобках.\n\nЭми и Бен едут на машине. Бак почти пуст, а до ближайшей заправки далеко.\n(run out) They …"
+  },
+  "20.3.5": {
+   "prompt": "Что произойдёт в этой ситуации? Употребите слова в скобках.\n\nМашина Сары сильно пострадала в аварии. Теперь её нужно ремонтировать.\n(cost a lot) It … to repair the car."
+  },
+  "20.4.2": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nЯ ___ себе новую одежду вчера, но не успел сходить в магазины."
+  },
+  "20.4.3": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nМы с Томом ___ в теннис на прошлой неделе, но он повредил колено и пришлось отменить."
+  },
+  "20.4.4": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nЯ ___ Джейн, но вместо этого написал ей письмо."
+  },
+  "20.4.5": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nЯ думал, что экзамен ___ трудным, но он был легче, чем я ожидал."
+  },
+  "20.4.6": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nПитер ___ работу, но в конце концов решил остаться."
+  },
+  "20.4.7": {
+   "prompt": "Дополните предложения с was/were going to. Выберите из: be, buy, give up, phone, play, say, travel.\n\nИзвини, что перебил. Что ___? (say)"
+  }
+ },
+ "theory": [
+  {
+   "body": "*I am going to do something* = я уже решил это сделать, у меня такое намерение:\n'Are you going to eat anything?' 'No, I'm not hungry.'\nA: I hear Sarah won the lottery. What is she going to do with the money?\nB: She's going to buy a new car.\nI'm just going to make a quick phone call. Can you wait for me?\nThis cheese smells horrible. I'm not going to eat it.",
+   "title": "I'm going to do = я решил"
+  },
+  {
+   "body": "*I am doing* = уже договорено (вы договорились куда-то пойти или с кем-то встретиться):\nI'm leaving next week. I've booked my flight.\nWhat time are you meeting Emily this evening?\n\n*I am going to do something* = я решил это сделать; возможно, договорился, а возможно, и нет:\nA: Your shoes are dirty. B: Yes, I know. I'm going to clean them. (= решил почистить, ни с кем не договаривался)\nI don't want to stay here. Tomorrow I'm going to look for somewhere else to stay.\n\nСравните:\nI don't know what I'm doing tomorrow. (= не знаю своего расписания или планов)\nI don't know what I'm going to do about the problem. (= ещё не решил, что делать)\nЧасто разница небольшая, и можно употребить любую форму.",
+   "title": "I am doing и I am going to do"
+  },
+  {
+   "body": "Мужчина не смотрит, куда идёт. He is going to walk into the wall.\nГоворя 'something is going to happen', мы видим это из *настоящей* ситуации: мужчина идёт прямо на стену, поэтому ясно, что сейчас он в неё врежется.\n\nЕщё примеры:\nLook at those black clouds! It's going to rain. (мы видим тучи сейчас)\nI feel terrible. I think I'm going to be sick. (мне плохо сейчас)\nThe economic situation is bad now and things are going to get worse.",
+   "title": "Something is going to happen"
+  },
+  {
+   "body": "*I was going to do something* = я собирался это сделать, но не сделал:\nWe were going to travel by train, but then we decided to drive instead.\nI was just going to cross the road when somebody shouted 'Stop!'\n\nМожно сказать, что 'something was going to happen' (но не произошло):\nI thought it was going to rain, but it didn't.\n\nСм. также: I am doing (будущее) — юнит 19A; I will и I'm going to — 23.",
+   "title": "was/were going to"
+  },
+  {
+   "body": "*Формула: am/is/are + going to + базовый глагол*\nI'm going to buy a new phone. · She isn't going to come. · Are you going to tell him?\nПрошедшее: was/were going to: I was going to call you, but I forgot. (= планировал, но не получилось)\n\n*Два значения*\n1. Намерение: решено ещё до момента речи:\nI've decided. I'm going to learn Spanish.\n2. Прогноз на основе того, что видно сейчас:\nLook at those clouds. It's going to rain.\nShe's going to fall! (она уже теряет равновесие)\n\n*going to go → часто просто going*\nI'm going to go to Lviv. = I'm going to Lviv.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*going to = намерение; present continuous = договорённость*\nI'm going to see a doctor. (я решил)\nI'm seeing the doctor at 4. (я записан)\nЧасто возможны оба варианта.\n\n*Типичные ошибки*\n✗ I going to study tonight. → ✓ I'm going to study tonight.\n✗ She's going to comes. → ✓ She's going to come.\n✗ Look at the sky! It will rain. (признаки видны сейчас) → ✓ It's going to rain.\n✗ I was going to call you but I have forgotten. → ✓ … but I forgot.",
+   "title": "going to и present continuous; ошибки"
+  }
+ ],
+ "unit": 20
+}

@@ -1,0 +1,104 @@
+{
+ "exercises": {
+  "24.1.2": {
+   "explanation": "Он вышел в 8:00, поэтому к 8:15 это уже завершено.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 8:15 …"
+  },
+  "24.1.3a": {
+   "explanation": "В тот момент он будет в процессе работы.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 9:15 …"
+  },
+  "24.1.3b": {
+   "explanation": "Он начал около 8:45 — завершено к 9:15.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 9:15 …"
+  },
+  "24.1.4a": {
+   "explanation": "Обед 12:30–13:00, поэтому он в процессе.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 12:45 …"
+  },
+  "24.1.4b": {
+   "explanation": "Он начал обедать в 12:30.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 12:45 …"
+  },
+  "24.1.5a": {
+   "explanation": "Он работает до 16:30.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 16:00 …"
+  },
+  "24.1.5b": {
+   "explanation": "Он заканчивает в 16:30.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 16:00 …"
+  },
+  "24.1.6": {
+   "explanation": "Он ушёл в 16:30, но дорога занимает около 45 минут.",
+   "prompt": "Энди каждый день ходит на работу. Он выходит из дома в 8:00 и приходит на работу около 8:45. Сразу берётся за работу и работает до 12:30, когда обедает (обед длится около получаса). В 13:15 снова начинает работать и ровно в 16:30 идёт домой. Завтра будет так же. Какое предложение верно?\n\nВ 16:45 …"
+  },
+  "24.2.2": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nЯ позже ___ по магазинам. Тебе что-нибудь купить?"
+  },
+  "24.2.3": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nЭмили плохо, поэтому она ___ в волейбол завтра."
+  },
+  "24.2.4": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nМаленькая Эмма скоро ___ в школу. Она быстро растёт."
+  },
+  "24.2.5": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nСегодня вечером матч по телевизору. Ты ___ его?"
+  },
+  "24.2.6": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nЧто ___ на новой работе? То же, что и раньше?"
+  },
+  "24.2.7": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nЯ ___ на свадьбу. Я буду в отпуске."
+  },
+  "24.2.8": {
+   "prompt": "Дополните предложения. Выберите из: be watching, will be landing, won't be playing, will be starting, will you be voting, won't be going, be going, will you be doing.\n\nПожалуйста, пристегните ремни. Самолёт ___ через десять минут."
+  },
+  "24.3.2": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nЗавтра после обеда мы будем играть в теннис с 15:00 до 16:30. Значит, в 16:00 ___ в теннис. (we / play)"
+  },
+  "24.3.3": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nСара встретит тебя на вокзале. ___ тебя, когда ты приедешь. (she / wait)"
+  },
+  "24.3.4": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nСовещание начинается в 9:30 и продлится не больше часа. Можешь быть уверен, что к 11:00 ___. (it / finish)"
+  },
+  "24.3.5": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nКак думаешь, через десять лет ___ на том же месте? (you / still / live)"
+  },
+  "24.3.6": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nЛиза путешествует по Европе и пока проехала около 1000 миль. К концу поездки ___ больше 3000 миль. (she / travel)"
+  },
+  "24.3.7": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nЕсли нужно будет со мной связаться, до пятницы ___ в отеле «Лайон». (I / stay)"
+  },
+  "24.3.8": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nБен в отпуске и очень быстро тратит деньги. Если так пойдёт дальше, ___ все деньги ещё до конца отпуска. (he / spend)"
+  },
+  "24.3.9": {
+   "prompt": "Поставьте глагол в правильную форму: will be (do)ing или will have (done).\n\nМне надоела моя работа. Надеюсь, ___ её ещё долго. (I / not / do)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Эти люди стоят в очереди в кинотеатр.\nЧерез полчаса зал будет полон. Все *will be watching* фильм (будут в процессе просмотра).\nЧерез три часа зал будет пуст. Фильм *will have finished*. Все *will have gone* домой (уже закончится).\n\n*I will be doing something* (future continuous) = в определённый момент в будущем я буду в процессе этого действия:\nThis time next week I'll be on holiday. I'll be lying on the beach or swimming in the sea.\nYou have no chance of getting the job. You'll be wasting your time if you apply.\n\nСравните will be (do)ing и will (do):\nDon't phone between 7 and 8. We'll be eating. (будем в процессе)\nLet's wait for Liz to arrive and then we'll eat. (начнём есть)\n\nСравните:\nAt 10 o'clock yesterday, Tina was in her office. She was working. (past continuous)\nIt's 10 o'clock now. She is in her office. She is working. (present continuous)\nAt 10 o'clock tomorrow, she will be in her office. She will be working. (future continuous)",
+   "title": "will be doing (future continuous)"
+  },
+  {
+   "body": "will be -ing употребляем также для завершённых действий в будущем (как чего-то запланированного, «при обычном ходе событий»):\nThe government will be making a statement about the crisis later today.\nLater in the programme, I'll be talking to the Minister of Education.\nThe team's star player is injured and won't be playing in the game on Saturday.\nВ таком употреблении will be (doing) близко к will (do) и going to (do).",
+   "title": "will be -ing для завершённых будущих действий"
+  },
+  {
+   "body": "*I will have done something* (future perfect) = действие завершится к определённому моменту в будущем:\nSally always leaves for work at 8.30 in the morning. She won't be at home at 9 o'clock – she'll have gone to work.\nWe're late. The film will already have started by the time we get to the cinema.\n\nСравните:\nTed and Amy have been married for 24 years. (present perfect)\nNext year they will have been married for 25 years. (future perfect)\nWhen their son was born, they had been married for three years. (past perfect)\n\nСм. также: will — юниты 21–22; by then / by the time — 120; будущее — Appendix 3.",
+   "title": "will have done (future perfect)"
+  },
+  {
+   "body": "*Future continuous: will be + глагол с -ing*\n= в процессе действия в определённый момент в будущем\nThis time tomorrow I'll be lying on the beach.\nDon't call at 8 — we'll be having dinner.\nТакже для того, что запланировано или произойдёт естественным ходом событий:\nI'll be seeing Tom at work tomorrow. (и так его увижу)\nWill you be using the car tonight? (вежливый вопрос о планах)\n\n*Future perfect: will have + 3-я форма*\n= что-то будет завершено к определённому моменту в будущем\nBy 10 o'clock I'll have finished this report.\nNext year we'll have been married for 20 years.\nОтрицание: won't have finished · Вопрос: Will you have finished by then?",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Слова-маркеры*\nfuture continuous: this time tomorrow / next week, at 8 o'clock tomorrow, when you arrive\nfuture perfect: by + время (by Friday, by the end of the year, by then, by the time you arrive), before\n\n*Типичные ошибки*\n✗ By Friday I will finish the project. (акцент: завершу к тому времени) → ✓ By Friday I'll have finished the project.\n✗ At 9 tomorrow I'll work. (в процессе) → ✓ At 9 tomorrow I'll be working.\n✗ I'll have finish. → ✓ I'll have finished.",
+   "title": "Слова-маркеры и типичные ошибки"
+  }
+ ],
+ "unit": 24
+}

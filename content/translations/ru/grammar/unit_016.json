@@ -1,0 +1,115 @@
+{
+ "exercises": {
+  "16.1.2": {
+   "prompt": "Прочитайте ситуацию и составьте предложение из слов в скобках.\n\nДети зашли в дом. У них был футбольный мяч, и оба были очень уставшие.\n(They / play / football)"
+  },
+  "16.1.3": {
+   "prompt": "Прочитайте ситуацию и составьте предложение из слов в скобках.\n\nЯ был разочарован, когда пришлось отменить отпуск.\n(I / look / forward to it)"
+  },
+  "16.1.4": {
+   "prompt": "Прочитайте ситуацию и составьте предложение из слов в скобках.\n\nАнна проснулась посреди ночи. Она была напугана и не понимала, где она.\n(She / have / a bad dream)"
+  },
+  "16.1.5": {
+   "prompt": "Прочитайте ситуацию и составьте предложение из слов в скобках.\n\nКогда я пришёл домой, Марк сидел перед телевизором. Он только что его выключил.\n(He / watch / a film)"
+  },
+  "16.1.6": {
+   "prompt": "Прочитайте ситуацию и составьте предложение из слов в скобках.\n\nЛюди на остановке начинали нервничать. Автобус очень опаздывал.\n(They / wait / a long time)"
+  },
+  "16.2.2a": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ договорился встретиться с Томом в ресторане. Пришёл и ждал его.\n___ (I / wait) 20 минут, когда I realised (I / realise), что I was (I / be) не в том ресторане."
+  },
+  "16.2.2b": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ договорился встретиться с Томом в ресторане. Пришёл и ждал его.\nI'd been waiting (I / wait) 20 минут, когда ___ (I / realise), что I was (I / be) не в том ресторане."
+  },
+  "16.2.2c": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ договорился встретиться с Томом в ресторане. Пришёл и ждал его.\nI'd been waiting (I / wait) 20 минут, когда I realised (I / realise), что ___ (I / be) не в том ресторане."
+  },
+  "16.2.3a": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nСара долго работала в компании. Этой компании больше нет.\nК тому времени, когда компания ___ (go) из бизнеса, Сара had been working (work) там двенадцать лет."
+  },
+  "16.2.3b": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nСара долго работала в компании. Этой компании больше нет.\nК тому времени, когда компания went (go) из бизнеса, Сара ___ (work) там двенадцать лет."
+  },
+  "16.2.4a": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ пошёл на концерт. Вскоре после того, как оркестр начал играть, произошло что-то странное.\nОркестр ___ (play) минут десять, когда мужчина в зале вдруг started (start) кричать."
+  },
+  "16.2.4b": {
+   "prompt": "Прочитайте ситуацию и дополните предложение.\n\nЯ пошёл на концерт. Вскоре после того, как оркестр начал играть, произошло что-то странное.\nОркестр had been playing (play) минут десять, когда мужчина в зале вдруг ___ (start) кричать."
+  },
+  "16.3.10a": {
+   "explanation": "Продолжительность не указана — past continuous.",
+   "prompt": "Какой вариант правильный?\n\nМы с Джо работаем в одной компании. Он пришёл раньше меня. Когда я начал несколько лет назад, ___ там."
+  },
+  "16.3.10b": {
+   "explanation": "for two years до того момента — had been -ing.",
+   "prompt": "Какой вариант правильный?\n\nЯ начал работать в компании несколько лет назад. Когда я пришёл, Джо ___ там два года."
+  },
+  "16.3.10c": {
+   "explanation": "До настоящего — present perfect continuous.",
+   "prompt": "Какой вариант правильный?\n\nДжо всё ещё работает в компании. ___ там уже давно."
+  },
+  "16.3.2": {
+   "explanation": "До конца поездки, в течение 24 часов — had been -ing.",
+   "prompt": "Какой вариант правильный?\n\nВ конце поездки мы были ужасно уставшие. ___ больше 24 часов."
+  },
+  "16.3.3": {
+   "explanation": "Он как раз в тот момент искал.",
+   "prompt": "Какой вариант правильный?\n\nДжеймс стоял на коленях на полу. ___ контактную линзу."
+  },
+  "16.3.4": {
+   "explanation": "Бегала до этого; виден результат.",
+   "prompt": "Какой вариант правильный?\n\nСью сидела на земле и задыхалась. ___."
+  },
+  "16.3.5": {
+   "explanation": "Во время прогулки — past continuous.",
+   "prompt": "Какой вариант правильный?\n\nМы с Джоном пошли на прогулку. ___ очень быстро, и я едва за ним успевал."
+  },
+  "16.3.6": {
+   "explanation": "До момента в прошлом; have (иметь) без continuous.",
+   "prompt": "Какой вариант правильный?\n\nМне было грустно, когда я продал машину. ___ очень долго."
+  },
+  "16.3.7": {
+   "explanation": "Много лет до закрытия — had been -ing.",
+   "prompt": "Какой вариант правильный?\n\nМне было грустно, когда закрылось моё кафе. ___ туда много лет."
+  },
+  "16.3.8": {
+   "explanation": "До настоящего — present perfect continuous.",
+   "prompt": "Какой вариант правильный?\n\nВ следующем месяце я бегу марафон. ___ каждый день."
+  },
+  "16.3.9a": {
+   "explanation": "Она как раз ждала, когда я пришёл.",
+   "prompt": "Какой вариант правильный?\n\nЯ договорился встретиться с Кейт, но опоздал. Когда я наконец пришёл, ___ меня."
+  },
+  "16.3.9b": {
+   "explanation": "Она долго ждала до моего прихода.",
+   "prompt": "Какой вариант правильный?\n\nЯ договорился встретиться с Кейт, но опоздал. Когда я пришёл, она ждала. Она была раздражена, потому что ___ так долго."
+  }
+ },
+ "theory": [
+  {
+   "body": "Вчера утром я встал и выглянул в окно. Светило солнце, но земля была очень мокрая.\n*It had been raining.*\nКогда я выглянул, дождя не было, светило солнце. Но перед этим шёл дождь.\n\n*had been -ing* — это past perfect continuous:\nI/we/you/they had (= I'd и т. п.) been doing / working / playing и т. п.\nhe/she/it had (= he'd и т. п.) been doing / working / playing и т. п.\n\nЕщё примеры:\nMy hands were dirty because I'd been repairing my bike.\nTom was tired when he got home. He'd been working hard all day.\nI went to Madrid a few years ago and stayed with a friend of mine. She hadn't been living there very long, but she knew the city very well.\n\nМожно сказать, что что-то *длилось* до того, как произошло что-то другое:\nWe'd been playing tennis for about half an hour when it started to rain heavily.",
+   "title": "Форма и значение"
+  },
+  {
+   "body": "*Present perfect continuous (I have been -ing)* — до настоящего момента:\nI hope the bus comes soon. I've been waiting for 20 minutes.\nJames is out of breath. He's been running. (= he has been …)\n\n*Past perfect continuous (I had been -ing)* — до определённого момента в прошлом:\nAt last the bus came. I'd been waiting for 20 minutes. (до того, как пришёл автобус)\nJames was out of breath. He'd been running. (= he had been …)",
+   "title": "have been -ing и had been -ing"
+  },
+  {
+   "body": "Сравните *was -ing* (past continuous — длилось в тот момент) и *had been -ing* (длилось до того момента):\nIt wasn't raining when we went out. The sun was shining. But it had been raining, so the ground was wet.\nKatherine was lying on the sofa. She was tired because she'd been working hard.",
+   "title": "was -ing и had been -ing"
+  },
+  {
+   "body": "Некоторые глаголы (например, know) обычно не употребляются в continuous:\nWe were good friends. We had known each other for years. (не had been knowing)\nA few years ago Lisa cut her hair really short. I was surprised because she'd always had long hair. (не she'd been having)\nСписок — юнит 4A; о have — юнит 17.\n\nСм. также: present perfect continuous — юниты 9–10; past perfect simple — 15.",
+   "title": "Глаголы без continuous"
+  },
+  {
+   "body": "*Формула: подлежащее + had been + глагол с -ing (одинаково для всех лиц)*\nI had (I'd) been waiting · She hadn't been sleeping · Had you been working?\n\n*Употребление*\n1. Действие длилось до определённого момента в прошлом (или до самого него), часто с видимым результатом тогда:\nThe ground was wet. It had been raining.\nHis eyes were red. He'd been crying.\n2. Сколько времени что-то происходило до момента в прошлом:\nWe'd been waiting for an hour when the bus came.\nShe'd been working there for 10 years when she left.\n\n*Сравните с настоящей версией*\nI'm tired. I've been working all day. (сейчас)\nI was tired. I'd been working all day. (тогда)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*had been doing / was doing / had done*\nWhen I arrived, they were playing tennis. (в процессе игры)\nWhen I arrived, they had been playing tennis. (только что перестали, уставшие)\nWhen I arrived, they had played three games. (завершённый результат: сколько)\n\n*Глаголы состояния: past perfect simple*\n✓ I'd known him for years. (не I'd been knowing)\n\n*Типичные ошибки*\n✗ I was waiting for two hours when he came. → ✓ I'd been waiting for two hours when he came.\n✗ She was tired because she has been running. → ✓ She was tired because she'd been running.",
+   "title": "Сравнение с другими прошедшими формами; ошибки"
+  }
+ ],
+ "unit": 16
+}

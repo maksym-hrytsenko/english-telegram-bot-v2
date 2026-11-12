@@ -1,0 +1,127 @@
+{
+ "exercises": {
+  "14.1.10": {
+   "explanation": "When …? — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nКогда построили этот мост?\nCheck: When has this bridge been built"
+  },
+  "14.1.3": {
+   "explanation": "Новая информация, результат сейчас — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ купил новую машину. Приходи посмотреть.\nCheck: I've bought"
+  },
+  "14.1.4": {
+   "explanation": "last week — завершённое время — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ купил новую машину на прошлой неделе.\nCheck: I've bought"
+  },
+  "14.1.5": {
+   "explanation": "yesterday evening — завершённое время — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nГде ты был вчера вечером?\nCheck: Where have you been"
+  },
+  "14.1.6": {
+   "explanation": "in 1999 — завершённое время — past simple.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nМария окончила школу в 1999 году.\nCheck: Maria has left school"
+  },
+  "14.1.7": {
+   "explanation": "В последнее время, до настоящего — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ ищу Майка. Ты его видел?\nCheck: Have you seen"
+  },
+  "14.1.8": {
+   "explanation": "За жизнь (до настоящего) — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\n«Ты бывал в Париже?» — «Да, много раз.»\nCheck: Have you been"
+  },
+  "14.1.9": {
+   "explanation": "today ещё не закончился — present perfect.",
+   "prompt": "Правильна ли часть после 'Check:'? Если да, напишите OK. Если нет — напишите правильный вариант.\n\nЯ очень голоден. Я сегодня мало ел.\nCheck: I haven't eaten"
+  },
+  "14.2.2": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(the weather / be / cold / recently)"
+  },
+  "14.2.3": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(it / cold / last week)"
+  },
+  "14.2.4": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(I / not / eat / any fruit yesterday)"
+  },
+  "14.2.5": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(I / not / eat / any fruit today)"
+  },
+  "14.2.6": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(Emily / earn / a lot of money / this year)"
+  },
+  "14.2.7": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(she / not / earn / so much / last year)"
+  },
+  "14.2.8": {
+   "prompt": "Составьте предложения из слов в скобках. Употребляйте present perfect или past simple.\n\n(you / have / a holiday recently?)"
+  },
+  "14.3.10a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: ___ (you / go) в кино вчера вечером?\nB: Да, но фильм was (be) ужасный."
+  },
+  "14.3.10b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Did you go (you / go) в кино вчера вечером?\nB: Да, но фильм ___ (be) ужасный."
+  },
+  "14.3.11a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: ___ (it / be) здесь очень тепло, с тех пор как мы приехали.\nB: Да, вчера it was (it / be) 35 градусов."
+  },
+  "14.3.11b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: It's been (it / be) здесь очень тепло, с тех пор как мы приехали.\nB: Да, вчера ___ (it / be) 35 градусов."
+  },
+  "14.3.12a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Где ты живёшь? B: В Бостоне.\nA: Сколько ___ (you / live) там? B: Пять лет.\nA: Где did you live (you / live) до этого? B: В Чикаго.\nA: И сколько did you live (you / live) в Чикаго? B: Два года."
+  },
+  "14.3.12b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Где ты живёшь? B: В Бостоне.\nA: Сколько have you lived (you / live) там? B: Пять лет.\nA: Где ___ (you / live) до этого? B: В Чикаго.\nA: И сколько did you live (you / live) в Чикаго? B: Два года."
+  },
+  "14.3.12c": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nA: Где ты живёшь? B: В Бостоне.\nA: Сколько have you lived (you / live) там? B: Пять лет.\nA: Где did you live (you / live) до этого? B: В Чикаго.\nA: И сколько ___ (you / live) в Чикаго? B: Два года."
+  },
+  "14.3.3": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЯ устал. ___ (I / not / sleep) хорошо прошлой ночью."
+  },
+  "14.3.4a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\n___ (there / be) забастовка водителей автобусов на прошлой неделе, поэтому there were (there / be) никаких автобусов."
+  },
+  "14.3.4b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nThere was (there / be) забастовка водителей автобусов на прошлой неделе, поэтому ___ (there / be) никаких автобусов."
+  },
+  "14.3.5a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЭдвард ___ (work) в банке 15 лет. Потом he gave (he / give) это. Теперь он садовник."
+  },
+  "14.3.5b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЭдвард worked (work) в банке 15 лет. Потом ___ (he / give) это. Теперь он садовник."
+  },
+  "14.3.6": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nМэри живёт в Дублине. ___ (she / live) там всю жизнь."
+  },
+  "14.3.7a": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nМой дедушка ___ (die) ещё до моего рождения. I never met (I / never / meet) его."
+  },
+  "14.3.7b": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nМой дедушка died (die) ещё до моего рождения. ___ (I / never / meet) его."
+  },
+  "14.3.8": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nЯ не знаю мужа Карен. ___ (I / never / meet) его."
+  },
+  "14.3.9": {
+   "prompt": "Поставьте глагол в правильную форму: present perfect или past simple.\n\nУже почти обед, а ___ (I / not / see) Мартина всё утро. Интересно, где он."
+  }
+ },
+ "theory": [
+  {
+   "body": "Present perfect (I have done) не употребляем, когда речь о *завершённом времени* (yesterday / last year / ten minutes ago и т. п.). Употребляем прошедшее время:\nIt was very cold yesterday. (не has been)\nPaul and Lucy arrived ten minutes ago. (не have arrived)\nDid you eat a lot of sweets when you were a child? (не have you eaten)\nI got home late last night. I was very tired and went straight to bed.\n\nВ вопросах *When …?* и *What time …?* — тоже past:\nWhen did your friends arrive? (не have … arrived)\nWhat time did you finish work?\n\nСравните:\nTom has lost his key. He can't get into the house. / Tom lost his key yesterday. He couldn't get into the house.\nIs Carla here or has she left? / When did Carla leave?",
+   "title": "Завершённое время: past simple"
+  },
+  {
+   "body": "*Present perfect (have done)* — период, который длится до настоящего (today / this week / since 2010):\nI've done a lot of work today.\nIt hasn't rained this week.\nHave you seen Anna this morning? (утро ещё продолжается)\nHave you seen Ben recently? (за последние дни или недели)\nI've been working here since 2010. (я всё ещё здесь работаю)\nI don't know where Lisa is. I haven't seen her. (= в последнее время)\nWe've been waiting for an hour. (мы всё ещё ждём)\nJack lives in Los Angeles. He has lived there for seven years.\nI've never ridden a horse. (за всю жизнь)\nПоследний день отпуска: It's been a really good holiday. I've really enjoyed it.\n\n*Past simple (did)* — завершённое время в прошлом (yesterday / last week / from 2010 to 2014):\nI did a lot of work yesterday.\nIt didn't rain last week.\nDid you see Anna this morning? (сейчас уже день или вечер)\nDid you see Ben on Sunday?\nI worked here from 2010 to 2014. (сейчас я здесь не работаю)\nA: Was Lisa at the party on Sunday? B: I don't think so. I didn't see her.\nWe waited (or were waiting) for an hour. (мы уже не ждём)\nJack lived in New York for ten years. Now he lives in Los Angeles.\nI never rode a bike when I was a child.\nВернувшись из отпуска: It was a really good holiday. I really enjoyed it.\n\nСм. также: past simple — юнит 5; present perfect — 7–8; present perfect и past 1 — 13.",
+   "title": "Незавершённый период или завершённое время"
+  },
+  {
+   "body": "*Завершённое время → past simple*\nyesterday · last week / year · ago · in 2010 · when I was a child · on Monday (прошлый понедельник) · What time … ? · When … ?\nI saw her yesterday. · She left three days ago. · When did you arrive?\n\n*Время до этого момента → present perfect*\ntoday · this week / month / year (не завершён) · so far · recently · lately · never / ever · since … · for … (до настоящего) · yet · already · just\nI haven't seen her today. · She's been ill since Monday.\n\n*Те же слова — разное значение*\nI've drunk four cups of coffee this morning. (ещё утро)\nI drank four cups of coffee this morning. (уже день, утро прошло)\nI haven't seen Tom this year. / I didn't see Tom last year.",
+   "title": "Структура: решают слова времени"
+  },
+  {
+   "body": "*for с обоими временами*\nI've lived in Kyiv for ten years. (и до сих пор живу)\nI lived in Kyiv for ten years. (но теперь не живу)\n\n*Типичные ошибки*\n✗ I've seen that film last week. → ✓ I saw that film last week.\n✗ I didn't see her since Monday. → ✓ I haven't seen her since Monday.\n✗ How long did you live here? (всё ещё здесь живёшь) → ✓ How long have you lived here?\n✗ I've been to the dentist two days ago. → ✓ I went to the dentist two days ago.",
+   "title": "for: perfect vs past; типичные ошибки"
+  }
+ ],
+ "unit": 14
+}

@@ -1,0 +1,119 @@
+{
+ "exercises": {
+  "21.1.2": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«В этой комнате холодно.» — «Правда? Тогда ___ отопление.»"
+  },
+  "21.1.3": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Ты свободен в следующую пятницу?» — «Сейчас. ___ ежедневник.»"
+  },
+  "21.1.4": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Помыть посуду?» — «Нет, не надо. ___ это позже.»"
+  },
+  "21.1.5": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Я не знаю, как пользоваться этим телефоном.» — «Хорошо, ___ тебе.»"
+  },
+  "21.1.6": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Чай или кофе?» — «___ кофе, пожалуйста.»"
+  },
+  "21.1.7": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Ты идёшь с нами?» — «Нет, наверное, ___ здесь.»"
+  },
+  "21.1.8": {
+   "prompt": "Дополните предложения: I'll + подходящий глагол.\n\n«Можешь закончить отчёт сегодня?» — «Ну, ___, но не обещаю.»"
+  },
+  "21.2.2": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с I think I'll … или I don't think I'll … .\n\nВы устали, и уже поздно. Вы решаете лечь спать. Вы говорите:\nI'm tired, so ___. Goodnight!"
+  },
+  "21.2.3": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с I think I'll … или I don't think I'll … .\n\nХорошая погода, а вам нужно подвигаться. Вы решаете пойти прогуляться. Вы говорите:\nIt's a lovely morning. ___. Do you want to come too?"
+  },
+  "21.2.4": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с I think I'll … или I don't think I'll … .\n\nВы собирались пообедать, а теперь решили ничего не есть. Вы говорите:\nI don't feel hungry any more. ___ lunch."
+  },
+  "21.2.5": {
+   "prompt": "Прочитайте ситуацию и напишите предложение с I think I'll … или I don't think I'll … .\n\nВы планировали сегодня поплавать, но передумали. Вы говорите:\nI've got a lot to do, so ___ today."
+  },
+  "21.3.10": {
+   "explanation": "Привычка — present simple.",
+   "prompt": "Какой вариант правильный?\n\n«___ на работу на машине?» — «Обычно нет. Предпочитаю пешком.»"
+  },
+  "21.3.11": {
+   "explanation": "won't = отказывается.",
+   "prompt": "Какой вариант правильный?\n\nЯ спросил Сью, что случилось, но она ___ мне."
+  },
+  "21.3.12": {
+   "explanation": "Обещание — will.",
+   "prompt": "Какой вариант правильный?\n\nНе знаю, смогу ли завтра выиграть забег, но ___ всё возможное."
+  },
+  "21.3.3": {
+   "explanation": "Решение сейчас.",
+   "prompt": "Какой вариант правильный?\n\n«___ тебя у отеля в 10:30, хорошо?» — «Да, отлично.»"
+  },
+  "21.3.4": {
+   "explanation": "Согласие что-то сделать — I'll.",
+   "prompt": "Какой вариант правильный?\n\n«Пожалуйста, не уходи ещё.» — «Хорошо, ___ ещё немного, но мне скоро надо идти.»"
+  },
+  "21.3.5": {
+   "explanation": "Договорено раньше — present continuous.",
+   "prompt": "Какой вариант правильный?\n\n___ вечеринку в следующую субботу. Надеюсь, ты придёшь."
+  },
+  "21.3.6": {
+   "explanation": "Обещание — will/won't.",
+   "prompt": "Какой вариант правильный?\n\n«Не забудь запереть дверь, когда уйдёшь.» — «Хорошо. ___.»"
+  },
+  "21.3.7": {
+   "explanation": "Договорено раньше — present continuous.",
+   "prompt": "Какой вариант правильный?\n\n«Есть планы на выходные?» — «Да, ___ на свадьбу.»"
+  },
+  "21.3.8": {
+   "explanation": "Вопрос о планах — present continuous.",
+   "prompt": "Какой вариант правильный?\n\n«___ что-нибудь завтра вечером?» — «Нет, я свободен. А что?»"
+  },
+  "21.3.9": {
+   "explanation": "Will you …? = пожалуйста, сделай.",
+   "prompt": "Какой вариант правильный?\n\n«___ кое-что для меня?» — «Зависит от того, что именно.»"
+  },
+  "21.4.2": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с shall I …? или shall we …?\n\nВы с другом едете вместе в отпуск, но нужно решить куда. Вы спрашиваете друга:"
+  },
+  "21.4.3": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с shall I …? или shall we …?\n\nВы меряете куртку в магазине и не знаете, покупать или нет. Вы советуетесь с другом: … ? What do you think?"
+  },
+  "21.4.4": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с shall I …? или shall we …?\n\nВы с другом куда-то идёте. Нужно решить: такси или пешком. Вы спрашиваете друга:"
+  },
+  "21.4.5": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с shall I …? или shall we …?\n\nСкоро день рождения Хелен. Вы хотите что-то подарить, но что? Вы спрашиваете друга: … ? Any ideas?"
+  },
+  "21.4.6": {
+   "prompt": "Что вы скажете в этой ситуации? Напишите предложение с shall I …? или shall we …?\n\nВы завтра встречаетесь с другом, но нужно решить, во сколько. Вы говорите: … ? Is 10.30 OK for you?"
+  }
+ },
+ "theory": [
+  {
+   "body": "*I'll …* (= I will) говорим, когда только что решили что-то сделать, — мы объявляем своё решение:\nOh, I left the door open. I'll go and shut it.\n'What would you like to drink?' 'I'll have orange juice, please.'\n'Did you call Max?' 'Oh no, I forgot. I'll call him now.'\n\nPresent simple здесь не употребляем:\nI'll phone him now. (не I phone him now)\n\nЧасто говорим *I think I'll … / I don't think I'll …*:\nI'm a little hungry. I think I'll have something to eat.\nI don't think I'll go out tonight. I'm too tired.\n\nВ разговорной речи *will not* обычно *won't*:\nI can see you're busy, so I won't stay long.",
+   "title": "I'll = решение, принятое сейчас"
+  },
+  {
+   "body": "I'll часто употребляем, когда:\n*предлагаем* что-то сделать: That bag looks heavy. I'll help you with it. (не I help)\n*соглашаемся* что-то сделать: A: Can you give Tom this book? B: Sure, I'll give it to him when I see him this afternoon.\n*обещаем*: Thanks for lending me the money. I'll pay you back on Friday. / I won't tell anyone what happened. I promise.\n\n*won't* — когда кто-то отказывается что-то делать:\nI've tried to give her advice, but she won't listen.\nThe car won't start. (= машина «отказывается» заводиться)\n\n*Will you (do something)?* = пожалуйста, сделай:\nWill you please turn the music down? It's too loud.",
+   "title": "Предложение, согласие, обещание, отказ"
+  },
+  {
+   "body": "will не употребляем для того, что *решено или договорено раньше*:\nI'm going on holiday next Saturday. (не I'll go)\nСравните:\nI'm meeting Kate tomorrow morning. (решено раньше)\nA: I'll meet you at half past ten, OK? B: Fine. See you then. (решено сейчас)",
+   "title": "Не для договорённостей"
+  },
+  {
+   "body": "*shall* употребляем в основном в вопросах shall I …? / shall we …? — чтобы спросить, можно ли что-то сделать, или попросить совета:\nShall I open the window? (= хочешь, чтобы я открыл?)\nI've got no money. What shall I do? (= что посоветуешь?)\n'Shall we go?' 'Just a minute. I'm not ready yet.'\n'Where shall we have lunch?' 'Let's go to Marino's.'\n\nСравните:\nShall I shut the door? (= хочешь, чтобы я закрыл?)\nWill you shut the door? (= я хочу, чтобы ты закрыл)\n\nСм. также: I am doing (будущее) — юнит 19; will и shall 2 — 22; I will и I'm going to — 23; американский английский — Appendix 7.",
+   "title": "shall I …? / shall we …?"
+  },
+  {
+   "body": "*Формула: will ('ll) + базовый глагол (одинаково для всех лиц)*\nI'll help you. · She'll be here soon. · It won't (= will not) take long. · Will you come?\n\n*will для решений, принятых в момент речи*\nThe phone's ringing. — I'll answer it.\nI'm thirsty. — I'll get you some water.\n(не I'm going to answer: решение новое)\n\n*will для предложений, согласия, обещаний, просьб, отказов*\nпредложение: Shall I carry that? / I'll carry it for you.\nобещание: I won't tell anybody. · I'll pay you back tomorrow.\nпросьба: Will you close the window, please?\nотказ: The car won't start. (= не хочет заводиться)\n\n*Shall I / shall we (вопросы: предложения)*\nShall I open the window? · Shall we go out tonight? · What shall we do?",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "*Не употребляй will для уже решённого или договорённого*\n✗ I'll play tennis tomorrow — I booked the court. → ✓ I'm playing / I'm going to play tennis tomorrow.\n\n*После will нет to*\n✗ I will to help you. → ✓ I will help you.\n\n*После will нет -s*\n✗ She will comes. → ✓ She will come.\n\n*won't, а не willn't*\n✗ I willn't go. → ✓ I won't go.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 21
+}
