@@ -1,0 +1,117 @@
+{
+ "exercises": {
+  "105.1.10": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nНе волнуйся. Ситуация не такая плохая. Могло быть ___."
+  },
+  "105.1.11": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nТы почти не звонишь. Почему бы не звонить ___?"
+  },
+  "105.1.12": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nТы слишком близко к камере. Можешь отойти немного ___?"
+  },
+  "105.1.2": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nЭтот кофе очень слабый. Я люблю ___."
+  },
+  "105.1.3": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nГород оказался неожиданно большим. Я думал, он ___."
+  },
+  "105.1.4": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nОтель оказался неожиданно дешёвым. Я думал, он ___."
+  },
+  "105.1.5": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nЗдесь слишком холодно. Я бы хотел жить где-нибудь ___."
+  },
+  "105.1.6": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nИногда моя работа немного скучная. Хотелось бы чего-то ___."
+  },
+  "105.1.7": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nЖаль, что ты живёшь так далеко. Хотелось бы, чтобы ты жил ___."
+  },
+  "105.1.8": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nНайти жильё было довольно легко. Я думал, будет ___."
+  },
+  "105.1.9": {
+   "prompt": "Дополните предложения формой сравнительной степени (older / more important и т. п.).\n\nТвоя работа не очень хорошая. Уверен, ты можешь ___."
+  },
+  "105.2.10": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nВ некоторых частях страны цены ___ в других."
+  },
+  "105.2.3": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nК сожалению, проблема оказалась ___ мы сначала думали."
+  },
+  "105.2.4": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nТы выглядишь ___. Похудел?"
+  },
+  "105.2.5": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nНам здесь тесно. Нам нужна ___ квартира."
+  },
+  "105.2.6": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nДжеймс не очень усердно учится. Его ___ интересуют развлечения."
+  },
+  "105.2.7": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nЗдоровье и счастье ___ деньги."
+  },
+  "105.2.8": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nМне нравится жить в деревне. Здесь ___ в городе."
+  },
+  "105.2.9": {
+   "prompt": "Дополните предложения формой сравнительной степени: big, early, high, important, interested, peaceful, reliable, serious, slowly, thin. Где нужно, употребляйте than.\n\nИзвините, я не понимаю. Можете говорить ___?"
+  },
+  "105.3.2": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nИзвини за ошибку. Впредь постараюсь быть более ___."
+  },
+  "105.3.3": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nТвой английский улучшился. Он ___, чем был."
+  },
+  "105.3.4": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nМожно ехать на автобусе или на поезде. Автобусы ходят ___, чем поезда (more ___)."
+  },
+  "105.3.5": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nНе всегда всё бывает сразу. Нужно быть ___ терпеливым."
+  },
+  "105.3.6": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nЯ пессимист. Всегда думаю, что всё будет ___."
+  },
+  "105.3.7": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nСегодня в офисе у нас было больше работы, ___ обычно."
+  },
+  "105.3.8": {
+   "prompt": "Дополните предложения. Выберите из: than, more, worse, quietly, better, careful, frequent.\n\nТы говоришь очень громко. Можешь говорить ___?"
+  },
+  "105.4.2": {
+   "prompt": "Прочитайте ситуацию и дополните предложение формой сравнительной степени (-er или more …).\n\nМы с Дэном бегали. Я пробежал десять километров, а Дэн остановился после восьми.\nI ran … Dan."
+  },
+  "105.4.3": {
+   "prompt": "Прочитайте ситуацию и дополните предложение формой сравнительной степени (-er или more …).\n\nДорога занимает четыре часа на машине и пять на поезде.\nThe journey takes …"
+  },
+  "105.4.4": {
+   "prompt": "Прочитайте ситуацию и дополните предложение формой сравнительной степени (-er или more …).\n\nЯ ждал друзей около 4. На самом деле они приехали в 2:30.\nMy friends … I expected."
+  },
+  "105.4.5": {
+   "prompt": "Прочитайте ситуацию и дополните предложение формой сравнительной степени (-er или more …).\n\nЗдесь всегда много машин, но сегодня движение просто ужасное.\nThe traffic today … usual."
+  }
+ },
+ "theory": [
+  {
+   "body": "Как поедем? На машине или на поезде?\nLet's drive. It's cheaper. / Don't go by train. It's more expensive.\n*Cheaper* и *more expensive* — формы *сравнительной степени*.\nПосле них можно употребить *than* («чем», юнит 107):\nIt's cheaper to drive than go by train.\nGoing by train is more expensive than driving.\nСравнительная степень: *-er* или *more …*.",
+   "title": "cheaper, more expensive"
+  },
+  {
+   "body": "*-er* — для *коротких слов* (один слог): cheap → cheaper, fast → faster, large → larger, thin → thinner.\n-er — также для двусложных слов на *-y* (-y → -ier): lucky → luckier, early → earlier, easy → easier, pretty → prettier. (Правописание — Appendix 6.)\nYou're older than me.\nThe exam was quite easy – easier than I expected.\nCan you walk a bit faster?\nLast night I went to bed earlier than usual.\n\n*more …* — для *более длинных слов* (два слога и больше): more serious, more expensive, more often, more comfortable.\nmore … — также для наречий на *-ly*: more slowly, more seriously, more easily, more quietly.\nYou're more patient than me.\nThe exam was quite difficult – more difficult than I expected.\nCan you walk a bit more slowly?\nI don't play tennis much these days. I used to play more often.\n\nС некоторыми двусложными прилагательными возможны оба варианта, особенно: clever, narrow, quiet, shallow, simple:\nIt's too noisy here. Can we go somewhere quieter? / … somewhere more quiet?",
+   "title": "-er или more …?"
+  },
+  {
+   "body": "Некоторые прилагательные и наречия имеют неправильные формы:\n*good/well → better*: The garden looks better since you tidied it up. / I know him well – probably better than anybody else knows him.\n*bad/badly → worse*: 'How's your headache? Better?' 'No, it's worse.' / He did very badly in the exam – worse than expected.\n*far → further (или farther)*: It's a long walk from here to the park – further than I thought.\n*Further* (но не farther) значит также «дополнительный, ещё»: Let me know if you hear any further news.\n\nСм. также: сравнительная степень 2–3 — юниты 106–107; превосходная степень — 108.",
+   "title": "Неправильные: better, worse, further"
+  },
+  {
+   "body": "*Короткие прилагательные (1 слог и 2 слога на -y): + -er*\ncheap → cheaper · old → older · big → bigger (удвоение) · nice → nicer · easy → easier · happy → happier\n*Длинные прилагательные (2+ слога): more + прилагательное*\nexpensive → more expensive · interesting → more interesting · modern → more modern\n*Некоторые двусложные — оба варианта*\nquiet / clever / narrow / simple: quieter или more quiet\n\n*Неправильные*\ngood / well → better · bad / badly → worse · far → further / farther · little → less · much / many → more\n\n*than + то, с чем сравниваем*\nThis car is cheaper than that one. · She's taller than me / than I am.\nless + прилагательное = противоположность more: less expensive, less often\nНаречия: more slowly, more carefully (но faster, harder, earlier)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ more cheaper → ✓ cheaper\n✗ expensiver → ✓ more expensive\n✗ gooder / more good → ✓ better\n✗ She is taller that me. → ✓ She is taller than me.\n✗ badder / more bad → ✓ worse",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 105
+}
