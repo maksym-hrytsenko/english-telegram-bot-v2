@@ -1,0 +1,96 @@
+{
+ "exercises": {
+  "96.1.2": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nАвария, ___ пострадали два человека, произошла поздно вечером."
+  },
+  "96.1.3": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nЯ делю кабинет с начальником, ___ я отлично лажу."
+  },
+  "96.1.4": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nСвадьба, ___ пригласили только семью, была прекрасным событием."
+  },
+  "96.1.5": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nБен показал мне свою новую машину, ___ он очень гордится."
+  },
+  "96.1.6": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nСара показала нам фото своего сына, ___ она очень гордится."
+  },
+  "96.1.7": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nЛора купила очень красивую кожаную сумку, ___ заплатила двадцать фунтов."
+  },
+  "96.1.8": {
+   "prompt": "Дополните предложения: предлог + whom или which. Предлоги: after, for, in, of, of, to, with, without.\n\nМы пообедали, ___ пошли на долгую прогулку."
+  },
+  "96.2.10": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nМы ехали по дороге. По обеим её сторонам росли деревья.\nWe drove along the road, the ___."
+  },
+  "96.2.11": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nЦель нового бизнес-плана компании — сэкономить деньги.\nThe company has a new business plan, ___."
+  },
+  "96.2.2": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nБольшая часть данной нам информации была бесполезна.\nWe were given a lot of information, ___."
+  },
+  "96.2.3": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nНи один из десяти кандидатов не подошёл.\nTen people applied for the job, ___."
+  },
+  "96.2.4": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nУ моих соседей две машины. Одной они никогда не пользуются.\nMy neighbours have two cars, ___."
+  },
+  "96.2.5": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nДжеймс выиграл много денег. Половину отдал родителям.\nJames won £100,000, ___."
+  },
+  "96.2.6": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nОбе сестры Джулии — юристы.\nJulia has two sisters, ___."
+  },
+  "96.2.7": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nДжейн не ответила ни на одно из моих двух писем.\nI sent Jane two emails, ___."
+  },
+  "96.2.8": {
+   "prompt": "Дополните второе предложение, используя информацию из первого: all of / most of / the … of which и т. п.\n\nЯ был на вечеринке — знал всего несколько человек.\nThere were a lot of people at the party, ___."
+  },
+  "96.3.2": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nНа моей улице ночью шумно, ___."
+  },
+  "96.3.3": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nКейт разрешила мне пожить у неё, ___."
+  },
+  "96.3.4": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nУ Джейн нет телефона, ___."
+  },
+  "96.3.5": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nАлекс сдал экзамены, ___."
+  },
+  "96.3.6": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nМой рейс задержали, ___."
+  },
+  "96.3.7": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nНаша машина сломалась, ___."
+  },
+  "96.3.8": {
+   "prompt": "Дополните предложения: which + одно из: This is good news. This was very kind of her. She apologised for this. This makes it hard to contact her. This means we can't go away tomorrow. This makes it difficult to sleep sometimes. This meant I had to wait two hours at the airport.\n\nЭми опоздала на двадцать минут, ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Можно употреблять *предлог + whom* (для людей) и *which* (для вещей): to whom, with whom, about whom … / of which, without which, from which …\nMr Lee, to whom I spoke at the meeting, is interested in our proposal.\nFortunately we had a good map, without which we would have got lost.\n\nВ разговорной речи предлог часто оставляем *после глагола* в придаточном:\nKatherine told me she works for a company called 'Latoma', which I'd never heard of before.\nЕсли предлог в такой позиции, whom не употребляем:\nMr Lee, who I spoke to at the meeting, is interested in our proposal. (не Mr Lee, whom I spoke to …)\nО предлогах в придаточных — также юнит 93C.",
+   "title": "предлог + whom/which"
+  },
+  {
+   "body": "Можно сказать:\nHelen has three brothers, all of whom are married.\nThey asked me a lot of questions, most of which I couldn't answer.\nТак же: many of whom, some of whom, neither of whom … (для людей); none of which, both of which, one of which … (для вещей):\nMartin tried on three jackets, none of which fitted him.\nTwo men, neither of whom I had seen before, came into the office.\nThey have three cars, two of which they rarely use.\nSue has a lot of friends, many of whom she was at school with.\nТакже *the cause of which, the name of which* и т. п.:\nThe house was damaged in a fire, the cause of which was never established.\nWe stayed at a beautiful hotel, the name of which I don't remember now.",
+   "title": "all of whom / most of which / the name of which"
+  },
+  {
+   "body": "Joe got the job. This surprised everybody. (2 предложения)\nJoe got the job, which surprised everybody. (1 предложение)\nЗдесь *which* = «то, что Джо получил работу» (вся ситуация). В таких предложениях — which (не what):\nSarah couldn't meet us, which was a shame. (не what was a shame)\nThe weather was good, which we hadn't expected. (не what we hadn't expected)\nО what и that — юниты 92D и 93D.\n\nСм. также: all of / most of — юнит 88; both of — 89; определительные придаточные 1–4 — 92–95.",
+   "title": "which (не what) для всей ситуации"
+  },
+  {
+   "body": "*Предлог + whom / which (официально) в придаточных с дополнительной информацией*\nMr Lee, to whom I spoke yesterday, is very helpful. (разговорно: who I spoke to yesterday)\nThe house, in which I grew up, has been sold.\n\n*all of / most of / some of / none of / both of / many of + whom / which*\nShe has three brothers, all of whom are doctors.\nI read two books, neither of which was interesting.\n\n*which, относящееся ко всему предыдущему предложению*\nShe passed the exam, which surprised everyone. (= то, что она сдала)\n(не what surprised everyone)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ He has two sons, both of them are students. → ✓ … both of whom are students.\n✗ She was late, what annoyed me. → ✓ She was late, which annoyed me.\n✗ The people, most of who … → ✓ The people, most of whom …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 96
+}

@@ -1,0 +1,123 @@
+{
+ "exercises": {
+  "93.1.3": {
+   "explanation": "Дополнение: who/that можно опустить.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЛюди, с которыми мы познакомились вчера, были очень приветливы."
+  },
+  "93.1.4": {
+   "explanation": "Подлежащее: who/that обязательно.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЛюди, которые работают в офисе, очень приветливы."
+  },
+  "93.1.5": {
+   "explanation": "Дополнение: можно опустить.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nМне нравятся люди, с которыми я работаю."
+  },
+  "93.1.6": {
+   "explanation": "Дополнение: можно опустить.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЧто ты сделал с деньгами, которые я тебе дал?"
+  },
+  "93.1.7": {
+   "explanation": "Подлежащее: that/which обязательно.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЧто случилось с деньгами, которые лежали на столе?"
+  },
+  "93.1.8": {
+   "explanation": "Дополнение: можно опустить.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nКакой худший фильм ты видел?"
+  },
+  "93.1.9": {
+   "explanation": "Подлежащее: that, а не it.",
+   "prompt": "В некоторых предложениях нужно who или that. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЧто лучшее с тобой случалось?"
+  },
+  "93.2.2": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nПодруга в платье. Вам оно нравится. Вы говорите:\nI like the dress ___."
+  },
+  "93.2.3": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nДруг идёт в кино. Вы хотите знать название фильма. Вы говорите:\nWhat's the name of the film ___?"
+  },
+  "93.2.4": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nВы хотели сходить в музей, но он был закрыт. Вы говорите другу:\nThe museum ___ was shut."
+  },
+  "93.2.5": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nВы пригласили людей на вечеринку. Некоторые не смогли прийти. Вы говорите:\nSome of the people ___ couldn't come."
+  },
+  "93.2.6": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nПодруга должна была сделать работу. Вы хотите знать, закончила ли она. Вы говорите:\nHave you finished the work ___?"
+  },
+  "93.2.7": {
+   "prompt": "Дополните предложения определительным придаточным.\n\nВы арендовали машину. Она сломалась через несколько миль. Вы говорите другу:\nUnfortunately the car ___ broke down after a few miles."
+  },
+  "93.3.2": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nМы не смогли пойти на ___. (we / invited / to / were / the wedding)"
+  },
+  "93.3.3": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nКак называется ___? (the hotel / about / me / told / you)"
+  },
+  "93.3.4": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nК сожалению, я не получил ___. (applied / I / the job / for)"
+  },
+  "93.3.5": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nТебе понравился ___? (you / the concert / to / went)"
+  },
+  "93.3.6": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nС Гэри стоит быть знакомым. Он ___. (on / rely / can / somebody / you)"
+  },
+  "93.3.7": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nКто были ___ в ресторане вчера? (the people / with / were / you)"
+  },
+  "93.4.3": {
+   "explanation": "Дополнение: that можно опустить; не what.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nОна даёт детям всё, ___ они хотят."
+  },
+  "93.4.4": {
+   "explanation": "what = то, что.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nСкажи, ___ ты хочешь, и я постараюсь это достать."
+  },
+  "93.4.5": {
+   "explanation": "Подлежащее: that обязательно.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nПочему ты обвиняешь меня во всём, ___ идёт не так?"
+  },
+  "93.4.6": {
+   "explanation": "what = то, что.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nЯ немногое смогу, но сделаю ___ смогу."
+  },
+  "93.4.7": {
+   "explanation": "Дополнение: that можно опустить.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nЯ немногое смогу, но сделаю всё лучшее, ___ смогу."
+  },
+  "93.4.8": {
+   "explanation": "what = то, что.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nЯ не согласен с ___ ты сказал."
+  },
+  "93.4.9": {
+   "explanation": "Дополнение: that можно опустить.",
+   "prompt": "Выберите that, what или ничего (предложение уже полное; that тоже возможно).\n\nЯ ему не доверяю. Не верю ничему, ___ он говорит."
+  }
+ },
+ "theory": [
+  {
+   "body": "Вспомним предложения из юнита 92:\nThe woman who lives next door to me is a doctor. (или The woman that lives …) — who (= the woman) — *подлежащее*: the woman lives next door to me.\nWhere are the keys that were on the table? (или … the keys which were …) — that (= the keys) — *подлежащее*: the keys were on the table.\nЕсли who/that/which — подлежащее придаточного, его обязательно употребляем, опустить нельзя.",
+   "title": "who/that/which как подлежащее: опускать нельзя"
+  },
+  {
+   "body": "Иногда who/that/which — *дополнение* глагола:\nThe woman who I wanted to see was away on holiday. (I wanted to see the woman — подлежащее I)\nDid you find the keys that you lost? (you lost the keys — подлежащее you)\nКогда who/that/which — дополнение, его *можно опустить*:\nThe woman I wanted to see was away. / The woman who I wanted to see …\nDid you find the keys you lost? / … the keys that you lost?\nThe dress Lisa bought doesn't fit her very well. / The dress that Lisa bought …\nIs there anything I can do? / … anything that I can do?\nОбратите внимание: the keys you lost (не the keys you lost them), the dress Lisa bought (не the dress Lisa bought it).",
+   "title": "who/that/which как дополнение: можно опустить"
+  },
+  {
+   "body": "Обратите внимание на место предлогов (to/in/for и т. п.) — в конце:\nTom is talking to a woman. Do you know her? → Do you know the woman Tom is talking to? (или … the woman who/that Tom is talking to)\nI slept in a bed. It wasn't comfortable. → The bed I slept in wasn't comfortable. (или The bed that/which I slept in …)\nAre these the books you were looking for? / … the books that/which you were …\nThe man I was sitting next to on the plane talked all the time. / The man who/that I was sitting next to …\nГоворим: the books you were looking for (не … looking for them), the man I was sitting next to (не … next to him).",
+   "title": "Предлоги в определительных придаточных"
+  },
+  {
+   "body": "Говорим:\nEverything (that) they said was true. (не Everything what they said)\nI gave her all the money (that) I had. (не all the money what I had)\n*What* = то, что: What they said was true. (= то, что они сказали)\n\nСм. также: определительные придаточные 1 — юнит 92; 3–5 — 94–96; whom — 94B.",
+   "title": "everything (that), а не everything what"
+  },
+  {
+   "body": "*Местоимение можно опустить, когда оно — ДОПОЛНЕНИЕ*\nThe book (that) I bought is great. (I bought the book → that = дополнение)\nThe people (who) we met were nice.\nНЕЛЬЗЯ опустить, когда оно — ПОДЛЕЖАЩЕЕ:\nThe man who lives here is a teacher. (✗ The man lives here is a teacher)\n\n*Как проверить: есть ли новое подлежащее после who / that / which?*\nThe film (that) we saw … → да (\"we\") → that можно опустить\nThe film that won the prize … → нет → that оставляем\n\n*Предлоги — в конце придаточного*\nThe girl (who) I was talking to is my sister.\nThe house (that) we live in is old.\nОфициально: The house in which we live … (тогда только which, не that)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The woman lives next door is nice. → ✓ The woman who lives next door is nice.\n✗ The music that I like it → ✓ The music (that) I like\n✗ The man to who I spoke → ✓ The man (who) I spoke to / The man to whom I spoke\n✗ The hotel we stayed was nice. → ✓ The hotel we stayed at was nice.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 93
+}

@@ -1,0 +1,85 @@
+{
+ "exercises": {
+  "94.1.2": {
+   "prompt": "Вы познакомились с этими людьми на вечеринке. На следующий день рассказываете о них другу. Дополните предложения с who или whose.\n\nМужчина сказал: 'My wife is an English teacher.'\nI met a man ___."
+  },
+  "94.1.3": {
+   "prompt": "Вы познакомились с этими людьми на вечеринке. На следующий день рассказываете о них другу. Дополните предложения с who или whose.\n\nЖенщина сказала: 'I own a restaurant.'\nI met a woman ___."
+  },
+  "94.1.4": {
+   "prompt": "Вы познакомились с этими людьми на вечеринке. На следующий день рассказываете о них другу. Дополните предложения с who или whose.\n\nКто-то сказал: 'My ambition is to climb Mount Everest.'\nI met somebody ___."
+  },
+  "94.1.5": {
+   "prompt": "Вы познакомились с этими людьми на вечеринке. На следующий день рассказываете о них другу. Дополните предложения с who или whose.\n\nПара сказала: 'We've just got married.'\nI met a couple ___."
+  },
+  "94.1.6": {
+   "prompt": "Вы познакомились с этими людьми на вечеринке. На следующий день рассказываете о них другу. Дополните предложения с who или whose.\n\nКто-то сказал: 'My parents used to work in a circus.'\nI met somebody ___."
+  },
+  "94.2.2a": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nВам был нужен адвокат. Друг посоветовал одного. (официальнее)\nI went to see a lawyer ___."
+  },
+  "94.2.2b": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nВам был нужен адвокат. Друг посоветовал одного. (менее официально)\nI went to see a lawyer ___."
+  },
+  "94.2.3a": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nВы позвонили в банк с проблемой. Говорили с кем-то, но он не очень помог. (официальнее)\nThe person ___ wasn't very helpful."
+  },
+  "94.2.3b": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nВы позвонили в банк с проблемой. Говорили с кем-то, но он не очень помог. (менее официально)\nThe person ___ wasn't very helpful."
+  },
+  "94.2.4a": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nТом был влюблён в женщину, но она не была влюблена в него. (официальнее)\nThe woman ___ wasn't in love with him."
+  },
+  "94.2.4b": {
+   "prompt": "Напишите предложение с whom (официальнее) или без whom (менее официально), как указано.\n\nТом был влюблён в женщину, но она не была влюблена в него. (менее официально)\nThe woman ___ wasn't in love with him."
+  },
+  "94.3.2": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nКладбище — место, ___ хоронят людей."
+  },
+  "94.3.3": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nПацифист — человек, ___ считает, что все войны — зло."
+  },
+  "94.3.4": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nСирота — ребёнок, ___ родители умерли."
+  },
+  "94.3.5": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nКак называется отель, ___ остановились твои родители?"
+  },
+  "94.3.6": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nЭта школа только для детей, ___ родной язык не английский."
+  },
+  "94.3.7": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nЧеловек, у ___ я купил машину, — друг моего отца."
+  },
+  "94.3.8": {
+   "prompt": "Дополните предложения: who/whom/whose/where.\n\nЯ живу в приветливой деревне, ___ все друг друга знают."
+  }
+ },
+ "theory": [
+  {
+   "body": "Когда мы ехали домой, то увидели людей у дороги. Их машина сломалась, поэтому мы остановились помочь.\nWe helped some people *whose* car had broken down. (= чья машина сломалась)\n*whose* (чей) употребляем в основном для людей:\nA widow is a woman whose husband is dead. (её муж умер)\nI met someone whose brother I went to school with. (я учился в школе с его/её братом)\nСравните who и whose:\nI met a man who knows you. (он знает тебя)\nI met a man whose sister knows you. (его сестра знает тебя)\n\nНе путайте *whose* и *who's*. Произношение одинаковое, но who's = who is или who has:\nI have a friend who's learning Arabic. (who's = who is)\nI have a friend who's just started learning Arabic. (who's = who has)\nI have a friend whose sister is learning Arabic.",
+   "title": "whose"
+  },
+  {
+   "body": "*Whom* можно употребить вместо who, когда это *дополнение* (юнит 93B):\nGeorge is a person whom I admire very much. (я им восхищаюсь)\nТакже *предлог + whom* (to whom / from whom / with whom и т. п.):\nIt's important to have friends with whom you can relax. (с которыми можно расслабиться)\nWhom — *официальное* слово, в разговоре употребляется редко. Обычно говорят:\na person I admire a lot / a person who/that I admire a lot\nfriends you can relax with / friends who/that you can relax with",
+   "title": "whom"
+  },
+  {
+   "body": "*where* употребляем в придаточном, когда речь о *месте*:\nI recently went back to the town where I grew up. (я там вырос)\nThe restaurant where we had lunch was near the airport.\nI would like to live in a place where there is plenty of sunshine.",
+   "title": "where"
+  },
+  {
+   "body": "Говорим 'the day we got married', 'the year I was born', 'the last time they met' и т. п.:\nI can't meet you on Friday. That's the day I'm going away.\nThe last time I saw her, she looked great.\nМожно и с that: The last time that I saw her, she looked great.\nГоворим 'the reason I'm calling you', 'the reason she didn't get the job' и т. п.:\nThe reason I'm calling you is to ask your advice.\nМожно также that или why: The reason that I'm calling you … / The reason why I'm calling you …\n\nСм. также: определительные придаточные 1–2 — юниты 92–93; 4–5 — 95–96; whom — 96.",
+   "title": "the day, the time, the reason …"
+  },
+  {
+   "body": "*whose = чей (принадлежность) + существительное*\nThe man whose car was stolen called the police. (его машину украли)\nA widow is a woman whose husband has died.\n\n*whom = who как дополнение (официально), особенно после предлогов*\nThe woman whom I married … (обычно: who / ничего)\nThe person to whom I spoke … (разговорно: the person I spoke to)\n\n*where = в / на котором (места)*\nThe hotel where we stayed was great. (= the hotel we stayed at)\n*when / why после времени и причины*\nthe day (when) we met · the reason (why) I'm here",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The man who his car was stolen → ✓ The man whose car was stolen\n✗ The hotel where we stayed at → ✓ The hotel where we stayed / The hotel we stayed at\n✗ The city which I was born → ✓ The city where I was born / The city I was born in\n✗ whose the car → ✓ whose car (после whose без the)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 94
+}

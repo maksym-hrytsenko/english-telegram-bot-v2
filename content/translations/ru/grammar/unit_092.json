@@ -1,0 +1,113 @@
+{
+ "exercises": {
+  "92.1.2": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a customer)"
+  },
+  "92.1.3": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a burglar)"
+  },
+  "92.1.4": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a coward)"
+  },
+  "92.1.5": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a tenant)"
+  },
+  "92.1.6": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a shoplifter)"
+  },
+  "92.1.7": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a liar)"
+  },
+  "92.1.8": {
+   "prompt": "Что значит слово? Напишите предложение с who. Выберите из: steals from a shop, designs buildings, doesn't tell the truth, is not brave, buys something from a shop, pays rent to live somewhere, breaks into a house to steal things, expects the worst to happen.\n\n(a pessimist)"
+  },
+  "92.2.2": {
+   "prompt": "Объедините два предложения в одно с who/that/which.\n\nНас обслуживал официант. Он был грубым и нетерпеливым.\nThe …"
+  },
+  "92.2.3": {
+   "prompt": "Объедините два предложения в одно с who/that/which.\n\nВо время пожара сгорело здание. Теперь его отстроили.\nThe …"
+  },
+  "92.2.4": {
+   "prompt": "Объедините два предложения в одно с who/that/which.\n\nНескольких человек арестовали. Теперь их отпустили.\nThe …"
+  },
+  "92.2.5": {
+   "prompt": "Объедините два предложения в одно с who/that/which.\n\nВ аэропорт ходит автобус. Он курсирует каждые полчаса.\nThe …"
+  },
+  "92.3.2": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nФильм о девушке, ___."
+  },
+  "92.3.3": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nЧто случилось с картинами, ___?"
+  },
+  "92.3.4": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nТайна — это то, ___."
+  },
+  "92.3.5": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nЯ слышал, что это хороший отель, но не знаю никого, ___."
+  },
+  "92.3.6": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nИстория — это наука о том, ___."
+  },
+  "92.3.7": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nАльберт Эйнштейн — учёный, ___."
+  },
+  "92.3.8": {
+   "prompt": "Дополните предложения. Выберите из: happened in the past, runs away from home, cannot be explained, developed the theory of relativity, can support life, has stayed there, were hanging on the wall. Употребляйте who/that/which.\n\nПохоже, Земля — единственная планета, ___."
+  },
+  "92.4.3": {
+   "explanation": "Вещь: that/which, не who.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nГде ближайший магазин, который продаёт хлеб?"
+  },
+  "92.4.4": {
+   "explanation": "Не they: that/which.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nДэн сказал обо мне кое-что неправдивое."
+  },
+  "92.4.5": {
+   "explanation": "Человек: who/that, не which.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nВодителя, который стал причиной аварии, оштрафовали на £500."
+  },
+  "92.4.6": {
+   "explanation": "that для людей возможно.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nТы знаешь человека, который сделал эти фото?"
+  },
+  "92.4.7": {
+   "explanation": "Не what: that/which.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nМы живём в мире, который постоянно меняется."
+  },
+  "92.4.8": {
+   "explanation": "what = то, что.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nГэри извинился за то, что сказал."
+  },
+  "92.4.9": {
+   "explanation": "Не what: that/which.",
+   "prompt": "Правильно ли предложение? Если да, напишите OK. Если нет — напишите исправленную часть.\n\nКак звали лошадь, которая выиграла скачки?"
+  }
+ },
+ "theory": [
+  {
+   "body": "На прошлой неделе мы устроили вечеринку, пришло много людей. Всем понравилось.\nEverybody *who came to the party* enjoyed it. ('who came to the party' — определительное придаточное)\n\nКлауза — часть предложения. *Определительное придаточное* (relative clause) говорит, *какого именно* человека или вещь (или *какой тип*) имеет в виду говорящий:\nthe woman who lives next door to me ('who lives next door to me' — какая именно женщина)\npeople who complain all the time ('who complain all the time' — какие люди)",
+   "title": "Что такое определительное придаточное?"
+  },
+  {
+   "body": "Для *людей* в придаточном употребляем *who* (не для вещей):\nThe woman who lives next door to me is a doctor.\nI don't like people who complain all the time.\nAn architect is someone who designs buildings.\nWhat was the name of the person who called?\nDo you know anyone who wants to buy a car?\nДля людей можно и *that*, но не *which*:\nThe woman that lives next door to me is a doctor. (не the woman which)\nИногда для людей обязательно who (не that) — см. юнит 95.\n\nДля *вещей* — *that* или *which* (не who):\nI don't like stories that have unhappy endings. / … stories which have unhappy endings.\nGrace works for a company that makes furniture. / … a company which makes furniture.\nThe machine that broke down is working again now. / The machine which broke down …\nЗдесь that привычнее, чем which, но иногда обязательно which. См. юнит 95.",
+   "title": "who/that для людей, that/which для вещей"
+  },
+  {
+   "body": "В придаточных употребляем who/that/which, а не he/she/they/it:\nI met a Canadian woman at the party. She is an English teacher. (2 предложения)\nI met a Canadian woman who is an English teacher. (1 предложение)\nI can't find the keys. They were on the table.\nWhere are the keys that were on the table? (не the keys they were)",
+   "title": "who/that/which, а не he/she/they/it"
+  },
+  {
+   "body": "*What* = то, что. Сравните what и that:\nWhat happened was my fault. (= то, что случилось)\nно: Everything that happened was my fault. (не Everything what happened)\nThe machine that broke down is now working again. (не The machine what broke down)\n\nСм. также: определительные придаточные 2–5 — юниты 93–96.",
+   "title": "what = то, что"
+  },
+  {
+   "body": "*Определительное придаточное показывает, о каком человеке или вещи речь*\nThe woman who lives next door is a doctor.\nThe book that / which I'm reading is great.\n\n*Относительные местоимения*\nлюди: who или that: The man who / that called you is here.\nвещи: that или which: The bus that / which goes to the airport.\nМестоимение заменяет he / she / it / they — не повторяй их:\n✗ The woman who she lives next door → ✓ The woman who lives next door\n\n*who / that / which как подлежащее придаточного*\nA thief is a person who steals. (who — подлежащее к steals)\n\n*what = то, что (без существительного перед ним)*\nWhat she said was true. · I didn't understand what he meant.\nНо после all / everything / something / nothing — that: Everything that happened was my fault.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The man which called you → ✓ The man who / that called you\n✗ The book who I bought → ✓ The book that / which I bought\n✗ Everything what he said → ✓ Everything (that) he said\n✗ The car that it was parked outside → ✓ The car that was parked outside",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 92
+}
