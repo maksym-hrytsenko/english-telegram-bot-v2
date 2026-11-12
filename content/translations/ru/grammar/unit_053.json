@@ -1,0 +1,91 @@
+{
+ "exercises": {
+  "53.1.2": {
+   "prompt": "Прочитайте диалог и дополните предложение, употребив -ing.\n\nОНА: Хочешь поиграть в теннис?\nОН: Нет, не очень.\nHe didn't fancy ___."
+  },
+  "53.1.3": {
+   "prompt": "Прочитайте диалог и дополните предложение, употребив -ing.\n\nОНА: Пойдём прогуляемся.\nОН: Хорошая идея!\nShe suggested ___."
+  },
+  "53.1.4": {
+   "prompt": "Прочитайте диалог и дополните предложение, употребив -ing.\n\nОНА: Это ты стал причиной аварии.\nОН: Нет.\nHe denied ___."
+  },
+  "53.1.5": {
+   "prompt": "Прочитайте диалог и дополните предложение, употребив -ing.\n\nОН: Можете подождать несколько минут?\nОНИ: Конечно, без проблем.\nThey didn't mind ___."
+  },
+  "53.1.6": {
+   "prompt": "Прочитайте диалог и дополните предложение, употребив -ing.\n\nОН: Ты сказала неправду.\nОНА: Да. Не сказала.\nShe admitted ___."
+  },
+  "53.2.10": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЯ бросил ___ учить японский. Прогресса не было."
+  },
+  "53.2.11": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЕсли играешь в азартные игры, рискуешь ___ деньги."
+  },
+  "53.2.12": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nМожешь не ___ меня всё время? Дай сказать!"
+  },
+  "53.2.2": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЯ пытаюсь сосредоточиться. Пожалуйста, перестань ___ столько шума!"
+  },
+  "53.2.3": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЯ люблю ___ музыку."
+  },
+  "53.2.4": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЯ думал ___ на эту должность, но в итоге решил не подаваться."
+  },
+  "53.2.5": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nТы уже ___ газету?"
+  },
+  "53.2.6": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nНужно изменить распорядок. Мы не можем дальше ___ так."
+  },
+  "53.2.7": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЛучше не ___ в час пик."
+  },
+  "53.2.8": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nПамять ухудшается. Я постоянно ___ вещи."
+  },
+  "53.2.9": {
+   "prompt": "Дополните предложения. Выберите глагол в правильной форме: answer, apply, forget, interrupt, listen, live, lose, make, pay, read, travel, try.\n\nЯ столько раз откладывал ___ этот счёт. Сегодня точно нужно."
+  },
+  "53.3.2": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nМожешь ездить на моей машине. I (driving / don't / it / you / mind)."
+  },
+  "53.3.3": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nКакая глупость! Can (imagine / so stupid / being / you / anybody)?"
+  },
+  "53.3.4": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nМы не можем управлять погодой. We (raining / stop / it / can't)."
+  },
+  "53.3.5": {
+   "prompt": "Расставьте слова в правильном порядке.\n\nЯ постараюсь быстро. I (waiting / want / keep / you / don't / to)."
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим:\nI enjoy reading. (не I enjoy to read)\nWould you mind closing the door? (не mind to close)\nChris suggested going to the cinema. (не suggested to go)\nПосле *enjoy, mind* и *suggest* употребляем *-ing* (не to …).\n\nДругие глаголы, после которых -ing: *stop, finish, recommend, consider, admit, deny, avoid, risk, imagine, fancy*:\nSuddenly everybody stopped talking. There was silence.\nI'll do the shopping when I've finished cleaning the flat.\nHe tried to avoid answering my question.\nI don't fancy going out this evening. (= нет желания)\nHave you ever considered going to live in another country?\nThey said they were innocent. They denied doing anything wrong.\n\nОтрицательная форма — *not -ing*:\nWhen I'm on holiday, I enjoy not having to get up early.",
+   "title": "Глаголы, после которых -ing"
+  },
+  {
+   "body": "-ing также после:\n*give up* (= бросить), *put off* (= отложить), *go on* или *carry on* (= продолжать), *keep* или *keep on* (= постоянно, раз за разом делать):\nI've given up buying newspapers. I don't read them any more.\nYou shouldn't put off telling him what happened. You need to tell him now.\nKatherine doesn't want to retire. She wants to go on working. / … to carry on working.\nYou keep interrupting when I'm talking. / You keep on interrupting …",
+   "title": "give up, put off, go on, carry on, keep (on) + -ing"
+  },
+  {
+   "body": "После некоторых глаголов возможна структура *глагол + кто-то + -ing*:\nYou can't stop people doing what they want.\nI can't imagine George riding a motorbike.\nDid she really say that? I don't remember her saying that.\nSorry to keep you waiting so long.",
+   "title": "глагол + somebody + -ing"
+  },
+  {
+   "body": "О завершённых действиях можно сказать *having done/stolen/said* и т. п.:\nThey admitted having stolen the money.\nНо having (done) не обязательно:\nThey admitted stealing the money.\nI now regret saying that. / I now regret having said that.\n\nС *admit, deny, suggest* и *recommend* возможны и другие структуры:\nThey denied (that) they had done anything wrong. (= They denied doing …)\nChris suggested (that) we go to the cinema. (= Chris suggested going …)\nI recommend (that) you travel by train. (= I recommend travelling …)\n\nСм. также: suggest — юнит 34; being done (пассив) — 44B; глагол + to … — 54; глагол + to … и -ing — 55C, 56–58; go on / carry on / keep on — 141A.",
+   "title": "having done; другие структуры"
+  },
+  {
+   "body": "*Глагол + -ing (а не to …)*\nenjoy · mind · finish · suggest · stop · avoid · consider · admit · deny · imagine · miss · risk · keep (on) · give up · put off · carry on · go on · fancy · postpone · practise\nI enjoy reading. · Have you finished cleaning? · She suggested going out. · Stop talking!\n\n*Отрицание: not + -ing*\nI considered not going. · He admitted not telling the truth.\n\n*Перфектная форма: having + 3-я форма (действие в прошлом)*\nShe denied having stolen the money. (= denied stealing: оба варианта правильны)\n\n*После некоторых глаголов возможно и that + придаточное*\nShe suggested that we go out. · He admitted that he was wrong.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I enjoy to swim. → ✓ I enjoy swimming.\n✗ Would you mind to close the door? → ✓ Would you mind closing the door?\n✗ She suggested to go out. → ✓ She suggested going out.\n✗ I've finished to work. → ✓ I've finished working.\nОбрати внимание: stop + -ing = прекратить действие; stop + to = остановиться, чтобы что-то сделать: I stopped smoking. / I stopped to buy a paper.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 53
+}

@@ -1,0 +1,114 @@
+{
+ "exercises": {
+  "55.1.2": {
+   "prompt": "Дополните вопросы: do you want me to …? или would you like me to …? с одним из глаголов (и нужными словами): come, lend, repeat, show, shut, wait.\n\nУ тебя хватает денег, или ты хочешь, ___?"
+  },
+  "55.1.3": {
+   "prompt": "Дополните вопросы: do you want me to …? или would you like me to …? с одним из глаголов (и нужными словами): come, lend, repeat, show, shut, wait.\n\nОставить окно открытым, или ты бы хотел, ___?"
+  },
+  "55.1.4": {
+   "prompt": "Дополните вопросы: do you want me to …? или would you like me to …? с одним из глаголов (и нужными словами): come, lend, repeat, show, shut, wait.\n\nТы знаешь, как пользоваться принтером, или ___?"
+  },
+  "55.1.5": {
+   "prompt": "Дополните вопросы: do you want me to …? или would you like me to …? с одним из глаголов (и нужными словами): come, lend, repeat, show, shut, wait.\n\nТы слышал, что я сказал, или ___?"
+  },
+  "55.1.6": {
+   "prompt": "Дополните вопросы: do you want me to …? или would you like me to …? с одним из глаголов (и нужными словами): come, lend, repeat, show, shut, wait.\n\nМожно мне уже идти, или ___?"
+  },
+  "55.2.2": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОНИ: Почему бы тебе не приехать и не пожить у нас?\nОН: Было бы здорово.\nThey invited him ___."
+  },
+  "55.2.3": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Не забудь позвонить Джо.\nОНА: Не забуду.\nHe reminded her ___."
+  },
+  "55.2.4": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОНА: Будь осторожен.\nОН: Не волнуйся. Буду.\nShe warned ___."
+  },
+  "55.2.5": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Можешь мне помочь?\nОНА: Конечно.\nHe asked ___."
+  },
+  "55.3.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nЯ удивился, что пошёл дождь.\nI didn't expect …"
+  },
+  "55.3.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nНе мешай ему делать, что он хочет.\nLet …"
+  },
+  "55.3.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nТом выглядит старше в очках.\nTom's glasses make …"
+  },
+  "55.3.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nДумаю, тебе следует знать правду.\nI want …"
+  },
+  "55.3.6": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nСначала я не хотел подаваться на эту должность, но Сара меня убедила.\nSarah persuaded …"
+  },
+  "55.3.7": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nМой адвокат сказал, что мне не следует ничего говорить полиции.\nMy lawyer advised …"
+  },
+  "55.3.8": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nМне сказали не верить всему, что он говорит.\nI was warned …"
+  },
+  "55.3.9": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело похожее значение.\n\nЕсли есть машина, легче передвигаться.\nHaving a car enables …"
+  },
+  "55.4.10": {
+   "explanation": "be allowed to do.",
+   "prompt": "Какой вариант правильный?\n\nЕсли въезжаешь в страну по туристической визе, тебе не разрешено ___ там."
+  },
+  "55.4.2": {
+   "explanation": "advise somebody to do.",
+   "prompt": "Какой вариант правильный?\n\nЯ в трудном положении. Что посоветуешь мне ___?"
+  },
+  "55.4.3": {
+   "explanation": "make somebody do (без to).",
+   "prompt": "Какой вариант правильный?\n\nФильм был очень грустный. Он заставил меня ___."
+  },
+  "55.4.4": {
+   "explanation": "encourage somebody to do.",
+   "prompt": "Какой вариант правильный?\n\nРодители Лизы всегда поощряли её ___ усердно."
+  },
+  "55.4.5": {
+   "explanation": "let somebody do (без to).",
+   "prompt": "Какой вариант правильный?\n\nПожалуйста, не перебивай. Дай мне ___."
+  },
+  "55.4.6": {
+   "explanation": "make somebody do (без to).",
+   "prompt": "Какой вариант правильный?\n\nНельзя заставить людей ___ то, чего они не хотят."
+  },
+  "55.4.7": {
+   "explanation": "force somebody to do.",
+   "prompt": "Какой вариант правильный?\n\nНельзя насильно заставить людей ___ то, чего они не хотят."
+  },
+  "55.4.8": {
+   "explanation": "let somebody do (без to).",
+   "prompt": "Какой вариант правильный?\n\nСара не даёт мне ___ её машину. Она мне не доверяет."
+  },
+  "55.4.9": {
+   "explanation": "make somebody do (без to).",
+   "prompt": "Какой вариант правильный?\n\nПочему ты изменил решение? Что заставило тебя ___ мнение?"
+  }
+ },
+ "theory": [
+  {
+   "body": "После *want, expect, ask, help, would like, would prefer* можно употребить *to …* или *дополнение + to …*:\nWe expected to be late. / We expected Dan to be late.\nWould you like to go now? / Would you like me to go now?\nHe doesn't want to know. / He doesn't want anybody to know.\n\n'want that' обычно не говорим:\nDo you want me to come with you? (не want that I come)\n*help* можно употреблять с to или без:\nCan you help me to move this table? / Can you help me move this table?",
+   "title": "want / expect / ask / help + (дополнение) + to …"
+  },
+  {
+   "body": "Эти глаголы имеют структуру *глагол + дополнение + to …*: *tell, advise, remind, warn, invite, encourage, persuade, get, force, teach, allow, enable*:\nIt's not a nice hotel. I wouldn't advise you to stay there.\nCan you remind me to call Sam tomorrow?\nJoe said the switch was dangerous and warned me not to touch it.\nI didn't move the piano by myself. I got somebody to help me.\nWho taught you to drive?\nThey don't allow people to park in front of the building.\n\nВ пассиве: I was warned not to touch the switch. / Are we allowed to park here?\n\n*suggest* с to … не употребляем:\nJane suggested that I ask you for advice. (не Jane suggested me to ask)",
+   "title": "tell / advise / remind … + дополнение + to …"
+  },
+  {
+   "body": "Говорим *'make somebody do something'* (заставить), *'let somebody do something'* (позволить) — без to:\nI made him promise that he wouldn't tell anybody what happened. (не made him to promise)\nHot weather makes me feel tired. (= от жары я устаю)\nHer parents wouldn't let her go out alone. (= не разрешали)\nLet me carry your bag for you.\n\n'make somebody do', но в пассиве — *'(be) made to do'* (с to):\nWe were made to wait for two hours. (= They made us wait …)\n\nСм. также: suggest — юниты 34, 53; tell/ask somebody to … — 48D; глагол + -ing — 53; глагол + to … — 54; глагол + to … и -ing — 56–58; help — 57C.",
+   "title": "make и let (без to)"
+  },
+  {
+   "body": "*Глагол + дополнение + to + базовый глагол*\nwant · would like · ask · tell · expect · help · advise · allow · encourage · force · invite · persuade · remind · teach · warn · enable · get (= уговорить)\nI want you to come. (не I want that you come)\nShe told me to wait. · They didn't allow us to take photos.\nОтрицание: warn / tell somebody not to: He warned me not to go.\n\n*make и let: дополнение + базовый глагол (без to)*\nThey made me wait. (= заставили) · Let me help you. (= позволь)\nНо в пассиве make: I was made to wait.\n\n*help: с to или без*\nCan you help me (to) move the table?\n\n*advise / recommend / allow / permit: -ing, когда нет дополнения*\nI'd advise taking a taxi. / I'd advise you to take a taxi.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I want that you help me. → ✓ I want you to help me.\n✗ She made me to cry. → ✓ She made me cry.\n✗ Let me to explain. → ✓ Let me explain.\n✗ He suggested me to go. → ✓ He suggested that I go. / He advised me to go. (после suggest не бывает дополнение + to)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 55
+}

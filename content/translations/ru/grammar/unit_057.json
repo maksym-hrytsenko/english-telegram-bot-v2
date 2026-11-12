@@ -1,0 +1,112 @@
+{
+ "exercises": {
+  "57.1.2": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ пытался ___ до полки, но не хватило роста. (reach)"
+  },
+  "57.1.3": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ позвонил в дверь, но никто не ответил. Тогда я попробовал ___ в окно, но снова ничего. (knock)"
+  },
+  "57.1.4": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nМы пытались ___ пожар, но безуспешно. Пришлось вызвать пожарных. (put)"
+  },
+  "57.1.5": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nПожалуйста, оставь меня в покое. Я пытаюсь ___. (concentrate)"
+  },
+  "57.1.6": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nСью нужно было занять денег. Она попробовала ___ Карла, но у него не было. (ask)"
+  },
+  "57.1.7": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nГосподина Беннета сейчас нет. Попробуйте ___ позже. (call)"
+  },
+  "57.1.8": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЛицо женщины было знакомо. Я пытался ___, где видел её раньше. (remember)"
+  },
+  "57.1.9": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЕсли с компьютером проблема, попробуй ___ его. (restart)"
+  },
+  "57.2.2": {
+   "prompt": "Напишите предложение с need(s) + один из глаголов: clean, cut, empty, paint, tighten.\n\nТрава очень высокая. Её ___."
+  },
+  "57.2.3": {
+   "prompt": "Напишите предложение с need(s) + один из глаголов: clean, cut, empty, paint, tighten.\n\nОкна грязные. Их ___."
+  },
+  "57.2.4": {
+   "prompt": "Напишите предложение с need(s) + один из глаголов: clean, cut, empty, paint, tighten.\n\nВинты разболтались. Их ___."
+  },
+  "57.2.5": {
+   "prompt": "Напишите предложение с need(s) + один из глаголов: clean, cut, empty, paint, tighten.\n\nМусорное ведро полное. Его ___."
+  },
+  "57.3.2": {
+   "explanation": "something needs -ing (= её нужно постирать).",
+   "prompt": "Какой вариант правильный?\n\nЭта одежда грязная. Всю её нужно ___."
+  },
+  "57.3.3": {
+   "explanation": "О ней нужно заботиться (пассивное значение).",
+   "prompt": "Какой вариант правильный?\n\nБабушка больше не может сама о себе заботиться. О ней нужно ___."
+  },
+  "57.3.4": {
+   "explanation": "I need to do.",
+   "prompt": "Какой вариант правильный?\n\nЯ не могу сейчас решить. Мне нужно ___ над этим."
+  },
+  "57.3.5": {
+   "explanation": "something needs -ing.",
+   "prompt": "Какой вариант правильный?\n\nТвои волосы уже очень длинные. Скоро их нужно будет ___."
+  },
+  "57.3.6": {
+   "explanation": "I need to do.",
+   "prompt": "Какой вариант правильный?\n\nМне нужны перемены. Мне нужно ___ куда-нибудь на какое-то время."
+  },
+  "57.3.7": {
+   "explanation": "You need to do.",
+   "prompt": "Какой вариант правильный?\n\nРубашка выглядит нормально. Тебе не нужно её ___."
+  },
+  "57.3.8": {
+   "explanation": "something needs -ing.",
+   "prompt": "Какой вариант правильный?\n\nРубашка выглядит нормально. Её не нужно ___."
+  },
+  "57.4.2": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ потерял телефон. Поможешь мне ___ его? (look)"
+  },
+  "57.4.3": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nОни очень громко разговаривали. Мы не могли не ___ того, что они говорили. (overhear)"
+  },
+  "57.4.4": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nОн такой забавный. Каждый раз, когда я его вижу, не могу не ___. (smile)"
+  },
+  "57.4.5": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nХорошая погода помогла ___ отпуск по-настоящему прекрасным. (make)"
+  },
+  "57.4.6": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nТы помогал ___ встречу? (organise)"
+  },
+  "57.4.7": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ постоянно думаю о том, что случилось. Не могу не ___ об этом. (think)"
+  },
+  "57.4.8": {
+   "prompt": "Поставьте глагол в правильную форму.\n\nЯ не могу помочь тебе ___ работу. Ты должен найти её сам. (get)"
+  }
+ },
+ "theory": [
+  {
+   "body": "*try to do* = пытаться, прилагать усилия:\nI was very tired. I tried to keep my eyes open, but I couldn't.\nPlease try to be quiet when you come home. Everyone will be asleep.\n\n*try something* или *try doing something* = попробовать как эксперимент, для проверки:\nThese cakes are delicious. You should try one. (= попробуй, чтобы понять, нравится ли)\nWe couldn't find anywhere to stay. We tried every hotel in the town, but they were all full.\nA: The photocopier doesn't seem to be working. B: Try pressing the green button. (= может, это поможет)\n\nСравните:\nI tried to move the table, but it was too heavy. (пытался, но не смог)\nI didn't like the way the furniture was arranged, so I tried moving the table to the other side of the room. But it didn't look right, so I moved it back again. (передвинул, чтобы посмотреть, будет ли лучше)",
+   "title": "try to … и try -ing"
+  },
+  {
+   "body": "*I need to do something* = мне нужно это сделать:\nHe needs to work harder if he wants to make progress.\nI don't need to come to the meeting, do I?\n\nМожно сказать, что *something needs -ing* (что-то нуждается в определённом действии — пассивное значение):\nMy phone needs charging. (= его нужно зарядить)\nDoes your suit need cleaning? (= его нужно почистить?)\nIt's a difficult problem. It needs thinking about carefully.\n\nСравните: I need to charge my phone. но My phone needs charging.",
+   "title": "need to … и need -ing"
+  },
+  {
+   "body": "Можно *help to do* или *help do* (с to или без):\nEverybody helped to clean up after the party. / Everybody helped clean up …\nCan you help me move this table? / Can you help me to move …\n\n*I can't help doing something* = не могу удержаться, чтобы не делать:\nI don't like him, but he has a lot of problems. I can't help feeling sorry for him.\nShe tried to be serious, but she couldn't help laughing. (= не могла сдержать смех)\nI'm sorry I'm so nervous. I can't help it. (= ничего не могу с этим поделать)\n\nСм. также: глагол + -ing — юнит 53; глагол + to … — 54–55; другие глаголы + -ing или to … — 56, 58.",
+   "title": "help и can't help"
+  },
+  {
+   "body": "*try*\ntry to do = пытаться: I tried to open the window, but it was stuck.\ntry doing = попробовать как эксперимент (посмотреть, что будет): Try turning it off and on again.\n\n*need*\nneed to do = мне нужно сделать: I need to leave now.\nneed doing = нуждается в том, чтобы это сделали (пассивное значение): The car needs washing. = The car needs to be washed.\n\n*help*\nhelp (to) do: Can you help me (to) carry this?\ncan't help doing = не могу удержаться: I couldn't help laughing.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ The house needs to paint. → ✓ The house needs painting / needs to be painted.\n✗ I couldn't help to laugh. → ✓ I couldn't help laughing.\n✗ I tried open it. → ✓ I tried to open it.\n✗ If you can't sleep, try to drink warm milk. (совет-эксперимент) → ✓ try drinking warm milk.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 57
+}

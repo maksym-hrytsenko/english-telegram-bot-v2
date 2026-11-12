@@ -1,0 +1,108 @@
+{
+ "exercises": {
+  "60.1.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nЯ не намерен подаваться на эту должность.\nI have no intention of ___."
+  },
+  "60.1.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nХелен хорошо запоминает имена.\nHelen is good at ___."
+  },
+  "60.1.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nТы, скорее всего, не выиграешь в лотерею. Шансов мало.\nYou have little chance of ___."
+  },
+  "60.1.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nТебе влетело за опоздание?\nDid you get into trouble for ___?"
+  },
+  "60.1.6": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nМы не ели дома. Вместо этого пошли в ресторан.\nWe went to a restaurant instead of ___."
+  },
+  "60.1.7": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nМы попали на выставку. Стоять в очереди не пришлось.\nWe got into the exhibition without ___."
+  },
+  "60.1.8": {
+   "prompt": "Дополните второе предложение так, чтобы оно значило то же, что и первое.\n\nЭми 90 лет, но она бодрая и здоровая.\nAmy is fit and healthy despite ___."
+  },
+  "60.2.2": {
+   "prompt": "Дополните предложения с by -ing. Выберите из: borrow, break, drive, press, put, stand.\n\nЯ смог дотянуться до верхней полки, ___ на стул."
+  },
+  "60.2.3": {
+   "prompt": "Дополните предложения с by -ing. Выберите из: borrow, break, drive, press, put, stand.\n\nКомпьютер включается ___ на кнопку сзади."
+  },
+  "60.2.4": {
+   "prompt": "Дополните предложения с by -ing. Выберите из: borrow, break, drive, press, put, stand.\n\nКевин попал в финансовые трудности, ___ слишком много денег."
+  },
+  "60.2.5": {
+   "prompt": "Дополните предложения с by -ing. Выберите из: borrow, break, drive, press, put, stand.\n\nМожно подвергнуть людей опасности, ___ слишком быстро."
+  },
+  "60.2.6": {
+   "prompt": "Дополните предложения с by -ing. Выберите из: borrow, break, drive, press, put, stand.\n\nМы сделали комнату красивее, ___ на стены несколько картин."
+  },
+  "60.3.10": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nМне нравятся твои фото. Ты умеешь ___ фотографии."
+  },
+  "60.3.11": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nТы можешь коснуться пальцев ног, не ___ колени?"
+  },
+  "60.3.12": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nМы решили продать машину. Тебе интересно ___ её?"
+  },
+  "60.3.2": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nДэн уехал из отеля, не ___ счёт."
+  },
+  "60.3.3": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nПрекрасное утро. Как насчёт того, чтобы ___ на прогулку?"
+  },
+  "60.3.4": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nНужно хорошо подумать, прежде чем ___ важное решение."
+  },
+  "60.3.5": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nЭто была долгая поездка. Мы устали после того, как ___ в поезде 36 часов."
+  },
+  "60.3.6": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nЯ не жду с нетерпением, когда ___. Я бы предпочёл остаться здесь."
+  },
+  "60.3.7": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nЯ был раздражён, потому что решение приняли, никто меня не ___."
+  },
+  "60.3.8": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nПосле того как она ___ одну и ту же работу десять лет, Элли почувствовала, что нужны перемены."
+  },
+  "60.3.9": {
+   "prompt": "Дополните предложения подходящим словом. Только одно слово.\n\nМы заблудились, потому что поехали прямо вместо того, чтобы ___ налево."
+  },
+  "60.4.2": {
+   "prompt": "Напишите предложение с I'm (not) looking forward to.\n\nВаша хорошая подруга скоро приедет в гости. Будет приятно снова её увидеть. Что вы чувствуете?\nI'm …"
+  },
+  "60.4.3": {
+   "prompt": "Напишите предложение с I'm (not) looking forward to.\n\nЗавтра вы идёте к стоматологу. Вы не любите такие визиты. Что вы чувствуете?\nI'm not …"
+  },
+  "60.4.4": {
+   "prompt": "Напишите предложение с I'm (not) looking forward to.\n\nРейчел не любит школу, но следующим летом заканчивает. Что она чувствует?"
+  },
+  "60.4.5": {
+   "prompt": "Напишите предложение с I'm (not) looking forward to.\n\nДжо и Хелен скоро переезжают в новую квартиру — гораздо лучше нынешней. Что они чувствуют?"
+  }
+ },
+ "theory": [
+  {
+   "body": "Если после предлога (in/for/about и т. п.) идёт глагол, он имеет форму *-ing*:\nAre you interested in working for us?\nI'm not good at learning languages.\nKate must be fed up with studying.\nWhat are the advantages of having a car?\nThanks very much for inviting me to your party.\nHow about meeting for lunch tomorrow?\nWhy don't you go out instead of sitting at home all the time?\nAmy went to work in spite of feeling ill.\n\nМожно также 'instead of somebody doing something', 'fed up with people doing something' и т. п.:\nI'm fed up with people telling me what to do.",
+   "title": "предлог + -ing"
+  },
+  {
+   "body": "*before -ing* и *after -ing*:\nBefore going out, I phoned Sarah. (не Before to go out)\nWhat did you do after leaving school?\nМожно также 'Before I went out …' и '… after you left school'.\n\n*by -ing* (как именно что-то происходит — «тем, что …»):\nYou can improve your English by reading more.\nShe made herself ill by not eating properly.\nMany accidents are caused by people driving too fast.\nThe burglars got into the house by breaking a window and climbing in.\n\n*without -ing* («не делая …»):\nWe ran ten kilometres without stopping.\nIt was a stupid thing to say. I said it without thinking.\nShe needs to work without people disturbing her. / … without being disturbed.\nI have enough problems of my own without having to worry about yours.",
+   "title": "before -ing, after -ing, by -ing, without -ing"
+  },
+  {
+   "body": "Часто употребляем to + инфинитив (to do / to see и т. п.):\nWe decided to travel by train.\nWould you like to meet for lunch tomorrow?\nНо *to* бывает и *предлогом* (как in/for/about/with):\nWe went from Paris to Geneva.\nI prefer tea to coffee.\nAre you looking forward to the weekend?\n\nПоэтому когда to — предлог и после него глагол, употребляем *to -ing*:\nI prefer driving to travelling by train. (не to travel)\nAre you looking forward to going on holiday? (не looking forward to go)\n\nСм. также: be/get used to -ing — юнит 61; глагол + предлог + -ing — 62; while/when -ing — 68B; in spite of — 113; предлоги — 121–136.",
+   "title": "to + -ing (look forward to doing и т. п.)"
+  },
+  {
+   "body": "*После предлога глагол имеет форму -ing*\nпредлог (in, on, at, of, for, about, without, before, after, instead of, by …) + -ing\nShe's good at drawing. · I'm interested in learning Spanish.\nThank you for helping me. · He left without saying goodbye.\nAfter finishing work, I went home. · Instead of complaining, do something!\n\n*by + -ing = как, каким способом*\nYou can improve your English by reading a lot.\n\n*to как предлог + -ing (а не базовый глагол)*\nlook forward to · be used to · object to · in addition to · when it comes to\nI'm looking forward to seeing you. (не to see)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I'm interested in learn Spanish. → ✓ I'm interested in learning Spanish.\n✗ He left without to say goodbye. → ✓ He left without saying goodbye.\n✗ I look forward to hear from you. → ✓ I look forward to hearing from you.\n✗ Thank you for help me. → ✓ Thank you for helping me.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 60
+}

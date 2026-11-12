@@ -1,0 +1,124 @@
+{
+ "exercises": {
+  "51.1.10": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Думаешь, будет дождь?» — «___. Возьми на всякий случай зонт.»"
+  },
+  "51.1.11a": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Вы с Крисом идёте на вечеринку?» — «Я ___, а Крис isn't.»"
+  },
+  "51.1.11b": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Вы с Крисом идёте на вечеринку?» — «Я am, а Крис ___.»"
+  },
+  "51.1.12a": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Пожалуйста, помоги.» — «Извини. Я ___, если бы could, но can't.»"
+  },
+  "51.1.12b": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Пожалуйста, помоги.» — «Извини. Я would, если бы ___, но can't.»"
+  },
+  "51.1.12c": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Пожалуйста, помоги.» — «Извини. Я would, если бы could, но ___.»"
+  },
+  "51.1.2": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\nЯ люблю жару, а Энн ___."
+  },
+  "51.1.3": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Энди здесь?» — «___ пять минут назад, но, кажется, уже ушёл домой.»"
+  },
+  "51.1.4": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\nЯ мало путешествовал, а Гэри ___."
+  },
+  "51.1.5": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\nЛиза сказала, что, возможно, завтра зайдёт, но не думаю, что ___."
+  },
+  "51.1.6": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\nНе знаю, подаваться на эту работу или нет. Как думаешь, ___?"
+  },
+  "51.1.7": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Пожалуйста, никому не говори, что случилось.» — «Не волнуйся. ___.»"
+  },
+  "51.1.8": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\n«Ты меня никогда не слушаешь.» — «Нет, ___!»"
+  },
+  "51.1.9": {
+   "prompt": "Дополните предложения вспомогательным глаголом (do/was/could/might и т. п.). Иногда нужно отрицание (don't/wasn't и т. п.).\n\nОбычно я работаю в субботу, но в прошлую субботу ___."
+  },
+  "51.2.3": {
+   "prompt": "Вы никогда не согласны с Эми. Отвечайте по образцу: 'I'm hungry.' → 'Are you? I'm not.'\n\nЭМИ: I like football."
+  },
+  "51.2.4": {
+   "prompt": "Вы никогда не согласны с Эми. Отвечайте по образцу: 'I'm hungry.' → 'Are you? I'm not.'\n\nЭМИ: I didn't enjoy the film."
+  },
+  "51.2.5": {
+   "prompt": "Вы никогда не согласны с Эми. Отвечайте по образцу: 'I'm hungry.' → 'Are you? I'm not.'\n\nЭМИ: I'm not tired."
+  },
+  "51.2.6": {
+   "prompt": "Вы никогда не согласны с Эми. Отвечайте по образцу: 'I'm hungry.' → 'Are you? I'm not.'\n\nЭМИ: I thought the exam was easy."
+  },
+  "51.3.3": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I watched TV last night."
+  },
+  "51.3.4": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I won't be at home tomorrow."
+  },
+  "51.3.5": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I like reading."
+  },
+  "51.3.6": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I'd like to live somewhere else."
+  },
+  "51.3.7": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I can't go out tonight."
+  },
+  "51.3.8": {
+   "prompt": "Тина что-то вам говорит. Для вас это тоже правда. Отвечайте с So … или Neither … .\n\nТИНА: I'm looking forward to the weekend."
+  },
+  "51.4.2": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вам нужно больше денег.)\nСЭМ: Думаешь, тебе повысят зарплату?\nВЫ: … (hope)"
+  },
+  "51.4.3": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вы идёте на вечеринку. Терпеть не можете Джона.)\nСЭМ: Джон будет на вечеринке?\nВЫ: … (hope)"
+  },
+  "51.4.4": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вы не уверены, замужем ли Эми, но, наверное, нет.)\nСЭМ: Эми замужем?\nВЫ: … (think)"
+  },
+  "51.4.5": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Джейн много лет жила в Италии.)\nСЭМ: Джейн говорит по-итальянски?\nВЫ: … (suppose)"
+  },
+  "51.4.6": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вам приходится рано уйти с вечеринки Сэма.)\nСЭМ: Тебе уже нужно идти?\nВЫ: … (afraid)"
+  },
+  "51.4.7": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вы не уверены, во сколько фильм, но, наверное, в 7:30.)\nСЭМ: Во сколько фильм? В 7:30?\nВЫ: … (think)"
+  },
+  "51.4.8": {
+   "prompt": "Что вы скажете Сэму? Употребляйте I think so, I hope not и т. п. с глаголом в скобках.\n\n(Вы администратор отеля. Свободных номеров нет.)\nСЭМ: У вас есть номер на сегодня?\nВЫ: … (afraid)"
+  }
+ },
+ "theory": [
+  {
+   "body": "В этих предложениях есть вспомогательный и основной глагол:\nI *have* lost my keys. / She *can't* come to the party. / The hotel *was* built ten years ago. / Why *do* you want to go home?\nhave/can't/was/do — *вспомогательные* глаголы.\n\nВспомогательным глаголом можно заменить повтор:\n'Have you locked the door?' 'Yes, I have.' (= I have locked the door)\nGary wasn't working, but Laura was. (= Laura was working)\nJessica could lend me the money, but she won't. (= won't lend)\n\nДля present и past simple — *do/does/did*:\n'Do you like onions?' 'Yes, I do.' (= I like onions)\n'Does Simon live in London?' 'He did, but he doesn't any more.'\n\nВспомогательным глаголом можно *возразить* на чужие слова:\n'You're sitting in my place.' 'No, I'm not.'\n'You didn't lock the door before you left.' 'Yes, I did.' (= я запер)",
+   "title": "Вспомогательные глаголы"
+  },
+  {
+   "body": "*have you? / isn't she? / are they?* и т. п. говорим, чтобы показать интерес или удивление («Правда?»):\n'I've just seen Steven.' 'Oh, have you? How is he?'\n'Lisa isn't very well today.' 'Isn't she? What's wrong with her?'\n'It rained every day during our holiday.' 'Did it? What a shame!'\n'James and Tanya are getting married.' 'Are they? Really?'",
+   "title": "have you? / isn't she? (интерес, удивление)"
+  },
+  {
+   "body": "Вспомогательные глаголы употребляем с *so* и *neither* («я тоже» / «я тоже нет»):\n'I'm tired.' 'So am I.' (= я тоже устал)\n'I never read newspapers.' 'Neither do I.' (= я тоже никогда не читаю)\nSarah can't drive and neither can Mark.\nПосле so и neither — обратный порядок (глагол перед подлежащим):\nI passed the exam and so did Paul. (не so Paul did)\nВместо neither можно *nor*, а также *not … either*:\n'I don't know.' 'Neither do I.' / 'Nor do I.' / 'I don't either.'",
+   "title": "so и neither"
+  },
+  {
+   "body": "*I think so / I suppose so* и т. п. говорим, чтобы не повторять сказанное:\n'Are those people Korean?' 'I think so.' (= думаю, да)\n'Is Kate working tomorrow?' 'I suppose so.'\n'Will you be at home this evening?' 'I expect so.'\nТак же: I hope so, I guess so, I'm afraid so (к сожалению, да).\n\nОбычные отрицательные формы:\nI think so / I expect so → I don't think so / I don't expect so\nI hope so / I'm afraid so → I hope not / I'm afraid not\nI guess so / I suppose so → I guess not / I suppose not\n'Is that woman American?' 'I think so. / I don't think so.'\n'Do you think it will rain?' 'I hope so. / I hope not.' (не I don't hope so)\n\nСм. также: американский английский — Appendix 7.",
+   "title": "I think so / I hope so и т. п."
+  },
+  {
+   "body": "*Вспомогательные глаголы заменяют всю глагольную часть, чтобы не повторять*\nI haven't finished, but Tom has. (= has finished)\nShe can swim, but I can't.\nI like it. — So do I. / I don't. (present simple → do / does)\nShe went. — Did she? (вопрос-ответ: интерес, удивление)\n\n*So / neither / nor + вспомогательный + подлежащее*\nI'm tired. — So am I. (= я тоже)\nI didn't go. — Neither did I. / Nor did I. (= я тоже нет)\nShe can drive. — So can he.\n\n*I think so / I hope so / I'm afraid so / I guess so / I suppose so*\nIs it going to rain? — I hope not. / I think so. / I don't think so. / I'm afraid so.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I like coffee. — So I do. → ✓ So do I.\n✗ I don't like it. — Me too. → ✓ Neither do I. / Me neither.\n✗ I'm tired. — So do I. → ✓ So am I. (вспомогательный должен совпадать: am → am)\n✗ Will it rain? — I think it. / I hope. → ✓ I think so. / I hope so.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 51
+}

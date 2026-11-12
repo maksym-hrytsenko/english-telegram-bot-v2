@@ -1,0 +1,117 @@
+{
+ "exercises": {
+  "54.1.2": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Пожалуйста, помоги.\nОНА: Хорошо.\nShe agreed ___."
+  },
+  "54.1.3": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Можно я понесу твою сумку?\nОНА: Нет, спасибо. Я справлюсь.\nHe offered ___."
+  },
+  "54.1.4": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Давай встретимся в 8.\nОНА: Хорошо.\nThey arranged ___."
+  },
+  "54.1.5": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Как тебя зовут?\nОНА: Не скажу.\nShe refused ___."
+  },
+  "54.1.6": {
+   "prompt": "Прочитайте диалог и дополните предложение.\n\nОН: Пожалуйста, никому не говори.\nОНА: Не скажу. Обещаю.\nShe promised ___."
+  },
+  "54.2.2": {
+   "prompt": "Дополните предложения подходящим глаголом.\n\nБыло сильное движение, но нам удалось вовремя ___ до аэропорта."
+  },
+  "54.2.3": {
+   "prompt": "Дополните предложения подходящим глаголом.\n\nМы не могли себе позволить ___ в Лондоне. Там слишком дорого."
+  },
+  "54.2.4": {
+   "prompt": "Дополните предложения подходящим глаголом.\n\nЯ не играю ни на одном инструменте, но хотел бы научиться ___ на гитаре."
+  },
+  "54.2.5": {
+   "prompt": "Дополните предложения подходящим глаголом.\n\nЯ не хочу, чтобы Марк знал, что случилось. Я решил не ___ ему."
+  },
+  "54.2.6": {
+   "prompt": "Дополните предложения подходящим глаголом.\n\nМы все боялись говорить. Никто не осмелился ___ что-нибудь."
+  },
+  "54.3.10": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nДэвид очень тихий. Он обычно не ___ много. (say)"
+  },
+  "54.3.2": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nЯ решил ___ другую работу. Мне нужны перемены. (look)"
+  },
+  "54.3.3": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nЯ никуда не пойду! Я отказываюсь ___. (move)"
+  },
+  "54.3.4": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nЯ не спешу. Могу и ___. (wait)"
+  },
+  "54.3.5": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nТина на прошлой неделе бежала марафон, но не смогла ___. (finish)"
+  },
+  "54.3.6": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nХоть бы тот пёс перестал ___. Он сводит меня с ума. (bark)"
+  },
+  "54.3.7": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nОни не знали, что я их слушаю. Я делал вид, что ___ сплю. (be)"
+  },
+  "54.3.8": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nМы проголодались, поэтому я предложил ___ рано поужинать. (have)"
+  },
+  "54.3.9": {
+   "prompt": "Поставьте глагол в правильную форму: to … или -ing.\n\nБыстрее! Я не хочу рисковать ___ на поезд. (miss)"
+  },
+  "54.4.2": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nТом из-за чего-то волнуется. (appear)\nTom appears …"
+  },
+  "54.4.3": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nТы знаешь много людей. (seem)\nYou …"
+  },
+  "54.4.4": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nМой английский улучшается. (seem)"
+  },
+  "54.4.5": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nТа машина сломалась. (appear)"
+  },
+  "54.4.6": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nРейчел нравится её работа. (seem)"
+  },
+  "54.4.7": {
+   "prompt": "Составьте новое предложение с глаголом в скобках.\n\nОни решили проблему. (claim)"
+  },
+  "54.5.2": {
+   "prompt": "Дополните предложения: what/how/where/whether + один из глаголов: do, get, go, put, ride, use.\n\nТы бы знал, ___, если бы в доме случился пожар?"
+  },
+  "54.5.3": {
+   "prompt": "Дополните предложения: what/how/where/whether + один из глаголов: do, get, go, put, ride, use.\n\nТы никогда не забудешь, ___ на велосипеде, если уже научился."
+  },
+  "54.5.4": {
+   "prompt": "Дополните предложения: what/how/where/whether + один из глаголов: do, get, go, put, ride, use.\n\nМеня пригласили на вечеринку, но я ещё не решил, ___ или нет."
+  },
+  "54.5.5": {
+   "prompt": "Дополните предложения: what/how/where/whether + один из глаголов: do, get, go, put, ride, use.\n\nВ моей комнате беспорядок. У меня столько вещей, и я не знаю, ___ их."
+  },
+  "54.5.6": {
+   "prompt": "Дополните предложения: what/how/where/whether + один из глаголов: do, get, go, put, ride, use.\n\nМне нужно постирать одежду. Можешь показать, ___ стиральной машиной?"
+  }
+ },
+ "theory": [
+  {
+   "body": "После этих глаголов можно употребить *to …* (инфинитив): *offer, agree, refuse, decide, plan, arrange, hope, forget, manage, fail, promise, threaten, deserve, afford, learn, tend*:\nIt was a long way to walk, so we decided to take a taxi home.\nSimon was in a difficult situation, so I agreed to help him.\nI waved to Karen, but failed to attract her attention.\nI like Dan, but I think he tends to talk too much.\nHow old were you when you learnt to drive? / … learnt how to drive?\n\nОтрицание — *not to …*:\nWe decided not to go out because of the weather.\nI promised not to be late.\n\nПосле некоторых глаголов употребляем -ing (не to …), например enjoy/think/suggest:\nI enjoy reading. (не enjoy to read)\nAndy suggested meeting for coffee. (не suggested to meet)\nAre you thinking of buying a car? (не thinking to buy)\nО глаголе + -ing — юниты 53 и 62.\n\nПосле *dare* инфинитив можно употреблять с to или без:\nI didn't dare to tell him. / I didn't dare tell him.\nНо после *dare not* (daren't) to не употребляем:\nI daren't tell him what happened. (не I daren't to tell him)",
+   "title": "Глаголы, после которых to …"
+  },
+  {
+   "body": "to … употребляем также после *seem, appear, pretend* и *claim*:\nThey seem to have plenty of money.\nAnn pretended not to see me when she passed me in the street.\n\nМожно также *to be -ing* (длительный инфинитив) и *to have (done)* (перфектный инфинитив):\nI pretended to be reading the newspaper. (= делал вид, что читаю)\nHave you seen my keys? I seem to have lost them. (= кажется, я их потерял)\nShe claimed not to have seen me. (= утверждала, что не видела меня)",
+   "title": "seem, appear, pretend, claim + to …"
+  },
+  {
+   "body": "После *ask, know, decide, remember, forget, learn, explain, understand, wonder* можно употребить вопросительное слово (what/how и т. п.) + to …:\nWe asked how to get to the station.\nHave you decided where to go on holiday?\nI don't know whether to apply for the job or not.\nDo you understand what to do?\nа также *show/tell/ask/advise/teach somebody what/how/where to do something*:\nCan somebody show me how to use this camera?\nAsk Jack. He'll tell you what to do.\n\nСм. также: глагол + -ing — юнит 53; глагол + дополнение + to … — 55; глагол + to … и -ing — 55C, 56–58.",
+   "title": "вопросительное слово + to …"
+  },
+  {
+   "body": "*Глагол + to + базовый глагол*\ndecide · agree · plan · promise · refuse · threaten · offer · attempt · manage · fail · afford · arrange · hope · learn · tend · forget · deserve · seem · appear · pretend · claim\nWe decided to leave early. · She refused to help. · I can't afford to buy it.\n\n*Отрицание: not to*\nI promised not to be late.\n\n*seem / appear / pretend / claim + to be / to be doing / to have done*\nShe seems to be tired. · He pretended to be reading. · They seem to have left.\n\n*Вопросительное слово + to + глагол*\nI don't know what to do. · Can you show me how to use it? · We asked where to go.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I decided going. → ✓ I decided to go.\n✗ She agreed helping me. → ✓ She agreed to help me.\n✗ I promised to not tell. → ✓ I promised not to tell.\n✗ I don't know what I should to do. → ✓ I don't know what to do.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 54
+}

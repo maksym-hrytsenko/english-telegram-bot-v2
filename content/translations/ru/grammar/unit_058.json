@@ -1,0 +1,96 @@
+{
+ "exercises": {
+  "58.2.2": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nДжейн — учительница биологии. Ей нравится её работа.\n(She / like / teach / biology)"
+  },
+  "58.2.3": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nДжо всегда носит фотоаппарат и много фотографирует.\n(He / like / take / pictures)"
+  },
+  "58.2.4": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nКогда-то я работал в супермаркете. Мне не очень нравилось.\n(I / not / like / work / there)"
+  },
+  "58.2.5": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nРейчел изучает медицину. Ей нравится.\n(She / like / study / medicine)"
+  },
+  "58.2.6": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nДэн знаменит, но ему это не нравится.\n(He / not / like / be / famous)"
+  },
+  "58.2.7": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nДженнифер очень осторожная. Она редко рискует.\n(She / not / like / take / risks)"
+  },
+  "58.2.8": {
+   "prompt": "Составьте предложение с -ing или to … . Иногда возможны обе формы.\n\nЯ не люблю сюрпризов.\n(I / like / know / things / in advance)"
+  },
+  "58.3.10": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nЕсли есть плохая и хорошая новость, я предпочитаю ___ сначала плохую."
+  },
+  "58.3.11": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nПойдём сейчас или ты бы предпочёл ___ немного?"
+  },
+  "58.3.12": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nСтив хочет каждый раз выигрывать. Он ненавидит ___."
+  },
+  "58.3.2": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\n«Хотите ___?» — «Нет, спасибо. Я постою.»"
+  },
+  "58.3.3": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nМузыка очень громкая. Можешь ___ тише?"
+  },
+  "58.3.4": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nКак ты отдыхаешь? Что любишь ___ в свободное время?"
+  },
+  "58.3.5": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nКогда нужно ехать на поезде, я всегда боюсь опоздать. Поэтому люблю ___ на вокзал заранее."
+  },
+  "58.3.6": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nМне нравится ___ занятым. Не люблю, когда нечего делать."
+  },
+  "58.3.7": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nЯ бы очень хотел ___ на твою свадьбу, но, к сожалению, меня не будет."
+  },
+  "58.3.8": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nМне не нравится ___ в этой части города. Хочу переехать."
+  },
+  "58.3.9": {
+   "prompt": "Дополните предложения глаголом в правильной форме: -ing или to … .\n\nЕсть минутка? Я хотел бы ___ с тобой кое о чём."
+  },
+  "58.4.2": {
+   "prompt": "Напишите предложение с would … to have (done). Употребляйте глагол в скобках.\n\nЖаль, что я не посмотрел передачу. (like)"
+  },
+  "58.4.3": {
+   "prompt": "Напишите предложение с would … to have (done). Употребляйте глагол в скобках.\n\nХорошо, что я не потерял часы. (hate)"
+  },
+  "58.4.4": {
+   "prompt": "Напишите предложение с would … to have (done). Употребляйте глагол в скобках.\n\nЖаль, что я не познакомился с твоими родителями. (love)"
+  },
+  "58.4.5": {
+   "prompt": "Напишите предложение с would … to have (done). Употребляйте глагол в скобках.\n\nХорошо, что я не был один. (not / like)"
+  },
+  "58.4.6": {
+   "prompt": "Напишите предложение с would … to have (done). Употребляйте глагол в скобках.\n\nНам следовало ехать на поезде. (prefer)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Когда речь о повторяющихся действиях, после этих глаголов можно употребить *-ing* или *to …*:\nDo you like getting up early? / Do you like to get up early?\nStephanie hates flying. / Stephanie hates to fly.\nI love meeting people. / I love to meet people.\nI don't like being kept waiting. / … like to be kept waiting.\nI don't like friends calling me at work. / … friends to call me at work.\n\nно (1) *-ing* (не to …) — когда ситуация уже существует (или существовала):\nPaul lives in Berlin now. He likes living there. (живёт там, и ему нравится)\nDo you like being a student? (ты студент — нравится?)\nThe office I worked in was horrible. I hated working there.\n\n(2) Иногда между I like to do и I like doing есть разница:\n*I like doing something* = мне нравится это делать: I like cleaning the kitchen.\n*I like to do something* = я считаю нужным это делать (не обязательно с удовольствием): It's not my favourite job, but I like to clean the kitchen as often as possible.\n\nПосле *enjoy* и *mind* — только -ing:\nI enjoy cleaning the kitchen. (не I enjoy to clean)\nI don't mind cleaning the kitchen. (не I don't mind to clean)",
+   "title": "like / love / hate + -ing или to …"
+  },
+  {
+   "body": "После *would like / would love* и т. п. обычно *to …*:\nI'd like (= I would like) to go away for a few days.\nWhat would you like to do this evening?\nI wouldn't like to go on holiday alone.\nI'd love to meet your family.\nWould you prefer to eat now or later?\n\nСравните I like и I would like:\nI like playing tennis. / I like to play tennis. (= нравится вообще)\nI'd like to play tennis today. (= хочу поиграть сегодня)\n\nПосле *would mind* — -ing:\nWould you mind closing the door, please? (не mind to close)",
+   "title": "would like / would love / would hate / would prefer"
+  },
+  {
+   "body": "*I would like to have done something* = жаль, что я этого не сделал (не смог):\nIt's a shame we didn't see Anna. I would like to have seen her again.\nWe'd like to have gone away, but we were too busy at home.\nТак же после would love / would hate / would prefer:\nPoor David! I would hate to have been in his position.\nI'd love to have gone to the party, but it was impossible.\n\nСм. также: enjoy/mind — юнит 53; would like — 37E, 55A; prefer — 59.",
+   "title": "I would like to have (done)"
+  },
+  {
+   "body": "*like / love / hate / prefer (вообще): -ing или to*\nI like swimming. = I like to swim.\nБританский английский: like doing = мне это нравится · like to do = считаю, что это правильно (привычка): I like to go to the dentist twice a year.\n\n*enjoy / mind / can't stand / dislike: только -ing*\nI enjoy cooking. · I can't stand waiting.\n\n*would like / would love / would hate / would prefer: только to (конкретное желание)*\nI'd like to go home. · Would you like to come? · I'd prefer to stay.\n\n*would like to have done = хотел, но не получилось*\nI would like to have seen the film. (но пропустил)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Would you like coming with us? → ✓ Would you like to come with us?\n✗ I would like go. → ✓ I would like to go.\n✗ I enjoy to travel. → ✓ I enjoy travelling.\n✗ Do you like to come tonight? (конкретное приглашение) → ✓ Would you like to come tonight?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 58
+}
