@@ -224,6 +224,22 @@ def bind_users(bot: telebot.TeleBot, db: Database) -> None:
         return original(task, *args, **kwargs)
 
     bot._exec_task = exec_task
+    _commands_cancel_text_input(bot)
+
+
+def _commands_cancel_text_input(bot: telebot.TeleBot) -> None:
+    """A /command sent while the bot waits for a typed answer (translation,
+    sentence, new word, ...) cancels the wait and runs as a command, instead
+    of being graded as the answer."""
+    original = bot._notify_next_handlers
+
+    def notify_next_handlers(new_messages):
+        for message in new_messages:
+            if (getattr(message, "text", None) or "").startswith("/"):
+                bot.clear_step_handler_by_chat_id(message.chat.id)
+        return original(new_messages)
+
+    bot._notify_next_handlers = notify_next_handlers
 
 
 def require_access(bot: telebot.TeleBot):

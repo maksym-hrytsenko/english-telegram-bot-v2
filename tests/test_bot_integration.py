@@ -1164,6 +1164,21 @@ def test_translate_wrong_answer_is_requeued_with_an_autocorrect_button(live_bot)
     assert "привіт" in sent[1]["text"]  # only word in the pack -> requeued and asked again
 
 
+def test_a_command_during_translate_runs_as_a_command_not_as_an_answer(live_bot):
+    bot, ctx, sent, edits, answered = live_bot
+    ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    bot.process_new_updates([make_callback_update("v:mode:translate")])
+
+    sent.clear()
+    bot.process_new_updates([make_message_update("/help")])
+
+    assert not any("❌" in m["text"] for m in sent)
+    assert any("Що вміє бот" in m["text"] for m in sent)
+    sent.clear()
+    bot.process_new_updates([make_message_update("hello")])  # no longer waited for
+    assert not any("Правильно" in m["text"] or "❌" in m["text"] for m in sent)
+
+
 def test_translate_accepts_any_word_sharing_the_shown_translation(live_bot):
     bot, ctx, sent, edits, answered = live_bot
     w1 = ctx.vocab_repo.add_word(ctx.user.id, "answer", "відповідь")
