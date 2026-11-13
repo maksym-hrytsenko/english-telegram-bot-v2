@@ -1,0 +1,107 @@
+{
+ "exercises": {
+  "122.1.2": {
+   "prompt": "Дополните предложения: on time или in time.\n\nФильм должен был начаться в 8:30, но начался не ___."
+  },
+  "122.1.3": {
+   "prompt": "Дополните предложения: on time или in time.\n\nПоезда ходят плохо. Редко когда ___."
+  },
+  "122.1.4": {
+   "prompt": "Дополните предложения: on time или in time.\n\nМы чуть не опоздали на поезд. Прибежали на вокзал в последний момент (just ___)."
+  },
+  "122.1.5": {
+   "prompt": "Дополните предложения: on time или in time.\n\nМы хотим начать встречу ___, так что не опаздывайте."
+  },
+  "122.1.6": {
+   "prompt": "Дополните предложения: on time или in time.\n\nЯ только что постирал эту рубашку. Хочу надеть её вечером, так что надеюсь, она высохнет ___."
+  },
+  "122.1.7": {
+   "prompt": "Дополните предложения: on time или in time.\n\nЯ чуть не забыл, что у Джо день рождения. К счастью, вспомнил ___."
+  },
+  "122.1.8": {
+   "prompt": "Дополните предложения: on time или in time.\n\nПочему ты никогда не приходишь ___? Ты всегда заставляешь всех ждать."
+  },
+  "122.1.9": {
+   "prompt": "Дополните предложения: on time или in time.\n\nНадеются, что новый стадион будет готов ___ к турниру в этом году."
+  },
+  "122.2.2": {
+   "prompt": "Прочитайте ситуацию и составьте предложение с just in time.\n\nВы шли домой. Как только вошли — начался ливень.\n(get / home) I …"
+  },
+  "122.2.3": {
+   "prompt": "Прочитайте ситуацию и составьте предложение с just in time.\n\nВаш друг собирался сесть на только что покрашенный стул. Вы крикнули «Не садись!», и он не сел.\n(stop / him) I …"
+  },
+  "122.2.4": {
+   "prompt": "Прочитайте ситуацию и составьте предложение с just in time.\n\nВы с другом опаздывали в кино, но фильм начался как раз тогда, когда вы сели.\n(get / cinema / beginning / film) We …"
+  },
+  "122.3.2": {
+   "prompt": "Дополните предложения: at the end + одно из: the course, the interview, the month, the race.\n\nМне платят ___."
+  },
+  "122.3.3": {
+   "prompt": "Дополните предложения: at the end + одно из: the course, the interview, the month, the race.\n\nСтуденты устроили вечеринку ___."
+  },
+  "122.3.4": {
+   "prompt": "Дополните предложения: at the end + одно из: the course, the interview, the month, the race.\n\nДвое бегунов потеряли сознание ___."
+  },
+  "122.3.5": {
+   "prompt": "Дополните предложения: at the end + одно из: the course, the interview, the month, the race.\n\nЯ удивился, когда мне предложили работу ___."
+  },
+  "122.4.2": {
+   "prompt": "Напишите предложение с in the end. Употребляйте глагол в скобках.\n\nАнне всё больше надоедала работа. (resign)"
+  },
+  "122.4.3": {
+   "prompt": "Напишите предложение с in the end. Употребляйте глагол в скобках.\n\nЯ пытался выучить японский, но это было слишком трудно. (give up)"
+  },
+  "122.4.4": {
+   "prompt": "Напишите предложение с in the end. Употребляйте глагол в скобках.\n\nМы не могли решить, идти ли на вечеринку. (not / go)"
+  },
+  "122.5.10a": {
+   "prompt": "Вставьте at или in.\n\nТы уезжаешь ___ the beginning августа или at the end?"
+  },
+  "122.5.10b": {
+   "prompt": "Вставьте at или in.\n\nТы уезжаешь at the beginning августа или ___ the end?"
+  },
+  "122.5.2": {
+   "prompt": "Вставьте at или in.\n\nГэри долго искал работу. ___ the end он устроился водителем автобуса."
+  },
+  "122.5.3": {
+   "prompt": "Вставьте at или in.\n\nЯ не мог решить, что подарить Эми. В итоге ничего не купил (___ the end)."
+  },
+  "122.5.4": {
+   "prompt": "Вставьте at или in.\n\nЯ уезжаю ___ the end этой недели."
+  },
+  "122.5.5": {
+   "prompt": "Вставьте at или in.\n\nМы долго ждали автобус. ___ the end пришлось взять такси."
+  },
+  "122.5.6": {
+   "prompt": "Вставьте at или in.\n\n___ the end урока все студенты вышли из класса."
+  },
+  "122.5.7": {
+   "prompt": "Вставьте at или in.\n\nСначала были проблемы, но ___ the end всё было в порядке."
+  },
+  "122.5.8": {
+   "prompt": "Вставьте at или in.\n\nТы был в трудном положении. Что ты в итоге сделал (___ the end)?"
+  },
+  "122.5.9": {
+   "prompt": "Вставьте at или in.\n\nДорога заняла очень много времени, но мы в конце концов добрались (___ the end)."
+  }
+ },
+ "theory": [
+  {
+   "body": "*on time* = вовремя, по расписанию, не опаздывая:\nThe 11.45 train left on time. (= отошёл в 11:45)\nPlease be on time. Don't be late.\nThe conference was well-organised. Everything began and finished on time.\n\n*in time (for something / to do something)* = заранее, успеть (к чему-то):\nWill you be home in time for dinner? (= успеешь к ужину?)\nI sent Amy a birthday present. I hope it arrives in time. (= к дню рождения)\nI'm in a hurry. I want to get home in time to watch the game on TV.\nПротивоположное in time — *too late*: I got home too late to watch the game on TV.\n*just in time* = в последний момент, едва успев:\nWe got to the station just in time for our train.\nA child ran into the road in front of the car, but I managed to stop just in time.",
+   "title": "on time и in time"
+  },
+  {
+   "body": "*at the end (of something)* = в конце чего-то: at the end of the month / of January / of the game / of the film / of the course / of the concert:\nI'm going away at the end of January / at the end of the month.\nAt the end of the concert, everyone applauded.\nThe players shook hands at the end of the game.\nНе говорим 'in the end of …' (не in the end of January).\nПротивоположное — *at the beginning*: I'm going away at the beginning of January. (не in the beginning)\n\n*in the end* = *в конце концов, в итоге* — каким был конечный результат:\nWe had a lot of problems with our car. We sold it in the end.\nHe got more and more angry. In the end he just walked out of the room.\nAlan couldn't decide where to go for his holidays. He didn't go anywhere in the end. (не at the end)\nПротивоположное in the end — *at first* («сначала»):\nAt first we didn't get on very well, but in the end we became good friends.\n\nСм. также: at/on/in (время) — юнит 121.",
+   "title": "at the end и in the end"
+  },
+  {
+   "body": "*on time = вовремя, по плану, пунктуально*\nThe train left on time. · Please be on time.\n*in time = заранее, успеть (пока не поздно)*\nWe got to the station in time to catch the train.\njust in time = едва успели\n\n*at the end (of something) = в конце (чего-то)*\nat the end of the month · at the end of the film\n*in the end = в итоге, после долгого времени или многих изменений*\nWe had a lot of problems, but in the end everything was OK.\n\n*at the beginning (of) / in the beginning = сначала*",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ in the end of the film → ✓ at the end of the film\n✗ At the end we decided to stay. (= в итоге) → ✓ In the end we decided to stay.\n✗ The meeting started in time. (по расписанию) → ✓ … started on time.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 122
+}

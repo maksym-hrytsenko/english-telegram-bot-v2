@@ -1,0 +1,134 @@
+{
+ "exercises": {
+  "135.1.10": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nТы винишь правительство ___ наших экономических проблемах?"
+  },
+  "135.1.11": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nКогда что-то идёт не так, ты всегда сваливаешь вину ___ других."
+  },
+  "135.1.12": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nИзвините, ___ перебиваю, но я хотел бы кое-что спросить."
+  },
+  "135.1.2": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nТы собираешься извиниться ___ то, что сделал?"
+  },
+  "135.1.3": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nКвартира состоит ___ трёх комнат, кухни и ванной."
+  },
+  "135.1.4": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nМеня обвинили ___ лжи, но я говорил правду."
+  },
+  "135.1.5": {
+   "explanation": "pay a bill — без предлога.",
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nМы доели, оплатили ___ счёт и ушли из ресторана."
+  },
+  "135.1.6": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nАвария произошла по моей вине, поэтому мне пришлось заплатить ___ ремонт."
+  },
+  "135.1.7": {
+   "explanation": "die of (или die from) hunger.",
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nОдни люди умирают ___ голода, а другие переедают."
+  },
+  "135.1.8": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nЯ позвонил Хелен, чтобы поблагодарить ___ подарок."
+  },
+  "135.1.9": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nПравительство популярно. Большинство людей одобряет ___ его политику."
+  },
+  "135.2.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nНедоразумение произошло по моей вине, поэтому я извинился.\nI apologised ___."
+  },
+  "135.2.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nДжейн выиграла турнир, и я её поздравил.\nI congratulated ___."
+  },
+  "135.2.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nУ него есть враги, и его охраняет телохранитель.\nHe has a bodyguard to protect ___."
+  },
+  "135.2.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nСандра ест только хлеб и яйца.\nSandra lives ___."
+  },
+  "135.2.6": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nНельзя говорить, что плохая погода — моя вина.\nYou can't blame ___."
+  },
+  "135.2.7": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nПолиция думала, что мой друг украл машину.\nThe police suspected ___."
+  },
+  "135.3.2": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nКогда ты ходил в театр с Полом, кто ___ билеты?"
+  },
+  "135.3.3": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nНеприятно, когда тебя ___ в том, чего ты не делал."
+  },
+  "135.3.4": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nМы надеемся завтра поехать на пляж, но это ___ погоды."
+  },
+  "135.3.5": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nТам всё дёшево. Можно ___ совсем небольшие деньги."
+  },
+  "135.3.6": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nТы был груб с Лизой. Думаю, тебе следует ___ перед ней."
+  },
+  "135.3.7": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nАлекс ___ боли в спине. Он слишком много времени работает за столом."
+  },
+  "135.3.8a": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nЯ позвонил Джеку, чтобы ___ его on сданным экзаменом по вождению."
+  },
+  "135.3.8b": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: accuse, apologise, approve, congratulate, depend, live, pay, suffer.\n\nЯ позвонил Джеку, чтобы congratulate его ___ сданным экзаменом по вождению."
+  },
+  "135.4.2": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nПрививки могут защитить тебя ___ ряда болезней."
+  },
+  "135.4.3": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nТы знаешь, что всегда можешь положиться ___ меня, если нужна помощь."
+  },
+  "135.4.4": {
+   "explanation": "pay a fee / fees — без предлога.",
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nСофи придётся занять деньги, чтобы оплатить ___ учёбу в колледже."
+  },
+  "135.4.5": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nОна часто плохо себя чувствует. Она страдает ___ очень сильных головных болей."
+  },
+  "135.4.6": {
+   "explanation": "Правильно и depends how, и depends on how.",
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nНе знаю, пойду ли сегодня куда-нибудь. Это зависит ___ самочувствия."
+  },
+  "135.4.7": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nАнна не работает. Она зависит ___ родителей финансово."
+  },
+  "135.4.8": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nМой обычный завтрак состоит ___ фруктов, хлопьев и кофе."
+  },
+  "135.4.9": {
+   "prompt": "Вставьте правильный предлог. Если предлог не нужен, выберите «—».\n\nЯ сделал ей комплимент ___ её английский. Он действительно хороший."
+  }
+ },
+ "theory": [
+  {
+   "body": "*accuse / suspect somebody OF …* — обвинять / подозревать в чём-то\nTina accused me of being selfish.\nSome students were suspected of cheating in the exam.\n*approve / disapprove OF …* — одобрять / не одобрять\nHis parents don't approve of what he does, but they can't stop him.\n*die OF* или *die FROM* (болезнь и т. п.) — умереть от\n'What did he die of?' 'A heart attack.'\n*consist OF …* — состоять из\nWe had an enormous meal. It consisted of seven courses.",
+   "title": "глагол + of"
+  },
+  {
+   "body": "*pay (somebody) FOR …* — платить за что-то\nWe didn't have enough money to pay for the meal. (не pay the meal)\nНо: *pay a bill / a fine / a fee / tax / rent / a sum of money* (без предлога)\nWe didn't have enough money to pay the rent.\n*thank / forgive somebody FOR …* — благодарить / простить за\nI'll never forgive them for what they did.\n*apologise (TO somebody) FOR …* — извиняться (перед кем-то) за\nWhen I realised I was wrong, I apologised (to them) for my mistake.\n*blame somebody/something FOR …*, *somebody is to blame FOR …* — винить в / быть виноватым в\nEverybody blamed me for the accident.\nEverybody said that I was to blame for the accident.\n*blame (a problem etc.) ON …* — сваливать вину на\nIt wasn't my fault. Don't blame it on me.",
+   "title": "глагол + for"
+  },
+  {
+   "body": "*suffer FROM* (болезнь и т. п.) — страдать от\nThere's been an increase in the number of people suffering from heart disease.\n*protect somebody/something FROM …* — защищать от\nSun cream protects the skin from the sun.",
+   "title": "глагол + from"
+  },
+  {
+   "body": "*depend ON …*, *rely ON …* — зависеть от, полагаться на\nI don't know what time we'll arrive. It depends on the traffic.\nYou can rely on Anna. She always keeps her promises.\n*depend + when/where/how* и т. п. — можно с on или без:\n'Are you going to buy it?' 'It depends how much it is.' (или 'It depends on how much …')\n*live ON* (деньги/еда) — жить на / питаться\nMichael's salary is very low. It isn't enough to live on.\n*congratulate / compliment somebody ON …* — поздравлять с / делать комплимент за\nI congratulated her on doing so well in her exams.\nThe meal was really good. I complimented Mark on his cooking skills.\n\nСм. также: другие глаголы + on — юнит 136E.",
+   "title": "глагол + on"
+  },
+  {
+   "body": "*of*\naccuse / suspect somebody of · approve / disapprove of · die of / from · consist of\n*for*\npay (somebody) for (но pay a bill / rent / tax — без for) · thank / forgive somebody for · apologise (to somebody) for · blame somebody for / blame something on somebody\n*from*\nsuffer from · protect somebody from · prevent somebody from · borrow from\n*on*\ndepend / rely on · live on (деньги / еда) · congratulate / compliment somebody on · spend (money) on · concentrate on · insist on",
+   "title": "Структура: глагол + of / for / from / on"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ It depends of the weather. → ✓ It depends on the weather.\n✗ I paid the meal. → ✓ I paid for the meal.\n✗ He was accused for stealing. → ✓ He was accused of stealing.\n✗ She suffers of headaches. → ✓ She suffers from headaches.\n✗ I apologised him. → ✓ I apologised to him.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 135
+}

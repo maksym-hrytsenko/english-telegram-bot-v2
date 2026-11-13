@@ -1,0 +1,139 @@
+{
+ "exercises": {
+  "130.1.2": {
+   "prompt": "Дополните ответ: nice of …, kind of … и т. п. со словом в скобках.\n\nМне нужны были деньги, и Лиза дала.\n(generous) That … her."
+  },
+  "130.1.3": {
+   "prompt": "Дополните ответ: nice of …, kind of … и т. п. со словом в скобках.\n\nОни не пригласили нас на свою вечеринку.\n(not very nice) That wasn't …"
+  },
+  "130.1.4": {
+   "prompt": "Дополните ответ: nice of …, kind of … и т. п. со словом в скобках.\n\nПомочь вам с багажом?\n(very kind) That's …"
+  },
+  "130.1.5": {
+   "prompt": "Дополните ответ: nice of …, kind of … и т. п. со словом в скобках.\n\nКевин никогда не говорит «спасибо».\n(not very polite) That isn't …"
+  },
+  "130.1.6": {
+   "prompt": "Дополните ответ: nice of …, kind of … и т. п. со словом в скобках.\n\nОни поссорились и теперь не разговаривают.\n(a bit childish) That's a bit …"
+  },
+  "130.2.2": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nСпасибо за всё. Ты был очень ___ ко мне."
+  },
+  "130.2.3": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nЧто я сделал не так? Почему ты ___ на меня?"
+  },
+  "130.2.4": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nТы, наверное, очень ___ из-за поездки на следующей неделе. Звучит здорово."
+  },
+  "130.2.5": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nМеня не ___ обслуживание в ресторане. Пришлось ждать целую вечность."
+  },
+  "130.2.6": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nБену не очень нравится в колледже. Говорит, ему ___ его курс."
+  },
+  "130.2.7": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nЯ никогда не видел столько людей. Меня ___ толпы."
+  },
+  "130.2.8": {
+   "prompt": "Дополните предложения: прилагательное + предлог. Выберите из: amazed, angry, bored, careless, excited, impressed, kind.\n\nБыло ___ с твоей стороны оставить машину незапертой, пока ты ходил по магазинам."
+  },
+  "130.3.10": {
+   "prompt": "Вставьте правильный предлог.\n\nИзвини ___ вчерашнее. Я совсем забыл, что мы договорились встретиться."
+  },
+  "130.3.11": {
+   "prompt": "Вставьте правильный предлог.\n\nНет смысла жалеть ___ себя. Это не поможет."
+  },
+  "130.3.12": {
+   "prompt": "Вставьте правильный предлог.\n\nТы всё ещё расстроен ___ то, что я вчера сказал?"
+  },
+  "130.3.13": {
+   "prompt": "Вставьте правильный предлог.\n\nНекоторые говорят, что Кейт неприветлива, но она всегда была очень мила ___ мной."
+  },
+  "130.3.14": {
+   "prompt": "Вставьте правильный предлог.\n\nЯ устал ___ того, что каждый день делаю одно и то же. Мне нужны перемены."
+  },
+  "130.3.15": {
+   "prompt": "Вставьте правильный предлог.\n\nМы провели собеседования с десятью кандидатами, и ни один нас не впечатлил (impressed ___)."
+  },
+  "130.3.16": {
+   "prompt": "Вставьте правильный предлог.\n\nВики раздражена ___ меня, потому что я с ней не согласился."
+  },
+  "130.3.17": {
+   "prompt": "Вставьте правильный предлог.\n\nИзвините ___ запах в комнате. Я только что закончил красить."
+  },
+  "130.3.18": {
+   "prompt": "Вставьте правильный предлог.\n\nЯ был шокирован ___ увиденным. Никогда такого не видел."
+  },
+  "130.3.19": {
+   "prompt": "Вставьте правильный предлог.\n\nДжек сожалеет ___ том, что сделал. Он больше так не будет."
+  },
+  "130.3.2": {
+   "prompt": "Вставьте правильный предлог.\n\nОчень мило ___ твоей стороны, что ты навестил меня, когда я болел."
+  },
+  "130.3.20": {
+   "prompt": "Вставьте правильный предлог.\n\nОтель был невероятно дорогим. Меня поразила (amazed ___) цена номера."
+  },
+  "130.3.21": {
+   "prompt": "Вставьте правильный предлог.\n\nПол принял неверное решение. Честно ___ его стороны, что он это признал."
+  },
+  "130.3.22": {
+   "prompt": "Вставьте правильный предлог.\n\nТы был очень щедр ___ мне. Ты мне очень помог."
+  },
+  "130.3.23": {
+   "prompt": "Вставьте правильный предлог.\n\nНаши соседи очень сердились ___ шум, который мы поднимали."
+  },
+  "130.3.24a": {
+   "prompt": "Вставьте правильный предлог.\n\nНаши соседи были в ярости ___ нас for то, что мы так шумели."
+  },
+  "130.3.24b": {
+   "prompt": "Вставьте правильный предлог.\n\nНаши соседи были в ярости with нас ___ то, что мы так шумели."
+  },
+  "130.3.3": {
+   "prompt": "Вставьте правильный предлог.\n\nПочему ты всегда так груб ___ людям? Почему бы не быть вежливее?"
+  },
+  "130.3.4": {
+   "prompt": "Вставьте правильный предлог.\n\nМы каждый день едим одно и то же. Мне это надоело (fed up ___)."
+  },
+  "130.3.5": {
+   "prompt": "Вставьте правильный предлог.\n\nМы хорошо отдохнули, но отель нас разочаровал (disappointed ___)."
+  },
+  "130.3.6": {
+   "prompt": "Вставьте правильный предлог.\n\nНе понимаю людей, которые жестоки ___ животным."
+  },
+  "130.3.7": {
+   "prompt": "Вставьте правильный предлог.\n\nЯ был удивлён ___ его поведением. Это совсем на него не похоже."
+  },
+  "130.3.8": {
+   "prompt": "Вставьте правильный предлог.\n\nЯ учу японский, но не очень доволен ___ своим прогрессом."
+  },
+  "130.3.9": {
+   "prompt": "Вставьте правильный предлог.\n\nТаня плохо выглядит. Я волнуюсь ___ неё."
+  }
+ },
+ "theory": [
+  {
+   "body": "*nice / kind / good / generous / polite / honest / stupid / silly* и т. п. *OF somebody (to do something)* — «мило/глупо с чьей-то стороны»:\nThank you. It was very nice of you to help me.\nIt was stupid of me to go out without a coat in such cold weather.\n*(be) nice / kind / good / generous / polite / rude / friendly / cruel* и т. п. *TO somebody* — «добрый/грубый к кому-то»:\nThey have always been very nice to me. (не with me)\nWhy were you so unfriendly to Lucy?",
+   "title": "nice of you, nice to me"
+  },
+  {
+   "body": "*angry / annoyed / furious / upset ABOUT something* (из-за чего-то), *WITH somebody FOR doing something* (на кого-то за что-то):\nThere's no point in getting angry about things that don't matter.\nAre you annoyed with me for being late?\nLisa is upset about not being invited to the party.\n*excited / worried / nervous / happy* и т. п. *ABOUT something*: Are you nervous about the exam?\n*pleased / satisfied / happy / delighted / disappointed WITH* тем, что получили или пережили:\nThey were delighted with the present I gave them.\nWere you happy with your exam results?",
+   "title": "прилагательное + about / with"
+  },
+  {
+   "body": "*surprised / shocked / amazed / astonished / upset AT / BY something* (удивлён/шокирован чем-то):\nEverybody was surprised at the news. / … by the news.\nI hope you weren't shocked by what I said. / … at what I said.\n*impressed WITH / BY somebody/something* (впечатлён кем-то/чем-то): I'm very impressed with (или by) her English. It's very good.\n*fed up / bored WITH something* (надоело что-то): I don't enjoy my job any more. I'm fed up with it. / I'm bored with it.\n*tired OF something* (устал от): Come on, let's go! I'm tired of waiting.",
+   "title": "прилагательное + at / by / with / of"
+  },
+  {
+   "body": "*sorry ABOUT* ситуацию или то, что произошло:\nI'm sorry about the mess. I'll clear it up later.\nSorry about last night.\n*sorry FOR / ABOUT* то, что ты сделал или вызвал:\nI'm sorry for shouting at you yesterday. (или sorry about shouting)\nSorry for the delay. (или Sorry about the delay)\nМожно также 'I'm sorry I (did something)': I'm sorry I shouted at you yesterday.\n*feel / be sorry FOR somebody* в трудном положении (сочувствовать):\nI feel sorry for Mark. He's had a lot of bad luck. (не I feel sorry about Mark)\n\nСм. также: предлог + -ing — юнит 60; прилагательное + to … — 65; sorry to / sorry for — 66C; прилагательное + предлог 2 — 131.",
+   "title": "sorry about / for"
+  },
+  {
+   "body": "*nice / kind / good / generous / polite / rude / stupid OF somebody (to do)*\nIt was kind of you to help.\n*nice / kind / good / polite / rude / friendly TO somebody*\nShe was very kind to me.\n\n*about / at / with (чувства)*\nangry / annoyed / furious ABOUT something, WITH somebody (for doing)\nexcited / worried / upset / nervous / happy ABOUT something\ndelighted / pleased / satisfied / disappointed WITH something (или about)\nsurprised / shocked / amazed / astonished AT / BY something\nbored / fed up WITH something",
+   "title": "Структура: прилагательное + предлог (1)"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ He was angry on me. → ✓ He was angry with me.\n✗ It was kind from you. → ✓ It was kind of you.\n✗ I'm worried for the exam. → ✓ I'm worried about the exam.\n✗ I'm bored of this. (распространено в разговоре) → ✓ I'm bored with this.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 130
+}

@@ -1,0 +1,120 @@
+{
+ "exercises": {
+  "129.1.10": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nЧем твоя работа отличается от моей?\nWhat is the difference ___?"
+  },
+  "129.1.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nМы пытаемся решить проблему.\nWe're trying to find a solution ___."
+  },
+  "129.1.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nСью хорошо ладит с братом.\nSue has a good relationship ___."
+  },
+  "129.1.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nСтоимость жизни сильно выросла.\nThere has been a big increase ___."
+  },
+  "129.1.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nНе знаю, как ответить на твой вопрос.\nI can't think of an answer ___."
+  },
+  "129.1.6": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nНе думаю, что новая дорога нужна.\nI don't think there is any need ___."
+  },
+  "129.1.7": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nДумаю, жизнь в большом городе имеет много преимуществ.\nI think that there are many advantages ___."
+  },
+  "129.1.8": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nВ прошлом месяце цены на продукты упали.\nLast month there was a fall ___."
+  },
+  "129.1.9": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение.\n\nТакую обувь больше никто не хочет.\nThere is no demand ___."
+  },
+  "129.2.10": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nАвария была несерьёзной. ___ машины было незначительным."
+  },
+  "129.2.2": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nСпасибо за ___ на твой день рождения."
+  },
+  "129.2.3": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nАнна теперь мало ___ с семьёй. Редко их видит."
+  },
+  "129.2.4": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nЯ не могу открыть эту дверь. У тебя есть ___ от других дверей?"
+  },
+  "129.2.5": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\n___ пожара в отеле до сих пор неизвестна."
+  },
+  "129.2.6": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nТы получил ___ на своё письмо?"
+  },
+  "129.2.7": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nЭти две компании отдельные. Между ними нет ___."
+  },
+  "129.2.8": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nДжейн показала мне ___ города, каким он был 100 лет назад."
+  },
+  "129.2.9": {
+   "prompt": "Дополните предложения одним из существительных + предлог: cause, connection, contact, damage, invitation, key, photos, reason, reply.\n\nЭмили решила уволиться. Не знаю её ___ этого."
+  },
+  "129.3.10": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nКак Сара отреагировала ___ новость?"
+  },
+  "129.3.11": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nНикола сфотографировала меня (a picture ___ me) с ребёнком на руках."
+  },
+  "129.3.12": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nШоу очень популярное, и на билеты большой спрос (demand ___)."
+  },
+  "129.3.13": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nШло много споров о причинах ___ изменения климата."
+  },
+  "129.3.14": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nТо, что Джейн предложили работу в компании, не имеет связи ___ тем, что она подруга директора."
+  },
+  "129.3.2": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nДеньги — не решение ___ всех проблем."
+  },
+  "129.3.3": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nКоличество машин на этой дороге выросло (increase ___)."
+  },
+  "129.3.4": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nПреимущество ___ машины в том, что не зависишь от общественного транспорта."
+  },
+  "129.3.5": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nУмение говорить на иностранном языке имеет много преимуществ (advantages ___)."
+  },
+  "129.3.6": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nВсё можно объяснить. На всё есть причина (reason ___)."
+  },
+  "129.3.7": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nКогда Пол ушёл из дома, его отношение ___ многим вещам, кажется, изменилось."
+  },
+  "129.3.8": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nМы с Беном когда-то дружили, но теперь я мало общаюсь ___ ним."
+  },
+  "129.3.9": {
+   "prompt": "Дополните предложения правильным предлогом.\n\nДжеймс очень хорошо нарисовал ___ отца. Очень похоже."
+  }
+ },
+ "theory": [
+  {
+   "body": "*a demand / a need FOR …* (спрос на, потребность в):\nThe company went out of business. There was no demand for its product any more.\nThere's no excuse for behaviour like that. There's no need for it.\n*a reason FOR …* (причина чего-то): The train was late, but nobody knew the reason for the delay. (не reason of)\n\n*a picture / a photo / a photograph / a map / a plan / a drawing (и т. п.) OF …* (фото/карта чего-то):\nRachel showed me some pictures of her family.\nI had a map of the town, so I was able to find my way around.\n*an advantage / a disadvantage OF …* (преимущество чего-то): The advantage of living alone is that you can do what you like.\nно *there is an advantage IN doing something* или *TO doing something*:\nThere are many advantages in living alone. / … many advantages to living alone.\n*a cause OF …* (причина чего-то): The cause of the explosion is unknown.",
+   "title": "существительное + for / of"
+  },
+  {
+   "body": "*an increase / a decrease / a rise / a fall IN (prices и т. п.)* (рост/падение чего-то):\nThere has been an increase in the number of road accidents recently.\nLast year was a bad one for the company. There was a big fall in sales.\n\n*a relationship / a connection / contact WITH …* (отношения/связь с):\nDo you have a good relationship with your parents?\nThe police want to question a man in connection with the robbery.\n*a relationship / a connection / contact / a difference BETWEEN двумя вещами или людьми*:\nThe police believe that there is no connection between the two crimes.\nThere are some differences between British and American English.",
+   "title": "существительное + in / with / between"
+  },
+  {
+   "body": "*a solution TO a problem / a key TO a door / an answer TO a question / a reply TO a letter / a reaction TO something*:\nI hope we find a solution to the problem. (не a solution of the problem)\nI was surprised at her reaction to my suggestion.\n*damage TO …* (повреждение чего-то): The accident was my fault, so I had to pay for the damage to the other car.\n*an invitation TO …* (приглашение на): Did you get an invitation to the wedding?\n*an attitude TO …* или *TOWARDS …* (отношение к): His attitude to his job is very negative. / His attitude towards his job …",
+   "title": "существительное + to"
+  },
+  {
+   "body": "*for*\na reason for · a demand / need for · a request for · a cheque for £50\n*of*\na cause of · a picture / photo of · an advantage / disadvantage of (но there's an advantage in / to doing)\n*in*\nan increase / decrease / rise / fall in (prices …) · a change in\n*to*\na solution / answer / key / reply / reaction to · an invitation to · damage to\n*with / between*\na relationship / connection / contact with (кем-то) · a relationship / connection / difference between (двумя вещами)\n*towards*\nan attitude towards / to",
+   "title": "Структура: существительное + предлог"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ the reason of the delay → ✓ the reason for the delay\n✗ the solution of the problem → ✓ the solution to the problem\n✗ an increase of prices → ✓ an increase in prices\n✗ the difference of A and B → ✓ the difference between A and B\n✗ damage of the car → ✓ damage to the car",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 129
+}

@@ -1,0 +1,81 @@
+{
+ "exercises": {
+  "115.1.2": {
+   "prompt": "Напишите новое предложение с тем же значением. Употребляйте unless.\n\nСлушай внимательно, иначе не будешь знать, что делать.\nYou won't know what to do …"
+  },
+  "115.1.3": {
+   "prompt": "Напишите новое предложение с тем же значением. Употребляйте unless.\n\nОна должна извиниться, иначе я никогда больше с ней не заговорю."
+  },
+  "115.1.4": {
+   "prompt": "Напишите новое предложение с тем же значением. Употребляйте unless.\n\nНужно говорить очень медленно, иначе он тебя не поймёт."
+  },
+  "115.1.5": {
+   "prompt": "Напишите новое предложение с тем же значением. Употребляйте unless.\n\nДела должны скоро улучшиться, иначе компания закроется."
+  },
+  "115.1.6": {
+   "prompt": "Напишите новое предложение с тем же значением. Употребляйте unless.\n\nНужно что-то делать, иначе проблема обострится."
+  },
+  "115.2.2": {
+   "prompt": "Напишите предложение с unless.\n\nЯ не хочу идти на вечеринку один. Пойду, только если и ты пойдёшь.\nI'm not going …"
+  },
+  "115.2.3": {
+   "prompt": "Напишите предложение с unless.\n\nНе бойся собаки. Она погонится за тобой, только если резко дёрнешься.\nThe dog …"
+  },
+  "115.2.4": {
+   "prompt": "Напишите предложение с unless.\n\nБен неразговорчивый. Он заговорит с тобой, только если ты что-то спросишь.\nBen …"
+  },
+  "115.2.5": {
+   "prompt": "Напишите предложение с unless.\n\nСегодня праздничный день. Врач примет только в экстренном случае.\nThe doctor …"
+  },
+  "115.3.10": {
+   "prompt": "Какой вариант правильный?\n\nA: Наш отпуск стоил кучу денег.\nB: Правда? Ну, это неважно, ___ вам понравилось."
+  },
+  "115.3.2": {
+   "prompt": "Какой вариант правильный?\n\nЗавтра мы идём на пляж, ___ погода будет плохой."
+  },
+  "115.3.3": {
+   "prompt": "Какой вариант правильный?\n\nЗавтра мы идём на пляж, ___ погода будет хорошей."
+  },
+  "115.3.4": {
+   "prompt": "Какой вариант правильный?\n\nЯ не против, чтобы ты приходил поздно, ___ входишь тихо."
+  },
+  "115.3.5": {
+   "prompt": "Какой вариант правильный?\n\nЯ уже ухожу, ___ ты хочешь, чтобы я остался."
+  },
+  "115.3.6": {
+   "prompt": "Какой вариант правильный?\n\nЯ не смотрю телевизор, ___ мне нечего делать."
+  },
+  "115.3.7": {
+   "prompt": "Какой вариант правильный?\n\nДетям можно пользоваться бассейном, ___ они со взрослым."
+  },
+  "115.3.8": {
+   "prompt": "Какой вариант правильный?\n\n___ дети со взрослым, им нельзя пользоваться бассейном."
+  },
+  "115.3.9": {
+   "prompt": "Какой вариант правильный?\n\nМожем сесть здесь в углу, ___ ты предпочитаешь у окна."
+  }
+ },
+ "theory": [
+  {
+   "body": "The club is for members only. You can't go in *unless* you are a member.\nТо есть: войти нельзя, если ты не член клуба / можно, только если ты член.\n*unless = если не, разве что*\nЕщё примеры:\nI'll see you tomorrow unless I have to work late. (= если не придётся работать допоздна)\nThere are no buses to the beach. Unless you have a car, it's difficult to get there.\nA: Shall I tell Lisa what happened? B: Not unless she asks you. (= только если спросит)\nBen hates to complain. He wouldn't complain about something unless it was really bad.\nWe can take a taxi to the restaurant – unless you'd prefer to walk.\nВместо unless часто можно сказать *if … not*:\nUnless we leave now, we'll be late. / If we don't leave now, we'll …",
+   "title": "unless = если не"
+  },
+  {
+   "body": "*as long as* или *so long as* = при условии, что:\nYou can borrow my car as long as / so long as you promise not to drive too fast. (= это условие)\nТакже *provided (that)* или *providing (that)*:\nTravelling by car is convenient provided (that) / providing (that) you have somewhere to park.\nProvided (that) / Providing (that) the room is clean, I don't mind which hotel we stay at.",
+   "title": "as long as / so long as / provided / providing"
+  },
+  {
+   "body": "Говоря о будущем, после unless / as long as / so long as / provided / providing will *не* употребляем — только *настоящее* время (юнит 25):\nI'm not going out unless it stops raining. (не unless it will stop)\nProviding the weather is good, we're going to have a picnic tomorrow. (не providing the weather will be good)\n\nСм. также: if — юниты 25, 38–40.",
+   "title": "Без will после unless / as long as / provided"
+  },
+  {
+   "body": "*unless = если не*\nI'll go unless it rains. = I'll go if it doesn't rain.\nDon't call me unless it's urgent. (= звони, только если срочно)\nunless уже отрицательное: ✗ unless it doesn't rain\n\n*as long as / so long as / provided (that) / providing (that) = только если, при условии, что*\nYou can borrow my car as long as you drive carefully.\nI'll lend you the money provided (that) you pay it back.\n\n*После всех них — настоящее время для будущего (без will)*\nUnless you hurry, you'll be late. (не unless you will hurry)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I'll come unless I'm not busy. → ✓ I'll come unless I'm busy.\n✗ Unless you will study, you'll fail. → ✓ Unless you study, you'll fail.\n✗ You can go provided you will be back by 10. → ✓ … provided you're back by 10.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 115
+}

@@ -1,0 +1,126 @@
+{
+ "exercises": {
+  "136.1.10": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nМашина впереди внезапно остановилась. К сожалению, я не успел затормозить и ___ неё сзади."
+  },
+  "136.1.2": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nЯ сто лет не видел Майка. Интересно, что ___ ним."
+  },
+  "136.1.3": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nЭто очень большой дом. Он ___ четыре квартиры."
+  },
+  "136.1.4": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nНас ___ вечеринку, но, к сожалению, мы не можем пойти."
+  },
+  "136.1.5": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nЯ не ___ привидений. Думаю, людям кажется, что они их видят."
+  },
+  "136.1.6a": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nСтив дал мне пустое ведро и сказал ___ его with водой."
+  },
+  "136.1.6b": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nСтив дал мне пустое ведро и сказал fill его ___ водой."
+  },
+  "136.1.7": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nГрабитель — это тот, кто ___ дом, чтобы красть."
+  },
+  "136.1.8": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nНе пытайся делать два дела одновременно. ___ чём-то одном."
+  },
+  "136.1.9": {
+   "prompt": "Дополните предложения одним из глаголов (в правильной форме) + предлог: believe, break, concentrate, divide, drive, fill, happen, insist, invite, succeed.\n\nБыло нелегко, но в итоге мы ___ найти решение проблемы."
+  },
+  "136.2.2": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nЯ не против больших городов, но больше люблю маленькие.\nI prefer …"
+  },
+  "136.2.3": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nЯ получил от компании всю нужную информацию.\nThe company provided me …"
+  },
+  "136.2.4": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nСегодня утром я купил пару обуви за восемьдесят фунтов.\nThis morning I spent …"
+  },
+  "136.2.5": {
+   "prompt": "Дополните второе предложение так, чтобы оно имело то же значение, что и первое.\n\nВ городе десять районов.\nThe city is divided …"
+  },
+  "136.3.10": {
+   "prompt": "Вставьте правильный предлог.\n\nДжо тратит немного денег ___ одежду."
+  },
+  "136.3.11": {
+   "explanation": "believe something = верить, что это правда (без предлога).",
+   "prompt": "Вставьте правильный предлог.\n\nЯ был поражён, когда услышал новость. Я не мог поверить ___ это."
+  },
+  "136.3.12": {
+   "prompt": "Вставьте правильный предлог.\n\nКто-то вломился ___ мою машину и украл сумку."
+  },
+  "136.3.13": {
+   "prompt": "Вставьте правильный предлог.\n\nМне было довольно холодно, но Том настоял ___ том, чтобы окно было открыто."
+  },
+  "136.3.14": {
+   "prompt": "Вставьте правильный предлог.\n\nУчитель решил разделить класс ___ четыре группы."
+  },
+  "136.3.15": {
+   "prompt": "Вставьте правильный предлог.\n\nЯ заправил бак, но, к сожалению, залил ___ не то топливо."
+  },
+  "136.3.16a": {
+   "prompt": "Вставьте правильный предлог.\n\nНекоторые вещи трудно перевести ___ одного языка into другой."
+  },
+  "136.3.16b": {
+   "prompt": "Вставьте правильный предлог.\n\nНекоторые вещи трудно перевести from одного языка ___ другой."
+  },
+  "136.3.2": {
+   "prompt": "Вставьте правильный предлог.\n\nНесколько дней назад со мной (happened ___ me) случилась странная вещь."
+  },
+  "136.3.3": {
+   "prompt": "Вставьте правильный предлог.\n\nМарк решил бросить спорт, чтобы сосредоточиться ___ учёбе."
+  },
+  "136.3.4": {
+   "prompt": "Вставьте правильный предлог.\n\nДеньги нужно тратить с умом. Я не считаю правильным (don't believe ___) их транжирить."
+  },
+  "136.3.5": {
+   "prompt": "Вставьте правильный предлог.\n\nМоя нынешняя работа не идеальна, но она мне нравится больше, чем (prefer it ___) предыдущая."
+  },
+  "136.3.6": {
+   "prompt": "Вставьте правильный предлог.\n\nНадеюсь, тебе удастся (succeed ___) получить то, чего хочешь."
+  },
+  "136.3.7": {
+   "prompt": "Вставьте правильный предлог.\n\nБен получил травму в футболе, когда столкнулся ___ другим игроком."
+  },
+  "136.3.8": {
+   "prompt": "Вставьте правильный предлог.\n\nРаздался ужасный звук, когда машина врезалась ___ дерево."
+  },
+  "136.3.9": {
+   "prompt": "Вставьте правильный предлог.\n\nПатрик — фотограф. Он специализируется ___ спортивной фотографии."
+  }
+ },
+ "theory": [
+  {
+   "body": "*believe IN …* = верить в существование чего-то или в то, что что-то правильно делать:\nDo you believe in God? (= веришь ли ты, что Бог существует?)\nI believe in saying what I think. (= я считаю правильным говорить то, что думаю)\nНо *believe something* (= верить, что это правда), *believe somebody* (= верить кому-то):\nThe story can't be true. I don't believe it. (не believe in it)\n*specialise IN …* — специализироваться на\nHelen is a lawyer. She specialises in company law.\n*succeed IN …* — преуспеть в\nI hope you succeed in finding the job you want.",
+   "title": "глагол + in"
+  },
+  {
+   "body": "*break INTO …* — вломиться (в дом, машину)\nOur house was broken into a few days ago, but nothing was stolen.\n*crash / drive / bump / run INTO …* — врезаться в\nHe lost control of the car and crashed into a wall.\n*divide / cut / split something INTO* — делить на части:\nThe book is divided into three parts.\n*translate* … *FROM* one language *INTO* another — переводить с одного языка на другой:\nShe's a famous writer. Her books have been translated into many languages.",
+   "title": "глагол + into"
+  },
+  {
+   "body": "*collide WITH …* — столкнуться с\nThere was an accident this morning. A bus collided with a car.\n*fill something WITH …* — наполнить чем-то (но *full of* — см. юнит 131A)\nTake this saucepan and fill it with water.\n*provide / supply somebody WITH …* — обеспечивать кого-то чем-то\nThe school provides all its students with books.",
+   "title": "глагол + with"
+  },
+  {
+   "body": "*happen TO …* — случиться с\nWhat happened to that gold watch you used to have? (= где он сейчас?)\n*invite somebody TO* a party / a wedding и т. п. — пригласить на\nThey only invited a few people to their wedding.\n*prefer* one thing *TO* another — предпочитать одно другому\nI prefer tea to coffee.",
+   "title": "глагол + to"
+  },
+  {
+   "body": "*concentrate ON …* — сосредоточиться на\nI tried to concentrate on my work, but I kept thinking about other things.\n*insist ON …* — настаивать на\nI wanted to go alone, but some friends of mine insisted on coming with me.\n*spend* (money) *ON …* — тратить (деньги) на\nHow much do you spend on food each week?\n\nСм. также: глагол + предлог + -ing — юнит 62; другие глаголы + to — юнит 132; другие глаголы + on — юнит 135D.",
+   "title": "глагол + on"
+  },
+  {
+   "body": "*in*\nbelieve in (существует / это хорошо) · specialise in · succeed in\n*into*\nbreak into · crash / drive / bump / run into · divide / cut / split into · translate from … into\n*with*\ncollide with · fill with · provide / supply somebody with\n*to*\nhappen to · invite to · prefer one thing to another\n*on*\nconcentrate on · insist on · spend (money) on\n\n*believe и believe in*\nI believe you. (верю твоим словам) · I believe in God / in hard work.",
+   "title": "Структура: глагол + in / into / with / to / on"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I prefer tea than coffee. → ✓ I prefer tea to coffee.\n✗ The book was translated to English. (возможно) → ✓ … translated into English.\n✗ Someone broke in my car. → ✓ Someone broke into my car.\n✗ Fill the bottle by water. → ✓ Fill the bottle with water.\n✗ What happened with you? → ✓ What happened to you?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 136
+}

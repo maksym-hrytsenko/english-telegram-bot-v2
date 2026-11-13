@@ -1,0 +1,118 @@
+{
+ "exercises": {
+  "126.1.10": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМы застряли в пробке по дороге ___ аэропорт."
+  },
+  "126.1.11": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМы пообедали ___ аэропорту, пока ждали самолёт."
+  },
+  "126.1.12": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМы добрались ___ вершины горы за четыре часа."
+  },
+  "126.1.13": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nДобро пожаловать ___ отель. Надеемся, вам здесь понравится."
+  },
+  "126.1.14": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМы ехали по главной дороге, а потом свернули ___ узкую боковую улицу."
+  },
+  "126.1.15": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nТебе понравилось ___ зоопарке?"
+  },
+  "126.1.16": {
+   "explanation": "home: без предлога.",
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nЯ сделал покупки по дороге ___ домой."
+  },
+  "126.1.17a": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМарсель — француз. Он только что вернулся ___ Францию после двух лет in Бразилии."
+  },
+  "126.1.17b": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМарсель — француз. Он только что вернулся to Францию после двух лет ___ Бразилии."
+  },
+  "126.1.18a": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nКарл родился ___ Чикаго, но когда ему было три, семья переехала to Бостон."
+  },
+  "126.1.18b": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nКарл родился in Чикаго, но когда ему было три, семья переехала ___ Бостон."
+  },
+  "126.1.3": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМы оставили багаж ___ вокзале и пошли поискать, что поесть."
+  },
+  "126.1.4": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nВозьмём такси ___ вокзала или пойдём пешком?"
+  },
+  "126.1.5": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nМне сегодня нужно ___ банк. Во сколько он открывается?"
+  },
+  "126.1.6": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nАмазонка впадает ___ Атлантический океан."
+  },
+  "126.1.7": {
+   "explanation": "home: без предлога.",
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nЯ опоздал на автобус, поэтому пошёл ___ домой пешком."
+  },
+  "126.1.8": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nТы когда-нибудь был ___ Канаде?"
+  },
+  "126.1.9": {
+   "prompt": "Выберите to, at, in, into или — (без предлога).\n\nЯ потерял ключ, но сумел залезть ___ дом через окно."
+  },
+  "126.3.2": {
+   "explanation": "arrive in + город.",
+   "prompt": "Выберите to, at, in или — (без предлога).\n\nОни приехали ___ Барселону несколько дней назад."
+  },
+  "126.3.3": {
+   "explanation": "get home: без предлога.",
+   "prompt": "Выберите to, at, in или — (без предлога).\n\nВо сколько ты добрался ___ домой вчера?"
+  },
+  "126.3.4": {
+   "explanation": "arrive at + место.",
+   "prompt": "Выберите to, at, in или — (без предлога).\n\nВо сколько ты обычно приходишь ___ работу утром?"
+  },
+  "126.3.5": {
+   "explanation": "get to.",
+   "prompt": "Выберите to, at, in или — (без предлога).\n\nКогда мы добрались ___ кинотеатра, там была длинная очередь."
+  },
+  "126.3.6": {
+   "explanation": "arrive home: без предлога.",
+   "prompt": "Выберите to, at, in или — (без предлога).\n\nНас задержали, и мы приехали ___ домой очень поздно."
+  },
+  "126.4.2": {
+   "prompt": "Напишите предложения с got + into / out of / on / off.\n\nВы ждали на остановке. Наконец приехал автобус, двери открылись. Что вы сделали?\nI … the bus."
+  },
+  "126.4.3": {
+   "prompt": "Напишите предложения с got + into / out of / on / off.\n\nВы приехали домой на машине, остановились у дома и припарковались. Что вы сделали потом?"
+  },
+  "126.4.4": {
+   "prompt": "Напишите предложения с got + into / out of / on / off.\n\nВы ехали на поезде в Манчестер. Что вы сделали, когда поезд прибыл?"
+  },
+  "126.4.5": {
+   "prompt": "Напишите предложения с got + into / out of / on / off.\n\nВам нужно было такси. Через несколько минут оно остановилось. Вы открыли дверь. Что дальше?"
+  },
+  "126.4.6": {
+   "prompt": "Напишите предложения с got + into / out of / on / off.\n\nВы летели на самолёте. Он приземлился и остановился, двери открыли, вы взяли сумку и встали. Что дальше?"
+  }
+ },
+ "theory": [
+  {
+   "body": "Говорим *go/come/travel* (и т. п.) *to* куда-либо (направление): go to China, go back to Italy, return to London, go to work, go to the bank, go to a party, come to my house, drive to the airport, be taken to hospital:\nWhen are your friends going back to Italy? (не going back in Italy)\nThree people were injured in the accident and taken to hospital.\nТак же *Welcome to … , a trip to … , a visit to … , on my way to …* и т. п.:\nWelcome to our country! (не Welcome in)\nWe had to cancel our trip to Paris.\nСравните *to* (движение) и *in/at* (место):\nThey are going to France. но They live in France.\nCan you come to the party? но I'll see you at the party.\nГоворим *'(I've) been to'* где-то (побывать):\nI've been to Italy four times, but I've never been to Rome.\nAmanda has never been to a football match in her life.",
+   "title": "go to, come to, travel to"
+  },
+  {
+   "body": "Говорим *get to* (добраться):\nThey got to the hotel at midnight.\nWhat time did you get to the party?\nГоворим *arrive in* или *arrive at* (не arrive to).\n*arrive in* — город или страна: They arrived in Madrid / in Spain a week ago.\n*arrive at* — другие места (здания и т. п.) или события: What time did you arrive at the hotel / at the airport / at the party?\n\nГоворим *go home, come home, get home, arrive home, on the way home* и т. п. (без предлога). Не говорим 'to home':\nWhat time did you get home? (не get to home)\nI met Lisa on my way home.",
+   "title": "get to, arrive in / at; home"
+  },
+  {
+   "body": "*go into, get into* … = зайти, войти (в комнату / здание / машину и т. п.):\nI opened the door, went into the room and sat down.\nA bird flew into the kitchen through the window.\nEvery month my salary is paid directly into my bank account.\nПосле некоторых глаголов (особенно go/get/put) часто употребляем *in* вместо into:\nShe got in the car and drove away. / She got into the car …\nI read the letter and put it back in the envelope.\nПротивоположное к into — *out of*: She got out of the car and went into a shop.\nДля автобусов, поездов и самолётов обычно *get on* (сесть) и *get off* (выйти):\nShe got on the bus and I never saw her again.\nYou need to get off (the train) at the next station.\n\nСм. также: been to — юниты 7–8; in/at/on (место) — 123–125; at home — 125A; into и in — 138A.",
+   "title": "into, out of; get on / get off"
+  },
+  {
+   "body": "*to = движение к месту (go / come / travel / fly / walk / return … to)*\nI'm going to Lviv. · She went to the bank. · Welcome to Ukraine!\nБез to с home: go home, come home. Но с the flat / house: go to the house\n\n*at / in = нахождение там (без движения)*\nI'm at the bank. · She lives in Kyiv.\n\n*into = движение снаружи внутрь*\nShe went into the room. · He jumped into the water.\nТакже: get into a car / a taxi; get on a bus / a train (и get off / get out of)\n\n*been to = бывал (и вернулся)*\nI've been to Paris twice. (been in Paris — «находился там»)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I went to home. → ✓ I went home.\n✗ We arrived to the station. → ✓ We arrived at the station. (после arrive никогда не to)\n✗ I'm going in Lviv tomorrow. → ✓ I'm going to Lviv tomorrow.\n✗ He got in the bus. → ✓ He got on the bus.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 126
+}

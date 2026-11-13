@@ -1,0 +1,124 @@
+{
+ "exercises": {
+  "108.1.2": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nЭто здание высотой 250 метров, но не ___ в городе."
+  },
+  "108.1.3": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nЭто был ужасный день. ___ день в моей жизни."
+  },
+  "108.1.4": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nКакой ___ вид спорта в вашей стране?"
+  },
+  "108.1.5": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nЯ люблю утро. Для меня это ___ часть дня."
+  },
+  "108.1.6": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nСара всегда говорит правду. Она один из ___ людей, которых я знаю."
+  },
+  "108.1.7": {
+   "prompt": "Дополните предложения формой превосходной степени: bad, good, honest, popular, short, tall.\n\nПрямая — ___ расстояние между двумя точками."
+  },
+  "108.2.10": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nЯ помню себя в три года. Это ___ воспоминание. (early)"
+  },
+  "108.2.11a": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nЭверест — ___ гора мира. Он higher любой другой горы. (high)"
+  },
+  "108.2.11b": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nЭверест — the highest гора мира. Он ___ любой другой горы. (high)"
+  },
+  "108.2.12a": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nA: Этот нож не очень острый. У тебя есть ___?\nB: Нет, это the sharpest из тех, что есть. (sharp)"
+  },
+  "108.2.12b": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nA: Этот нож не очень острый. У тебя есть sharper?\nB: Нет, это ___ из тех, что есть. (sharp)"
+  },
+  "108.2.3": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nВчера мне было плохо, но сегодня немного ___. (good)"
+  },
+  "108.2.4": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nКакая ___ вещь, которую ты когда-либо покупал? (expensive)"
+  },
+  "108.2.5": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nМне больше нравится этот стул. Он ___. (comfortable)"
+  },
+  "108.2.6": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nУ Эми и Бена три дочери. ___ 14 лет. (old)"
+  },
+  "108.2.7": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nКто ___ человек из твоих знакомых? (old)"
+  },
+  "108.2.8": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nКакой ___ способ добраться до вокзала? (quick)"
+  },
+  "108.2.9": {
+   "prompt": "Дополните предложения формой превосходной (-est или most …) или сравнительной (-er или more …) степени.\n\nЧто ___ — автобус или поезд? (quick)"
+  },
+  "108.3.10": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nЭто очень известный университет. Это ___ мира. (one of + превосходная степень)"
+  },
+  "108.3.2": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nБразилия — очень большая страна. Это ___ Южной Америки."
+  },
+  "108.3.3": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nЭто был очень счастливый день. ___ моей жизни."
+  },
+  "108.3.4": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nЭто очень ценная картина. Это ___ музея."
+  },
+  "108.3.5": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nВесна для меня очень напряжённое время. Это ___ года."
+  },
+  "108.3.7": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nОн очень богатый человек. Он один ___ страны. (one of + превосходная степень)"
+  },
+  "108.3.8": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nОна очень хорошая студентка. Она ___ класса. (one of + превосходная степень)"
+  },
+  "108.3.9": {
+   "prompt": "Дополните предложения: превосходная степень + in или of.\n\nЭто был очень плохой опыт. ___ моей жизни. (one of + превосходная степень)"
+  },
+  "108.4.2": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте превосходную степень + ever.\n\nКто-то только что рассказал вам очень смешной анекдот.\n(funny / joke / ever / hear) That's …"
+  },
+  "108.4.3": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте превосходную степень + ever.\n\nВы пьёте кофе с другом. Кофе по-настоящему прекрасный.\n(good / coffee / ever / taste) This …"
+  },
+  "108.4.4": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте превосходную степень + ever.\n\nВы только что пробежали десять километров. Никогда не бегали дальше.\n(far / ever / run) That …"
+  },
+  "108.4.5": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте превосходную степень + ever.\n\nВы уволились с работы. Теперь думаете, что это была очень плохая ошибка.\n(bad / mistake / ever / make) It …"
+  },
+  "108.4.6": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте превосходную степень + ever.\n\nВаш друг знакомится со многими людьми, некоторые из них известные. Вы спрашиваете:\n(famous / person / ever / meet?) Who … ?"
+  }
+ },
+ "theory": [
+  {
+   "body": "What is the longest river in the world?\nWhat was the most enjoyable holiday you've ever had?\n*Longest* и *most enjoyable* — формы *превосходной степени*. Образуются с помощью *-est* или *most …*. В целом -est — для коротких слов, most … — для более длинных:\nlong → longest, hot → hottest, easy → easiest, hard → hardest\nно: most famous, most boring, most enjoyable, most difficult\nНесколько форм неправильные: good → best, bad → worst, far → furthest или farthest.\nПравила те же, что и для сравнительной степени (юнит 105). Правописание — Appendix 6.",
+   "title": "Превосходная степень: -est или most …"
+  },
+  {
+   "body": "С превосходной степенью обычно употребляем *the* (или my/your и т. п.):\nYesterday was the hottest day of the year.\nThe Louvre in Paris is one of the most famous museums in the world.\nShe is really nice – one of the nicest people I know.\nWhat's the best movie you've ever seen, and what's the worst?\nHow old is your youngest child?\nСравните превосходную и сравнительную степени:\nThis hotel is the cheapest in town. (превосходная) / It's cheaper than all the others in town. (сравнительная)\nHe's the most patient person I've ever met. / He's much more patient than I am.",
+   "title": "the + превосходная степень"
+  },
+  {
+   "body": "Превосходная степень от old — *oldest*: That church is the oldest building in the town. (не the eldest)\n*eldest* — только о членах *семьи* (можно и oldest):\nTheir eldest son is 13 years old. (или Their oldest son)\nAre you the eldest in your family? (или the oldest)",
+   "title": "oldest и eldest"
+  },
+  {
+   "body": "После превосходной степени с местами обычно употребляем *in*:\nWhat's the longest river in the world? (не of the world)\nWe had a nice room. It was one of the best in the hotel. (не of the hotel)\nin — также с организациями и группами людей: Who is the youngest student in the class?\nС промежутками времени (day, year и т. п.) — обычно *of*:\nYesterday was the hottest day of the year.\nWhat was the happiest day of your life?\n\nПосле превосходной степени часто употребляем *present perfect* (см. также юнит 8A):\nWhat's the most important decision you've ever made?\nThat was the best holiday I've had for a long time.\n\nСм. также: сравнительная степень — юниты 105–107; elder — 106E.",
+   "title": "in (места, группы) и of (периоды); + present perfect"
+  },
+  {
+   "body": "*the + короткое прилагательное + -est · the most + длинное прилагательное*\ncheap → the cheapest · big → the biggest · easy → the easiest\nexpensive → the most expensive · interesting → the most interesting\nнеправильные: good → the best · bad → the worst · far → the furthest\n\n*Предлоги после превосходной степени*\nin + места / группы: the tallest building in the world · the best player in the team\nof + периоды / количество вещей: the happiest day of my life · the best of all\n(не the tallest building of the world)\n\n*Превосходная степень + present perfect с ever*\nIt's the best film I've ever seen. · That was the worst meal I've ever had.\n\n*one of the + превосходная степень + множественное*\nShe's one of the best students in the class.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ the most cheapest → ✓ the cheapest\n✗ the tallest building of the city → ✓ … in the city\n✗ one of the best student → ✓ one of the best students\n✗ It's the best film I ever saw. (британская норма предпочитает) → ✓ … I've ever seen.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 108
+}

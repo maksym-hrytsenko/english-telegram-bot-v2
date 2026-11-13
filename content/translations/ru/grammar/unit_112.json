@@ -1,0 +1,106 @@
+{
+ "exercises": {
+  "112.1.2": {
+   "prompt": "Эми, Кейт и Лиза вместе поехали в отпуск.\\nЭМИ обычно весёлая, обычно пунктуальная, любит рано вставать, очень интересуется искусством.\\nКЕЙТ не очень любит искусство, обычно хмурая, обычно ненавидит отели, мало фотографирует.\\nЛИЗА почти всегда опаздывает, увлечённый фотограф, обожает отели, плохо встаёт по утрам.\\nДополните предложения с even или not even.\n\nОни договорились о встрече. Все пришли вовремя, ___."
+  },
+  "112.1.3": {
+   "prompt": "Эми, Кейт и Лиза вместе поехали в отпуск.\\nЭМИ обычно весёлая, обычно пунктуальная, любит рано вставать, очень интересуется искусством.\\nКЕЙТ не очень любит искусство, обычно хмурая, обычно ненавидит отели, мало фотографирует.\\nЛИЗА почти всегда опаздывает, увлечённый фотограф, обожает отели, плохо встаёт по утрам.\\nДополните предложения с even или not even.\n\nОни пошли в галерею. Никому не понравилось, ___."
+  },
+  "112.1.4": {
+   "prompt": "Эми, Кейт и Лиза вместе поехали в отпуск.\\nЭМИ обычно весёлая, обычно пунктуальная, любит рано вставать, очень интересуется искусством.\\nКЕЙТ не очень любит искусство, обычно хмурая, обычно ненавидит отели, мало фотографирует.\\nЛИЗА почти всегда опаздывает, увлечённый фотограф, обожает отели, плохо встаёт по утрам.\\nДополните предложения с even или not even.\n\nВчера им нужно было рано встать. Всем это удалось, ___."
+  },
+  "112.1.5": {
+   "prompt": "Эми, Кейт и Лиза вместе поехали в отпуск.\\nЭМИ обычно весёлая, обычно пунктуальная, любит рано вставать, очень интересуется искусством.\\nКЕЙТ не очень любит искусство, обычно хмурая, обычно ненавидит отели, мало фотографирует.\\nЛИЗА почти всегда опаздывает, увлечённый фотограф, обожает отели, плохо встаёт по утрам.\\nДополните предложения с even или not even.\n\nВчера они были вместе. Все были в хорошем настроении, ___."
+  },
+  "112.1.6": {
+   "prompt": "Эми, Кейт и Лиза вместе поехали в отпуск.\\nЭМИ обычно весёлая, обычно пунктуальная, любит рано вставать, очень интересуется искусством.\\nКЕЙТ не очень любит искусство, обычно хмурая, обычно ненавидит отели, мало фотографирует.\\nЛИЗА почти всегда опаздывает, увлечённый фотограф, обожает отели, плохо встаёт по утрам.\\nДополните предложения с even или not even.\n\nНикто из них не фотографировал, ___."
+  },
+  "112.2.2": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nМы покрасили всю комнату. (the floor)\nWe …"
+  },
+  "112.2.3": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nРейчел знакома со многими известными людьми. (the prime minister)\nShe …"
+  },
+  "112.2.4": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nШум было слышно издалека. (from the next street)\nYou …"
+  },
+  "112.2.6": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nЯ ничего о ней не помню. (her name) — употребите отрицание + even."
+  },
+  "112.2.7": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nВ этом городе нечем заняться. (a cinema) — употребите отрицание + even."
+  },
+  "112.2.8": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nОн никому не сказал, куда уходит. (his wife) — употребите отрицание + even."
+  },
+  "112.2.9": {
+   "prompt": "Составьте предложение с even. Употребляйте слова в скобках.\n\nЯ никого не знаю на нашей улице. (my neighbours) — употребите отрицание + even."
+  },
+  "112.3.2": {
+   "prompt": "Дополните предложения: even + сравнительная степень.\n\nЦеркви 700 лет, но дом рядом ___."
+  },
+  "112.3.3": {
+   "prompt": "Дополните предложения: even + сравнительная степень.\n\nЭто очень хорошая идея, но у меня есть ___."
+  },
+  "112.3.4": {
+   "prompt": "Дополните предложения: even + сравнительная степень.\n\nНа первый вопрос было очень трудно ответить. Второй был ___."
+  },
+  "112.3.5": {
+   "prompt": "Дополните предложения: even + сравнительная степень.\n\nЯ очень плохо сдал экзамен, но большинство моих друзей — ___."
+  },
+  "112.3.6": {
+   "prompt": "Дополните предложения: even + сравнительная степень.\n\nНикто из нас не был голоден. Я съел очень мало, а мой друг — ___."
+  },
+  "112.4.2": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nАвтобус отходит через пять минут, но мы ещё успеем, ___ побежим."
+  },
+  "112.4.3": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nАвтобус отходит через две минуты. Мы не успеем, ___ побежим."
+  },
+  "112.4.4": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nИспанский Марка не очень хороший, ___ после трёх лет в Испании."
+  },
+  "112.4.5": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nИспанский Марка не очень хороший, ___ он три года жил в Испании."
+  },
+  "112.4.6": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\n___ с включённым отоплением в доме было холодно."
+  },
+  "112.4.7": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nЯ не мог уснуть, ___ очень устал."
+  },
+  "112.4.8": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\nЯ не прощу им того, что они сделали, ___ они извинятся."
+  },
+  "112.4.9": {
+   "prompt": "Дополните предложения. Выберите из: if, even, even if, even though.\n\n___ я ничего не ел сутки, я не был голоден."
+  }
+ },
+ "theory": [
+  {
+   "body": "Тина обожает телевизор. У неё телевизор в каждой комнате, *even* в ванной.\n*even* («даже») — когда что-то *необычное или неожиданное*. Телевизор в ванной — это необычно.\nЕщё примеры:\nThese pictures are really awful. Even I take better pictures than these. (а я вовсе не хороший фотограф)\nHe always wears a coat, even in hot weather.\nThe print was very small. I couldn't read it, even with glasses.\nNobody would help her, not even her best friend. / Not even her best friend would help her.",
+   "title": "even = что-то необычное или неожиданное"
+  },
+  {
+   "body": "even может стоять возле глагола в середине предложения (юнит 110):\nLaura has travelled all over the world. She's even been to the Antarctic.\nThey are very rich. They even have their own private jet.\neven — с отрицанием (not even, can't even, don't even и т. п. — «даже не»):\nI can't cook. I can't even boil an egg. (а сварить яйцо очень просто)\nThey weren't very friendly to us. They didn't even say hello.\nJessica is very fit. She's been running quite fast and she's not even out of breath.",
+   "title": "even возле глагола; not even"
+  },
+  {
+   "body": "*even + сравнительная степень* («ещё более»):\nI got up very early, but Jack got up even earlier.\nI knew I didn't have much money, but I have even less than I thought.\nWe were very surprised to get an email from her. We were even more surprised when she came to see us a few days later.",
+   "title": "even + сравнительная степень"
+  },
+  {
+   "body": "*even though / even when / even if + подлежащее + глагол* («хотя / даже когда / даже если»):\nEven though Tina can't drive, she has a car.\nHe never shouts, even when he's angry.\nIt's dangerous to swim in this river, even if you're a strong swimmer.\neven + подлежащее + глагол не употребляем:\nEven though she can't drive, she has a car. (не even she can't drive)\nI can't reach the shelf even if I stand on a chair. (не even I stand)\nСравните even if и even (без if):\nIt's dangerous to swim here even if you're a strong swimmer. / The river is dangerous, even for strong swimmers.\nСравните even if и if:\nWe're going to the beach tomorrow. It doesn't matter what the weather is like. We're going even if the weather is bad.\nWe want to go to the beach tomorrow, but we won't go if the weather is bad.\n\nСм. также: if и when — юнит 25D; though / even though — 113E.",
+   "title": "even though / even when / even if"
+  },
+  {
+   "body": "*even = даже (что-то неожиданное или необычное)*\nEverybody came, even Tom. (Том обычно не приходит)\nShe works every day, even on Sundays.\nМесто: как у наречий середины предложения: She even speaks Chinese. · He can't even cook an egg.\n\n*not even = даже не*\nI can't even remember his name. · He didn't even say goodbye.\n\n*even + сравнительная степень = ещё (сильнее)*\nIt was cold yesterday, but today it's even colder.\n\n*even though / even if / even when (союзы)*\neven though = хотя (факт): Even though she was ill, she went to work.\neven if = даже если (возможность): I'll go even if it rains.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Even she speaks Chinese. (имея в виду «она говорит даже по-китайски») → ✓ She even speaks Chinese.\n✗ It's even more colder. → ✓ It's even colder.\n✗ Even she was ill, she went. → ✓ Even though she was ill, she went.\n✗ I'll go even it rains. → ✓ I'll go even if it rains.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 112
+}

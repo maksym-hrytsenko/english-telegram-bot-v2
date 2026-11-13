@@ -1,0 +1,120 @@
+{
+ "exercises": {
+  "123.1.2": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: муха села мужчине на руку.) Where's the fly? ___ (arm)"
+  },
+  "123.1.3": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: машина ждёт на красный свет.) Where's the car waiting? ___ (traffic lights)"
+  },
+  "123.1.4a": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: дверь с объявлением и ключом в замке.) Where's the notice? ___ (door)"
+  },
+  "123.1.4b": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: дверь с объявлением и ключом в замке.) Where's the key? ___ (door)"
+  },
+  "123.1.5": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: полки, прикреплённые к стене.) Where are the shelves? ___ (wall)"
+  },
+  "123.1.6": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: Эйфелева башня.) Where's the Eiffel Tower? ___ (Paris)"
+  },
+  "123.1.7a": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: мужчина стоит у калитки, на ней сидит птица.) Where's the man standing? ___ (gate)"
+  },
+  "123.1.7b": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: мужчина стоит у калитки, на ней сидит птица.) Where's the bird? ___ (gate)"
+  },
+  "123.1.8": {
+   "prompt": "Ответьте на вопрос о картинке. Употребляйте in, at или on со словом в скобках.\n\n(Картинка: дети играют на песке у моря.) Where are the children playing? ___ (beach)"
+  },
+  "123.2.2": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nОдна из струн ___ порвалась."
+  },
+  "123.2.3": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nСъезжайте с автострады ___ и поворачивайте налево."
+  },
+  "123.2.4": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nОн держал что-то ___, но я не видел, что именно."
+  },
+  "123.2.5": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nЛистья ___ прекрасного цвета."
+  },
+  "123.2.6": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nЗдесь неподалёку ___ можно кататься на лыжах. Снега много."
+  },
+  "123.2.7": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\n___ никто не живёт. Он необитаем."
+  },
+  "123.2.8": {
+   "prompt": "Дополните предложения: in, at или on + одно из: the window, his hand, the mountains, that tree, my guitar, the island, junction 14.\n\nОн большую часть дня сидит ___ и смотрит на улицу."
+  },
+  "123.3.10": {
+   "prompt": "Дополните предложения: in, at или on.\n\nЕсли едешь на автобусе, выходи ___ остановке после светофора."
+  },
+  "123.3.11": {
+   "prompt": "Дополните предложения: in, at или on.\n\nТы когда-нибудь ходил в поход? Когда-нибудь спал ___ палатке?"
+  },
+  "123.3.12": {
+   "prompt": "Дополните предложения: in, at или on.\n\nЭмили сидела ___ балконе и читала книгу."
+  },
+  "123.3.13a": {
+   "prompt": "Дополните предложения: in, at или on.\n\nМой брат живёт ___ маленькой деревне in юго-западе Англии."
+  },
+  "123.3.13b": {
+   "prompt": "Дополните предложения: in, at или on.\n\nМой брат живёт in маленькой деревне ___ юго-западе Англии."
+  },
+  "123.3.14a": {
+   "prompt": "Дополните предложения: in, at или on.\n\nМне нравится та картина, что висит ___ стене in кухне."
+  },
+  "123.3.14b": {
+   "prompt": "Дополните предложения: in, at или on.\n\nМне нравится та картина, что висит on стене ___ кухне."
+  },
+  "123.3.2": {
+   "prompt": "Дополните предложения: in, at или on.\n\nНикола носила серебряное кольцо ___ мизинце."
+  },
+  "123.3.3": {
+   "prompt": "Дополните предложения: in, at или on.\n\n___ входа в здание стоял охранник."
+  },
+  "123.3.4": {
+   "prompt": "Дополните предложения: in, at или on.\n\nЯ не был уверен, что пришёл в нужный кабинет. ___ двери не было таблички."
+  },
+  "123.3.5": {
+   "prompt": "Дополните предложения: in, at или on.\n\n___ центре города много магазинов и ресторанов."
+  },
+  "123.3.6": {
+   "prompt": "Дополните предложения: in, at или on.\n\nПрогноз погоды найдёшь ___ последней странице газеты."
+  },
+  "123.3.7": {
+   "prompt": "Дополните предложения: in, at или on.\n\nШтаб-квартира компании ___ Калифорнии."
+  },
+  "123.3.8": {
+   "prompt": "Дополните предложения: in, at или on.\n\nЯ бы не хотел офисной работы. Не смог бы весь день сидеть ___ столом."
+  },
+  "123.3.9": {
+   "prompt": "Дополните предложения: in, at или on.\n\nУ мужчины, которого ищет полиция, шрам ___ правой щеке."
+  }
+ },
+ "theory": [
+  {
+   "body": "*in* («в, внутри»): in a room / a building / a box / a garden / a town / the city centre / a pool / the sea / a river:\nThere's no-one in the room / in the building / in the garden.\nWhat do you have in your hand / in your mouth?\nWhen we were in Italy, we spent a few days in Venice.\nI have a friend who lives in a small village in the mountains.\nThere were some people swimming in the pool / in the sea / in the river.",
+   "title": "in"
+  },
+  {
+   "body": "*at* («у, возле, на» — точка, место) the bus stop / the door / the roundabout / her desk:\nWho is that man standing at the bus stop / at the door / at the window?\nTurn left at the traffic lights / at the next junction / at the roundabout / at the church.\nWe have to get off the bus at the next stop.\nWhen you leave the hotel, please leave your key at reception.\nСравните in и at:\nThere were a lot of people in the shop. It was crowded. / Go along this road, then turn left at the shop.\nI'll meet you in the hotel lobby. (= внутри здания) / I'll meet you at the entrance to the hotel. (= у входа, снаружи)",
+   "title": "at"
+  },
+  {
+   "body": "*on* («на» — поверхность) the ceiling / her nose / the floor / a page / an island / the wall / the door / the table:\nI sat on the floor / on the ground / on the grass / on the beach / on a chair.\nThere's a dirty mark on the ceiling / on your nose / on your shirt.\nDid you see the notice on the wall / on the door?\nYou'll find details of TV programmes on page seven of the newspaper.\nThe hotel is on a small island in the middle of a lake.\nСравните in и on:\nThere is some water in the bottle. (в бутылке) / There is a label on the bottle. (на бутылке)\nСравните at и on:\nThere is somebody at the door. (у двери) / There is a notice on the door. (на двери)\n\nСм. также: in/at/on (место) 2–3 — юниты 124–125.",
+   "title": "on"
+  },
+  {
+   "body": "*in = внутри, в замкнутом пространстве*\nin a room · in a box · in the garden · in a car · in the water · in a town · in a country · in the sea · in the sky · in a queue · in a picture\n\n*at = в точке, в месте, где что-то происходит*\nat the bus stop · at the door · at the traffic lights · at the top / bottom (of) · at the end of the street · at reception · at the table (сидим)\n\n*on = на поверхности, касаясь её*\non the table · on the wall · on the floor · on the ceiling · on a plate · on a page · on the door · on your nose\n\n*Полезные пары*\nin the corner (комнаты) / at / on the corner (улицы)\nin the front / back of a car · at the front / back of a building\non the left / right · on the ground floor · on a map · on a menu",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ on the picture → ✓ in the picture\n✗ in the wall (о плакате) → ✓ on the wall\n✗ at the corner of the room → ✓ in the corner of the room\n✗ on the sky → ✓ in the sky",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 123
+}

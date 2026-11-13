@@ -1,0 +1,141 @@
+{
+ "exercises": {
+  "133.1.2": {
+   "prompt": "Какой вариант правильный?\n\nЯ отправил ей письмо. Теперь ___."
+  },
+  "133.1.3": {
+   "prompt": "Какой вариант правильный?\n\nОхранник ___, когда я входил в здание."
+  },
+  "133.1.4": {
+   "prompt": "Какой вариант правильный?\n\nЯ расплатился с таксистом и ___."
+  },
+  "133.1.5": {
+   "prompt": "Какой вариант правильный?\n\nМне нужно было в центр, поэтому я остановил мужчину, ___."
+  },
+  "133.1.6": {
+   "prompt": "Какой вариант правильный?\n\nМы ___, но решения не приняли."
+  },
+  "133.1.7": {
+   "prompt": "Какой вариант правильный?\n\nПроблем много, но правительство ___."
+  },
+  "133.1.8": {
+   "prompt": "Какой вариант правильный?\n\nМой рейс в 9:30. Во сколько мне нужно выехать из отеля ___?"
+  },
+  "133.2.2": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nЯ подал документы ___ три университета. Надеюсь, один меня примет."
+  },
+  "133.2.3": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nЕсли не хочешь эту работу, нет смысла подаваться ___ неё."
+  },
+  "133.2.4": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nНе хочу говорить ___ том, что случилось вчера. Давай забудем."
+  },
+  "133.2.5": {
+   "explanation": "discuss: без предлога.",
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nНе хочу обсуждать ___ то, что случилось вчера. Давай забудем."
+  },
+  "133.2.6": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nУ нас была интересная дискуссия ___ проблеме, но решения не приняли."
+  },
+  "133.2.7": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nМои друзья в Италии. Сейчас они в Риме, а завтра едут ___ Милан."
+  },
+  "133.2.8": {
+   "prompt": "Выберите правильный предлог или —, если предлог не нужен.\n\nКрыша дома в плохом состоянии. Нужно что-то ___ ней сделать."
+  },
+  "133.3.2": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nКто ___ тебе будет заботиться, когда состаришься?"
+  },
+  "133.3.3": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nЕй всё равно ___ экзамен. Всё равно, сдаст или нет."
+  },
+  "133.3.4": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nМне не очень нравится это пальто. Мне не по душе (don't care ___) цвет."
+  },
+  "133.3.5": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nНе волнуйся о покупках. Я ___ этим займусь."
+  },
+  "133.3.6": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nОн ушёл с работы, чтобы ухаживать (care ___) за пожилым отцом."
+  },
+  "133.3.7": {
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nЯ хочу хорошо отдохнуть. Мне всё равно ___ стоимость."
+  },
+  "133.3.8": {
+   "explanation": "care + how/what …: без предлога.",
+   "prompt": "Выберите правильный предлог после care или —, если предлог не нужен.\n\nЯ хочу хорошо отдохнуть. Мне всё равно, ___ сколько это стоит."
+  },
+  "133.4.2": {
+   "prompt": "Дополните предложения: look for или look after в правильной форме.\n\nКейт ___ работу. Надеюсь, скоро найдёт."
+  },
+  "133.4.3": {
+   "prompt": "Дополните предложения: look for или look after в правильной форме.\n\nКто ___ тобой, когда ты болел?"
+  },
+  "133.4.4": {
+   "prompt": "Дополните предложения: look for или look after в правильной форме.\n\nПарковка была заполнена, поэтому пришлось ___ другое место."
+  },
+  "133.4.5": {
+   "prompt": "Дополните предложения: look for или look after в правильной форме.\n\nНяня — человек, который ___ чужими детьми."
+  },
+  "133.4.6": {
+   "prompt": "Дополните предложения: look for или look after в правильной форме.\n\nЯ ___ Лизу. Мне нужно кое-что у неё спросить. Ты её видел?"
+  },
+  "133.5.2": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nСара не была готова. Нам пришлось ___ её."
+  },
+  "133.5.3": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nДумаю, Эми нравится её работа, но она мало ___ ней."
+  },
+  "133.5.4a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nНе ___ у меня for денег. У меня их нет."
+  },
+  "133.5.4b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nНе ask у меня ___ денег. У меня их нет."
+  },
+  "133.5.5": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nБен безработный. Он ___ несколько вакансий, но пока безуспешно."
+  },
+  "133.5.6a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nЕсли что-то не так, почему бы тебе не ___ что-то about этим?"
+  },
+  "133.5.6b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nЕсли что-то не так, почему бы тебе не do что-то ___ этим?"
+  },
+  "133.5.7": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nМашина Хелен очень старая, но она за ней ___. Она в отличном состоянии."
+  },
+  "133.5.8a": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nДиана из Бостона, но теперь живёт в Париже. Она ___ Бостон for Париж в 19 лет."
+  },
+  "133.5.8b": {
+   "prompt": "Дополните предложения одним из глаголов в правильной форме + предлог: apply, ask, do, leave, look, talk, wait.\n\nДиана из Бостона, но теперь живёт в Париже. Она left Бостон ___ Париж в 19 лет."
+  }
+ },
+ "theory": [
+  {
+   "body": "*talk / read / know ABOUT …* (говорить/читать/знать о): We talked about a lot of things at the meeting.\n*have a discussion ABOUT something*: We had a discussion about what we should do.\nНо *'discuss something'* (без предлога): We discussed what we should do. (не discussed about)\n*do something/nothing ABOUT something* = сделать что-то / ничего, чтобы улучшить ситуацию:\nIf you're worried about the problem, you should do something about it.",
+   "title": "глагол + about"
+  },
+  {
+   "body": "*ask (somebody) FOR …* (просить что-то): I sent an email to the company asking them for more information about the job.\nНо *'ask somebody the way / the time'* и т. п. (без предлога): I asked somebody the way to the station.\n*apply (TO a company и т. п.) FOR a job* (подаваться на): I think you could do this job. Why don't you apply for it?\n*wait FOR somebody, wait FOR something (to happen)* (ждать):\nDon't wait for me. I'll join you later.\nI'm not going out yet. I'm waiting for the rain to stop.\n*search (a person / a place / a bag и т. п.) FOR …* (обыскивать в поисках): I've searched the house for my keys, but I still can't find them.\n*leave (a place) FOR another place* (уехать куда-то): I haven't seen her since she left (home) for work. (не left to work)",
+   "title": "глагол + for"
+  },
+  {
+   "body": "*take care OF …* = присматривать, заботиться, брать на себя:\nDon't worry about me. I can take care of myself.\nI'll take care of the travel arrangements. You don't need to do anything.\n*care FOR somebody* = ухаживать за кем-то: Alan is 85 and lives alone. He needs somebody to care for him.\n*I don't care FOR something* = мне это не нравится: I don't care for hot weather.\n*care ABOUT …* = считать важным, беспокоиться о: He's very selfish. He doesn't care about other people.\n*care what/where/how …* и т. п. (без about): You can do what you like. I don't care what you do.",
+   "title": "take care of, care for и care about"
+  },
+  {
+   "body": "*look FOR …* = искать: I've lost my keys. Can you help me to look for them?\n*look AFTER …* = присматривать, беречь:\nAlan is 85 and lives alone. He needs somebody to look after him. (не look for)\nYou can borrow this book, but please look after it.\n\nСм. также: другие глаголы + for — юнит 135B.",
+   "title": "look for и look after"
+  },
+  {
+   "body": "*about*\ntalk / speak / think / know / hear / read / write / dream / complain / care about\ncare about = считать важным: He doesn't care about money.\n*for*\nask (somebody) for (чтобы получить) · apply for (a job) · wait for · search / look for · leave (a place) for (another place) · care for (= ухаживать / любить)\n*of*\nthink of / hear of · consist of · remind somebody of\n*after*\nlook after (= присматривать) · take after (= быть похожим на родителей)\n\n*care about / care for / take care of*\nI care about you. (ты мне не безразличен) · She cares for her mother. (ухаживает) · Take care of yourself.",
+   "title": "Структура: глагол + about / for / of / after"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I'm waiting you. → ✓ I'm waiting for you.\n✗ She asked the bill. → ✓ She asked for the bill.\n✗ I'm looking my keys. → ✓ I'm looking for my keys.\n✗ Who looks for the children? (присматривает) → ✓ Who looks after the children?",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 133
+}

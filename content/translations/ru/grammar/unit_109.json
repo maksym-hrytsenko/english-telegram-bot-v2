@@ -1,0 +1,118 @@
+{
+ "exercises": {
+  "109.1.10": {
+   "explanation": "Глагол + дополнение + место.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nТы пригласил на вечеринку много людей?"
+  },
+  "109.1.11": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nСэм постоянно смотрит телевизор."
+  },
+  "109.1.12": {
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nКевин играет в футбол каждые выходные?"
+  },
+  "109.1.3": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nДжо не очень любит футбол."
+  },
+  "109.1.4": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nДэн легко выиграл забег."
+  },
+  "109.1.5": {
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nТаня довольно хорошо говорит по-немецки."
+  },
+  "109.1.6": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nТы видел Криса в последнее время?"
+  },
+  "109.1.7": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ занял немного денег у друга."
+  },
+  "109.1.8": {
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nПожалуйста, не задавай больше этот вопрос."
+  },
+  "109.1.9": {
+   "explanation": "Глагол + дополнение вместе.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ быстро позавтракал и вышел."
+  },
+  "109.2.2": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI (a friend of mine / on my way home / met)."
+  },
+  "109.2.3": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI (to put / on the envelope / a stamp / forgot)."
+  },
+  "109.2.4": {
+   "prompt": "Расставьте части в правильном порядке.\n\nWe (a lot of fruit / bought / in the market)."
+  },
+  "109.2.5": {
+   "prompt": "Расставьте части в правильном порядке.\n\nThey (opposite the park / a new hotel / built)."
+  },
+  "109.2.6": {
+   "prompt": "Расставьте части в правильном порядке.\n\nDid you (at school / today / a lot of things / learn)?"
+  },
+  "109.2.7": {
+   "prompt": "Расставьте части в правильном порядке.\n\nWe (some interesting books / found / in the library)."
+  },
+  "109.2.8": {
+   "prompt": "Расставьте части в правильном порядке.\n\nPlease (at the top / write / of the page / your name)."
+  },
+  "109.3.10": {
+   "prompt": "Расставьте части в правильном порядке.\n\nLisa (her umbrella / last night / in a restaurant / left)."
+  },
+  "109.3.11": {
+   "prompt": "Расставьте части в правильном порядке.\n\nThe moon (round the earth / every 27 days / goes)."
+  },
+  "109.3.12": {
+   "prompt": "Расставьте части в правильном порядке.\n\nAnna (Italian / for the last three years / has been teaching / in London)."
+  },
+  "109.3.2": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI (to the supermarket / every Friday / go)."
+  },
+  "109.3.3": {
+   "prompt": "Расставьте части в правильном порядке.\n\nWhy (home / did you come / so late)?"
+  },
+  "109.3.4": {
+   "prompt": "Расставьте части в правильном порядке.\n\nSarah (her children / takes / every day / to school)."
+  },
+  "109.3.5": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI haven't (been / recently / to the cinema)."
+  },
+  "109.3.6": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI (her name / after a few minutes / remembered)."
+  },
+  "109.3.7": {
+   "prompt": "Расставьте части в правильном порядке.\n\nWe (around the town / all morning / walked)."
+  },
+  "109.3.8": {
+   "prompt": "Расставьте части в правильном порядке.\n\nMy brother (has been / since April / in Canada)."
+  },
+  "109.3.9": {
+   "prompt": "Расставьте части в правильном порядке.\n\nI (on Saturday night / didn't see you / at the party)."
+  }
+ },
+ "theory": [
+  {
+   "body": "Глагол и дополнение обычно стоят *вместе*, между ними других слов не ставим:\nI like my job very much. (не I like very much my job)\nOur guide spoke English fluently. (не spoke fluently English)\nI didn't use my phone yesterday.\nDo you eat meat every day?\nI lost all my money and I also lost my passport. (не I lost also my passport)\nAt the end of this street you'll see a supermarket on your left. (не see on your left a supermarket)",
+   "title": "Глагол + дополнение"
+  },
+  {
+   "body": "Глагол и место (где? куда?) обычно вместе: go home, live in a city, walk to work и т. п.\nЕсли есть дополнение, порядок такой: *глагол + дополнение + место*:\nWe took the children to the zoo. (не took to the zoo the children)\nDon't put anything on the table.\nDid you learn English at school?",
+   "title": "Место"
+  },
+  {
+   "body": "Обычно *время* (когда? как часто? как долго?) стоит *после места*:\nBen walks to work every morning. (не every morning to work)\nI'm going to Paris on Monday.\nThey've lived in the same house for a long time.\nWe need to be at the airport by 8 o'clock.\nSarah gave me a lift home after the party.\nYou really shouldn't go to bed so late.\nИногда время ставим в начало предложения:\nOn Monday I'm going to Paris.\nAfter the party Sarah gave me a lift home.\nНекоторые слова времени (always/never/usually) стоят у глагола в середине предложения. См. юнит 110.\n\nСм. также: порядок слов в вопросах — юниты 49–50; порядок прилагательных — 99; порядок слов 2 — 110.",
+   "title": "Время после места"
+  },
+  {
+   "body": "*Глагол + дополнение вместе: между ними ничего не ставим*\nподлежащее + глагол + дополнение: I like English very much. (не I like very much English)\nShe speaks English well. · Did you enjoy the party?\n\n*Место перед временем*\nглагол (+ дополнение) + место + время\nWe went to the cinema last night. · I've lived in Kyiv since 2010.\nShe walks to work every morning.\n\n*Порядок: как? + где? + когда?*\nShe sang beautifully at the concert last night.\n\n*Время может стоять и в начале*\nLast night we went to the cinema.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I like very much football. → ✓ I like football very much.\n✗ She speaks very well English. → ✓ She speaks English very well.\n✗ We go every summer to the sea. → ✓ We go to the sea every summer.\n✗ I met yesterday Anna. → ✓ I met Anna yesterday.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 109
+}

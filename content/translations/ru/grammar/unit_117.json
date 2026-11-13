@@ -1,0 +1,144 @@
+{
+ "exercises": {
+  "117.1.10": {
+   "explanation": "Похожа на: like + существительное.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nОна очень хорошо плавает. Плавает как рыба."
+  },
+  "117.1.3": {
+   "explanation": "Похож на: like + существительное.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nДумаешь, Джеймс похож на отца?"
+  },
+  "117.1.4": {
+   "explanation": "like + местоимение.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nОн меня раздражает. Терпеть не могу таких людей, как он."
+  },
+  "117.1.5": {
+   "explanation": "as + подлежащее + глагол.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nПочему ты не сделал так, как я тебе говорил?"
+  },
+  "117.1.6": {
+   "explanation": "Похожа на маму (она не мама): like.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nКак и у её мамы, у Кэтрин очень красивый голос."
+  },
+  "117.1.7": {
+   "explanation": "like + -ing.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nТы никогда не слушаешь. Говорить с тобой — как со стеной."
+  },
+  "117.1.8": {
+   "explanation": "as + подлежащее + глагол.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nМне больше нравилась комната такой, какой она была до ремонта."
+  },
+  "117.1.9": {
+   "explanation": "as usual.",
+   "prompt": "В некоторых предложениях нужно like (а не as). Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nПозвоню тебе завтра, как обычно, хорошо?"
+  },
+  "117.2.2": {
+   "prompt": "Какое предложение подходит к этому?\n\nМне нравится идея Тома."
+  },
+  "117.2.3": {
+   "prompt": "Какое предложение подходит к этому?\n\nМне надоела моя работа."
+  },
+  "117.2.4": {
+   "prompt": "Какое предложение подходит к этому?\n\nТы ездишь слишком быстро."
+  },
+  "117.2.5": {
+   "prompt": "Какое предложение подходит к этому?\n\nТы не обязан слушать моего совета."
+  },
+  "117.2.6": {
+   "prompt": "Какое предложение подходит к этому?\n\nЯ не смог сесть в поезде."
+  },
+  "117.3.2": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nНоги совсем замёрзли. Они ___."
+  },
+  "117.3.3": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nЯ играю в теннис много лет, но всё ещё играю ___."
+  },
+  "117.3.4": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nКогда-то у Мэрион была подработка ___."
+  },
+  "117.3.5": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nИнтересно, что это за здание. Оно похоже ___."
+  },
+  "117.3.6": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nБрат подарил мне эти часы ___ давно."
+  },
+  "117.3.7": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nОчень холодно для середины лета. ___."
+  },
+  "117.3.8": {
+   "prompt": "Дополните предложения: like или as + одно из: a beginner, blocks of ice, a birthday present, a child, a theatre, winter, a tour guide.\n\nЕму 22, но иногда он ведёт себя ___."
+  },
+  "117.4.10": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nПогода не изменилась. Такая же, ___ вчера."
+  },
+  "117.4.11": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nТы не такой, как другие мои знакомые. Не знаю никого ___ ты."
+  },
+  "117.4.12": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nНовость об их свадьбе стала для меня ___ полная неожиданность."
+  },
+  "117.4.13": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nЭтот чай ужасный. На вкус ___ вода."
+  },
+  "117.4.14": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nВдруг раздался ужасный грохот. Словно ___ взрыв бомбы."
+  },
+  "117.4.15": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nСейчас я работаю в магазине. Не прекрасно, но ___ временная работа подойдёт."
+  },
+  "117.4.16": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nБрайан студент, ___ большинство его друзей."
+  },
+  "117.4.2": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nХотел бы я иметь машину ___ твоя."
+  },
+  "117.4.3": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nХанна последние два месяца работает ___ официантка."
+  },
+  "117.4.4": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nМы видели Кевина вчера вечером. Он был очень весёлый, ___ всегда."
+  },
+  "117.4.5": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nТы тратишь много времени на вещи ___ целодневное сидение в кафе."
+  },
+  "117.4.6": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\n___ можешь себе представить, после такой долгой дороги мы очень устали."
+  },
+  "117.4.7": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nТом показал мне фото города таким, ___ он был тридцать лет назад."
+  },
+  "117.4.8": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nДом моего соседа полон интересных вещей. Он ___ музей."
+  },
+  "117.4.9": {
+   "prompt": "Вставьте like или as. Иногда возможны оба.\n\nВ некоторых странах Азии, ___ Япония, Индонезия и Таиланд, левостороннее движение."
+  }
+ },
+ "theory": [
+  {
+   "body": "*Like* = похожий на, такой, как:\nWhat a beautiful house! It's like a palace. (не as a palace)\nBe careful! The floor has been polished. It's like walking on ice. (не as walking)\nIt's raining again. I hate weather like this. (не as this)\n'What's that noise?' 'It sounds like a baby crying.' (не as a baby crying)\nЗдесь like — *предлог*, после него существительное (like a palace), местоимение (like this) или -ing (like walking).\nИногда like = *например*. Можно также *such as*:\nI enjoy water sports, like surfing, scuba diving and water-skiing. / … such as surfing …",
+   "title": "like = похожий на"
+  },
+  {
+   "body": "*As* = так же, как; в том же состоянии, что. as + *подлежащее + глагол*:\nI didn't move anything. I left everything as it was.\nYou should have done it as I showed you.\nТак же можно и like: I left everything like it was.\nСравните: You should have done it as I showed you. / … like I showed you. но You should have done it like this. (не as this)\nГоворим *as usual / as always*:\nYou're late as usual.\nAs always, Nick was the first to complain.\nГоворим *the same as …*: Your phone is the same as mine. (не the same like)",
+   "title": "as + подлежащее + глагол; as usual; the same as"
+  },
+  {
+   "body": "Иногда as (+ подлежащее + глагол) имеет другие значения. Например, после *do*:\nYou can do as you like. (= делай, что хочешь)\nThey did as they promised.\nТакже *as you know / as I said / as she expected / as I thought* и т. п. («как ты знаешь / как я говорил»):\nAs you know, it's Emma's birthday next week.\nAndy failed his driving test, as he expected.\nlike в этих выражениях обычно не употребляем, кроме say (like I said):\nAs I said yesterday, I'm sure we can solve the problem. / Like I said yesterday …",
+   "title": "do as you like; as you know / as I said"
+  },
+  {
+   "body": "As бывает и *предлогом* (as + существительное), но значение другое, чем у like:\nAs a taxi driver, I spend most of my working life in a car. (я таксист — это моя работа)\nEveryone in the family wants me to drive them to places. I'm like a taxi driver. (я не таксист, но как таксист)\n*As* (предлог) = в роли, в качестве:\nMany years ago I worked as a photographer. (я был фотографом)\nMany words, for example 'work' and 'rain', can be used as verbs or nouns.\nLondon is fine as a place to visit, but I wouldn't like to live there.\nThe news of the tragedy came as a great shock.\n\nСм. также: as … as — юнит 107; as (= одновременно / потому что) — 116; as if — 118.",
+   "title": "as + существительное (= в роли) и like + существительное"
+  },
+  {
+   "body": "*like (предлог) = как, похоже на + существительное / местоимение*\nShe sings like a professional. (но она не профессионал)\nDon't talk to me like that. · He looks like his father.\nlike + подлежащее + глагол (разговорно): Do it like I told you.\n\n*as (предлог) = в роли, будучи (это правда)*\nShe works as a teacher. (она учительница)\nHe used his coat as a pillow. · As your friend, I must tell you the truth.\n\n*as + подлежащее + глагол = так, как*\nDo it as I told you. · As you know, the meeting is at 10.\nas usual · as always · as I said · as expected\n\n*such as = например*\nsports such as football and tennis\n\n*like и as: сравните*\nAs a doctor, I advise you to rest. (я врач)\nLike a doctor, she told me to rest. (она не врач)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ She works like a nurse. (она медсестра) → ✓ She works as a nurse.\n✗ As usually, he was late. → ✓ As usual, he was late.\n✗ He looks as his father. → ✓ He looks like his father.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 117
+}

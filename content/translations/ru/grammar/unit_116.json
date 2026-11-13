@@ -1,0 +1,90 @@
+{
+ "exercises": {
+  "116.1.2": {
+   "prompt": "Объедините две части с помощью as (= одновременно).\n\nЯ слушал. / Она рассказывала свою историю."
+  },
+  "116.1.3": {
+   "prompt": "Объедините две части с помощью as (= одновременно).\n\nЯ обжёгся. / Я доставал горячее блюдо из духовки."
+  },
+  "116.1.4": {
+   "prompt": "Объедините две части с помощью as (= одновременно).\n\nЗрители аплодировали. / Две команды вышли на поле."
+  },
+  "116.1.5": {
+   "prompt": "Объедините две части с помощью as (= одновременно).\n\nПеред машиной выбежала собака. / Мы ехали по дороге."
+  },
+  "116.2.2": {
+   "prompt": "Объедините две части, начав с As (= потому что).\n\nсегодня государственный праздник / все государственные учреждения закрыты"
+  },
+  "116.2.3": {
+   "prompt": "Объедините две части, начав с As (= потому что).\n\nя не хотел никого беспокоить / я старался быть очень тихим"
+  },
+  "116.2.4": {
+   "prompt": "Объедините две части, начав с As (= потому что).\n\nя не могу пойти на концерт / можешь взять мой билет"
+  },
+  "116.2.5": {
+   "prompt": "Объедините две части, начав с As (= потому что).\n\nбыл прекрасный день / мы пошли гулять вдоль канала"
+  },
+  "116.3.3": {
+   "prompt": "Что значит as в этом предложении?\n\nТак как я устал, я рано лёг спать."
+  },
+  "116.3.4": {
+   "prompt": "Что значит as в этом предложении?\n\nК сожалению, когда я парковался, то задел машину сзади."
+  },
+  "116.3.5": {
+   "prompt": "Что значит as в этом предложении?\n\nПо мере того как мы поднимались на холм, мы всё больше уставали."
+  },
+  "116.3.6": {
+   "prompt": "Что значит as в этом предложении?\n\nМы решили поесть в другом месте, потому что дома не было еды."
+  },
+  "116.3.7": {
+   "prompt": "Что значит as в этом предложении?\n\nТак как мы редко пользуемся машиной, решили её продать."
+  },
+  "116.4.3": {
+   "explanation": "Одновременно: as подходит.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nОн уронил стакан, когда доставал его из шкафа."
+  },
+  "116.4.4": {
+   "explanation": "В течение времени: when.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nЯ потерял телефон, когда был в Лондоне."
+  },
+  "116.4.5": {
+   "explanation": "Одно после другого: when.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nКогда я окончил школу, я не знал, что делать."
+  },
+  "116.4.6": {
+   "explanation": "Одновременно: as.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nПоезд замедлился, подъезжая к станции."
+  },
+  "116.4.7": {
+   "explanation": "В течение времени: when.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nКогда я был ребёнком, я жил у моря."
+  },
+  "116.4.8": {
+   "explanation": "as = потому что.",
+   "prompt": "В некоторых предложениях as неправильно. Если предложение правильное, напишите OK. Если нет — напишите исправленную часть.\n\nМожем дойти до отеля пешком, потому что он недалеко."
+  }
+ },
+ "theory": [
+  {
+   "body": "*as* («когда, в то время как») — два действия происходят *одновременно*:\nWe all waved goodbye to Liz as she drove away. (махали, пока она отъезжала)\nAs I walked along the street, I looked in the shop windows.\nCan you turn off the light as you go out, please?\nИли что-то произошло посреди другого действия:\nKate slipped as she was getting off the bus.\nWe met Paul as we were leaving the hotel.\n*just as* = как раз в тот момент:\nJust as I sat down, the doorbell rang.\nI had to leave just as the conversation was getting interesting.\nas — также когда две вещи происходят вместе в течение *более долгого времени* («по мере того как»):\nAs the day went on, the weather got worse.\nI began to enjoy the job more as I got used to it.",
+   "title": "as = одновременно с"
+  },
+  {
+   "body": "*as* — только если две вещи происходят *одновременно*:\nAs I drove home, I listened to music.\nЕсли одно действие *после* другого — *when* (не as):\nWhen I got home, I had something to eat. (не as I got home)",
+   "title": "as или when?"
+  },
+  {
+   "body": "*As* также значит *«так как, потому что»*:\nAs I was hungry, I decided to find somewhere to eat.\nAs it's late and we're tired, let's get a taxi home.\nWe watched TV all evening as we didn't have anything better to do.\nAs I don't watch TV any more, I gave my television to a friend of mine.\nТак же можно употребить *since*: Since it's late and we're tired, let's get a taxi home.\n\nСравните as (= потому что) и when:\nDavid wasn't in the office as he was on holiday. (= потому что) / David lost his passport when he was on holiday. (= во время отпуска)\nAs they lived near us, we used to see them quite often. (= потому что) / When they lived near us, we used to see them quite often. (= в то время, когда жили рядом)\n\nСм. также: as … as — юнит 107; like и as — 117; as if — 118.",
+   "title": "as = потому что"
+  },
+  {
+   "body": "*as = в то время как, когда (два действия одновременно)*\nAs I was walking home, it started to rain.\nWe watched her as she opened the present.\nThe phone rang just as I was leaving.\n\n*as = по мере того как (постепенное изменение вместе)*\nAs the day went on, it got hotter. · As you get older, you understand more.\n\n*as = так как, потому что (причина уже известна)*\nAs it was raining, we stayed at home.\nAs I'm not feeling well, I'll stay in bed.\n(as в значении причины обычно в начале предложения)\n\n*as и when*\nwhen — для отдельных моментов или длительных периодов: When I was a child … (не As I was a child)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ As I was young, I lived in Odesa. → ✓ When I was young, I lived in Odesa.\n✗ As it will rain, take an umbrella. → ✓ As it's going to rain, take an umbrella.\n✗ Just as I left, the phone rang. (в процессе выхода) → ✓ Just as I was leaving, the phone rang.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 116
+}

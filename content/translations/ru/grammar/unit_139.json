@@ -1,0 +1,112 @@
+{
+ "exercises": {
+  "139.1.2": {
+   "prompt": "Какие слова сочетаются?\n\nblow out ___"
+  },
+  "139.1.3": {
+   "prompt": "Какие слова сочетаются?\n\ncarry out ___"
+  },
+  "139.1.4": {
+   "explanation": "Можно и put out a light, но здесь «a light» идёт с turn out.",
+   "prompt": "Какие слова сочетаются?\n\nput out ___"
+  },
+  "139.1.5": {
+   "prompt": "Какие слова сочетаются?\n\ntry out ___"
+  },
+  "139.1.6": {
+   "prompt": "Какие слова сочетаются?\n\nsort out ___"
+  },
+  "139.2.10": {
+   "prompt": "Дополните предложения глаголом + out.\n\nОтключили электричество, и весь свет ___."
+  },
+  "139.2.11": {
+   "prompt": "Дополните предложения глаголом + out.\n\nСначала мы думали, что она американка, но она ___ шведкой."
+  },
+  "139.2.12": {
+   "prompt": "Дополните предложения глаголом + out.\n\nИногда ___ дешевле поесть в ресторане, чем готовить дома."
+  },
+  "139.2.13": {
+   "prompt": "Дополните предложения глаголом + out.\n\nКак ты ___ о проекте? Кто-то рассказал?"
+  },
+  "139.2.14": {
+   "prompt": "Дополните предложения глаголом + out.\n\nПожарным понадобилось два часа, чтобы ___ пожар."
+  },
+  "139.2.15": {
+   "prompt": "Дополните предложения глаголом + out.\n\nНе могу ___, как вода попадает в дом."
+  },
+  "139.2.2": {
+   "prompt": "Дополните предложения глаголом + out.\n\nСтив в отличной форме. Он много занимается спортом и регулярно ___."
+  },
+  "139.2.3": {
+   "prompt": "Дополните предложения глаголом + out.\n\nДорогу закроют на два дня, пока ___ строительные работы."
+  },
+  "139.2.4": {
+   "prompt": "Дополните предложения глаголом + out.\n\nМы не успели всё обсудить на встрече. У нас ___ время."
+  },
+  "139.2.5": {
+   "prompt": "Дополните предложения глаголом + out.\n\nТы должен сам ___ эту проблему. Я не могу сделать это за тебя."
+  },
+  "139.2.6": {
+   "prompt": "Дополните предложения глаголом + out.\n\nМне нужно ___, что именно произошло. Пока непонятно."
+  },
+  "139.2.7": {
+   "prompt": "Дополните предложения глаголом + out.\n\nНовый препарат ___ на небольшой группе пациентов."
+  },
+  "139.2.8": {
+   "prompt": "Дополните предложения глаголом + out.\n\nЯ думал, что эти две книги одинаковые, пока кто-то не ___ на разницу."
+  },
+  "139.2.9": {
+   "prompt": "Дополните предложения глаголом + out.\n\nОни поженились несколько лет назад, но не ___, и они расстались."
+  },
+  "139.3.2": {
+   "prompt": "Посмотрите на картинку и дополните предложения глаголом + out.\n\n(Картинка: бородатый мужчина раздаёт листовки прохожим.) The man with the beard is ___ leaflets."
+  },
+  "139.3.3": {
+   "prompt": "Посмотрите на картинку и дополните предложения глаголом + out.\n\n(Картинка: раньше шёл дождь, а сейчас светит солнце.) The weather has ___."
+  },
+  "139.3.4": {
+   "prompt": "Посмотрите на картинку и дополните предложения глаголом + out.\n\n(Картинка: Салли и Ким занимаются на тренажёрах.) Sally and Kim are ___ at the gym."
+  },
+  "139.3.5": {
+   "prompt": "Посмотрите на картинку и дополните предложения глаголом + out.\n\n(Картинка: Джо держит пустую бутылку из-под воды в пустыне.) Joe has ___ water."
+  },
+  "139.3.6": {
+   "prompt": "Посмотрите на картинку и дополните предложения глаголом + out.\n\n(Картинка: Лиза озадаченно рассматривает новый фотоаппарат и инструкцию.) Lisa is trying to ___."
+  },
+  "139.4.2": {
+   "prompt": "Дополните диалог. Каждый раз употребляйте глагол + out.\n\nA: Этот рецепт выглядит интересно.\nB: Да, давай ___."
+  },
+  "139.4.3": {
+   "prompt": "Дополните диалог. Каждый раз употребляйте глагол + out.\n\nA: Сколько именно я тебе должен?\nB: Минутку. Мне нужно ___."
+  },
+  "139.4.4": {
+   "prompt": "Дополните диалог. Каждый раз употребляйте глагол + out.\n\nA: Что там с твоей проблемой с банком?\nB: Уже всё в порядке. Я сходил к ним, и мы ___."
+  },
+  "139.4.5": {
+   "prompt": "Дополните диалог. Каждый раз употребляйте глагол + out.\n\nA: Вы написали неправильную дату в этой форме.\nB: О, действительно. Спасибо, что ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "*go out* (погаснуть), *put out* a fire / a cigarette / a light (потушить), *turn out* a light (выключить свет), *blow out* a candle (задуть свечу)\nSuddenly all the lights in the building went out.\nI put the fire out with a fire extinguisher.\nI turned the lights out before leaving.\nWe don't need the candle. You can blow it out.",
+   "title": "out = не горит, не светит"
+  },
+  {
+   "body": "*work out* = тренироваться:\nRachel works out at the gym three times a week.\n*work out* = складываться, развиваться:\nGood luck for the future. I hope everything works out well for you.\nA: Why did James leave the company? B: Things didn't work out. (= не сложилось)\n*work out* (о расчётах) — выходить:\nThe total bill for three people is £97.35. That works out at £32.45 each.\n*work (something) out* = посчитать:\n345 × 76? I need a calculator. I can't work it out in my head.\n*work out* или *figure out* = понять, разобраться:\nInvestigators are trying to work out / figure out what caused the accident.",
+   "title": "work out"
+  },
+  {
+   "body": "*carry out* (приказ, эксперимент, опрос, расследование, план) — выполнять, проводить\nSoldiers are expected to carry out orders.\nAn investigation into the accident will be carried out.\n*point something out* (to somebody) = обратить внимание на что-то:\nI didn't realise I'd made a mistake until somebody pointed it out to me.\n*sort something out* = решить, упорядочить:\nThere are a few problems we need to sort out.\n*find out* that/what/when … , *find out about* … = узнать:\nThe police never found out who committed the crime.\nI checked a few websites to find out about hotels in the town.\n*turn out to be … / turn out good/nice* и т. п. / *turn out that …* — оказаться\nNobody believed Paul at first, but he turned out to be right. (= в итоге оказалось, что он был прав)\nI thought they knew each other, but it turned out that they'd never met.\n*give/hand things out* = раздавать каждому:\nAt the end of the lecture, the speaker gave out information sheets to the audience.\n*run out (of something)* — закончиться (запасы):\nWe ran out of petrol on the motorway. (= у нас кончился бензин)\n*try out* = опробовать:\nThe company is trying out some new software at the moment.\n\nСм. также: фразовые глаголы 1 — юнит 137; другие глаголы + out — юнит 138.",
+   "title": "Другие глаголы + out"
+  },
+  {
+   "body": "*out = не горит, не светит*\ngo out (об огне / свете) · put out (потушить) · turn out (a light — выключить) · blow out (a candle — задуть)\n*work out*\nтренироваться · сложиться (Things didn't work out.) · посчитать (work it out) · понять (work out / figure out why …) · work out at (= в сумме составлять)\n*Другие глаголы + out*\ncarry out (выполнить приказ / провести эксперимент) · find out (узнать) · give / hand out (раздать) · point out (обратить внимание) · run out (of) (закончиться) · sort out (уладить, упорядочить) · turn out (to be) (оказаться) · try out (опробовать)",
+   "title": "Структура: out"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ We ran out petrol. → ✓ We ran out of petrol.\n✗ It turned out being true. → ✓ It turned out to be true.\n✗ Can you find out it? → ✓ Can you find out about it?\n✗ Put out the fire it. → ✓ Put the fire out. / Put it out.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 139
+}

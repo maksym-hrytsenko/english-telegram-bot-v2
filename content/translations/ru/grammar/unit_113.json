@@ -1,0 +1,100 @@
+{
+ "exercises": {
+  "113.1.2": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\n___, я узнал её по фото."
+  },
+  "113.1.3": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\nСара была без пальто, ___."
+  },
+  "113.1.4": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\nМы решили пригласить их на вечеринку, ___."
+  },
+  "113.1.5": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\n___, мне удавалось объясниться."
+  },
+  "113.1.6": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\n___, в комнате было не тепло."
+  },
+  "113.1.7": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\nЯ не узнал её, ___."
+  },
+  "113.1.8": {
+   "prompt": "Дополните предложения: although + одно из: I didn't speak the language well / I had never seen her before / it was quite cold / I'd met her twice before / we don't like them very much / the heating was on / we've known each other a long time.\n\nМы не близкие друзья, ___."
+  },
+  "113.2.2a": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\n___ тщательное планирование, многое пошло не так."
+  },
+  "113.2.2b": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\n___ мы всё тщательно спланировали, многое пошло не так."
+  },
+  "113.2.3a": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\nЯ ушёл домой рано, ___ плохо себя чувствовал."
+  },
+  "113.2.3b": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\nНа следующий день я пошёл на работу, ___ всё ещё плохо себя чувствовал."
+  },
+  "113.2.4a": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\nКрис согласился на работу только ___ зарплаты, которая была очень высокой."
+  },
+  "113.2.4b": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\nСэм согласился на работу, ___ зарплату, которая была довольно низкой."
+  },
+  "113.2.5a": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\n___ было очень шумно, я спал довольно хорошо."
+  },
+  "113.2.5b": {
+   "prompt": "Дополните предложения: although / in spite of / because / because of.\n\nЯ не мог уснуть ___ шума."
+  },
+  "113.3.2": {
+   "prompt": "Объедините два предложения. Употребляйте слова в скобках.\n\nМы играли довольно хорошо. Мы проиграли. (in spite of)"
+  },
+  "113.3.3": {
+   "prompt": "Объедините два предложения. Употребляйте слова в скобках.\n\nЯ повредил ногу. Мне удалось дойти домой. (although)"
+  },
+  "113.3.4": {
+   "prompt": "Объедините два предложения. Употребляйте слова в скобках.\n\nМне понравился фильм. Сюжет был глупый. (in spite of)"
+  },
+  "113.3.5": {
+   "prompt": "Объедините два предложения. Употребляйте слова в скобках.\n\nМы живём в одном доме. Мы почти не видимся. (despite)"
+  },
+  "113.3.6": {
+   "prompt": "Объедините два предложения. Употребляйте слова в скобках.\n\nОни пришли на вечеринку. Их не приглашали. (even though)"
+  },
+  "113.4.2": {
+   "prompt": "Составьте предложение из слов в скобках, поставив though в конце.\n\nМне понравилось читать эту книгу. (very long)"
+  },
+  "113.4.3": {
+   "prompt": "Составьте предложение из слов в скобках, поставив though в конце.\n\nНам не понравилась еда. (ate)"
+  },
+  "113.4.4": {
+   "prompt": "Составьте предложение из слов в скобках, поставив though в конце.\n\nЛора очень приятная. (don't like / husband) I …"
+  }
+ },
+ "theory": [
+  {
+   "body": "В прошлом году Пол и Сара отдыхали у моря. Часто шёл дождь, но они отлично провели время. Можно сказать:\n*Although* it rained a lot, they had a good time. (= хотя часто шёл дождь, …)\nили: *In spite of* the rain, they had a good time. / *Despite* the rain, they had a good time. (= несмотря на дождь, …)",
+   "title": "although / in spite of / despite"
+  },
+  {
+   "body": "После *although* — *подлежащее + глагол*:\nAlthough it rained a lot, they had a good time.\nI didn't apply for the job although I had the necessary qualifications.\nСравните although (хотя) и because (потому что):\nWe went out although it was raining heavily.\nWe didn't go out because it was raining heavily.",
+   "title": "although + подлежащее + глагол"
+  },
+  {
+   "body": "После *in spite of* или *despite* — *существительное*, *местоимение* (this/that/what и т. п.) или *-ing*:\nIn spite of the rain, we had a good time.\nShe wasn't well, but in spite of this she continued working.\nIn spite of what I said yesterday, I still love you.\nI didn't apply for the job in spite of having the necessary qualifications.\nDespite = in spite of. Говорим in spite *of*, но despite (без of):\nShe wasn't well, but despite this she continued working. (не despite of this)\nМожно *'in spite of the fact (that) …'* и *'despite the fact (that) …'*:\nI didn't apply for the job in spite of the fact (that) / despite the fact (that) I had the necessary qualifications.\nСравните in spite of (несмотря на) и because of (из-за):\nWe went out in spite of the rain. (или … despite the rain.)\nWe didn't go out because of the rain.\n\nСравните although и in spite of / despite:\nAlthough the traffic was bad, / In spite of the traffic, we arrived on time. (не in spite of the traffic was bad)\nI couldn't sleep although I was very tired. / … despite being very tired. (не despite I was tired)",
+   "title": "in spite of / despite + существительное, местоимение или -ing"
+  },
+  {
+   "body": "*though* = although:\nI didn't apply for the job though I had the necessary qualifications.\nВ разговоре *though* часто ставим *в конце* предложения (= но, однако):\nThe house isn't so nice. I like the garden though. (= но сад мне нравится)\nI see them every day. I've never spoken to them though.\n*Even though* (но не просто 'even') близко к although:\nEven though I was really tired, I couldn't sleep. (не even I was really tired)\n\nСм. также: even — юнит 112.",
+   "title": "though, even though"
+  },
+  {
+   "body": "*although / though / even though + подлежащее + глагол (придаточное)*\nAlthough it was raining, we went out.\nEven though (сильнее) I was tired, I couldn't sleep.\nthough также в конце (разговорно) = однако: The house is small. I like it, though.\n\n*in spite of / despite + существительное / -ing / the fact that*\nIn spite of the rain, we went out. · Despite the rain, we went out.\nIn spite of being tired, I couldn't sleep.\nDespite the fact that it was raining, we went out.\n(после despite нет \"of\")\n\n*Сравните*\nAlthough it rained … (придаточное: подлежащее + глагол)\nIn spite of the rain … (существительное)",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Despite of the rain → ✓ Despite the rain / In spite of the rain\n✗ Although the rain, we went out. → ✓ Although it was raining / In spite of the rain, we went out.\n✗ In spite of it was raining → ✓ In spite of the fact that it was raining\n✗ Although she was ill, but she came. → ✓ Although she was ill, she came. (без but)",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 113
+}

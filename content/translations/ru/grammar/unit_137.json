@@ -1,0 +1,125 @@
+{
+ "exercises": {
+  "137.1.10": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nЯ иду за покупками. ___ примерно через час."
+  },
+  "137.1.11": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nНаша машина ___ на автостраде, и нам пришлось вызвать помощь."
+  },
+  "137.1.12": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nКак новая работа? Как ___?"
+  },
+  "137.1.2": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nЯ долго стою. Я немного ___."
+  },
+  "137.1.3": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nЭто очень загруженный аэропорт. Самолёты постоянно садятся и ___."
+  },
+  "137.1.4": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nКот пытался поймать птичку, но она вовремя ___."
+  },
+  "137.1.5": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nМы оказались в ловушке в здании. Мы не могли ___."
+  },
+  "137.1.6": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nЯ плохо тебя слышу. Можешь ___ немного?"
+  },
+  "137.1.7": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nУ Бена очень низкая зарплата, но её хватает, чтобы ___."
+  },
+  "137.1.8": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nВсё теперь такое дорогое. Цены сильно ___."
+  },
+  "137.1.9": {
+   "prompt": "Дополните предложения глаголом (be, break, come, fly, get, go, look, sit, speak, take) в правильной форме + словом (away, back, by, down, off, on, out, round, up).\n\nЯ услышал шум сзади, поэтому ___, чтобы посмотреть, что это."
+  },
+  "137.2.2": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nОтпуск почти закончился. На следующей неделе я уже буду ___ на работе."
+  },
+  "137.2.3": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nМы поднялись ___ на верхний этаж здания, чтобы полюбоваться видом."
+  },
+  "137.2.4": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nЗавтрашняя встреча будет тяжёлой. Я не ___ её с нетерпением."
+  },
+  "137.2.5": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nНа прошлой неделе ограбили банк. Грабители скрылись ___ 50 000 фунтов."
+  },
+  "137.2.6": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nЯ люблю смотреть ___ на звёзды в ночном небе."
+  },
+  "137.2.7": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nЯ сидел на кухне, когда птичка влетела ___ открытое окно."
+  },
+  "137.2.8": {
+   "prompt": "Дополните предложения словом из A (away, back, forward, in, out, up) и словом из B (about, at, through, to, with).\n\nОткуда ты знаешь о плане? Как ты ___ нём узнал?"
+  },
+  "137.3.2": {
+   "prompt": "Дополните предложения. Употребляйте один из этих фразовых глаголов + it/them/me: get out, give back, switch on, take off, throw away, wake up.\n\nЯ иду спать. Можешь ___ в 6:30?"
+  },
+  "137.3.3": {
+   "prompt": "Дополните предложения. Употребляйте один из этих фразовых глаголов + it/them/me: get out, give back, switch on, take off, throw away, wake up.\n\nМне что-то попало в глаз, и я не могу ___."
+  },
+  "137.3.4": {
+   "prompt": "Дополните предложения. Употребляйте один из этих фразовых глаголов + it/them/me: get out, give back, switch on, take off, throw away, wake up.\n\nМне не нравится, когда люди одалживают вещи и не ___."
+  },
+  "137.3.5": {
+   "prompt": "Дополните предложения. Употребляйте один из этих фразовых глаголов + it/them/me: get out, give back, switch on, take off, throw away, wake up.\n\nЯ хочу воспользоваться феном. Как ___?"
+  },
+  "137.3.6": {
+   "prompt": "Дополните предложения. Употребляйте один из этих фразовых глаголов + it/them/me: get out, give back, switch on, take off, throw away, wake up.\n\nМоя обувь грязная. Лучше ___, прежде чем войти в дом."
+  },
+  "137.4.10": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nA: Как разбилась ваза?\nB: Боюсь, я … , когда убирал. (over)"
+  },
+  "137.4.3": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nЭто книги Лизы. Мне нужно … ей. (back)"
+  },
+  "137.4.4": {
+   "explanation": "Его никто не смотрит — значит, речь о телевизоре.",
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nМожно выключить … . Его никто не смотрит. (off)"
+  },
+  "137.4.5": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nТихо! Мама спит. Я не хочу … . (up)"
+  },
+  "137.4.6": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nСегодня холодно. Тебе стоит … , если выходишь. (on)"
+  },
+  "137.4.7": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nЭто был лишь небольшой пожар. Мне удалось легко … . (out)"
+  },
+  "137.4.8": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nВ этой комнате темновато. … ? (on)"
+  },
+  "137.4.9": {
+   "prompt": "Дополните предложения. Употребляйте слово в скобках.\n\nA: Отель дороже, чем в прошлом году, когда мы здесь останавливались.\nB: Да, они … . (up)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Глаголы часто употребляются со словами: in, out, on, off, up, down, away, back, by, through, about, along, over, forward, round/around.\nПоэтому говорим *look out / get on / take off / run away* и т. п. Это *фразовые глаголы*.\nOn/off/out и т. п. часто употребляются с глаголами движения:\nThe bus was full. We couldn't get on.\nA woman got into the car and drove off.\nSarah is leaving tomorrow and coming back on Saturday.\nWhen I touched him on the shoulder, he turned round.",
+   "title": "Что такое фразовые глаголы?"
+  },
+  {
+   "body": "Часто второе слово придаёт глаголу особое значение:\nSorry I'm late. The car *broke down*. (= двигатель сломался)\nI never *found out* who sent me the flowers. (= так и не узнал)\nIt was my first flight. I was nervous as the plane *took off*. (= взлетел)\nI tried many times to contact her. In the end I *gave up*. (= перестал пытаться)\nHow was the exam? How did you *get on*? (= Как всё прошло?)\nMy French isn't good, but it's enough to *get by*. (= чтобы как-то справиться)",
+   "title": "Особое значение"
+  },
+  {
+   "body": "Иногда после фразового глагола идёт предлог: *look up at, run away from, keep up with, look forward to*.\nWe looked up at the plane as it flew above us.\nWhy did you run away from me?\nYou're walking too fast. I can't keep up with you.\nAre you looking forward to your trip?",
+   "title": "Фразовый глагол + предлог"
+  },
+  {
+   "body": "Иногда фразовый глагол имеет дополнение. Обычно возможны два места для него:\nI turned on the light. / I turned the light on.\nНо если дополнение — местоимение (it/them/me/him и т. п.), возможно только одно место:\nI turned it on. (не I turned on it)\nI'm going to take off my shoes / take my shoes off. Но: I'm going to take them off. (не take off them)\nDon't wake up the baby / wake the baby up. Но: Don't wake her up. (не wake up her)\nDon't throw away this box / throw this box away. Но: Don't throw it away. (не throw away it)\n\nСм. также: фразовые глаголы 2–9 — юниты 138–145.",
+   "title": "Место дополнения"
+  },
+  {
+   "body": "*глагол + частица (in, out, on, off, up, down, away, back, over, round …)*\nБуквальное значение: get on (a bus), go out, come back, sit down\nОсобое значение (учить целым выражением): give up (= бросить попытки), find out (= узнать), break down (= сломаться)\n\n*После некоторых идёт предлог*\nlook forward to · run away from · keep up with · get on with\n\n*Место дополнения (разделяемые глаголы)*\nсуществительное: оба места: turn on the light / turn the light on\nместоимение (it, them, me, him …): ТОЛЬКО внутри: turn it on (не turn on it)\nНекоторые глаголы никогда не разделяются (look after, get over, run into): look after the children / look after them",
+   "title": "Структура: как работают фразовые глаголы"
+  },
+  {
+   "body": "*Советы*\nучи их во фразах с дополнением: take off your shoes, turn down the music\nгруппируй по частице (юниты 138–145) или по теме\nзамечай их в фильмах и песнях — в разговорном английском они очень распространены\n\nСамые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Turn off it. → ✓ Turn it off.\n✗ Pick up them. → ✓ Pick them up.\n✗ I'm looking forward to see you. → ✓ I'm looking forward to seeing you.\n✗ She looked the baby after. → ✓ She looked after the baby.",
+   "title": "Как их учить; типичные ошибки"
+  }
+ ],
+ "unit": 137
+}

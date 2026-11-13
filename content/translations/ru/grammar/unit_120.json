@@ -1,0 +1,90 @@
+{
+ "exercises": {
+  "120.1.2": {
+   "prompt": "Дополните предложения с by.\n\nМне нужно быть в аэропорту не позднее 8:30.\nI have to be at the airport …"
+  },
+  "120.1.3": {
+   "prompt": "Дополните предложения с by.\n\nДай знать не позднее субботы, придёшь ли на вечеринку.\n… whether you can come to the party."
+  },
+  "120.1.4": {
+   "prompt": "Дополните предложения с by.\n\nПожалуйста, будьте здесь не позднее 2.\nPlease make sure that …"
+  },
+  "120.1.5": {
+   "prompt": "Дополните предложения с by.\n\nЕсли выедем сейчас, должны приехать не позднее обеда.\nIf we leave now, …"
+  },
+  "120.2.10": {
+   "prompt": "Вставьте by или until.\n\n«Ты ещё будешь в офисе в 6:30?» — «Нет, я ___ того времени уже уйду домой.»"
+  },
+  "120.2.11": {
+   "prompt": "Вставьте by или until.\n\nНа следующей неделе я переезжаю в новую квартиру. ___ того времени живу у друга."
+  },
+  "120.2.12": {
+   "prompt": "Вставьте by или until.\n\nУ меня много работы. ___ я закончу, уже пора будет спать."
+  },
+  "120.2.13": {
+   "prompt": "Вставьте by или until.\n\nУ нас полно времени. Фильм начнётся только в 8:30 (doesn't start ___ 8.30)."
+  },
+  "120.2.14": {
+   "prompt": "Вставьте by или until.\n\nНадеются, что новый мост достроят ___ конца года."
+  },
+  "120.2.2": {
+   "prompt": "Вставьте by или until.\n\nИзвини, мне нужно идти. Я должен быть дома ___ 5."
+  },
+  "120.2.3": {
+   "prompt": "Вставьте by или until.\n\nПо прогнозу, непогода продлится ___ выходных."
+  },
+  "120.2.4": {
+   "prompt": "Вставьте by или until.\n\nНе знаю, подаваться на эту работу или нет. Нужно решить ___ пятницы."
+  },
+  "120.2.5": {
+   "prompt": "Вставьте by или until.\n\nДумаю, подожду ___ четверга, прежде чем решать."
+  },
+  "120.2.6": {
+   "prompt": "Вставьте by или until.\n\nЯ всё ещё жду звонка от Тома. Он уже должен был позвонить (___ now)."
+  },
+  "120.2.7": {
+   "prompt": "Вставьте by или until.\n\nМне нужно оплатить счёт. Его нужно оплатить ___ завтра."
+  },
+  "120.2.8": {
+   "prompt": "Вставьте by или until.\n\nНе оплачивай счёт сегодня. Подожди ___ завтра."
+  },
+  "120.2.9": {
+   "prompt": "Вставьте by или until.\n\nМы ещё не докрасили дом. Надеемся закончить ___ вторника."
+  },
+  "120.4.2": {
+   "prompt": "Дополните предложения, начав с By the time … .\n\nЯ собирался успеть на поезд, но добирался до вокзала дольше, чем думал.\n___, my train had already left."
+  },
+  "120.4.3": {
+   "prompt": "Дополните предложения, начав с By the time … .\n\nЯ хотел пойти по магазинам после работы, но закончил гораздо позже, чем ожидал.\n___, it was too late to go shopping."
+  },
+  "120.4.4": {
+   "prompt": "Дополните предложения, начав с By the time … .\n\nЯ увидел двух мужчин, которые пытались угнать машину. Я вызвал полицию, но она приехала не сразу.\n___, the two men had disappeared."
+  },
+  "120.4.5": {
+   "prompt": "Дополните предложения, начав с By the time … .\n\nМы поднимались на гору очень долго. На вид времени почти не осталось.\n___, we had to come down again."
+  }
+ },
+ "theory": [
+  {
+   "body": "*by …* = не позднее, к:\nI sent the documents today, so they should arrive by Monday. (= в понедельник или раньше)\nWe'd better hurry. We have to be home by 5 o'clock.\nWhere's Sarah? She should be here by now. (= уже должна быть здесь)\nThis milk has to be used by 14 August.",
+   "title": "by = не позднее"
+  },
+  {
+   "body": "*until* (или *till*) — *как долго длится* ситуация («до»):\nA: Shall we go now? B: No, let's wait until it stops raining. / … till it stops raining.\nI was very tired this morning. I stayed in bed until half past ten. / I didn't get up until half past ten.\nСравните until и by:\nЧто-то *длится до* определённого момента:\nJoe will be away until Monday. (вернётся в понедельник)\nI'll be working until 11.30. (закончу в 11:30)\nЧто-то *произойдёт к* определённому моменту (не позднее):\nJoe will be back by Monday. (= не позднее понедельника)\nI'll have finished my work by 11.30. (= не позднее 11:30)",
+   "title": "until и by"
+  },
+  {
+   "body": "Можно сказать *'by the time something happens'* («к тому времени, как …»):\nIt's too late to go to the bank now. By the time we get there, it will be closed.\nYou'll need plenty of time at the airport. By the time you check in and go through security, it will be time for your flight.\nHurry up! By the time we get to the cinema, the film will already have started.\nО прошлом — *'by the time something happened'*:\nKaren's car broke down on the way to the party last night. By the time she arrived, most of the other guests had left.\nI had a lot of work to do yesterday evening. I was very tired by the time I finished.\nWe went to the cinema last night. It took us a long time to park. By the time we got to the cinema, the film had already started.\nМожно также *by then* или *by that time* («к тому времени»):\nKaren finally got to the party at midnight, but by then most of the other guests had left.\n\nСм. также: will be doing и will have done — юнит 24; by (другие значения) — 42B, 60B, 128.",
+   "title": "by the time … ; by then"
+  },
+  {
+   "body": "*by + время = не позднее (крайний срок)*\nI'll be home by 7. (в 7 или раньше) · Please reply by Friday.\n*until / till = до какого-то времени (ситуация длится, потом прекращается)*\nI'll be at work until 7. (с этого момента до 7) · Wait until I come back.\n\n*Проверка: что-то длится или это крайний срок?*\nдлится → until: I'll stay until Friday.\nпроизойдёт к определённому моменту → by: I'll finish it by Friday.\nnot … until = не раньше: I won't be back until 10. (= вернусь в 10, не раньше)\n\n*by the time + придаточное = к тому времени, как*\nBy the time we got to the cinema, the film had started.\nBy the time you arrive, I'll have finished.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I'll wait by 6. → ✓ I'll wait until 6.\n✗ Finish the report until Monday. → ✓ Finish the report by Monday.\n✗ By the time I will arrive … → ✓ By the time I arrive …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 120
+}

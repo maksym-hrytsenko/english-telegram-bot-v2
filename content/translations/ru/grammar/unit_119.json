@@ -1,0 +1,117 @@
+{
+ "exercises": {
+  "119.1.10": {
+   "prompt": "Вставьте for или during.\n\nПрезидент выступила с короткой речью. Она говорила ___ всего десять минут."
+  },
+  "119.1.11": {
+   "prompt": "Вставьте for или during.\n\nМы приехали голодные. Мы ничего не ели ___ дороги."
+  },
+  "119.1.12": {
+   "prompt": "Вставьте for или during.\n\nМы приехали голодные. Мы ничего не ели ___ восемь часов."
+  },
+  "119.1.3": {
+   "prompt": "Вставьте for или during.\n\nВчера вечером я был в театре. Встретил Сью ___ антракта."
+  },
+  "119.1.4": {
+   "prompt": "Вставьте for или during.\n\nНа прошлой неделе мне было очень плохо. Я почти ничего не ел ___ три дня."
+  },
+  "119.1.5": {
+   "prompt": "Вставьте for или during.\n\nДвижение было ужасное. Мы простояли в пробке ___ два часа."
+  },
+  "119.1.6": {
+   "prompt": "Вставьте for или during.\n\nПроизводство на фабрике серьёзно пострадало ___ забастовки."
+  },
+  "119.1.7": {
+   "prompt": "Вставьте for или during.\n\nСара очень на меня рассердилась. Она не разговаривала со мной ___ неделю."
+  },
+  "119.1.8": {
+   "prompt": "Вставьте for или during.\n\nУ меня мало свободного времени ___ недели, но на выходных отдыхаю."
+  },
+  "119.1.9": {
+   "prompt": "Вставьте for или during.\n\nМне нужен перерыв. Наверное, уеду куда-нибудь ___ несколько дней."
+  },
+  "119.2.10": {
+   "prompt": "Вставьте during или while.\n\nПожалуйста, не перебивай меня, ___ я говорю."
+  },
+  "119.2.11": {
+   "prompt": "Вставьте during или while.\n\n___ фестиваля здесь почти невозможно найти номер в отеле."
+  },
+  "119.2.12": {
+   "prompt": "Вставьте during или while.\n\nМы приехали голодные. Мы ничего не ели, ___ были в дороге."
+  },
+  "119.2.3": {
+   "prompt": "Вставьте during или while.\n\nЯ встретил Майка, ___ ходил по магазинам."
+  },
+  "119.2.4": {
+   "prompt": "Вставьте during или while.\n\n___ я был в отпуске, я вообще не пользовался телефоном."
+  },
+  "119.2.5": {
+   "prompt": "Вставьте during или while.\n\nЯ многому научился ___ курса. Преподаватели были очень хорошие."
+  },
+  "119.2.6": {
+   "prompt": "Вставьте during или while.\n\n___ ночи было очень шумно. Что это было?"
+  },
+  "119.2.7": {
+   "prompt": "Вставьте during или while.\n\nМеня не было много лет. ___ это время многое изменилось."
+  },
+  "119.2.8": {
+   "prompt": "Вставьте during или while.\n\nЧто они говорили обо мне, ___ меня не было в комнате?"
+  },
+  "119.2.9": {
+   "prompt": "Вставьте during или while.\n\nКогда я куда-то лечу, я никогда ничего не ем ___ полёта."
+  },
+  "119.3.1": {
+   "prompt": "Вставьте during, for или while.\n\nКогда-то я жил в Берлине. Я прожил там ___ пять лет."
+  },
+  "119.3.10": {
+   "prompt": "Вставьте during, for или while.\n\nНикто не знает, сколько людей погибло ___ войны."
+  },
+  "119.3.2": {
+   "prompt": "Вставьте during, for или while.\n\nОдин из бегунов упал ___ забега, но сумел встать и продолжить."
+  },
+  "119.3.3": {
+   "prompt": "Вставьте during, for или while.\n\nНикто не навестил меня, ___ я лежал в больнице."
+  },
+  "119.3.4": {
+   "prompt": "Вставьте during, for или while.\n\nСтарайся не ездить ___ часа пик."
+  },
+  "119.3.5": {
+   "prompt": "Вставьте during, for или while.\n\nЯ очень устал. Спал ___ десять часов."
+  },
+  "119.3.6": {
+   "prompt": "Вставьте during, for или while.\n\nПодержишь мою сумку, ___ я меряю эту куртку?"
+  },
+  "119.3.7": {
+   "prompt": "Вставьте during, for или while.\n\nНе знаю точно, когда мы приедем, но где-то ___ второй половины дня."
+  },
+  "119.3.8": {
+   "prompt": "Вставьте during, for или while.\n\nНа прошлой неделе мне было плохо. Я почти ничего не ел ___ три дня."
+  },
+  "119.3.9": {
+   "prompt": "Вставьте during, for или while.\n\nМой телефон зазвонил, ___ мы ужинали."
+  }
+ },
+ "theory": [
+  {
+   "body": "*during* («во время») = в какой-то момент между началом и концом чего-то:\nI fell asleep during the movie. (= где-то во время фильма)\nWe met some really nice people during our holiday.\nThe ground is wet. It must have rained during the night.\nСо словами времени (the morning, the night, the summer и т. п.) обычно можно *in* или *during*:\nIt rained in the night. / … during the night.\nIt's lovely here during the summer. / … in the summer.",
+   "title": "during"
+  },
+  {
+   "body": "*for* (+ промежуток времени) — *как долго* что-то длится:\nWe watched TV for two hours last night.\nJess is going away for a week in September.\nHow are you? I haven't seen you for ages.\nAre you going away for the weekend?\nduring *не* употребляем, чтобы сказать, как долго:\nIt rained for three days without stopping. (не during three days)\nduring — *когда* что-то происходит (не как долго):\n'When did you fall asleep?' 'During the movie.'\n'How long were you asleep?' 'For half an hour.'",
+   "title": "for и during"
+  },
+  {
+   "body": "*during + существительное*:\nI fell asleep during the movie.\nWe met a lot of interesting people during our holiday.\nRobert suddenly began to feel ill during the exam.\n*while + подлежащее + глагол* («пока, в то время как»):\nI fell asleep while I was watching TV.\nWe met a lot of interesting people while we were on holiday.\nRobert suddenly began to feel ill while he was doing the exam.\nЕщё примеры с while:\nWe saw Clare while we were waiting for the bus.\nWhile you were out, there was a phone call for you.\nAlex read a book while Amy watched TV.\nО будущем после while — *настоящее* время (не will; юнит 25):\nI'm going to Moscow next week. I hope the weather will be good while I'm there. (не while I will be)\nWhat are you going to do while you're waiting? (не while you'll be waiting)\n\nСм. также: for и since — юнит 12A; while + -ing — 68B.",
+   "title": "during и while"
+  },
+  {
+   "body": "*for + период = сколько времени*\nI've been here for two hours. · We stayed for a week.\n\n*during + существительное = когда (в какой-то момент в течение события / периода)*\nI fell asleep during the film. · during the night · during the war\nduring отвечает на КОГДА? · for — на СКОЛЬКО?\nIt rained for three days during our holiday.\n\n*while + подлежащее + глагол = пока, в то время как*\nI fell asleep while I was watching the film.\nWhile you were out, somebody called.\nМожно и while + -ing: while watching TV\n\n*Сравните*\nduring + существительное: during the lesson\nwhile + придаточное: while the teacher was talking",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ I waited during two hours. → ✓ I waited for two hours.\n✗ during I was sleeping → ✓ while I was sleeping\n✗ while the film → ✓ during the film\n✗ While I will be away, … → ✓ While I'm away, …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 119
+}

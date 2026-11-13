@@ -1,0 +1,87 @@
+{
+ "exercises": {
+  "114.1.2": {
+   "prompt": "Софи идёт на долгую прогулку за городом. Вы советуете ей взять некоторые вещи. Дополните предложения с in case.\n\n(может, она проголодается) You should take some chocolate ___."
+  },
+  "114.1.3": {
+   "prompt": "Софи идёт на долгую прогулку за городом. Вы советуете ей взять некоторые вещи. Дополните предложения с in case.\n\n(может, пойдёт дождь) You'll need an anorak ___."
+  },
+  "114.1.4": {
+   "prompt": "Софи идёт на долгую прогулку за городом. Вы советуете ей взять некоторые вещи. Дополните предложения с in case.\n\n(может, ей захочется пить) Take plenty of water ___."
+  },
+  "114.1.5": {
+   "prompt": "Софи идёт на долгую прогулку за городом. Вы советуете ей взять некоторые вещи. Дополните предложения с in case.\n\n(ей может понадобиться кому-то позвонить) Don't forget your phone ___."
+  },
+  "114.1.6": {
+   "prompt": "Софи идёт на долгую прогулку за городом. Вы советуете ей взять некоторые вещи. Дополните предложения с in case.\n\n(может, ей станет одиноко) Shall I come with you ___?"
+  },
+  "114.2.2": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте in case.\n\nВаша подруга надолго уезжает. Возможно, вы не увидитесь до её отъезда, поэтому прощаетесь сейчас.\nI'll say goodbye now …"
+  },
+  "114.2.3": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте in case.\n\nВы с подругой покупаете продукты. Возможно, что-то забыли. Список у подруги.\nCan you … ?"
+  },
+  "114.2.4": {
+   "prompt": "Что вы скажете в этой ситуации? Употребляйте in case.\n\nПодруга только что купила джинсы, не примерив. Возможно, не подойдут.\nKeep …"
+  },
+  "114.3.2": {
+   "prompt": "Дополните предложения с in case.\n\nЯ подумал, что могу забыть название книги, поэтому записал его.\nI wrote down the name of the book ___."
+  },
+  "114.3.3": {
+   "prompt": "Дополните предложения с in case.\n\nЯ подумал, что родители могут волноваться, поэтому позвонил им.\nI phoned my parents ___."
+  },
+  "114.3.4": {
+   "prompt": "Дополните предложения с in case.\n\nЯ написал Лизе, но она не ответила. Я написал ещё раз, потому что, может, она не получила первое письмо.\nI sent her another email ___."
+  },
+  "114.3.5": {
+   "prompt": "Дополните предложения с in case.\n\nВ отпуске во Франции я познакомился с людьми. Они сказали, что когда-нибудь могут приехать в Лондон. Я живу в Лондоне, поэтому дал им свой номер.\nI gave them my phone number ___."
+  },
+  "114.4.10": {
+   "prompt": "Вставьте in case или if.\n\nМне посоветовали оформить страховку ___ за границей понадобится лечение."
+  },
+  "114.4.3": {
+   "prompt": "Вставьте in case или if.\n\nНадеюсь, ты когда-нибудь приедешь в Австралию. ___ приедешь, обязательно заходи к нам."
+  },
+  "114.4.4": {
+   "prompt": "Вставьте in case или if.\n\nЯ сделал копию документа ___ что-то случится с оригиналом."
+  },
+  "114.4.5": {
+   "prompt": "Вставьте in case или if.\n\nЭта книга принадлежит Кейт. Передашь ей, ___ увидишь?"
+  },
+  "114.4.6": {
+   "prompt": "Вставьте in case или if.\n\nНапиши на сумке своё имя и номер телефона ___ её потеряешь."
+  },
+  "114.4.7": {
+   "prompt": "Вставьте in case или if.\n\nОбратись в бюро находок, ___ потеряешь сумку."
+  },
+  "114.4.8": {
+   "prompt": "Вставьте in case или if.\n\nСигнализация сработает, ___ кто-то попытается проникнуть в дом."
+  },
+  "114.4.9": {
+   "prompt": "Вставьте in case или if.\n\nНужно пристегнуть велосипед к чему-нибудь ___ кто-то попытается его украсть."
+  }
+ },
+ "theory": [
+  {
+   "body": "Your car should have a spare wheel *in case* you have a puncture. (= на случай, если проколешь колесо)\n*in case something happens* = потому что это может произойти («на случай, если»).\nЕщё примеры:\nI'd better write down my password in case I forget it.\nShall I draw a map for you in case you have a problem finding our house?\nI'll remind them about the meeting in case they've forgotten.\n*just in case* — для меньшей вероятности («на всякий случай»):\nI don't think it will rain, but I'll take an umbrella just in case.\nПосле in case will *не* употребляем (см. также юнит 25):\nI'll write down my password in case I forget it. (не in case I will forget)",
+   "title": "in case"
+  },
+  {
+   "body": "In case и if — не одно и то же. *in case* объясняет, *зачем* кто-то что-то делает (или не делает): делаем что-то *сейчас* на случай, если что-то произойдёт позже.\nin case: We'll buy some more food in case Tom comes. (= возможно, Том придёт; купим еду сейчас — придёт он или нет; если придёт, еда уже будет)\nif: We'll buy some more food if Tom comes. (= если придёт — докупим; если нет — не будем)\nI'll give you my phone number in case you need to contact me. / You can call me on this number if you need to contact me.\nYou should insure your bike in case it is stolen. / You should inform the police if your bike is stolen.",
+   "title": "in case и if"
+  },
+  {
+   "body": "*in case + прошедшее время* — объясняем, зачем кто-то что-то сделал:\nI gave him my phone number in case he needed to contact me.\nI drew a map for Sarah in case she had a problem finding our house.\nWe rang the doorbell again in case they hadn't heard it the first time.\n\n*in case of* = в случае (особенно в объявлениях, инструкциях):\nIn case of fire, please leave the building as quickly as possible. (= в случае пожара)\nIn case of emergency, call this number.\n\nСм. также: if — юниты 25, 38–40.",
+   "title": "in case + past; in case of"
+  },
+  {
+   "body": "*in case = на случай, если (мера предосторожности)*\nTake an umbrella in case it rains. (= может пойти дождь, так что возьми сейчас)\nI'll write down your number in case I forget it.\nПосле in case — настоящее время для будущего (не will): in case it rains (не in case it will rain)\nПрошлое: I took an umbrella in case it rained.\n\n*in case ≠ if*\nWe'll buy food in case people come. (купим сейчас, в любом случае)\nWe'll buy food if people come. (только если придут)\n\n*in case of + существительное (объявления, инструкции) = в случае*\nIn case of fire, use the stairs.\n\n*just in case = на всякий случай*\nI don't think I'll need it, but I'll take it just in case.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Take a coat in case it will be cold. → ✓ … in case it's cold.\n✗ I'll call you in case I'm late. (в значении «только если») → ✓ I'll call you if I'm late.\n✗ In case of it rains … → ✓ In case it rains … / In case of rain …",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 114
+}

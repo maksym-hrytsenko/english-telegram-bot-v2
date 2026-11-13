@@ -1,0 +1,146 @@
+{
+ "exercises": {
+  "110.1.10": {
+   "explanation": "После were.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nКогда я пришёл, мои друзья уже были там."
+  },
+  "110.1.3": {
+   "explanation": "Глагол из одного слова: наречие перед ним.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ обычно принимаю душ утром."
+  },
+  "110.1.4": {
+   "explanation": "После am/is/are.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ обычно голоден, когда прихожу с работы."
+  },
+  "110.1.5": {
+   "explanation": "Наречие перед глаголом из одного слова.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nСтив почти никогда не сердится."
+  },
+  "110.1.6": {
+   "explanation": "Наречие перед глаголом из одного слова.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ позвонил ему, а ещё отправил письмо."
+  },
+  "110.1.7": {
+   "explanation": "Перед have to.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nТы не слушаешь! Мне всегда приходится повторять."
+  },
+  "110.1.8": {
+   "explanation": "После первого глагола (have).",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nЯ никогда не работал на фабрике."
+  },
+  "110.1.9": {
+   "explanation": "have здесь — основной глагол.",
+   "prompt": "Правильный ли порядок слов? Если да, напишите OK. Если нет — напишите исправленное предложение.\n\nМне никогда не хватает времени. Я всегда занят."
+  },
+  "110.2.2": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nКэтрин очень щедрая. (always)"
+  },
+  "110.2.3": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nМне не нужно работать в воскресенье. (usually)"
+  },
+  "110.2.4": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nТы смотришь телевизор вечером? (always)"
+  },
+  "110.2.5": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nМартин учит испанский, а также японский. (also)\nMartin is learning Spanish and he …"
+  },
+  "110.2.6a": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nМы были в отпуске в Испании. (all)"
+  },
+  "110.2.6b": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nМы жили в одном отеле. (all)"
+  },
+  "110.2.6c": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nМы отлично провели время. (all)"
+  },
+  "110.2.7a": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nНовый отель дорогой. (probably)"
+  },
+  "110.2.7b": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nЖить там стоит дорого. (probably)"
+  },
+  "110.2.8a": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nЯ могу тебе помочь. (probably)"
+  },
+  "110.2.8b": {
+   "prompt": "Перепишите предложения, добавив слово в скобках.\n\nЯ не могу тебе помочь. (probably)"
+  },
+  "110.3.10": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nВозможно, я вижу тебя в последний раз. ___ снова. (meet / never / we / might)"
+  },
+  "110.3.11": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nСпасибо за приглашение, но ___ прийти на вечеринку. (probably / I / be / won't)"
+  },
+  "110.3.12": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nЯ ухожу на час. ___ здесь, когда я вернусь? (still / be / you / will)"
+  },
+  "110.3.13": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nХелен часто уезжает. ___ дома. (is / hardly ever / she)"
+  },
+  "110.3.14": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nЕсли бы мы не ехали в одном поезде, ___ друг друга. (never / met / we / would / have)"
+  },
+  "110.3.15": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nСегодня дорога заняла много времени. ___ так долго. (doesn't / take / it / always)"
+  },
+  "110.3.16a": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\n___ уставшие, поэтому we all fell. (all / were / we) (all / we / fell)"
+  },
+  "110.3.16b": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nWe were all уставшие, поэтому ___. (all / were / we) (all / we / fell)"
+  },
+  "110.3.17a": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nТаня ___, что позвонит, но she never does. (says / always) (does / she / never)"
+  },
+  "110.3.17b": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nТаня always says, что позвонит, но ___. (says / always) (does / she / never)"
+  },
+  "110.3.2": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nНаш кот ___ под кроватью. (usually / sleeps)"
+  },
+  "110.3.3": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nЗдесь много отелей. ___ найти, где остановиться. (usually / it / easy / is)"
+  },
+  "110.3.4": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nМарк и Эми ___ в Манчестере. (both / were / born)"
+  },
+  "110.3.5": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nЛиза хорошо играет на пианино. ___ очень хорошо. (sing / she / also / can)"
+  },
+  "110.3.6": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nКак ты ездишь на работу? ___ на автобусе? (usually / you / do / go)"
+  },
+  "110.3.7": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nЯ вижу их каждый день, но ___ с ними. (never / I / have / spoken)"
+  },
+  "110.3.8": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nМы не переехали. ___ там же. (we / still / are / living)"
+  },
+  "110.3.9": {
+   "prompt": "Дополните предложения. Расставьте слова в скобках в правильном порядке.\n\nВ этом магазине всегда людно. ___ долго, пока обслужат. (have / you / always / to wait)"
+  }
+ },
+ "theory": [
+  {
+   "body": "Некоторые наречия (например, always, also, probably) стоят *возле глагола* в середине предложения:\nEmily always drives to work.\nWe were feeling very tired and we were also hungry.\nThe meeting will probably be cancelled.\n\nЕсли глагол из *одного слова* (drives/cooked и т. п.), наречие стоит *перед* ним:\nEmily always drives to work.\nI almost fell as I was going down the stairs.\nI cleaned the house and also cooked the dinner. (не cooked also)\nLaura hardly ever watches television and rarely reads newspapers.\n'Shall I give you my address?' 'No, I already have it.'\nЭти наречия стоят *перед have to …*:\nJoe never phones me. I always have to phone him. (не I have always to phone)\nНо *после am/is/are/was/were*:\nWe were feeling very tired and we were also hungry. (не also were)\nYou're always late. You're never on time.\nThe traffic isn't usually as bad as it was this morning.",
+   "title": "Наречия в середине предложения"
+  },
+  {
+   "body": "Если глагол из *нескольких слов* (can remember / will be cancelled и т. п.), наречие обычно стоит *после первого глагола* (can/doesn't/will и т. п.):\nI can never remember her name.\nClare doesn't usually drive to work.\nAre you definitely going away next week?\nThe meeting will probably be cancelled.\nYou've always been very kind to me.\nJack can't cook. He can't even boil an egg.\nDo you still work for the same company?\nThe house was only built a year ago and it's already falling down.\n*probably* стоит *перед отрицанием* (isn't/won't и т. п.):\nI probably won't see you. / I'll probably not see you. (но не I won't probably)",
+   "title": "Два глагола и больше: после первого"
+  },
+  {
+   "body": "*all* и *both* тоже стоят возле глагола в середине предложения:\nWe all felt ill after the meal. (не felt all ill)\nMy parents are both teachers.\nSarah and Jane have both applied for the job.\nMy friends are all going out tonight.\n\nИногда вместо повтора части предложения употребляем is/will/did и т. п. (юнит 51). Тогда always/never и т. п. ставим *перед* глаголом:\nHe always says he won't be late, but he always is. (= он всегда опаздывает)\nI've never done it and I never will. (= и никогда не сделаю)\n\nСм. также: порядок слов 1 — юнит 109.",
+   "title": "all и both; always/never перед повторяемым вспомогательным"
+  },
+  {
+   "body": "*Наречия в середине предложения: always, usually, often, sometimes, never, ever, also, just, already, still, all, both, probably, certainly*\n\n*Перед основным глаголом из одного слова*\nShe always gets up early. · I also speak French. · We both like it.\n\n*После am / is / are / was / were*\nShe is always late. · They were both tired.\n\n*После первого вспомогательного (have, will, can, must …)*\nI have never been there. · You can always call me. · They will probably come.\nЕсли вспомогательных два — после первого: I have never been asked.\n\n*В отрицаниях probably / certainly — перед won't / isn't*\nHe probably won't come. · She certainly isn't happy.",
+   "title": "Структура, которую нужно запомнить"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ She gets always up early. → ✓ She always gets up early.\n✗ I always am tired. → ✓ I am always tired.\n✗ I never have been there. → ✓ I have never been there.\n✗ He won't probably come. → ✓ He probably won't come.",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 110
+}

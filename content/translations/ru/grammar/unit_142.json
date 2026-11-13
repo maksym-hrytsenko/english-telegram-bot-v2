@@ -1,0 +1,103 @@
+{
+ "exercises": {
+  "142.1.2": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: раньше — полки на стене; теперь — стена пустая.) There used to be some shelves on the wall, but I ___."
+  },
+  "142.1.3": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: высокий мужчина в комнате с очень низким потолком.) The ceiling was so low, he couldn't ___ straight."
+  },
+  "142.1.4": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: женщина крутит регулятор громкости радио.) She couldn't hear the radio very well, so she ___."
+  },
+  "142.1.5": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: люди на остановке поставили сумки на землю.) While they were waiting for the bus, they ___ on the ground."
+  },
+  "142.1.6": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: деревья лежат на земле после бури.) A few trees ___ in the storm last week."
+  },
+  "142.1.7": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: новые шторы ещё в упаковке у окна.) We've got some new curtains, but we haven't ___ yet."
+  },
+  "142.1.8a": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: ключи Лизы на полу; она наклоняется и берёт их.) Lisa dropped her keys, so she ___ and picked them up."
+  },
+  "142.1.8b": {
+   "prompt": "Посмотрите на картинку и дополните предложения. Употребляйте глагол + up или down.\n\n(Картинка: ключи Лизы на полу; она наклоняется и берёт их.) Lisa dropped her keys, so she bent down and ___."
+  },
+  "142.2.2": {
+   "prompt": "Дополните предложения. Употребляйте глагол (calm, cut, let, turn, write) в правильной форме + down.\n\nМузыка была слишком громкой, поэтому я ___."
+  },
+  "142.2.3": {
+   "prompt": "Дополните предложения. Употребляйте глагол (calm, cut, let, turn, write) в правильной форме + down.\n\nДэвид был очень зол. Я пытался ___."
+  },
+  "142.2.4": {
+   "prompt": "Дополните предложения. Употребляйте глагол (calm, cut, let, turn, write) в правильной форме + down.\n\nЯ обещал помочь Анне. Я не хочу ___."
+  },
+  "142.2.5": {
+   "prompt": "Дополните предложения. Употребляйте глагол (calm, cut, let, turn, write) в правильной форме + down.\n\nЯ забыл пароль. Надо было ___."
+  },
+  "142.2.6": {
+   "prompt": "Дополните предложения. Употребляйте глагол (calm, cut, let, turn, write) в правильной форме + down.\n\nЭти деревья прекрасны. Пожалуйста, не ___."
+  },
+  "142.3.10": {
+   "prompt": "Дополните предложения глаголом + down.\n\nНе понимаю, почему ты ___ от возможности поработать год за границей. Это был бы отличный опыт."
+  },
+  "142.3.11": {
+   "prompt": "Дополните предложения глаголом + down.\n\nЯ не видел аварии. Мне сказали, что мальчика ___, когда он переходил дорогу."
+  },
+  "142.3.12": {
+   "prompt": "Дополните предложения глаголом + down.\n\nПитер женился в 20, но, к сожалению, брак ___ через несколько лет."
+  },
+  "142.3.2": {
+   "prompt": "Дополните предложения глаголом + down.\n\nЯ был очень зол. Мне понадобилось много времени, чтобы ___."
+  },
+  "142.3.3": {
+   "prompt": "Дополните предложения глаголом + down.\n\nПоезд ___, приближаясь к станции."
+  },
+  "142.3.4": {
+   "prompt": "Дополните предложения глаголом + down.\n\nСара подавала документы на медицинский в университет, но ей ___."
+  },
+  "142.3.5": {
+   "prompt": "Дополните предложения глаголом + down.\n\nНаша машина очень надёжная. Она ни разу не ___."
+  },
+  "142.3.6": {
+   "prompt": "Дополните предложения глаголом + down.\n\nЯ трачу слишком много денег. Я собираюсь ___ на ненужное."
+  },
+  "142.3.7": {
+   "prompt": "Дополните предложения глаголом + down.\n\nЯ плохо сыграл. Я чувствовал, что ___ других игроков команды."
+  },
+  "142.3.8": {
+   "prompt": "Дополните предложения глаголом + down.\n\nМагазин ___, потому что был убыточным."
+  },
+  "142.3.9": {
+   "prompt": "Дополните предложения глаголом + down.\n\nЭто очень уродливое здание. Многие хотели бы, чтобы его ___."
+  }
+ },
+ "theory": [
+  {
+   "body": "Сравните *up* и *down*:\n*put something up* (на стену и т. п.) — повесить: I put a picture up on the wall.\n*take something down* (со стены и т. п.) — снять: I didn't like the picture, so I took it down.\n*pick something up* — поднять: There was a letter on the floor. I picked it up and looked at it.\n*put something down* — положить: I stopped writing and put down my pen.\n*stand up* — встать: Alan stood up and walked out.\n*sit down / bend down / lie down* — сесть / наклониться / лечь: I bent down to tie my shoelace.",
+   "title": "up и down"
+  },
+  {
+   "body": "*knock down* (здание) — снести / *blow something down* — повалить (ветром) / *cut something down* — срубить:\nSome old houses were knocked down to make way for the new shopping centre.\nWhy did you cut down the tree in your garden?\n*be knocked down* (by a car etc.) — быть сбитым (машиной):\nA man was knocked down by a car and taken to hospital.\n*burn down* = сгореть дотла:\nThey were able to put out the fire before the house burnt down.",
+   "title": "knock down, cut down и т. п."
+  },
+  {
+   "body": "*turn something up / down* — сделать громче/сильнее / тише/слабее:\nI can't hear the TV. Can you turn it up a bit?\nThe oven is too hot. Turn it down to 150 degrees.\n*slow down* = замедлиться:\nYou're driving too fast. Slow down.\n*calm (somebody) down* = успокоиться, успокоить кого-то:\nCalm down. There's no point in getting angry.\n*cut down (on something)* = меньше есть, пить или делать что-то:\nI'm trying to cut down on coffee. I drink too much of it.",
+   "title": "down = уменьшение"
+  },
+  {
+   "body": "*break down* = сломаться (о машинах, авто), распасться (об отношениях):\nThe car broke down and I had to phone for help.\nTheir marriage broke down after only a few months.\n*close down / shut down* = закрыться (о бизнесе):\nThere used to be a shop at the end of the street. It closed down a few years ago.\n*let somebody down* = подвести кого-то:\nYou can always rely on Paul. He'll never let you down.\n*turn somebody/something down* = отказать / отклонить (заявку, предложение):\nI applied for several jobs, but I was turned down for all of them.\nRachel was offered the job, but she decided to turn it down.\n*write something down* = записать:\nI can't remember Ben's address. I wrote it down, but I can't find it.\n\nСм. также: фразовые глаголы 1 — юнит 137; другие глаголы + up — юниты 143–144.",
+   "title": "Другие глаголы + down"
+  },
+  {
+   "body": "*up и down (направление)*\nput up (повесить) / take down (снять) · pick up (поднять) / put down (положить) · stand up / sit down · bend down (наклониться) · lie down · turn up (громче) / turn down (тише)\n*down = разрушение, уменьшение*\nknock down (снести здание, сбить человека машиной) · cut down (срубить) · burn down (сгореть дотла) · blow down (повалить ветром)\nslow down (замедлиться) · calm down (успокоиться) · cut down (on something = меньше потреблять)\n*Другие глаголы + down*\nbreak down (сломаться / распасться) · close down / shut down (закрыться — о бизнесе) · let somebody down (подвести) · turn somebody / something down (отказать, отклонить) · write down (записать)",
+   "title": "Структура: up / down"
+  },
+  {
+   "body": "Самые распространённые ошибки (✗ неправильно → ✓ правильно):\n✗ Write down it. → ✓ Write it down.\n✗ He refused down the offer. → ✓ He turned down the offer.\n✗ Please make quieter the music. → ✓ Please turn the music down.\n✗ Calm you down! → ✓ Calm down!",
+   "title": "Типичные ошибки"
+  }
+ ],
+ "unit": 142
+}
