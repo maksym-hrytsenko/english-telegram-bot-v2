@@ -428,3 +428,25 @@ def test_single_user_database_is_migrated_to_the_owner(tmp_path):
         assert [t.status for t in grammar.list_topics()] == ["not_started", "not_started"]
         assert grammar.review_queue() == []
         assert TermsRepository(db).counts() == (0, 1)
+
+
+def test_practice_menu_intro_names_the_mix_button_in_the_users_language(two_users):
+    bot, ctx, sent, edits = two_users
+    bot.process_new_updates([_message(FRIEND, "/start"), _callback(FRIEND, "lang:ru")])
+    sent.clear()
+    bot.process_new_updates([_message(FRIEND, "/practice"), _message(OWNER, "/practice")])
+    assert "🎲 Играть микс —" in _to(sent, FRIEND)[0]["text"]
+    assert "Грати" not in _to(sent, FRIEND)[0]["text"]
+    assert "🎲 Грати мікс —" in _to(sent, OWNER)[0]["text"]
+
+
+@pytest.mark.parametrize("command, label", [
+    ("/write", "🧱 Текст со словами пакета"),
+    ("/terms", "🃏 Карточки терминов"),
+])
+def test_section_intros_name_menu_buttons_in_the_users_language(two_users, command, label):
+    bot, ctx, sent, edits = two_users
+    bot.process_new_updates([_message(FRIEND, "/start"), _callback(FRIEND, "lang:ru")])
+    sent.clear()
+    bot.process_new_updates([_message(FRIEND, command)])
+    assert label in _to(sent, FRIEND)[0]["text"]

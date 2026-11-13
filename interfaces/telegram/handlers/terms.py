@@ -44,7 +44,7 @@ def register(ctx: BotContext) -> dict:
         learned, total = repo.counts()
         bot.send_message(
             chat_id,
-            t('💼 Професійні терміни (курс Python)\n\nВивчено: {learned} з {total}\n\n• {TERMS_CARDS_LABEL} — англійський термін → згадай переклад; «✅ Знаю» позначає термін вивченим.\n• {TERMS_TRANSLATE_LABEL} — бачиш український термін, пишеш англійський.\n\nЗа раз — до {SESSION_SIZE} ще не вивчених термінів у порядку курсу.', learned=learned, total=total, TERMS_CARDS_LABEL=menu.TERMS_CARDS_LABEL, TERMS_TRANSLATE_LABEL=menu.TERMS_TRANSLATE_LABEL, SESSION_SIZE=SESSION_SIZE),
+            t('💼 Професійні терміни (курс Python)\n\nВивчено: {learned} з {total}\n\n• {TERMS_CARDS_LABEL} — англійський термін → згадай переклад; «✅ Знаю» позначає термін вивченим.\n• {TERMS_TRANSLATE_LABEL} — бачиш український термін, пишеш англійський.\n\nЗа раз — до {SESSION_SIZE} ще не вивчених термінів у порядку курсу.', learned=learned, total=total, TERMS_CARDS_LABEL=menu.label(menu.TERMS_CARDS_LABEL), TERMS_TRANSLATE_LABEL=menu.label(menu.TERMS_TRANSLATE_LABEL), SESSION_SIZE=SESSION_SIZE),
             reply_markup=menu.keyboard(menu.TERMS_MENU),
         )
 

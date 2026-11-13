@@ -96,7 +96,7 @@ def register(ctx: BotContext) -> dict:
         _runtime.pop(ctx.user.id, None)
         bot.send_message(
             chat_id,
-            t("📝 *Письмо*\n\n• *{WRITING_TOPIC_LABEL}* — тема + 5 обов'язкових слів, 80–150 слів.\n• *{WRITING_PACK_LABEL}* — будь-яка розповідь з 5–8 словами пакета.\n\nПісля відправки AI оцінить текст (4 критерії по 5 балів), випише всі помилки з поясненнями й надішле виправлений варіант.", WRITING_TOPIC_LABEL=menu.WRITING_TOPIC_LABEL, WRITING_PACK_LABEL=menu.WRITING_PACK_LABEL),
+            t("📝 *Письмо*\n\n• *{WRITING_TOPIC_LABEL}* — тема + 5 обов'язкових слів, 80–150 слів.\n• *{WRITING_PACK_LABEL}* — будь-яка розповідь з 5–8 словами пакета.\n\nПісля відправки AI оцінить текст (4 критерії по 5 балів), випише всі помилки з поясненнями й надішле виправлений варіант.", WRITING_TOPIC_LABEL=menu.label(menu.WRITING_TOPIC_LABEL), WRITING_PACK_LABEL=menu.label(menu.WRITING_PACK_LABEL)),
             parse_mode="Markdown",
             reply_markup=menu.keyboard(menu.WRITING_MENU),
         )

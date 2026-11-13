@@ -138,7 +138,7 @@ def register(ctx: BotContext) -> dict:
 
     def _show_practice_menu(chat_id: int) -> None:
         _end_run(chat_id)
-        lines = [t('🎯 Тренування\n'), t('{LABEL} — завдання різних типів упереміш (обери, яких саме)', LABEL=menu.PRACTICE_MIX_LABEL)]
+        lines = [t('🎯 Тренування\n'), t('{LABEL} — завдання різних типів упереміш (обери, яких саме)', LABEL=menu.label(menu.PRACTICE_MIX_LABEL))]
         lines.extend(f"{menu.label(m.label)} — {t(m.description)}" for m in PRACTICE_MODES)
         mistakes = repo.count_mistakes(user_id)
         if mistakes:
@@ -253,7 +253,7 @@ def register(ctx: BotContext) -> dict:
             intro = f"{menu.label(mode.label)}\n{description[:1].upper() + description[1:]}."
         bot.send_message(
             chat_id,
-            t('{intro}\n\nЗавдання йтимуть одне за одним, скільки захочеш. Коли набридне — тисни «{LABEL}», покажу підсумок.', intro=intro, LABEL=menu.BACK_TO_PRACTICE_LABEL),
+            t('{intro}\n\nЗавдання йтимуть одне за одним, скільки захочеш. Коли набридне — тисни «{LABEL}», покажу підсумок.', intro=intro, LABEL=menu.label(menu.BACK_TO_PRACTICE_LABEL)),
             reply_markup=menu.keyboard(menu.PRACTICE_RUN_MENU),
         )
         _send_task(chat_id)
