@@ -62,6 +62,29 @@ def get_or_create_active_pack(repo: VocabRepository, user_id: int) -> WordPack:
     return repo.create_pack(user_id, word_ids)
 
 
+def refit_pack_to_levels(repo: VocabRepository, user_id: int) -> int:
+    """After the user changed the levels of words (core/vocab/levels.py):
+    the not-yet-learned words of the active pack that are outside the chosen
+    levels are swapped for the next words of those levels, right away -
+    without waiting for "✅ Пакет вивчено". Learned words of the pack (its
+    review half) stay. Returns how many words were swapped (0: pack kept)."""
+    pack = repo.get_active_pack(user_id)
+    if pack is None or not pack.word_ids:
+        return 0
+    words = repo.get_words_by_ids(pack.word_ids, user_id)
+    fitting = repo.ids_in_chosen_levels(user_id, [w.id for w in words])
+    stale = [w.id for w in words if not w.is_learned and w.id not in fitting]
+    if not stale:
+        return 0
+    kept_new = [w.id for w in words if not w.is_learned and w.id in fitting]
+    learned = [w.id for w in words if w.is_learned]
+    candidates = repo.get_unlearned_words(user_id, limit=NEW_WORDS_PER_DAY + len(pack.word_ids))
+    fresh = [w.id for w in candidates if w.id not in pack.word_ids][: max(NEW_WORDS_PER_DAY - len(kept_new), 0)]
+    repo.set_pack_words(pack.id, kept_new + fresh + learned)
+    clear_runtime(user_id)  # the study modes deal the refitted pack from the start
+    return len(stale)
+
+
 def finalize_session(repo: VocabRepository, session: Session, word_results: dict[int, dict]) -> None:
     """Runs the end-of-day SM-2 update for every word in the session.
     `word_results` maps word_id -> {"mc_correct", "write_correct", "sentence_correct"}.

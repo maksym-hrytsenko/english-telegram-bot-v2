@@ -47,6 +47,8 @@ PRACTICE_MIX_LABEL = "🎲 Грати мікс"
 PRACTICE_MIX_ACTION = "practice_mix"
 PACK_LEARNED_LABEL = "✅ Пакет вивчено"
 PACK_LEARNED_ACTION = "pack_learned"
+WORDS_LEVELS_LABEL = "🎚 Обрати рівні"
+WORDS_LEVELS_ACTION = "levels_words"
 WRITING_TOPIC_LABEL = "📝 Текст на тему"
 WRITING_PACK_LABEL = "🧱 Текст зі словами пакета"
 WRITING_HISTORY_LABEL = "📈 Мої тексти"
@@ -108,6 +110,7 @@ _MENUS: dict[str, _Menu] = {
         {
             **{mode.label: mode_action(mode.key) for mode in STUDY_MODES},
             PACK_LEARNED_LABEL: PACK_LEARNED_ACTION,
+            WORDS_LEVELS_LABEL: WORDS_LEVELS_ACTION,
             BACK_TO_MAIN_LABEL: "menu",
         },
         columns=2,

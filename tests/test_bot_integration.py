@@ -664,6 +664,7 @@ def test_today_shows_pack_and_switches_to_the_words_menu(live_bot):
     assert sent[0]["kwargs"].get("reply_markup") is None  # no inline button - "✅ Пакет вивчено" lives in the words menu
     assert _reply_labels(sent[1]) == [m.label for m in study_modes.STUDY_MODES] + [
         menu.PACK_LEARNED_LABEL,
+        menu.WORDS_LEVELS_LABEL,
         "🏠 Головне меню",
     ]
 
@@ -700,6 +701,7 @@ def test_words_menu_offers_exactly_the_final_modes(live_bot):
         "🧩 Речення з пропуском",
         "🧱 Текст зі словами",  # v1.1
         "✅ Пакет вивчено",
+        "🎚 Обрати рівні",  # v1.3: levels of words, changeable while learning
         "🏠 Головне меню",
     ]
 

@@ -32,6 +32,7 @@ from core.practice.repository import PracticeRepository
 from core.terms.content import sync_content as sync_professional_terms
 from core.terms.repository import TermsRepository
 from core.vocab import levels as word_levels
+from core.vocab import session as vocab_session
 from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
@@ -202,7 +203,7 @@ def register_core_commands(ctx: BotContext) -> dict:
             message_id=call.message.message_id,
         )
         if first_time:  # onboarding goes on: which levels of words to learn
-            _ask_levels(call.message.chat.id, onboarding=True)
+            _ask_levels(call.message.chat.id, origin="o")
         else:
             bot.send_message(call.message.chat.id, ctx.t("Готово ✅"), reply_markup=menu.keyboard())
 
@@ -213,7 +214,8 @@ def register_core_commands(ctx: BotContext) -> dict:
 
     # --- levels of new words (core/vocab/levels.py) --------------------------
 
-    def _levels_text(onboarding: bool) -> str:
+    def _levels_text(origin: str) -> str:
+        onboarding = origin == "o"
         counts = ctx.vocab_repo.count_base_words_by_level(ctx.user.id)
         lines = []
         for level in word_levels.LEVELS:
@@ -222,13 +224,14 @@ def register_core_commands(ctx: BotContext) -> dict:
                                level=level, name=ctx.t(word_levels.LEVEL_NAMES[level]), total=total, learned=learned))
         text = ctx.t("🎚 Рівні слів\n\nПостав галочки біля рівнів англійської, слова яких давати тобі в нових пакетах:")
         text += "\n\n" + "\n".join(lines) + "\n\n"
-        text += ctx.t("Слова, які ти додаєш сам, потрапляють у пакети завжди. Зміна діє з наступного пакета.")
+        text += ctx.t("Ще не вивчені слова поточного пакета, які не підходять, одразу заміняться. Слова, які ти додаєш сам, потрапляють у пакети завжди.")
         if onboarding:
-            text += "\n\n" + ctx.t("Не знаєш свій рівень — залиш усі: спершу підуть найчастіші слова. Змінити можна будь-коли в «⚙️ Налаштування».")
+            text += "\n\n" + ctx.t("Не знаєш свій рівень — залиш усі: спершу підуть найчастіші слова з усієї бази. Змінити можна будь-коли: «🎚 Обрати рівні» в меню слів або «⚙️ Налаштування».")
         return text
 
-    def _levels_markup(onboarding: bool) -> types.InlineKeyboardMarkup:
-        suffix = ":o" if onboarding else ""
+    def _levels_markup(origin: str) -> types.InlineKeyboardMarkup:
+        # where the picker was opened: "o" onboarding, "w" the words menu, "" settings
+        suffix = f":{origin}" if origin else ""
         chosen = ctx.word_levels
         markup = types.InlineKeyboardMarkup(row_width=2)
         markup.add(*[
@@ -243,25 +246,32 @@ def register_core_commands(ctx: BotContext) -> dict:
         )
         return markup
 
-    def _ask_levels(chat_id: int, onboarding: bool = False) -> None:
+    def _ask_levels(chat_id: int, origin: str = "") -> None:
         """Level picker (checkboxes): at the first /start right after the
-        language, and from "⚙️ Налаштування" / /levels at any time."""
-        bot.send_message(chat_id, _levels_text(onboarding), reply_markup=_levels_markup(onboarding))
+        language, from the words menu while learning, and from
+        "⚙️ Налаштування" / /levels at any time."""
+        bot.send_message(chat_id, _levels_text(origin), reply_markup=_levels_markup(origin))
 
     @bot.callback_query_handler(func=lambda c: c.data.startswith("lvl:"))
     @guarded
     def handle_levels(call):
         parts = call.data.split(":")
-        onboarding = parts[-1] == "o"
+        origin = parts[-1] if parts[-1] in ("o", "w") else ""
         action = parts[1]
         chat_id, message_id = call.message.chat.id, call.message.message_id
         if action == "done":
             bot.answer_callback_query(call.id)
             chosen = ctx.word_levels
             summary = ctx.t("усі") if chosen == word_levels.LEVELS else ", ".join(chosen)
-            bot.edit_message_text(ctx.t("🎚 Рівні слів: {levels}", levels=summary), chat_id=chat_id, message_id=message_id)
-            if onboarding:
+            text = ctx.t("🎚 Рівні слів: {levels}", levels=summary)
+            replaced = vocab_session.refit_pack_to_levels(ctx.vocab_repo, ctx.user.id)
+            if replaced:
+                text += "\n\n" + ctx.t("🔄 У поточному пакеті замінено слів: {n} — тепер нові слова з обраних рівнів.", n=replaced)
+            bot.edit_message_text(text, chat_id=chat_id, message_id=message_id)
+            if origin == "o":
                 _show_menu(chat_id)
+            elif origin == "w":
+                menu.dispatch("today", chat_id)  # the (refitted) pack and the words menu again
             else:
                 bot.send_message(chat_id, ctx.t("Готово ✅"), reply_markup=menu.keyboard())
             return
@@ -279,8 +289,8 @@ def register_core_commands(ctx: BotContext) -> dict:
         if new == ctx.word_levels:
             return
         ctx.set_word_levels(new)
-        bot.edit_message_text(_levels_text(onboarding), chat_id=chat_id, message_id=message_id,
-                              reply_markup=_levels_markup(onboarding))
+        bot.edit_message_text(_levels_text(origin), chat_id=chat_id, message_id=message_id,
+                              reply_markup=_levels_markup(origin))
 
     @bot.message_handler(commands=["levels"])
     @guarded
@@ -356,7 +366,7 @@ def register_core_commands(ctx: BotContext) -> dict:
         bot.send_message(chat_id, _build_stats_text(ctx), parse_mode="Markdown")
 
     return {"menu": _show_menu, "stats": _show_stats, "settings": _show_settings, "language": _ask_language,
-            "levels": _ask_levels}
+            "levels": _ask_levels, menu.WORDS_LEVELS_ACTION: lambda chat_id: _ask_levels(chat_id, origin="w")}
 
 
 def register_navigation_fallback(ctx: BotContext) -> None:

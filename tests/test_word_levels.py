@@ -11,6 +11,7 @@ from core.common.storage import users as user_store
 from core.common.storage.db import Database
 from core.vocab import levels
 from core.vocab.repository import VocabRepository
+from core.vocab import session as vocab_session
 from core.vocab.session import build_daily_pack
 from scripts import translate_content as tc
 from tests.test_multi_user import FRIEND, OWNER, _callback, _message, _to, _user, two_users  # noqa: F401
@@ -205,3 +206,72 @@ def test_levels_command_and_pack_follow_the_choice(two_users):
     with current_user.acting_as(ctx.owner):
         new_words, _ = build_daily_pack(ctx.vocab_repo, ctx.owner.id)
     assert new_words and all(int(w.english[4:]) >= 15 for w in new_words)
+
+
+def _level_split(ctx):
+    with ctx.db.connect() as conn:  # word00..word14 -> A1, the rest -> C1
+        for i in range(30):
+            conn.execute("UPDATE words SET level = ? WHERE english = ?", ("A1" if i < 15 else "C1", f"word{i:02d}"))
+        conn.commit()
+
+
+def test_by_default_new_words_come_from_every_level_mixed(db, tmp_path):
+    repo = VocabRepository(db)
+    _base(repo, tmp_path, {"despite": "B1", "hence": "C1", "because of": "A2"})
+    path = tmp_path / "freq.json"
+    path.write_text(json.dumps({"hence": 5.0, "despite": 4.0, "because of": 3.0}))
+    from core.vocab import frequency
+    frequency.sync_content(repo, path)
+
+    new_words, _ = build_daily_pack(repo, 1)
+
+    assert [w.english for w in new_words] == ["hence", "despite", "because of"]  # by frequency, not by level
+
+
+def test_changing_levels_from_the_words_menu_refits_the_current_pack(two_users):
+    bot, ctx, sent, edits = two_users
+    _level_split(ctx)
+    bot.process_new_updates([_message(OWNER, "/today")])
+    pack = ctx.vocab_repo.get_active_pack(ctx.owner.id)
+    assert any(int(w[4:]) < 15 for w in (x.english for x in ctx.vocab_repo.get_words_by_ids(pack.word_ids)))
+
+    bot.process_new_updates([_message(OWNER, "🎚 Обрати рівні")])
+    assert "Рівні слів" in _to(sent, OWNER)[-1]["text"]
+    sent.clear()
+    bot.process_new_updates([_callback(OWNER, "lvl:t:A1:w"), _callback(OWNER, "lvl:done:w")])
+
+    refitted = ctx.vocab_repo.get_active_pack(ctx.owner.id)
+    assert refitted.id == pack.id  # the same pack, its words swapped
+    words = ctx.vocab_repo.get_words_by_ids(refitted.word_ids, ctx.owner.id)
+    assert len([w for w in words if not w.is_learned]) == 10
+    assert all(int(w.english[4:]) >= 15 for w in words)
+    assert "замінено слів" in edits[-1]["text"]
+    assert "Обери режим вивчення" in _to(sent, OWNER)[-1]["text"]  # back in the words menu
+
+
+def test_refit_keeps_learned_words_and_fitting_new_ones(two_users):
+    bot, ctx, sent, edits = two_users
+    _level_split(ctx)
+    repo = ctx.vocab_repo
+    owner = ctx.owner.id
+    learned = repo.find_word(owner, "word00")
+    repo.set_learned(learned.id, True, user_id=owner)
+    fitting = repo.find_word(owner, "word20")
+    stale = repo.find_word(owner, "word01")
+    pack = repo.create_pack(owner, [fitting.id, stale.id, learned.id])
+    user_store.set_word_levels(ctx.db, owner, "C1")
+
+    replaced = vocab_session.refit_pack_to_levels(repo, owner)
+
+    ids = repo.get_active_pack(owner).word_ids
+    assert replaced == 1
+    assert fitting.id in ids and learned.id in ids and stale.id not in ids
+    assert len(ids) == 11  # 10 new (all C1) + the learned one
+    assert vocab_session.refit_pack_to_levels(repo, owner) == 0  # nothing left to swap
+
+
+def test_words_menu_has_the_levels_button():
+    from interfaces.telegram import menu
+    assert menu.navigation_action("🎚 Обрати рівні") == menu.WORDS_LEVELS_ACTION
+    assert menu.navigation_action("🎚 Рівні слів") == "levels"
+    assert menu.WORDS_LEVELS_LABEL in menu._MENUS[menu.WORDS_MENU].labels

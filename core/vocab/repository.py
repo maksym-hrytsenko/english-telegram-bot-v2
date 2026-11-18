@@ -381,6 +381,19 @@ class VocabRepository(UserScopedRepository):
         marks = ", ".join("?" for _ in chosen)
         return f" AND (w.is_base = 0 OR w.level IS NULL OR w.level IN ({marks}))", chosen
 
+    def ids_in_chosen_levels(self, user_id: int, word_ids: list[int]) -> set[int]:
+        """Those of `word_ids` that new packs of the user may contain (see
+        _level_filter) - to refit the current pack after a change of levels."""
+        if not word_ids:
+            return set()
+        with self.db.connect() as conn:
+            level_filter, level_params = self._level_filter(conn, user_id)
+            rows = conn.execute(
+                f"SELECT w.id FROM words w WHERE w.id IN ({','.join('?' * len(word_ids))}){level_filter}",
+                (*word_ids, *level_params),
+            ).fetchall()
+        return {r["id"] for r in rows}
+
     def count_base_words_by_level(self, user_id: int) -> dict[str, tuple[int, int]]:
         """Level -> (base words of that level, how many of them the user has
         learned) - shown next to each level in the level picker."""
@@ -578,6 +591,11 @@ class VocabRepository(UserScopedRepository):
             conn.commit()
             row = conn.execute("SELECT * FROM word_packs WHERE id = ?", (pack_id,)).fetchone()
             return _row_to_pack(row)
+
+    def set_pack_words(self, pack_id: int, word_ids: list[int]) -> None:
+        with self.db.connect() as conn:
+            conn.execute("UPDATE word_packs SET word_ids = ? WHERE id = ?", (json.dumps(word_ids), pack_id))
+            conn.commit()
 
     def complete_pack(self, pack_id: int, completed_at: datetime) -> None:
         with self.db.connect() as conn:
