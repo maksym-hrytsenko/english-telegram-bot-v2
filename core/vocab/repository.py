@@ -358,13 +358,45 @@ class VocabRepository(UserScopedRepository):
         if limit <= 0:
             return []
         with self.db.connect() as conn:
+            level_filter, level_params = self._level_filter(conn, user_id)
             words = self._words(
-                conn, user_id, f"{_IN_POOL} AND uw.learned_at IS NULL", (limit,),
+                conn, user_id, f"{_IN_POOL} AND uw.learned_at IS NULL{level_filter}", (*level_params, limit),
                 "ORDER BY w.is_base, w.frequency IS NOT NULL, ROUND(w.frequency * 2) DESC, "
                 "CASE WHEN w.frequency IS NULL OR w.is_base = 0 THEN w.id ELSE (w.id * 7919) % 10007 END "
                 "LIMIT ?",
             )
         return self._localize(words)
+
+    @staticmethod
+    def _level_filter(conn, user_id: int) -> tuple[str, tuple]:
+        """SQL (and its parameters) keeping new words to the levels the user
+        chose (core/vocab/levels.py). Words the user added by hand and words
+        without a level always pass; nothing chosen = no filter."""
+        from core.vocab import levels as word_levels
+
+        row = conn.execute("SELECT word_levels FROM users WHERE id = ?", (user_id,)).fetchone()
+        chosen = word_levels.parse(row["word_levels"] if row else None)
+        if chosen == word_levels.LEVELS:
+            return "", ()
+        marks = ", ".join("?" for _ in chosen)
+        return f" AND (w.is_base = 0 OR w.level IS NULL OR w.level IN ({marks}))", chosen
+
+    def count_base_words_by_level(self, user_id: int) -> dict[str, tuple[int, int]]:
+        """Level -> (base words of that level, how many of them the user has
+        learned) - shown next to each level in the level picker."""
+        with self.db.connect() as conn:
+            rows = conn.execute(
+                "SELECT w.level, COUNT(*) AS total, COUNT(uw.learned_at) AS learned FROM words w "
+                "LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? "
+                "WHERE w.is_base = 1 AND w.level IS NOT NULL GROUP BY w.level",
+                (user_id,),
+            ).fetchall()
+        return {r["level"]: (r["total"], r["learned"]) for r in rows}
+
+    def set_levels(self, levels: dict[str, str]) -> int:
+        """`levels`: lowercased english -> CEFR level. Returns how many words
+        changed."""
+        return self._sync_column("level", levels)
 
     def set_usage_note(self, word_id: int, note: str | None) -> None:
         with self.db.connect() as conn:

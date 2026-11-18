@@ -63,6 +63,9 @@ def test_choosing_russian_saves_it_and_shows_the_menu_in_russian(new_user_bot):
 
     assert ctx.user.language == "ru"
     assert get_or_create_singleton_user(ctx.db, TEST_USER_ID).language == "ru"
+    # onboarding goes on with the levels of words (in Russian already), then the menu
+    assert "Уровни слов" in sent[-1]["text"]
+    bot.process_new_updates([make_callback_update("lvl:done:o")])
     labels = _labels(sent[-1])
     assert labels == [i18n.tr(l, "ru") for l in menu._MENUS[menu.MAIN_MENU].labels]
     assert "⚙️ Настройки" in labels and "⚙️ Налаштування" not in labels

@@ -2,11 +2,11 @@ from core.common.models import User
 from core.common.storage.db import Database
 
 _PLACEHOLDER_TELEGRAM_ID = 0
-_COLUMNS = "id, telegram_id, language"
+_COLUMNS = "id, telegram_id, language, word_levels"
 
 
 def _row_to_user(row) -> User:
-    return User(id=row["id"], telegram_id=row["telegram_id"], language=row["language"])
+    return User(id=row["id"], telegram_id=row["telegram_id"], language=row["language"], word_levels=row["word_levels"])
 
 
 def get_or_create_singleton_user(db: Database, telegram_id: int | None) -> User:
@@ -27,7 +27,7 @@ def get_or_create_singleton_user(db: Database, telegram_id: int | None) -> User:
         if telegram_id is not None and row["telegram_id"] != telegram_id:
             conn.execute("UPDATE users SET telegram_id = ? WHERE id = ?", (telegram_id, row["id"]))
             conn.commit()
-            return User(id=row["id"], telegram_id=telegram_id, language=row["language"])
+            return User(id=row["id"], telegram_id=telegram_id, language=row["language"], word_levels=row["word_levels"])
 
         return _row_to_user(row)
 
@@ -72,6 +72,13 @@ def default_user_id(db: Database) -> int | None:
 def set_language(db: Database, user_id: int, language: str) -> None:
     with db.connect() as conn:
         conn.execute("UPDATE users SET language = ? WHERE id = ?", (language, user_id))
+        conn.commit()
+
+
+def set_word_levels(db: Database, user_id: int, word_levels: str | None) -> None:
+    """The CEFR levels of new words (core/vocab/levels.py); None = all."""
+    with db.connect() as conn:
+        conn.execute("UPDATE users SET word_levels = ? WHERE id = ?", (word_levels, user_id))
         conn.commit()
 
 

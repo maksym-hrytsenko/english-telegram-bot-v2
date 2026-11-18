@@ -18,6 +18,7 @@ from core.common.storage.users import get_or_create_singleton_user
 from core.grammar.content import sync_content as sync_grammar_content
 from core.grammar.translations import sync_content as sync_grammar_translations
 from core.vocab.frequency import sync_content as sync_word_frequency
+from core.vocab.levels import sync_content as sync_word_levels
 from core.vocab.notes import sync_content as sync_usage_notes
 from core.vocab.translations import sync_content as sync_word_base_translations
 from core.vocab.sentences import sync_content as sync_vocab_sentences
@@ -30,6 +31,7 @@ from core.practice.translations import sync_content as sync_practice_translation
 from core.practice.repository import PracticeRepository
 from core.terms.content import sync_content as sync_professional_terms
 from core.terms.repository import TermsRepository
+from core.vocab import levels as word_levels
 from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
@@ -40,7 +42,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name
 logger = logging.getLogger(__name__)
 
 HELP_TEXT = (
-    '*Що вміє бот:*\n\n/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n/add — додати нове слово вручну\n/grammar — граматика: по програмі, список тем, повторення\n/practice — тренування: 8 типів завдань окремо або міксом\n/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n/terms — професійні IT-терміни з курсу Python: картки й переклад\n/notify — налаштування фонових нагадувань\n/language — мова, якою вивчаєш англійську\n/stats — статистика по всіх модулях\n/menu — показати меню внизу екрана\n/help — цей список'
+    '*Що вміє бот:*\n\n/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n/add — додати нове слово вручну\n/grammar — граматика: по програмі, список тем, повторення\n/practice — тренування: 8 типів завдань окремо або міксом\n/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n/terms — професійні IT-терміни з курсу Python: картки й переклад\n/notify — налаштування фонових нагадувань\n/language — мова, якою вивчаєш англійську\n/levels — рівні англійської (A1–C2), з яких давати нові слова\n/stats — статистика по всіх модулях\n/menu — показати меню внизу екрана\n/help — цей список'
 )
 
 GREETING_TEXT = '👋 Привіт! Обери дію в меню внизу або команду.'
@@ -96,6 +98,7 @@ def build_context(bot: telebot.TeleBot, db_path: str | None = None, provider: LL
     vocab_repo = VocabRepository(db)
     sync_vocab_sentences(vocab_repo)
     sync_word_frequency(vocab_repo)
+    sync_word_levels(vocab_repo)
     sync_usage_notes(vocab_repo)
     sync_word_base_translations(vocab_repo)
     practice_repo = PracticeRepository(db)
@@ -198,8 +201,8 @@ def register_core_commands(ctx: BotContext) -> dict:
             chat_id=call.message.chat.id,
             message_id=call.message.message_id,
         )
-        if first_time:
-            _show_menu(call.message.chat.id)
+        if first_time:  # onboarding goes on: which levels of words to learn
+            _ask_levels(call.message.chat.id, onboarding=True)
         else:
             bot.send_message(call.message.chat.id, ctx.t("Готово ✅"), reply_markup=menu.keyboard())
 
@@ -208,10 +211,86 @@ def register_core_commands(ctx: BotContext) -> dict:
     def handle_language(message):
         _ask_language(message.chat.id)
 
+    # --- levels of new words (core/vocab/levels.py) --------------------------
+
+    def _levels_text(onboarding: bool) -> str:
+        counts = ctx.vocab_repo.count_base_words_by_level(ctx.user.id)
+        lines = []
+        for level in word_levels.LEVELS:
+            total, learned = counts.get(level, (0, 0))
+            lines.append(ctx.t("{level} — {name}: {total} слів, вивчено {learned}",
+                               level=level, name=ctx.t(word_levels.LEVEL_NAMES[level]), total=total, learned=learned))
+        text = ctx.t("🎚 Рівні слів\n\nПостав галочки біля рівнів англійської, слова яких давати тобі в нових пакетах:")
+        text += "\n\n" + "\n".join(lines) + "\n\n"
+        text += ctx.t("Слова, які ти додаєш сам, потрапляють у пакети завжди. Зміна діє з наступного пакета.")
+        if onboarding:
+            text += "\n\n" + ctx.t("Не знаєш свій рівень — залиш усі: спершу підуть найчастіші слова. Змінити можна будь-коли в «⚙️ Налаштування».")
+        return text
+
+    def _levels_markup(onboarding: bool) -> types.InlineKeyboardMarkup:
+        suffix = ":o" if onboarding else ""
+        chosen = ctx.word_levels
+        markup = types.InlineKeyboardMarkup(row_width=2)
+        markup.add(*[
+            types.InlineKeyboardButton(
+                f"{'✅' if level in chosen else '⬜'} {level} · {ctx.t(word_levels.LEVEL_NAMES[level])}",
+                callback_data=f"lvl:t:{level}{suffix}")
+            for level in word_levels.LEVELS
+        ])
+        markup.row(
+            types.InlineKeyboardButton(ctx.t("Усі рівні"), callback_data=f"lvl:all{suffix}"),
+            types.InlineKeyboardButton(ctx.t("Готово ✅"), callback_data=f"lvl:done{suffix}"),
+        )
+        return markup
+
+    def _ask_levels(chat_id: int, onboarding: bool = False) -> None:
+        """Level picker (checkboxes): at the first /start right after the
+        language, and from "⚙️ Налаштування" / /levels at any time."""
+        bot.send_message(chat_id, _levels_text(onboarding), reply_markup=_levels_markup(onboarding))
+
+    @bot.callback_query_handler(func=lambda c: c.data.startswith("lvl:"))
+    @guarded
+    def handle_levels(call):
+        parts = call.data.split(":")
+        onboarding = parts[-1] == "o"
+        action = parts[1]
+        chat_id, message_id = call.message.chat.id, call.message.message_id
+        if action == "done":
+            bot.answer_callback_query(call.id)
+            chosen = ctx.word_levels
+            summary = ctx.t("усі") if chosen == word_levels.LEVELS else ", ".join(chosen)
+            bot.edit_message_text(ctx.t("🎚 Рівні слів: {levels}", levels=summary), chat_id=chat_id, message_id=message_id)
+            if onboarding:
+                _show_menu(chat_id)
+            else:
+                bot.send_message(chat_id, ctx.t("Готово ✅"), reply_markup=menu.keyboard())
+            return
+        if action == "all":
+            new = word_levels.LEVELS
+        elif action == "t" and len(parts) >= 3:
+            new = word_levels.toggle(ctx.word_levels, parts[2])
+            if new == ctx.word_levels:  # the last level stays on
+                bot.answer_callback_query(call.id, ctx.t("Потрібен хоча б один рівень."), show_alert=True)
+                return
+        else:
+            bot.answer_callback_query(call.id)
+            return
+        bot.answer_callback_query(call.id)
+        if new == ctx.word_levels:
+            return
+        ctx.set_word_levels(new)
+        bot.edit_message_text(_levels_text(onboarding), chat_id=chat_id, message_id=message_id,
+                              reply_markup=_levels_markup(onboarding))
+
+    @bot.message_handler(commands=["levels"])
+    @guarded
+    def handle_levels_command(message):
+        _ask_levels(message.chat.id)
+
     def _show_settings(chat_id: int) -> None:
         bot.send_message(
             chat_id,
-            ctx.t("⚙️ Налаштування: нагадування та мова навчання."),
+            ctx.t("⚙️ Налаштування: нагадування, мова навчання та рівні слів."),
             reply_markup=menu.keyboard(menu.SETTINGS_MENU),
         )
 
@@ -276,7 +355,8 @@ def register_core_commands(ctx: BotContext) -> dict:
     def _show_stats(chat_id: int) -> None:
         bot.send_message(chat_id, _build_stats_text(ctx), parse_mode="Markdown")
 
-    return {"menu": _show_menu, "stats": _show_stats, "settings": _show_settings, "language": _ask_language}
+    return {"menu": _show_menu, "stats": _show_stats, "settings": _show_settings, "language": _ask_language,
+            "levels": _ask_levels}
 
 
 def register_navigation_fallback(ctx: BotContext) -> None:

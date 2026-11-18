@@ -99,6 +99,7 @@ _MENUS: dict[str, _Menu] = {
         {
             "🔔 Нагадування": "notify",
             "🌐 Мова навчання": "language",
+            "🎚 Рівні слів": "levels",
             BACK_TO_MAIN_LABEL: "menu",
         },
         columns=2,

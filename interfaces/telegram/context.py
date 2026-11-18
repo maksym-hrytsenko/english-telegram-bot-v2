@@ -80,6 +80,27 @@ class BotContext:
         if user.id == self.owner.id:
             self.owner.language = lang
 
+    # --- levels of new words (core/vocab/levels.py) --------------------------
+
+    @property
+    def word_levels(self) -> tuple[str, ...]:
+        from core.vocab import levels
+
+        return levels.parse(self.user.word_levels)
+
+    def set_word_levels(self, chosen) -> None:
+        """Only which new words come next changes: learned words and the
+        current pack are kept."""
+        from core.common.storage.users import set_word_levels
+        from core.vocab import levels
+
+        value = levels.serialize(chosen)
+        user = self.user
+        set_word_levels(self.db, user.id, value)
+        user.word_levels = value
+        if user.id == self.owner.id:
+            self.owner.word_levels = value
+
     def record_activity(self, chat_id: int) -> None:
         """Call on every answered task (any mode). The first answer of a day
         extends the streak; a streak milestone reached by it is congratulated

@@ -7,7 +7,8 @@ CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY,
     telegram_id INTEGER UNIQUE NOT NULL,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
-    language TEXT  -- the language the user learns English from (core/common/i18n.py); NULL: not chosen yet
+    language TEXT,  -- the language the user learns English from (core/common/i18n.py); NULL: not chosen yet
+    word_levels TEXT  -- CEFR levels of new words, e.g. "A2,B1" (core/vocab/levels.py); NULL: all levels
 );
 
 -- Translations of content into languages other than Ukrainian (SPEC.md 5.1).
@@ -45,6 +46,7 @@ CREATE TABLE IF NOT EXISTS words (
     learned_at DATETIME,
     usage_note TEXT,  -- when to use this word vs a similar one (content/vocab_notes/); NULL: none
     frequency REAL,  -- Zipf frequency (content/word_frequency.json); NULL: unknown / added by hand
+    level TEXT,  -- CEFR level A1..C2 (content/word_levels.json); NULL: unknown / added by hand
     UNIQUE(user_id, english COLLATE NOCASE)
 );
 
@@ -360,6 +362,8 @@ _ADDED_COLUMNS = [
     ("grammar_attempts", "user_id", "INTEGER"),
     ("words", "learned_at", "DATETIME"),
     ("words", "frequency", "REAL"),
+    ("words", "level", "TEXT"),
+    ("users", "word_levels", "TEXT"),
     ("words", "usage_note", "TEXT"),
     ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
     ("word_sentences", "last_shown_at", "DATETIME"),
