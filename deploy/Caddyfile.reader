@@ -1,0 +1,11 @@
+# HTTPS for the Lexi Reader endpoint (SPEC.md 5.4). iOS accepts only HTTPS, and the
+# server has no domain of its own, so the sslip.io name of the IP is used: Caddy gets a
+# Let's Encrypt certificate for it automatically.
+#   apt install caddy && cp deploy/Caddyfile.reader /etc/caddy/Caddyfile && systemctl reload caddy
+# .env: READER_API_PORT=8085, READER_API_PUBLIC_URL=https://167-172-188-139.sslip.io
+167-172-188-139.sslip.io {
+	handle /reader/* {
+		reverse_proxy 127.0.0.1:8085
+	}
+	respond 404
+}

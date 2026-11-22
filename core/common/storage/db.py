@@ -279,6 +279,29 @@ CREATE TABLE IF NOT EXISTS writing_submissions (
 -- these tables once (db._migrate_to_per_user_progress) and no longer read.
 
 -- A user's SRS state of a word. No row = the word is still new for them.
+-- Lexi Reader link (SPEC.md 5.4): one personal key per user (only its
+-- SHA-256 is stored), issued with /reader; and every time the user sends a
+-- word from a book - also when the word was already theirs.
+CREATE TABLE IF NOT EXISTS reader_tokens (
+    token_hash TEXT PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    last_used_at DATETIME
+);
+
+CREATE TABLE IF NOT EXISTS word_encounters (
+    id INTEGER PRIMARY KEY,
+    user_id INTEGER NOT NULL REFERENCES users(id),
+    word_id INTEGER NOT NULL REFERENCES words(id),
+    source TEXT NOT NULL,
+    book TEXT,
+    sentence TEXT,
+    sentence_translation TEXT,
+    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE INDEX IF NOT EXISTS idx_word_encounters_user_word ON word_encounters(user_id, word_id);
+
 CREATE TABLE IF NOT EXISTS user_words (
     user_id INTEGER NOT NULL REFERENCES users(id),
     word_id INTEGER NOT NULL REFERENCES words(id),

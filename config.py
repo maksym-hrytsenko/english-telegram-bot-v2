@@ -40,3 +40,11 @@ DB_PATH = os.getenv("DB_PATH", "./data/lexi.db").strip()
 TIMEZONE = os.getenv("TIMEZONE", "Europe/Prague").strip()
 OLD_WORDS_DIR = os.getenv("OLD_WORDS_DIR", "./import").strip()
 TEST_MODE = os.getenv("TEST_MODE", "false").strip().lower() in ("1", "true", "yes")
+
+# Lexi Reader link (SPEC.md 5.4): the HTTP endpoint the reading app sends words
+# to. Off unless READER_API_PORT is set; it listens on localhost behind a TLS
+# reverse proxy (deploy/Caddyfile.reader). READER_API_PUBLIC_URL is what /reader
+# tells the user to enter in the app.
+READER_API_HOST = os.getenv("READER_API_HOST", "127.0.0.1").strip()
+READER_API_PORT = _get_int("READER_API_PORT")
+READER_API_PUBLIC_URL = os.getenv("READER_API_PUBLIC_URL", "").strip().rstrip("/")

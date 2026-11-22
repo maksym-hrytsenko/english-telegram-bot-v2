@@ -73,6 +73,24 @@ ssh root@167.172.188.139 'chown bot:bot /home/bot/english-telegram-bot-v2/data/l
 Відновити з бекапу: розпакувати `.db.gz` з Telegram або `/home/bot/backups/`
 (`gunzip файл.db.gz`) і залити як вище.
 
+## Lexi Reader
+
+Читалка надсилає слова в бот через HTTPS-ендпоінт (SPEC.md 5.4). Один раз на сервері:
+
+```bash
+ssh root@167.172.188.139
+apt install -y caddy
+cp /home/bot/english-telegram-bot-v2/deploy/Caddyfile.reader /etc/caddy/Caddyfile
+systemctl reload caddy
+# у /home/bot/english-telegram-bot-v2/.env:
+#   READER_API_PORT=8085
+#   READER_API_PUBLIC_URL=https://167-172-188-139.sslip.io
+systemctl restart english-bot
+curl -s https://167-172-188-139.sslip.io/reader/ping   # {"error": "invalid key"} — отже, працює
+```
+
+Далі в Telegram: `/reader` → адреса й ключ → у Lexi Reader: Налаштування → «Бот для вивчення англійської». Порт 443 (і 80 для видачі сертифіката) мають бути відкриті у фаєрволі.
+
 ## Важливо
 
 - Поки бот працює на сервері, **не запускай його локально з тим самим

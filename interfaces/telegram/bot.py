@@ -37,7 +37,7 @@ from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
 from interfaces.telegram.context import ACCESS_GRANTED_TEXT, BotContext, bind_users, require_access
-from interfaces.telegram.handlers import grammar, notifications, practice, terms, vocab, writing
+from interfaces.telegram.handlers import grammar, notifications, practice, reader, terms, vocab, writing
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
@@ -392,6 +392,7 @@ def register_all_handlers(ctx: BotContext) -> None:
     actions.update(notifications.register(ctx))
     actions.update(writing.register(ctx))
     actions.update(terms.register(ctx))
+    actions.update(reader.register(ctx))
     menu.register_actions(actions)
     register_navigation_fallback(ctx)
 
@@ -413,6 +414,11 @@ def main() -> None:
         bot, lambda: user_store.list_users(ctx.db), ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo
     )
     scheduler.start()
+
+    if config.READER_API_PORT:
+        from interfaces.http import reader_api
+
+        reader_api.start(ctx.db, config.READER_API_HOST, config.READER_API_PORT)
 
     logger.info("Bot started (owner user_id=%s, telegram_id=%s)", ctx.owner.id, ctx.owner.telegram_id)
     bot.infinity_polling()
