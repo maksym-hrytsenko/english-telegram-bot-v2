@@ -48,3 +48,13 @@ TEST_MODE = os.getenv("TEST_MODE", "false").strip().lower() in ("1", "true", "ye
 READER_API_HOST = os.getenv("READER_API_HOST", "127.0.0.1").strip()
 READER_API_PORT = _get_int("READER_API_PORT")
 READER_API_PUBLIC_URL = os.getenv("READER_API_PUBLIC_URL", "").strip().rstrip("/")
+# Who may link Lexi Reader (comma-separated Telegram ids). Empty: only the
+# owner (ALLOWED_TELEGRAM_USER_ID). Other bot users can't get a key, and a key
+# only works together with its owner's Telegram id (X-Telegram-User-Id).
+READER_ALLOWED_TELEGRAM_IDS = _get_int_list("READER_ALLOWED_TELEGRAM_IDS")
+
+
+def reader_allowed_telegram_ids() -> frozenset[int]:
+    if READER_ALLOWED_TELEGRAM_IDS:
+        return READER_ALLOWED_TELEGRAM_IDS
+    return frozenset({ALLOWED_TELEGRAM_USER_ID}) if ALLOWED_TELEGRAM_USER_ID is not None else frozenset()

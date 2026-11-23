@@ -85,11 +85,12 @@ systemctl reload caddy
 # у /home/bot/english-telegram-bot-v2/.env:
 #   READER_API_PORT=8085
 #   READER_API_PUBLIC_URL=https://167-172-188-139.sslip.io
+#   READER_ALLOWED_TELEGRAM_IDS=        # порожньо = лише власник
 systemctl restart english-bot
 curl -s https://167-172-188-139.sslip.io/reader/ping   # {"error": "invalid key"} — отже, працює
 ```
 
-Далі в Telegram: `/reader` → адреса й ключ → у Lexi Reader: Налаштування → «Бот для вивчення англійської». Порт 443 (і 80 для видачі сертифіката) мають бути відкриті у фаєрволі.
+Далі в Telegram: `/reader` → адреса, ключ і Telegram ID → у Lexi Reader: Налаштування → «Бот для вивчення англійської». Порт 443 (і 80 для видачі сертифіката) мають бути відкриті у фаєрволі.
 
 ## Важливо
 

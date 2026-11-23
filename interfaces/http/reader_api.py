@@ -3,7 +3,11 @@
     GET  /reader/ping    -> {"ok": true, "user": "<name>"}
     POST /reader/words   -> {"status": "added"|"exists", "english", "translation", "learned"}
 
-Both need `Authorization: Bearer <key from /reader>`. Standard library only:
+Both need `Authorization: Bearer <key from /reader>` and
+`X-Telegram-User-Id: <the key owner's Telegram id>`: the key must belong to
+that Telegram user, and the user must be allowed to use the reader
+(READER_ALLOWED_TELEGRAM_IDS, the owner by default). A word is added only to
+that user's profile. Standard library only:
 a ThreadingHTTPServer on READER_API_HOST:READER_API_PORT (127.0.0.1 by
 default) behind a TLS reverse proxy (deploy/Caddyfile.reader). Disabled when
 READER_API_PORT is not set.
@@ -11,6 +15,7 @@ READER_API_PORT is not set.
 
 import json
 import logging
+from collections.abc import Callable
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
@@ -32,7 +37,7 @@ def _load_user(db: Database, user_id: int):
     return (_row_to_user(row), row["name"]) if row else (None, None)
 
 
-def make_handler(db: Database):
+def make_handler(db: Database, allowed_telegram_ids: Callable[[], frozenset[int]]):
     reader = ReaderRepository(db)
     vocab = VocabRepository(db)
 
@@ -54,7 +59,16 @@ def make_handler(db: Database):
             if user_id is None:
                 self._send(401, {"error": "invalid key"})
                 return None, None
-            return _load_user(db, user_id)
+            user, name = _load_user(db, user_id)
+            claimed = self.headers.get("X-Telegram-User-Id", "").strip()
+            if user is None or not claimed.lstrip("-").isdigit() or int(claimed) != user.telegram_id:
+                logger.warning("reader: key of user %s used with Telegram id %r", user_id, claimed)
+                self._send(403, {"error": "the key belongs to another Telegram user"})
+                return None, None
+            if user.telegram_id not in allowed_telegram_ids():
+                self._send(403, {"error": "this Telegram user may not use Lexi Reader"})
+                return None, None
+            return user, name
 
         def do_GET(self):  # noqa: N802 (http.server API)
             if self.path.rstrip("/") != "/reader/ping":
@@ -62,7 +76,7 @@ def make_handler(db: Database):
                 return
             user, name = self._user()
             if user is not None:
-                self._send(200, {"ok": True, "user": name or str(user.telegram_id)})
+                self._send(200, {"ok": True, "user": name or str(user.telegram_id), "telegram_id": user.telegram_id})
 
         def do_POST(self):  # noqa: N802
             if self.path.rstrip("/") != "/reader/words":
@@ -91,8 +105,13 @@ def make_handler(db: Database):
     return Handler
 
 
-def start(db: Database, host: str, port: int) -> ThreadingHTTPServer:
-    server = ThreadingHTTPServer((host, port), make_handler(db))
+def start(db: Database, host: str, port: int,
+          allowed_telegram_ids: Callable[[], frozenset[int]] | None = None) -> ThreadingHTTPServer:
+    if allowed_telegram_ids is None:
+        import config
+
+        allowed_telegram_ids = config.reader_allowed_telegram_ids
+    server = ThreadingHTTPServer((host, port), make_handler(db, allowed_telegram_ids))
     threading.Thread(target=server.serve_forever, name="reader-api", daemon=True).start()
     logger.info("Lexi Reader API on %s:%s", host, server.server_address[1])
     return server

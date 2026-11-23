@@ -89,18 +89,24 @@ def test_invalid_words_are_rejected(data):
         ReaderWord.from_json(data)
 
 
+OWNER_TELEGRAM_ID = 1  # the singleton user of the db fixture
+OTHER_TELEGRAM_ID = 555
+
+
 @pytest.fixture
 def api(db):
-    server = reader_api.start(db, "127.0.0.1", 0)
+    server = reader_api.start(db, "127.0.0.1", 0, allowed_telegram_ids=lambda: frozenset({OWNER_TELEGRAM_ID}))
     yield f"http://127.0.0.1:{server.server_address[1]}", ReaderRepository(db).issue_token(1)
     server.shutdown()
 
 
-def call(url, token=None, body=None):
+def call(url, token=None, body=None, telegram_id=OWNER_TELEGRAM_ID):
     request = urllib.request.Request(url, data=json.dumps(body).encode() if body is not None else None,
                                      method="POST" if body is not None else "GET")
     if token:
         request.add_header("Authorization", f"Bearer {token}")
+    if telegram_id is not None:
+        request.add_header("X-Telegram-User-Id", str(telegram_id))
     request.add_header("Content-Type", "application/json")
     try:
         with urllib.request.urlopen(request, timeout=5) as response:
@@ -111,7 +117,8 @@ def call(url, token=None, body=None):
 
 def test_http_ping_and_add(api, db):
     base, token = api
-    assert call(f"{base}/reader/ping", token)[0] == 200
+    status, body = call(f"{base}/reader/ping", token)
+    assert status == 200 and body["telegram_id"] == OWNER_TELEGRAM_ID
     assert call(f"{base}/reader/ping", "wrong")[0] == 401
     status, body = call(f"{base}/reader/words", token, {"english": "boat", "translations": {"uk": "човен", "ru": "лодка"},
                                                          "sentence": "Petro saw a small boat.", "book": "Lighthouse"})
@@ -121,6 +128,50 @@ def test_http_ping_and_add(api, db):
     assert call(f"{base}/reader/words", token, {"english": ""})[0] == 400
     assert call(f"{base}/reader/words", None, {"english": "x", "translations": {"uk": "x"}})[0] == 401
     assert call(f"{base}/nope", token)[0] == 404
+
+
+def test_a_key_works_only_with_its_owners_telegram_id(api):
+    base, token = api
+    assert call(f"{base}/reader/ping", token, telegram_id=None)[0] == 403
+    assert call(f"{base}/reader/ping", token, telegram_id=OTHER_TELEGRAM_ID)[0] == 403
+    body = {"english": "anchor", "translations": {"uk": "якір"}}
+    assert call(f"{base}/reader/words", token, body, telegram_id=OTHER_TELEGRAM_ID)[0] == 403
+
+
+def test_users_outside_the_reader_allow_list_are_refused(api, db):
+    base, _ = api
+    other = get_or_create_user(db, telegram_id=OTHER_TELEGRAM_ID)
+    other_token = ReaderRepository(db).issue_token(other.id)
+    status, _ = call(f"{base}/reader/words", other_token, {"english": "anchor", "translations": {"uk": "якір"}},
+                     telegram_id=OTHER_TELEGRAM_ID)
+    assert status == 403
+    assert VocabRepository(db).find_word(other.id, "anchor") is None
+
+
+def test_a_word_from_the_reader_reaches_only_its_sender(api, db):
+    base, token = api
+    vocab = VocabRepository(db)
+    other = get_or_create_user(db, telegram_id=OTHER_TELEGRAM_ID)
+    vocab.add_word(other.id, "harbour", "гавань")
+    before = vocab.count_words(other.id)
+    status, body = call(f"{base}/reader/words", token, {
+        "english": "seagull", "translations": {"uk": "чайка"}, "sentence": "A seagull cried over the harbour.",
+        "book": "The Lighthouse Keeper"})
+    assert status == 200 and body["status"] == STATUS_ADDED
+    owner_word = vocab.find_word(1, "seagull")
+    assert owner_word is not None and owner_word.example == "A seagull cried over the harbour."
+    assert vocab.find_word(other.id, "seagull") is None
+    assert vocab.count_words(other.id) == before
+    with db.connect() as conn:
+        assert conn.execute("SELECT COUNT(*) AS c FROM word_encounters WHERE user_id = ?", (other.id,)).fetchone()["c"] == 0
+
+
+def test_a_retried_word_is_recorded_once(db):
+    vocab, reader = VocabRepository(db), ReaderRepository(db)
+    first = add_from_reader(vocab, reader, 1, word())
+    again = add_from_reader(vocab, reader, 1, word())
+    assert (first.status, again.status) == (STATUS_ADDED, STATUS_EXISTS)
+    assert len(reader.encounters(1, vocab.find_word(1, "lighthouse").id)) == 1
 
 
 def test_an_existing_database_gets_the_reader_tables(tmp_path):

@@ -54,14 +54,23 @@ class ReaderRepository:
         return row["user_id"]
 
     def record_encounter(self, user_id: int, word_id: int, book: str | None, sentence: str | None,
-                         sentence_translation: str | None, source: str = "lexi-reader") -> None:
+                         sentence_translation: str | None, source: str = "lexi-reader") -> bool:
+        """Records that the user met the word in a book. The same sentence of
+        the same book is recorded once: the app retries queued words, and a
+        retry after a lost reply must not add a second encounter."""
         with self.db.connect() as conn:
+            seen = conn.execute(
+                "SELECT 1 FROM word_encounters WHERE user_id = ? AND word_id = ? AND book IS ? AND sentence IS ?",
+                (user_id, word_id, book, sentence)).fetchone()
+            if seen is not None:
+                return False
             conn.execute(
                 "INSERT INTO word_encounters (user_id, word_id, source, book, sentence, sentence_translation) "
                 "VALUES (?, ?, ?, ?, ?, ?)",
                 (user_id, word_id, source, book, sentence, sentence_translation),
             )
             conn.commit()
+        return True
 
     def encounters(self, user_id: int, word_id: int) -> list[Encounter]:
         with self.db.connect() as conn:
