@@ -313,6 +313,9 @@ CREATE TABLE IF NOT EXISTS user_words (
     last_reviewed_at DATETIME,
     learned_at DATETIME,
     added_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+    -- When the user asked for this word (added it by hand or from Lexi
+    -- Reader): such words open the next packs, the latest first.
+    requested_at DATETIME,
     PRIMARY KEY (user_id, word_id)
 );
 
@@ -408,6 +411,7 @@ _ADDED_COLUMNS = [
     ("grammar_theory", "translations", "TEXT"),
     ("grammar_exercises", "translations", "TEXT"),
     ("practice_tasks", "translations", "TEXT"),  # JSON {lang: {field: text}}, see core/practice/translations.py
+    ("user_words", "requested_at", "DATETIME"),  # see SCHEMA_SQL; backfilled from hand-added words
 ]
 
 
@@ -438,6 +442,11 @@ class Database:
                     if (table, column) == ("users", "language"):
                         # users from before languages existed learned from Ukrainian
                         conn.execute("UPDATE users SET language = 'uk'")
+                    if (table, column) == ("user_words", "requested_at"):
+                        # words added by hand before the column existed count as requested then
+                        conn.execute(
+                            "UPDATE user_words SET requested_at = added_at WHERE word_id IN "
+                            "(SELECT id FROM words WHERE is_base = 0 AND words.user_id = user_words.user_id)")
             if "users" in tables and "user_words" not in tables:  # a database from before SPEC.md 4.3
                 _migrate_to_per_user_progress(conn)
             conn.commit()

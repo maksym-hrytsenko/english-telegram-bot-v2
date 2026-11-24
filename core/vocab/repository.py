@@ -177,8 +177,23 @@ class VocabRepository(UserScopedRepository):
                     (user_id, _norm(english), translation.strip(), example),
                 ).lastrowid
             self._touch_user_word(conn, user_id, word_id)
+            self._mark_requested(conn, user_id, word_id)
             conn.commit()
         return self.get_word(word_id, user_id)
+
+    @staticmethod
+    def _mark_requested(conn, user_id: int, word_id: int) -> None:
+        # milliseconds: several words sent within a second keep their order
+        conn.execute("UPDATE user_words SET requested_at = strftime('%Y-%m-%d %H:%M:%f', 'now') "
+                     "WHERE user_id = ? AND word_id = ?", (user_id, word_id))
+
+    def mark_requested(self, user_id: int, word_id: int) -> None:
+        """The user asked for a word they already have (met it again in a book):
+        it moves to the front of the next packs."""
+        with self.db.connect() as conn:
+            self._touch_user_word(conn, user_id, word_id)
+            self._mark_requested(conn, user_id, word_id)
+            conn.commit()
 
     def add_base_word(self, english: str, translation: str, example: str | None = None) -> Word:
         """A word of the shared base every user learns (imports, tests)."""
@@ -350,8 +365,10 @@ class VocabRepository(UserScopedRepository):
         order - and it is mostly an alphabetical list, so packs were full of
         rare "a..." words (abate, abduct) long before common ones.
 
-        Order: the words the user added by hand first (wanted soon), in the
-        order added; then words without a known frequency; then by frequency
+        Order: the words the user asked for first - added by hand or sent
+        from Lexi Reader, also ones already in the shared base - those of a
+        later day first (wanted soon), inside a day in the usual order; then
+        other hand-added words; then words without a known frequency; then by frequency
         band (half a Zipf point, high first), and inside a band in a fixed
         pseudo-random order - not alphabetical, but the same on every call,
         so the choice is stable and testable."""
@@ -361,7 +378,8 @@ class VocabRepository(UserScopedRepository):
             level_filter, level_params = self._level_filter(conn, user_id)
             words = self._words(
                 conn, user_id, f"{_IN_POOL} AND uw.learned_at IS NULL{level_filter}", (*level_params, limit),
-                "ORDER BY w.is_base, w.frequency IS NOT NULL, ROUND(w.frequency * 2) DESC, "
+                "ORDER BY uw.requested_at IS NULL, date(uw.requested_at) DESC, "
+                "w.is_base, w.frequency IS NOT NULL, ROUND(w.frequency * 2) DESC, "
                 "CASE WHEN w.frequency IS NULL OR w.is_base = 0 THEN w.id ELSE (w.id * 7919) % 10007 END "
                 "LIMIT ?",
             )
@@ -370,8 +388,9 @@ class VocabRepository(UserScopedRepository):
     @staticmethod
     def _level_filter(conn, user_id: int) -> tuple[str, tuple]:
         """SQL (and its parameters) keeping new words to the levels the user
-        chose (core/vocab/levels.py). Words the user added by hand and words
-        without a level always pass; nothing chosen = no filter."""
+        chose (core/vocab/levels.py). Words the user added by hand or asked for
+        (`uw.requested_at`) and words without a level always pass; nothing
+        chosen = no filter. Needs `user_words uw` joined for the user."""
         from core.vocab import levels as word_levels
 
         row = conn.execute("SELECT word_levels FROM users WHERE id = ?", (user_id,)).fetchone()
@@ -379,7 +398,7 @@ class VocabRepository(UserScopedRepository):
         if chosen == word_levels.LEVELS:
             return "", ()
         marks = ", ".join("?" for _ in chosen)
-        return f" AND (w.is_base = 0 OR w.level IS NULL OR w.level IN ({marks}))", chosen
+        return f" AND (w.is_base = 0 OR uw.requested_at IS NOT NULL OR w.level IS NULL OR w.level IN ({marks}))", chosen
 
     def ids_in_chosen_levels(self, user_id: int, word_ids: list[int]) -> set[int]:
         """Those of `word_ids` that new packs of the user may contain (see
@@ -389,8 +408,9 @@ class VocabRepository(UserScopedRepository):
         with self.db.connect() as conn:
             level_filter, level_params = self._level_filter(conn, user_id)
             rows = conn.execute(
-                f"SELECT w.id FROM words w WHERE w.id IN ({','.join('?' * len(word_ids))}){level_filter}",
-                (*word_ids, *level_params),
+                f"SELECT w.id FROM words w LEFT JOIN user_words uw ON uw.word_id = w.id AND uw.user_id = ? "
+                f"WHERE w.id IN ({','.join('?' * len(word_ids))}){level_filter}",
+                (user_id, *word_ids, *level_params),
             ).fetchall()
         return {r["id"] for r in rows}
 

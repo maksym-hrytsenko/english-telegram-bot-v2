@@ -42,6 +42,10 @@ class ReaderRepository:
             conn.commit()
         return removed > 0
 
+    def is_connected(self, user_id: int) -> bool:
+        with self.db.connect() as conn:
+            return conn.execute("SELECT 1 FROM reader_tokens WHERE user_id = ?", (user_id,)).fetchone() is not None
+
     def user_id_for(self, token: str) -> int | None:
         if not token:
             return None

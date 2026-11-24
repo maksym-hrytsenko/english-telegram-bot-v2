@@ -188,3 +188,86 @@ def test_an_existing_database_gets_the_reader_tables(tmp_path):
     with old.connect() as conn:
         tables = {r["name"] for r in conn.execute("SELECT name FROM sqlite_master WHERE type = 'table'")}
     assert {"reader_tokens", "word_encounters"} <= tables
+
+
+# --- words the user asked for open the next packs ------------------------------
+
+def _base(vocab, db, english, translation, level="A1", frequency=6.0):
+    word = vocab.add_base_word(english, translation)
+    with db.connect() as conn:
+        conn.execute("UPDATE words SET level = ?, frequency = ? WHERE id = ?", (level, frequency, word.id))
+        conn.commit()
+    return word
+
+
+def _requested_on(db, english, day):
+    with db.connect() as conn:
+        conn.execute("UPDATE user_words SET requested_at = ? WHERE word_id = (SELECT id FROM words WHERE english = ?)",
+                     (f"{day} 10:00:00.000", english))
+        conn.commit()
+
+
+def test_words_from_the_reader_come_first_in_the_next_pack_later_days_first(db):
+    vocab, reader = VocabRepository(db), ReaderRepository(db)
+    for english in ("time", "people", "water"):
+        _base(vocab, db, english, "x", frequency=7.0)
+    _base(vocab, db, "grape", "виноград", frequency=3.0)
+    _base(vocab, db, "vine", "лоза", frequency=2.5)
+    assert {w.english for w in vocab.get_unlearned_words(1, 3)} == {"time", "people", "water"}
+    add_from_reader(vocab, reader, 1, word(english="grape", translations={"uk": "виноград"}))
+    add_from_reader(vocab, reader, 1, word(english="vine", translations={"uk": "лоза"}))
+    first = [w.english for w in vocab.get_unlearned_words(1, 3)]
+    assert first[:2] == ["grape", "vine"] and first[2] in {"time", "people", "water"}  # same day: usual order
+    _requested_on(db, "grape", "2026-11-20")
+    _requested_on(db, "vine", "2026-11-23")
+    assert [w.english for w in vocab.get_unlearned_words(1, 2)] == ["vine", "grape"]  # the later day first
+    # met again in a book today: back to the front
+    add_from_reader(vocab, reader, 1, word(english="grape", translations={"uk": "виноград"}, sentence="Sour grapes."))
+    assert [w.english for w in vocab.get_unlearned_words(1, 2)] == ["grape", "vine"]
+
+
+def test_asked_for_words_pass_the_level_filter_and_dont_reach_other_users(db):
+    vocab, reader = VocabRepository(db), ReaderRepository(db)
+    _base(vocab, db, "house", "дім", level="A1")
+    _base(vocab, db, "ubiquitous", "всюдисущий", level="C2", frequency=3.0)
+    other = get_or_create_user(db, telegram_id=OTHER_TELEGRAM_ID)
+    with db.connect() as conn:
+        conn.execute("UPDATE users SET word_levels = 'A1'")
+        conn.commit()
+    assert [w.english for w in vocab.get_unlearned_words(1, 5)] == ["house"]
+    add_from_reader(vocab, reader, 1, word(english="ubiquitous", translations={"uk": "всюдисущий"}))
+    assert [w.english for w in vocab.get_unlearned_words(1, 5)] == ["ubiquitous", "house"]
+    assert [w.english for w in vocab.get_unlearned_words(other.id, 5)] == ["house"]
+
+
+def test_a_learned_word_met_again_stays_learned(db):
+    vocab, reader = VocabRepository(db), ReaderRepository(db)
+    added = vocab.add_word(1, "anchor", "якір")
+    with db.connect() as conn:
+        conn.execute("UPDATE user_words SET learned_at = CURRENT_TIMESTAMP, requested_at = NULL WHERE word_id = ?", (added.id,))
+        conn.commit()
+    add_from_reader(vocab, reader, 1, word(english="anchor", translations={"uk": "якір"}))
+    with db.connect() as conn:
+        row = conn.execute("SELECT learned_at, requested_at FROM user_words WHERE word_id = ?", (added.id,)).fetchone()
+    assert row["learned_at"] is not None and row["requested_at"] is None
+
+
+def test_hand_added_words_of_an_old_database_count_as_requested(tmp_path):
+    from core.common.storage.db import Database
+    from core.common.storage.users import get_or_create_singleton_user
+
+    path = tmp_path / "old.db"
+    old = Database(str(path))
+    old.init_schema()
+    get_or_create_singleton_user(old, telegram_id=1)
+    vocab = VocabRepository(old)
+    mine = vocab.add_word(1, "lantern", "ліхтар")
+    base = vocab.add_base_word("river", "річка")
+    with old.connect() as conn:
+        conn.execute("INSERT OR IGNORE INTO user_words (user_id, word_id) VALUES (1, ?)", (base.id,))
+        conn.execute("ALTER TABLE user_words DROP COLUMN requested_at")
+        conn.commit()
+    Database(str(path)).init_schema()
+    with old.connect() as conn:
+        rows = {r["word_id"]: r["requested_at"] for r in conn.execute("SELECT word_id, requested_at FROM user_words")}
+    assert rows[mine.id] is not None and rows[base.id] is None

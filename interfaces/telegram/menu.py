@@ -102,6 +102,7 @@ _MENUS: dict[str, _Menu] = {
             "🔔 Нагадування": "notify",
             "🌐 Мова навчання": "language",
             "🎚 Рівні слів": "levels",
+            "📖 Lexi Reader": "reader",
             BACK_TO_MAIN_LABEL: "menu",
         },
         columns=2,

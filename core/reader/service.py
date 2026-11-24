@@ -74,6 +74,8 @@ def add_from_reader(vocab: VocabRepository, reader: ReaderRepository, user_id: i
     sentence_translation = (word.sentence_translations or {}).get(lang) or next(iter((word.sentence_translations or {}).values()), None)
     existing = vocab.find_word(user_id, word.english)
     if existing is not None:
+        if not existing.is_learned:
+            vocab.mark_requested(user_id, existing.id)  # met again: wanted sooner
         reader.record_encounter(user_id, existing.id, word.book, word.sentence, sentence_translation)
         return ReaderResult(STATUS_EXISTS, existing.english, existing.translation, bool(existing.is_learned))
 
