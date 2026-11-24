@@ -98,6 +98,7 @@ def live_bot(tmp_path, monkeypatch):
         answered.append(callback_query_id)
 
     bot.sent_audio = []
+    bot.sent_voice = []
     bot.deleted = []
 
     def fake_delete_message(chat_id, message_id, *args, **kwargs):
@@ -108,10 +109,14 @@ def live_bot(tmp_path, monkeypatch):
     def fake_send_audio(chat_id, audio, **kwargs):
         bot.sent_audio.append({"chat_id": chat_id, "audio": audio, "kwargs": kwargs})
 
+    def fake_send_voice(chat_id, voice, **kwargs):
+        bot.sent_voice.append({"chat_id": chat_id, "voice": voice, "kwargs": kwargs})
+
     bot.send_message = fake_send_message
     bot.edit_message_text = fake_edit_message_text
     bot.answer_callback_query = fake_answer_callback_query
     bot.send_audio = fake_send_audio
+    bot.send_voice = fake_send_voice
 
     ctx = build_context(bot, db_path=str(tmp_path / "integration.db"), provider=FakeProvider())
     # an existing (Ukrainian) user; the first-start language choice has its own tests
@@ -934,16 +939,57 @@ def test_cards_done_button_ends_the_round_early(live_bot):
 def test_cards_say_button_plays_audio_without_revealing(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
     monkeypatch.setattr(
-        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": b"FAKE_MP3"
+        "core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"FAKE_MP3"
     )
     w = ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
     bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
 
-    bot.sent_audio.clear()
+    bot.sent_voice.clear()
     bot.process_new_updates([make_callback_update(f"v:cards:say:{w.id}")])
 
-    assert len(bot.sent_audio) == 1
-    assert bot.sent_audio[0]["kwargs"].get("title") == "hello"
+    assert len(bot.sent_voice) == 1
+    assert bot.sent_voice[0]["kwargs"].get("caption") == "hello"
+    assert bot.sent_audio == []  # audio files make a playlist in Telegram, see speech.py
+
+
+def test_say_gives_one_voice_for_the_tapped_word_and_nothing_on_next_or_finish(live_bot, monkeypatch):
+    """Regression: voicing a word, moving on and finishing the round must not
+    voice earlier words again - exactly one voice message per tap."""
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr("core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"FAKE_MP3")
+    first = ctx.vocab_repo.add_word(ctx.user.id, "hello", "привіт")
+    second = ctx.vocab_repo.add_word(ctx.user.id, "bye", "бувай")
+    bot.process_new_updates([make_callback_update("v:mode:cards:en_uk")])
+    order = list(vocab_session.get_runtime(ctx.user.id)["round_word_ids"])
+    words = {first.id: "hello", second.id: "bye"}
+
+    bot.process_new_updates([make_callback_update(f"v:cards:say:{order[0]}")])
+    bot.process_new_updates([make_callback_update(f"v:cards:say:{order[0]}")])  # double tap
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{order[0]}")])  # next word
+    assert [v["kwargs"]["caption"] for v in bot.sent_voice] == [words[order[0]]]
+
+    bot.process_new_updates([make_callback_update(f"v:cards:know:{order[1]}")])  # round finished
+    bot.process_new_updates([make_callback_update("v:cards:done")])  # mode finished
+    assert [v["kwargs"]["caption"] for v in bot.sent_voice] == [words[order[0]]]
+    assert bot.sent_audio == []
+
+
+def test_flashcard_say_then_next_through_the_pack_sends_no_extra_voice(live_bot, monkeypatch):
+    bot, ctx, sent, edits, answered = live_bot
+    monkeypatch.setattr("core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"FAKE_MP3")
+    for i in range(6):
+        ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
+    bot.process_new_updates([make_message_update("/today")])
+    bot.process_new_updates([make_callback_update("v:mode:full_cycle")])
+
+    for i in range(6):
+        bot.process_new_updates([make_callback_update(f"v:fc:show:{i}")])
+        if i in (0, 2):
+            bot.process_new_updates([make_callback_update(f"v:fc:say:{i}")])
+        bot.process_new_updates([make_callback_update(f"v:fc:next:{i}")])  # the last one ends the stage
+
+    assert [v["kwargs"]["caption"] for v in bot.sent_voice] == ["word0", "word2"]
+    assert bot.sent_audio == []
 
 
 def test_cards_with_an_empty_pack_shows_a_friendly_message(live_bot):
@@ -1441,7 +1487,7 @@ def test_pack_learned_with_an_empty_pack_is_a_friendly_no_op(live_bot):
 def test_flashcard_pronunciation_button(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
     monkeypatch.setattr(
-        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": b"FAKE_MP3"
+        "core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"FAKE_MP3"
     )
     for i in range(6):
         ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
@@ -1450,16 +1496,16 @@ def test_flashcard_pronunciation_button(live_bot, monkeypatch):
     bot.process_new_updates([make_callback_update("v:mode:full_cycle")])
     bot.process_new_updates([make_callback_update("v:fc:show:0")])
 
-    bot.sent_audio.clear()
+    bot.sent_voice.clear()
     bot.process_new_updates([make_callback_update("v:fc:say:0")])
-    assert len(bot.sent_audio) == 1
-    assert bot.sent_audio[0]["kwargs"].get("title") == "word0"
+    assert len(bot.sent_voice) == 1
+    assert bot.sent_voice[0]["kwargs"].get("caption") == "word0"
 
 
 def test_flashcard_pronunciation_button_handles_tts_failure(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
     monkeypatch.setattr(
-        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": None
+        "core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: None
     )
     for i in range(6):
         ctx.vocab_repo.add_word(ctx.user.id, f"word{i}", f"переклад{i}")
@@ -1470,14 +1516,14 @@ def test_flashcard_pronunciation_button_handles_tts_failure(live_bot, monkeypatc
 
     sent.clear()
     bot.process_new_updates([make_callback_update("v:fc:say:0")])
-    assert len(bot.sent_audio) == 0
+    assert len(bot.sent_voice) == 0
     assert any("не вдалося" in m["text"].lower() for m in sent)
 
 
 def test_add_word_pronunciation_button(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
     monkeypatch.setattr(
-        "interfaces.telegram.handlers.vocab.tts.synthesize_speech", lambda text, lang="en": b"FAKE_MP3"
+        "core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"FAKE_MP3"
     )
 
     bot.process_new_updates([make_message_update("/add")])
@@ -1486,7 +1532,7 @@ def test_add_word_pronunciation_button(live_bot, monkeypatch):
     assert word.english == "hello"
 
     bot.process_new_updates([make_callback_update(f"v:say:{word.id}")])
-    assert len(bot.sent_audio) == 1
+    assert len(bot.sent_voice) == 1
 
 
 def test_notify_quiet_hours_picked_from_grid(live_bot):

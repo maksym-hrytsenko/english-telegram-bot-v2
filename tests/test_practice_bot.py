@@ -68,7 +68,7 @@ def _answer_current(bot, ctx, correct: bool = True):
 
 @pytest.fixture
 def no_audio(monkeypatch):
-    monkeypatch.setattr(practice_handler.tts, "synthesize_speech", lambda text, lang="en", slow=False: b"MP3")
+    monkeypatch.setattr("core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: b"MP3")
 
 
 def test_practice_menu_has_mix_on_top_and_the_eight_modes_in_two_columns(live_bot):
@@ -143,11 +143,14 @@ def test_build_erase_and_skip(live_bot):
 def test_dictation_sends_audio_and_autocorrect_can_accept_a_wrong_answer(live_bot, no_audio):
     bot, ctx, sent, edits, answered = live_bot
     bot.process_new_updates([make_message_update(LABELS[DICTATION])])
-    assert len(bot.sent_audio) == 1
-    assert bot.sent_audio[0]["kwargs"]["title"] == "🎧 Диктант"  # the title must not give the sentence away
+    assert len(bot.sent_voice) == 1
+    assert bot.sent_voice[0]["kwargs"]["caption"] is None  # a caption would give the sentence away
     task = _current(ctx)["task"]
     bot.process_new_updates([make_callback_update(f"pr:say:{task.id}:s")])
-    assert len(bot.sent_audio) == 2
+    assert len(bot.sent_voice) == 2
+    bot.process_new_updates([make_callback_update(f"pr:say:{task.id}:s")])  # double tap
+    assert len(bot.sent_voice) == 2
+    assert bot.sent_audio == []
 
     _answer_current(bot, ctx, correct=False)
     assert ctx.practice_repo.count_mistakes(ctx.user.id) == 1
@@ -159,7 +162,7 @@ def test_dictation_sends_audio_and_autocorrect_can_accept_a_wrong_answer(live_bo
 
 def test_dictation_is_skipped_when_speech_fails(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
-    monkeypatch.setattr(practice_handler.tts, "synthesize_speech", lambda text, lang="en", slow=False: None)
+    monkeypatch.setattr("core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: None)
     bot.process_new_updates([make_message_update(LABELS[DICTATION])])
     # a dictation-only run ends at once, nothing is recorded as a mistake
     assert _run(ctx) is None
@@ -169,7 +172,7 @@ def test_dictation_is_skipped_when_speech_fails(live_bot, monkeypatch):
 
 def test_mix_goes_on_without_dictation_when_speech_fails(live_bot, monkeypatch):
     bot, ctx, sent, edits, answered = live_bot
-    monkeypatch.setattr(practice_handler.tts, "synthesize_speech", lambda text, lang="en", slow=False: None)
+    monkeypatch.setattr("core.common.tts.synthesize_speech", lambda text, lang="en", slow=False: None)
     bot.process_new_updates([make_message_update(menu.PRACTICE_MIX_LABEL)])
     bot.process_new_updates([make_callback_update(f"pr:mx:t:{DICTATION}")])
     bot.process_new_updates([make_callback_update(f"pr:mx:t:{DEFINITION}")])

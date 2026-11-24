@@ -26,7 +26,6 @@ message is recognised as stale):
 """
 
 from core.common.i18n import t
-import io
 import logging
 import random
 import threading
@@ -34,7 +33,7 @@ import time
 
 from telebot import types
 
-from core.common import clock, tts
+from core.common import clock
 from core.practice import pool
 from core.practice import tasks as practice_tasks
 from core.practice.modes import (
@@ -49,7 +48,7 @@ from core.practice.modes import (
     PRACTICE_MODES,
     get_mode,
 )
-from interfaces.telegram import keyboards, menu
+from interfaces.telegram import keyboards, menu, speech
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -380,13 +379,8 @@ def register(ctx: BotContext) -> dict:
     # --- 🎧 dictation ------------------------------------------------------
 
     def _send_dictation_audio(chat_id: int, task, slow: bool = False) -> bool:
-        audio = tts.synthesize_speech(task.payload["en"], slow=slow)
-        if audio is None:
-            return False
-        buffer = io.BytesIO(audio)
-        buffer.name = "dictation.mp3"
-        bot.send_audio(chat_id, buffer, title=t('🎧 Диктант'))  # not the sentence: it is the answer
-        return True
+        # no caption with the sentence: it is the answer
+        return speech.send_speech(bot, chat_id, task.payload["en"], slow=slow)
 
     def _render_dictation(chat_id: int, task, current: dict) -> None:
         tid = task.id
@@ -737,7 +731,8 @@ def register(ctx: BotContext) -> dict:
         elif action == "o":
             _pick_option(call, int(parts[2]), int(parts[3]))
         elif action == "say":
-            _say_again(call, int(parts[2]), slow=parts[3] == "s")
+            if not speech.is_repeat_tap(chat_id, call.data):  # a double tap plays once
+                _say_again(call, int(parts[2]), slow=parts[3] == "s")
         elif action == "skip":
             _skip(chat_id, int(parts[2]))
         elif action == "ok":

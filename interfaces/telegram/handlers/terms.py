@@ -14,15 +14,14 @@ learned -> a random review set).
 """
 
 from core.common.i18n import t
-import io
 import logging
 import random
 
-from core.common import text_match, tts
+from core.common import text_match
 from core.terms.models import STATUS_LEARNED
 from core.terms.repository import TermsRepository
 from core.vocab import exercises
-from interfaces.telegram import keyboards, menu
+from interfaces.telegram import keyboards, menu, speech
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -148,13 +147,10 @@ def register(ctx: BotContext) -> dict:
 
     def _say(call, term_id: int) -> None:
         term = repo.get(term_id)
-        audio = tts.synthesize_speech(term.term_en) if term else None
-        if audio is None:
-            bot.send_message(call.message.chat.id, t('Не вдалося згенерувати озвучення, спробуй ще раз.'))
+        if term is None:
             return
-        buffer = io.BytesIO(audio)
-        buffer.name = "term.mp3"
-        bot.send_audio(call.message.chat.id, buffer, title=term.term_en)
+        if not speech.send_speech(bot, call.message.chat.id, term.term_en, caption=term.term_en):
+            bot.send_message(call.message.chat.id, t('Не вдалося згенерувати озвучення, спробуй ще раз.'))
 
     # --- translate ------------------------------------------------------
 
@@ -232,7 +228,8 @@ def register(ctx: BotContext) -> dict:
         if action == "show":
             _reveal(call, term_id)
         elif action == "say":
-            _say(call, term_id)
+            if not speech.is_repeat_tap(chat_id, call.data):  # a double tap voices once
+                _say(call, term_id)
         elif action == "know":
             _mark(chat_id, term_id, True)
         elif action == "again":

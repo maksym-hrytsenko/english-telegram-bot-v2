@@ -1,9 +1,8 @@
 from core.common.i18n import t
-import io
 import logging
 import random
 
-from core.common import clock, i18n, text_match, tts
+from core.common import clock, i18n, text_match
 from core.common.ai.provider import WORD_OK, WORD_TYPO, AIGenerationError
 from core.vocab import exercises
 from core.vocab import sentences as fb_sentences
@@ -21,7 +20,7 @@ from core.vocab.models import (
     STAGE_WRITE,
     STAGE_ORDER,
 )
-from interfaces.telegram import keyboards, menu
+from interfaces.telegram import keyboards, menu, speech
 from interfaces.telegram.context import BotContext, require_access
 
 logger = logging.getLogger(__name__)
@@ -1161,16 +1160,13 @@ def register(ctx: BotContext) -> dict:
     # ------------------------------------------------------------------
 
     def _send_word_audio(chat_id: int, word) -> None:
-        audio = tts.synthesize_speech(word.english)
-        if audio is None:
+        if not speech.send_speech(bot, chat_id, word.english, caption=word.english):
             bot.send_message(chat_id, t('Не вдалося згенерувати озвучення, спробуй ще раз.'))
-            return
-        buffer = io.BytesIO(audio)
-        buffer.name = f"{word.english}.mp3"
-        bot.send_audio(chat_id, buffer, title=word.english)
 
     def _say_flashcard(call, index: int) -> None:
-        _send_word_audio(call.message.chat.id, rt()["words"][index])
+        words = rt().get("words") or []
+        if index < len(words):  # a button left from an earlier session voices nothing
+            _send_word_audio(call.message.chat.id, words[index])
 
     def _say_word_by_id(call, word_id: int) -> None:
         word = repo.get_word(word_id)
@@ -1322,6 +1318,8 @@ def register(ctx: BotContext) -> dict:
         parts = call.data.split(":")
         action = parts[1]
         chat_id = call.message.chat.id
+        if "say" in parts and speech.is_repeat_tap(chat_id, call.data):
+            return  # a double tap on "🔊": one tap, one voice message
 
         if action == "mode":
             _start_mode(chat_id, parts[2], parts[3] if len(parts) > 3 else None)

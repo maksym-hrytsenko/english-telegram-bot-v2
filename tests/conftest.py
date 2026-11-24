@@ -20,3 +20,15 @@ def reset_language():
     one); a test that switched it must not leak the language into the next one."""
     yield
     i18n.set_current_language_provider(i18n._bound_user_language)
+
+
+@pytest.fixture(autouse=True)
+def reset_speech_state():
+    """The "🔊" debounce and the speech cache are process-global: one test's
+    taps and generated audio must not affect the next one."""
+    from core.common import tts
+    from interfaces.telegram import speech
+
+    speech._last_tap.clear()
+    tts._cache.clear()
+    yield

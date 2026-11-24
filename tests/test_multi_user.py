@@ -65,6 +65,7 @@ def _fake_network(bot, sent, edits):
     bot.answer_callback_query = lambda *a, **k: None
     bot.delete_message = lambda *a, **k: None
     bot.send_audio = lambda *a, **k: None
+    bot.send_voice = lambda *a, **k: None
 
 
 @pytest.fixture
