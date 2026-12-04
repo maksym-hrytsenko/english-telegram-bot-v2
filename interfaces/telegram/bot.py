@@ -8,7 +8,7 @@ import telebot
 from telebot import types
 
 import config
-from core.common import clock, i18n
+from core.common import clock, i18n, usage_log
 from core.common.ai.claude_provider import ClaudeProvider
 from core.common.ai.fake_provider import FakeProvider
 from core.common.ai.provider import LLMProvider
@@ -406,6 +406,8 @@ def main() -> None:
 
     # Regular messages (replies, exercises) are delivered silently: no sound,
     # no banner. Only the reminder scheduler opts back in explicitly.
+    # Tokens and cost of every Claude call, same format as the owner's other projects.
+    usage_log.configure(Path(config.DB_PATH).parent / "usage.jsonl")
     bot = telebot.TeleBot(config.TELEGRAM_BOT_TOKEN, parse_mode=None, disable_notification=True)
     ctx = build_context(bot, db_path=resolve_db_path())
     register_all_handlers(ctx)

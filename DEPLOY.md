@@ -73,6 +73,23 @@ ssh root@167.172.188.139 'chown bot:bot /home/bot/english-telegram-bot-v2/data/l
 Відновити з бекапу: розпакувати `.db.gz` з Telegram або `/home/bot/backups/`
 (`gunzip файл.db.gz`) і залити як вище.
 
+## Журнал витрат (usage.jsonl)
+
+Кожен платний виклик API дописує один JSON-рядок у `data/usage.jsonl` (на сервері `/home/bot/english-telegram-bot-v2/data/usage.jsonl`): токени на вході й виході, кеш, модель і оцінку вартості в доларах. Формат однаковий у всіх проєктах на сервері (tripwire, jobradar, english-telegram-bot-v2) і описаний у `core/common/usage_log.py`; поле `feature` показує, на що пішли токени (назва методу `ClaudeProvider`, наприклад `check_sentence`, `review_writing`, `generate_word_material`). Журнал вмикається лише під час запуску бота, тести нічого не записують. Помилка запису не заважає роботі бота.
+
+```sh
+# останні виклики
+tail -n 20 /home/bot/english-telegram-bot-v2/data/usage.jsonl
+# витрати за сьогодні по проєктах (усі проєкти разом)
+cat /home/bot/*/data/usage.jsonl | jq -s --arg d "$(date -u +%F)" 'map(select(.ts | startswith($d)))
+  | group_by(.project) | map({project: .[0].project, calls: length,
+    tokens_in: (map(.input_tokens) | add), tokens_out: (map(.output_tokens) | add), usd: (map(.cost_usd) | add)})'
+# на що саме йдуть токени в цьому проєкті
+jq -s 'group_by(.feature) | map({feature: .[0].feature, calls: length, usd: (map(.cost_usd) | add)})' /home/bot/english-telegram-bot-v2/data/usage.jsonl
+```
+
+Вартість — оцінка за цінами з коду; точні суми показує Anthropic Console (Usage).
+
 ## Lexi Reader
 
 Читалка надсилає слова в бот через HTTPS-ендпоінт (SPEC.md 5.4). Один раз на сервері:

@@ -1,5 +1,6 @@
 import json
 import logging
+import sys
 
 import anthropic
 
@@ -18,10 +19,37 @@ from core.common.ai.provider import (
     WordSuggestion,
 )
 
+from core.common import usage_log
 from core.common.i18n import DEFAULT_LANGUAGE, LANGUAGES, PROMPT_NAMES
 from core.writing.models import WritingReview, WritingTask, review_from_dict
 
 logger = logging.getLogger(__name__)
+
+# USD per 1M tokens (input, output), matched by model-name prefix. Source: Anthropic
+# pricing, December 2026 (Haiku 5.5: prompts up to 100K tokens). Used only for the usage log.
+PRICES = {
+    "claude-haiku-5-5": (0.10, 0.50),
+    "claude-haiku-4-5": (1.00, 5.00),
+    "claude-sonnet-5-5": (2.00, 10.00),
+    "claude-opus-5-5": (4.00, 20.00),
+}
+
+
+def estimate_cost(model: str, usage) -> float:
+    price = next((v for k, v in PRICES.items() if model.startswith(k)), None)
+    if price is None or usage is None:
+        return 0.0
+    tokens_in = getattr(usage, "input_tokens", 0) or 0
+    tokens_out = getattr(usage, "output_tokens", 0) or 0
+    return tokens_in * price[0] / 1e6 + tokens_out * price[1] / 1e6
+
+
+def _calling_feature() -> str:
+    """Name of the public method that asked for the completion (e.g. "check_sentence")."""
+    frame = sys._getframe(2)
+    while frame is not None and frame.f_code.co_name in ("_complete", "_complete_json"):
+        frame = frame.f_back
+    return frame.f_code.co_name if frame is not None else "unknown"
 
 # Languages besides Ukrainian the bot teaches from (SPEC.md 5.1). Content the
 # AI creates (sentence translations, word translations, practice tasks) comes
@@ -148,6 +176,9 @@ class ClaudeProvider:
         except Exception:
             logger.exception("Claude API call failed")
             raise AIGenerationError("AI request failed")
+        usage = getattr(response, "usage", None)
+        usage_log.record(_calling_feature(), model=self._model, usage=usage,
+                         cost_usd=estimate_cost(self._model, usage))
 
         text = "".join(
             block.text for block in response.content if getattr(block, "type", None) == "text"
