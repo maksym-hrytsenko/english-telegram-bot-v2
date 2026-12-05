@@ -1,43 +1,51 @@
 # English Telegram Bot v2
 
-Telegram-бот для вивчення англійської з української або російської мови. Працює для кількох користувачів: контент спільний, прогрес і мова — у кожного свої.
+A multi-user Telegram bot for learning English from Ukrainian or Russian: daily vocabulary with spaced repetition, grammar units with exercises, mixed training, and writing practice checked by an LLM. Content is shared; progress and interface language are per user.
 
-## Що вміє
+[Українська версія](README.uk.md) · Status: in use, running on my Linux server.
 
-- **📚 Слова на день** — пакет із 10 нових і 10 вивчених слів; режими: 🃏 картки, 🔗 пари, ✍️ переклад, 🧩 речення з пропуском, 🧱 текст зі словами; 🔊 вимова; «💡 Різниця» для слів, які легко сплутати.
-- **✍️ Додати слово** — перевірка написання, переклад і 3 речення від AI.
-- **📖 Граматика** — 145 юнітів: теорія (англійською, переклад за запитом) і вправи.
-- **🎯 Тренування** — 8 типів завдань окремо або міксом, робота над помилками, бліц.
-- **📝 Письмо** — текст на тему чи зі словами пакета; AI оцінює, виписує помилки й виправляє.
-- **💼 Терміни** — IT-терміни з курсу Python.
-- **⚙️ Налаштування** — нагадування (слова, серія днів), мова навчання й рівні слів: галочками обираєш, з яких рівнів англійської (A1–C2) давати нові слова.
-- **📖 Lexi Reader** — слова з книг у читалці [Lexi Reader](https://github.com/maksym-hrytsenko/lexi-reader) додаються сюди кнопкою «У Telegram» разом із реченням і перекладом; лише в профіль власника бота; підключення — `/reader` (SPEC.md, розділ 5.4).
-- **📊 Статистика** — серія днів, медалі, прогрес по всіх розділах.
+## What it does
 
-## Мови
+- **📚 Words of the day:** a pack of 10 new and 10 learned words; modes: flashcards, matching pairs, translation, gap-fill sentences, text with the words; pronunciation (text-to-speech); "difference" notes for easily confused words. New words come from the CEFR levels (A1–C2) the user ticks.
+- **✍️ Add a word:** spelling check, translation and three example sentences from the LLM.
+- **📖 Grammar:** 145 units with theory (in English, translation on request) and exercises.
+- **🎯 Training:** 8 task types separately or mixed, a mistakes review, a blitz mode.
+- **📝 Writing:** a text on a topic or with the pack's words; the LLM scores it, lists mistakes and corrects them.
+- **💼 IT terms** for developers.
+- **📖 Lexi Reader integration:** words tapped in my iPhone book reader arrive here with their sentence and translation.
+- **📊 Statistics:** day streak, medals, progress per section; reminders.
+- **Access control:** the owner always has access; others via an allow-list, open access, or an in-bot request that the owner approves.
 
-Мова навчання (українська або російська) обирається під час першого `/start` і змінюється в налаштуваннях; прогрес не залежить від мови. Тексти бота — `locales/`, контент іншими мовами — `content/translations/`. Деталі — [SPEC.md](SPEC.md), розділ 5.1.
+## Architecture
 
-Увесь контент (слова, речення, примітки, граматика, тренування) є обома мовами; російський переклад зроблено вручну (`scripts/translate_manual.py`), а тест `tests/test_russian_content_complete.py` не дасть додати контент без нього.
-
-## Кілька користувачів
-
-Власник (`ALLOWED_TELEGRAM_USER_ID`) має доступ завжди. Інших можна впустити списком `ALLOWED_TELEGRAM_USER_IDS` (id через кому), відкрити бот для всіх `OPEN_ACCESS=true` або схвалити запит на доступ просто в боті — людина пише `/start`, власник отримує кнопки «схвалити / відхилити». `/users` — список користувачів (лише для власника). Поділитися ботом — дати посилання `t.me/<ім'я_бота>`. Деталі — [SPEC.md](SPEC.md), розділ 5.2.
-
-## Документація
-
-- [SPEC.md](SPEC.md) — специфікація й архітектура (розділ 4).
-- [RUN.md](RUN.md) — як запустити локально (звичайний і тестовий режим).
-- [DEPLOY.md](DEPLOY.md) — сервер і деплой.
-- [CLAUDE.md](CLAUDE.md) — правила роботи над проєктом.
-- [ROADMAP.md](ROADMAP.md) — заплановане.
-
-## Розробка
-
-```bash
-python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt -r requirements-dev.txt
-python -m pytest -q        # тести працюють без мережі (FakeProvider)
+```
+core/                     all logic; knows nothing about Telegram
+  common/                 i18n (uk, ru), user model, answer matching, TTS,
+                          ai/ (LLMProvider: Claude + FakeProvider for tests), storage (SQLite, migrations)
+  vocab/ grammar/ practice/ writing/ terms/ motivation/ notifications/ reader/
+interfaces/telegram/      the only layer that talks to Telegram: handlers, menus, keyboards
+interfaces/http/          endpoint for the Lexi Reader integration
+content/                  prepared content in git (≈5,500 leveled words, grammar, exercises)
+  translations/<lang>/    the same content in other languages
+locales/<lang>.json       bot texts in other languages
 ```
 
-Налаштування — у `.env` (не в git): `TELEGRAM_BOT_TOKEN`, `ALLOWED_TELEGRAM_USER_ID`, необов'язкові `ALLOWED_TELEGRAM_USER_IDS` і `OPEN_ACCESS`, `ANTHROPIC_API_KEY` (необов'язково: без нього бот працює на FakeProvider).
+Each `core` module has its own models and repository; `interfaces/telegram` is the only place that maps a Telegram `chat_id` to a `User`. The LLM sits behind an `LLMProvider` interface, so the bot runs and is tested without an API key (`FakeProvider`). Full specification: [SPEC.md](SPEC.md) (Ukrainian).
+
+## Tech stack
+
+Python, pyTelegramBotAPI, SQLite, Anthropic API (Claude), gTTS, pytest, systemd on a Linux server.
+
+## Run it
+
+```sh
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt -r requirements-dev.txt
+python -m pytest -q          # 932 tests, offline (FakeProvider)
+```
+
+Settings go into `.env` (git-ignored): `TELEGRAM_BOT_TOKEN`, `ALLOWED_TELEGRAM_USER_ID`, optional `ALLOWED_TELEGRAM_USER_IDS` and `OPEN_ACCESS`, optional `ANTHROPIC_API_KEY` (without it the bot uses `FakeProvider`). Local run and test mode: [RUN.md](RUN.md); server deployment: [DEPLOY.md](DEPLOY.md) (Ukrainian).
+
+## Tests
+
+932 tests run without network access: exercises and answer matching, grammar content, translations completeness (a test blocks content without its Russian translation), Claude response parsing, bot integration flows.
