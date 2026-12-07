@@ -14,6 +14,7 @@ A multi-user Telegram bot for learning English from Ukrainian or Russian: daily 
 - **💼 IT terms** for developers.
 - **📖 Lexi Reader integration:** words tapped in my iPhone book reader arrive here with their sentence and translation.
 - **📊 Statistics:** day streak, medals, progress per section; reminders.
+- **🏆 Weekly rating:** users compete by points for exercises, study days, grammar units and texts; results arrive every Monday.
 - **Access control:** the owner always has access; others via an allow-list, open access, or an in-bot request that the owner approves.
 
 ## Architecture
@@ -41,11 +42,11 @@ Python, pyTelegramBotAPI, SQLite, Anthropic API (Claude), gTTS, pytest, systemd 
 ```sh
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt -r requirements-dev.txt
-python -m pytest -q          # 932 tests, offline (FakeProvider)
+python -m pytest -q          # 942 tests, offline (FakeProvider)
 ```
 
 Settings go into `.env` (git-ignored): `TELEGRAM_BOT_TOKEN`, `ALLOWED_TELEGRAM_USER_ID`, optional `ALLOWED_TELEGRAM_USER_IDS` and `OPEN_ACCESS`, optional `ANTHROPIC_API_KEY` (without it the bot uses `FakeProvider`). Local run and test mode: [RUN.md](RUN.md); server deployment: [DEPLOY.md](DEPLOY.md) (Ukrainian).
 
 ## Tests
 
-932 tests run without network access: exercises and answer matching, grammar content, translations completeness (a test blocks content without its Russian translation), Claude response parsing, bot integration flows.
+942 tests run without network access: exercises and answer matching, grammar content, translations completeness (a test blocks content without its Russian translation), Claude response parsing, bot integration flows.

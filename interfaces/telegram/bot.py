@@ -37,13 +37,13 @@ from core.vocab.repository import VocabRepository
 from core.motivation.streak import MEDALS, compute_streak, next_medal
 from interfaces.telegram import menu
 from interfaces.telegram.context import ACCESS_GRANTED_TEXT, BotContext, bind_users, require_access
-from interfaces.telegram.handlers import grammar, notifications, practice, reader, terms, vocab, writing
+from interfaces.telegram.handlers import grammar, notifications, practice, rating, reader, terms, vocab, writing
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
 logger = logging.getLogger(__name__)
 
 HELP_TEXT = (
-    '*Що вміє бот:*\n\n/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n/add — додати нове слово вручну\n/grammar — граматика: по програмі, список тем, повторення\n/practice — тренування: 8 типів завдань окремо або міксом\n/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n/terms — професійні IT-терміни з курсу Python: картки й переклад\n/notify — налаштування фонових нагадувань\n/language — мова, якою вивчаєш англійську\n/levels — рівні англійської (A1–C2), з яких давати нові слова\n/reader — підключити Lexi Reader: слова з книг додаються сюди й першими йдуть у нові пакети\n/stats — статистика по всіх модулях\n/menu — показати меню внизу екрана\n/help — цей список'
+    '*Що вміє бот:*\n\n/today — слова на день (10 нових + 10 вивчених) і вибір режиму вивчення\n/add — додати нове слово вручну\n/grammar — граматика: по програмі, список тем, повторення\n/practice — тренування: 8 типів завдань окремо або міксом\n/write — письмо: текст на тему чи зі словами пакета, AI оцінює й виправляє\n/terms — професійні IT-терміни з курсу Python: картки й переклад\n/notify — налаштування фонових нагадувань\n/language — мова, якою вивчаєш англійську\n/levels — рівні англійської (A1–C2), з яких давати нові слова\n/reader — підключити Lexi Reader: слова з книг додаються сюди й першими йдуть у нові пакети\n/stats — статистика по всіх модулях\n/rating — рейтинг тижня: хто більше займається\n/menu — показати меню внизу екрана\n/help — цей список'
 )
 
 GREETING_TEXT = '👋 Привіт! Обери дію в меню внизу або команду.'
@@ -393,6 +393,7 @@ def register_all_handlers(ctx: BotContext) -> None:
     actions.update(writing.register(ctx))
     actions.update(terms.register(ctx))
     actions.update(reader.register(ctx))
+    actions.update(rating.register(ctx))
     menu.register_actions(actions)
     register_navigation_fallback(ctx)
 
@@ -413,7 +414,8 @@ def main() -> None:
     register_all_handlers(ctx)
 
     scheduler = NotificationScheduler(
-        bot, lambda: user_store.list_users(ctx.db), ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo
+        bot, lambda: user_store.list_users(ctx.db), ctx.notif_repo, ctx.vocab_repo, ctx.motivation_repo,
+        ctx.rating_repo,
     )
     scheduler.start()
 

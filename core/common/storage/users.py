@@ -34,10 +34,14 @@ def get_or_create_singleton_user(db: Database, telegram_id: int | None) -> User:
 
 def get_or_create_user(db: Database, telegram_id: int, name: str | None = None) -> User:
     """The user with this Telegram id; created (language not chosen yet) on
-    their first message."""
+    their first message. The stored name follows the Telegram one (the
+    owner's row starts without any)."""
     with db.connect() as conn:
-        row = conn.execute(f"SELECT {_COLUMNS} FROM users WHERE telegram_id = ?", (telegram_id,)).fetchone()
+        row = conn.execute(f"SELECT {_COLUMNS}, name FROM users WHERE telegram_id = ?", (telegram_id,)).fetchone()
         if row is not None:
+            if name and row["name"] != name:
+                conn.execute("UPDATE users SET name = ? WHERE id = ?", (name, row["id"]))
+                conn.commit()
             return _row_to_user(row)
         # two first updates of a new user can arrive in parallel: whoever
         # inserts second just reads the row back

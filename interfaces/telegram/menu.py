@@ -94,6 +94,7 @@ _MENUS: dict[str, _Menu] = {
             "💼 Терміни": "terms",
             "⚙️ Налаштування": "settings",
             "📊 Статистика": "stats",
+            "🏆 Рейтинг": "rating",
         },
         columns=2,
     ),

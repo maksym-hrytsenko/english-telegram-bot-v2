@@ -13,6 +13,7 @@ from core.common.ai.provider import LLMProvider
 from core.common.models import User
 from core.common.storage.db import Database
 from core.grammar.repository import GrammarRepository
+from core.motivation.rating import RatingRepository
 from core.motivation.repository import MotivationRepository
 from core.motivation.streak import compute_streak, medals_due
 from core.notifications.repository import NotificationRepository
@@ -50,6 +51,7 @@ class BotContext:
         self.notif_repo = notif_repo
         self.motivation_repo = motivation_repo or MotivationRepository(db)
         self.writing_repo = WritingRepository(db)
+        self.rating_repo = RatingRepository(db, has_access)
 
     @property
     def user(self) -> User:

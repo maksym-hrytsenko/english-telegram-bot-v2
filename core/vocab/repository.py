@@ -117,6 +117,14 @@ class VocabRepository(UserScopedRepository):
             conn.execute(f"UPDATE user_words SET {sets} WHERE user_id = ? AND word_id = ?",
                          (*fields.values(), user_id, word_id))
 
+    @classmethod
+    def _stamp_learned(cls, conn, user_id: int, word_id: int, timestamp: str) -> None:
+        cls._touch_user_word(conn, user_id, word_id)
+        conn.execute(
+            "UPDATE user_words SET first_learned_at = CASE WHEN learned_at IS NULL "
+            "THEN COALESCE(first_learned_at, ?) ELSE first_learned_at END, learned_at = ? "
+            "WHERE user_id = ? AND word_id = ?", (timestamp, timestamp, user_id, word_id))
+
     # --- words: lookup ----------------------------------------------------
 
     def word_exists(self, user_id: int, english: str) -> bool:
@@ -470,9 +478,11 @@ class VocabRepository(UserScopedRepository):
         return self._localize(words)
 
     def set_learned(self, word_id: int, learned: bool, when: datetime | None = None, user_id: int | None = None) -> None:
-        learned_at = (when or clock.now()).isoformat() if learned else None
         with self.db.connect() as conn:
-            self._touch_user_word(conn, self._uid(user_id), word_id, learned_at=learned_at)
+            if learned:
+                self._stamp_learned(conn, self._uid(user_id), word_id, (when or clock.now()).isoformat())
+            else:
+                self._touch_user_word(conn, self._uid(user_id), word_id, learned_at=None)
             conn.commit()
 
     def count_learned(self, user_id: int) -> int:
@@ -636,7 +646,7 @@ class VocabRepository(UserScopedRepository):
         with self.db.connect() as conn:
             timestamp = (when or clock.now()).isoformat()
             for word_id in word_ids:
-                self._touch_user_word(conn, uid, word_id, learned_at=timestamp)
+                self._stamp_learned(conn, uid, word_id, timestamp)
             conn.commit()
 
     # --- fill-the-blank sentences -----------------------------------------

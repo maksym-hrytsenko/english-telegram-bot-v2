@@ -8,7 +8,9 @@ CREATE TABLE IF NOT EXISTS users (
     telegram_id INTEGER UNIQUE NOT NULL,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
     language TEXT,  -- the language the user learns English from (core/common/i18n.py); NULL: not chosen yet
-    word_levels TEXT  -- CEFR levels of new words, e.g. "A2,B1" (core/vocab/levels.py); NULL: all levels
+    word_levels TEXT,  -- CEFR levels of new words, e.g. "A2,B1" (core/vocab/levels.py); NULL: all levels
+    rating_enabled INTEGER NOT NULL DEFAULT 1,  -- takes part in the weekly rating (SPEC.md 11.2)
+    rating_sent_week DATE  -- Monday of the week the rating results last went out
 );
 
 -- Translations of content into languages other than Ukrainian (SPEC.md 5.1).
@@ -316,6 +318,8 @@ CREATE TABLE IF NOT EXISTS user_words (
     -- When the user asked for this word (added it by hand or from Lexi
     -- Reader): such words open the next packs, the latest first.
     requested_at DATETIME,
+    -- First "learned" mark; learned_at is re-stamped when a pack repeats the word.
+    first_learned_at DATETIME,
     PRIMARY KEY (user_id, word_id)
 );
 
@@ -390,6 +394,10 @@ _ADDED_COLUMNS = [
     ("words", "frequency", "REAL"),
     ("words", "level", "TEXT"),
     ("users", "word_levels", "TEXT"),
+    # weekly rating (SPEC.md 11.2): takes part; Monday of the week the results last went out
+    ("users", "rating_enabled", "INTEGER NOT NULL DEFAULT 1"),
+    ("users", "rating_sent_week", "DATE"),
+    ("user_words", "first_learned_at", "DATETIME"),
     ("words", "usage_note", "TEXT"),
     ("word_sentences", "times_shown", "INTEGER NOT NULL DEFAULT 0"),
     ("word_sentences", "last_shown_at", "DATETIME"),
