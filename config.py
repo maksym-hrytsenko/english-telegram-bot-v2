@@ -41,6 +41,11 @@ TIMEZONE = os.getenv("TIMEZONE", "Europe/Prague").strip()
 OLD_WORDS_DIR = os.getenv("OLD_WORDS_DIR", "./import").strip()
 TEST_MODE = os.getenv("TEST_MODE", "false").strip().lower() in ("1", "true", "yes")
 
+# Voice messages (core/speech/transcribe.py): local Whisper, downloaded on first use.
+# base.en is a fair trade of accuracy and memory for a small server; tiny.en is lighter.
+WHISPER_MODEL = os.getenv("WHISPER_MODEL", "base.en").strip()
+WHISPER_DIR = os.getenv("WHISPER_DIR", "./data/whisper").strip()
+
 # Lexi Reader link (SPEC.md 5.4): the HTTP endpoint the reading app sends words
 # to. Off unless READER_API_PORT is set; it listens on localhost behind a TLS
 # reverse proxy (deploy/Caddyfile.reader). READER_API_PUBLIC_URL is what /reader

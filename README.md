@@ -10,7 +10,8 @@ A multi-user Telegram bot for learning English from Ukrainian or Russian: daily 
 - **✍️ Add a word:** spelling check, translation and three example sentences from the LLM.
 - **📖 Grammar:** 145 units with theory (in English, translation on request) and exercises.
 - **🎯 Training:** 8 task types separately or mixed, a mistakes review, a blitz mode.
-- **📝 Writing:** a text on a topic or with the pack's words; the LLM scores it, lists mistakes and corrects them.
+- **📝 Writing:** a text on a topic or with the pack's words; the LLM scores it, lists mistakes and corrects them. A misused word gets an explanation of how to use that same word, not a swap for another one.
+- **🎙 Speaking and voice input:** voice messages are transcribed locally with Whisper (free, in a short-lived child process). In any mode that waits for text, a voice message counts as the typed answer; in Speaking mode the LLM lists what was said wrong or unnaturally and shows a natural version.
 - **💼 IT terms** for developers.
 - **📖 Lexi Reader integration:** words tapped in my iPhone book reader arrive here with their sentence and translation.
 - **📊 Statistics:** day streak, medals, progress per section; reminders.
@@ -23,7 +24,7 @@ A multi-user Telegram bot for learning English from Ukrainian or Russian: daily 
 core/                     all logic; knows nothing about Telegram
   common/                 i18n (uk, ru), user model, answer matching, TTS,
                           ai/ (LLMProvider: Claude + FakeProvider for tests), storage (SQLite, migrations)
-  vocab/ grammar/ practice/ writing/ terms/ motivation/ notifications/ reader/
+  vocab/ grammar/ practice/ writing/ speech/ terms/ motivation/ notifications/ reader/
 interfaces/telegram/      the only layer that talks to Telegram: handlers, menus, keyboards
 interfaces/http/          endpoint for the Lexi Reader integration
 content/                  prepared content in git (≈5,500 leveled words, grammar, exercises)

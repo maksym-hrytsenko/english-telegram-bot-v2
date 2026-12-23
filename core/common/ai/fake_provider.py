@@ -30,6 +30,16 @@ class FakeProvider:
             corrected_text="[test mode] " + text,
         )
 
+    def review_speech(self, text, spoken, lang="uk"):
+        from core.speech.models import SpeechReview
+        from core.writing.models import WritingError
+
+        return SpeechReview(
+            summary="[test mode] Непогано сказано." if lang != "ru" else "[test mode] Неплохо сказано.",
+            errors=[WritingError("[test mode] fragment", "[test mode] correction", "[test mode] пояснення")],
+            natural="[test mode] " + text,
+        )
+
     def generate_reading_text(self, words: list[str]) -> str:
         return "A short test story that uses: " + ", ".join(words) + "."
 

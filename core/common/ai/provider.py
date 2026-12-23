@@ -98,6 +98,8 @@ class LLMProvider(Protocol):
 
     # письмо: оцінка тексту користувача (core/writing/models.py)
     def review_writing(self, text: str, task: "WritingTask", lang: str = "uk") -> "WritingReview": ...
+    # говоріння: розбір сказаного голосом (core/speech/models.py)
+    def review_speech(self, text: str, spoken: bool, lang: str = "uk") -> "SpeechReview": ...
 
     # тренування: `count` нових завдань типу `mode` у форматі content/practice/README.md;
     # `examples` - зразки з файлу (формат і якість), `avoid` - що вже є (не повторювати).

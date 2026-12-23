@@ -38,6 +38,7 @@ PRACTICE_MENU = "practice"
 PRACTICE_RUN_MENU = "practice_run"
 WRITING_MENU = "writing"
 TERMS_MENU = "terms"
+SPEAKING_MENU = "speaking"
 
 BACK_TO_MAIN_LABEL = "🏠 Головне меню"
 BACK_TO_WORDS_LABEL = "⬅️ До режимів слів"
@@ -91,6 +92,7 @@ _MENUS: dict[str, _Menu] = {
             "📖 Граматика": "grammar",
             "🎯 Тренування": "practice",
             "📝 Письмо": "writing",
+            "🎙 Говоріння": "speaking",
             "💼 Терміни": "terms",
             "⚙️ Налаштування": "settings",
             "📊 Статистика": "stats",
@@ -169,6 +171,7 @@ _MENUS: dict[str, _Menu] = {
         },
         columns=2,
     ),
+    SPEAKING_MENU: _Menu({BACK_TO_MAIN_LABEL: "menu"}),
     PRACTICE_RUN_MENU: _Menu(
         {
             BACK_TO_PRACTICE_LABEL: "practice",
